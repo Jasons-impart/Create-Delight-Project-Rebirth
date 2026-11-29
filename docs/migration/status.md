@@ -18,7 +18,7 @@
 | 生命质品质收割 | 控制器与注入器已有实现，继续核对 Quality Food 桥接版本、物品注册、校准器、物品标签和配方，再测试真实收割与注入。 |
 | Vinery | 自有发酵桶仍需在 Core 实现方块、库存、配方处理和自动化。现有葡萄采收与装瓶配方是独立功能。 |
 | Tetra、vvaddon | 拟在 Core 复刻行为。五个物品、词条、幻影箭、FE 与能量条、charge/forestall/life_drain 及刀树解锁仍需设计和实现。材料获取、命名空间、katana/murasama 图纸来源待定。火龙钢自动附魔另需自定义 crafting outcome。 |
-| 土卫二生态 | 目标已定为 Enceladus。适配旧 dread 维度白名单和塞壬、海蛇限制后，在目标维度实际验收刷怪和地貌。 |
+| 土卫二生态 | 悚怖自然生成限 `northstar:mars`，塞壬/海蛇限 `createdelightcore:enceladus_dimension`。Gateway、刷怪蛋和召唤放行。[刷怪限制](../../kubejs/server_scripts/mods/iceandfire/prevent_summon.js) 后续在 Enceladus 验收刷怪和地貌。 |
 | 交易与材料 | 9 月核对尚缺 22 条 LC 交易（5 种子、13 流体、4 矿物），另有 2 条 Core 村民回收缺 canola 和 cream。已有等效物的茄子、葱、白菜、茶种子等已替换。继续跟进艾草、灰棉籽、CEI ink 和罐头满饱食时的放置冲突。 |
 | 食物多样性 | Sol Carrot 用官方版；旧 Sol Apple Pie 由 Lime Pie 接替。13 项缺依赖食品覆盖仍挂起，需验收 GUI、真实进食、饭盒、联网和旧存档。 |
 | 客户端与可选联动 | 跟进交易地图与提示、JEI、视觉渲染、缺加载器的 CIT 钱币、TACZ 默认枪械获取。Ponder、Tetracelium/Tetratic 缺依赖分支继续挂起。 |
