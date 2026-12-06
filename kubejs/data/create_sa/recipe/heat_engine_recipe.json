@@ -1,4 +1,4 @@
-{
+﻿{
   "type": "create:sequenced_assembly",
   "ingredient": {
     "item": "create:andesite_alloy"
@@ -31,9 +31,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_heat_engine"
-          }
+          "id": "create_sa:incomplete_heat_engine"
         }
       ]
     },
@@ -49,9 +47,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_heat_engine"
-          }
+          "id": "create_sa:incomplete_heat_engine"
         }
       ]
     },
@@ -67,9 +63,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_heat_engine"
-          }
+          "id": "create_sa:incomplete_heat_engine"
         }
       ]
     },
@@ -85,9 +79,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_heat_engine"
-          }
+          "id": "create_sa:incomplete_heat_engine"
         }
       ]
     }

@@ -1,0 +1,1 @@
+{"type": "create_mechanical_spawner:spawner", "input": {"amount": 500, "fluid": "create_mechanical_spawner:spawn_fluid_evoker"}, "output": "minecraft:evoker", "processingTime": 5000}

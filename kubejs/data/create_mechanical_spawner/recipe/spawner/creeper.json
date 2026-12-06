@@ -1,0 +1,1 @@
+{"type": "create_mechanical_spawner:spawner", "input": {"amount": 100, "fluid": "create_mechanical_spawner:spawn_fluid_creeper"}, "output": "minecraft:creeper", "processingTime": 2500}

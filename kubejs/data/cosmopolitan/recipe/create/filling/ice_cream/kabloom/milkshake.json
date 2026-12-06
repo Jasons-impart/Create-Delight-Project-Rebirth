@@ -1,0 +1,44 @@
+﻿{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "tag": "c:milk/milk_bottle"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "cosmopolitan:kabloom_ice_cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:kabloom_milkshake"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "create_neapolitan_recipe_tweaks"
+    },
+    {
+      "type": "cosmopolitan:config",
+      "value": "enable_kabloom_flavor"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "habitat:kabloom_pulp"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "habitat"
+    }
+  ]
+}

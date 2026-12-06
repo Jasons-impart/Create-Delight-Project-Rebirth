@@ -1,0 +1,36 @@
+﻿{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "cosmopolitan:wafer_cone"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "cosmopolitan:glowy_ice_cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:glowy_ice_cream_cone"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "create_neapolitan_recipe_tweaks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "sunflowerdelight"
+    }
+  ]
+}

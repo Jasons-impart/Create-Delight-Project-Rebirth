@@ -2,9 +2,9 @@
   "type": "createdieselgenerators:casting",
   "ingredients": [
     {
-      "type": "fluid_stack",
-      "fluid": "create:chocolate",
-      "amount": 250
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "create:chocolate"
     }
   ],
   "mold": "createdieselgenerators:bar",
