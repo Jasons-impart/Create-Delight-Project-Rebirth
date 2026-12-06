@@ -12,5 +12,10 @@
       "id": "createdelightcore:lightning_dragon_blood",
       "amount": 5000
     }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
   ]
 }

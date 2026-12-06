@@ -1,0 +1,85 @@
+﻿{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:bowl"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "respiteful:respiteful_ice_cream"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "cosmopolitan:black_tea_ice_cream"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "cosmopolitan:yellow_tea_ice_cream"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "cosmopolitan:green_tea_ice_cream"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "minecraft:bowl"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "create_neapolitan_recipe_tweaks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "respiteful"
+    }
+  ]
+}

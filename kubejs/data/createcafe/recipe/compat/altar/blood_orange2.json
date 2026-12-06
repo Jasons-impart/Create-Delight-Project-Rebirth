@@ -10,7 +10,7 @@
     "item": "minecraft:apple"
   },
   "output": {
-    "item": "createcafe:blood_orange"
+    "id": "createcafe:blood_orange"
   },
   "upgradeLevel": 0,
   "altarSyphon": 1000,

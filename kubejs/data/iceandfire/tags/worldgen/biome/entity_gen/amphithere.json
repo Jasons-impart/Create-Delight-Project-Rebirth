@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "terralith:jungle_mountains",
+    "terralith:rocky_jungle",
+    "terralith:tropical_jungle",
+    "terralith:amethyst_rainforest",
+    "terralith:amethyst_canyon"
+  ]
+}

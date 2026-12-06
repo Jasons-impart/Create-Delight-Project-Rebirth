@@ -1,0 +1,43 @@
+[
+    {
+        "matchItems": [
+            "minersdelight:squid"
+        ],
+        "resultItems": "culturaldelights:squid"
+    },
+    {
+        "matchItems": [
+            "minersdelight:glow_squid"
+        ],
+        "resultItems": "culturaldelights:glow_squid"
+    },
+    {
+        "matchItems": [
+            "minersdelight:baked_squid"
+        ],
+        "resultItems": "culturaldelights:cooked_squid"
+    },
+    {
+        "matchItems": [
+            "minersdelight:tentacles",
+            "crabbersdelight:raw_squid_tentacles",
+            "culturaldelights:raw_calamari",
+            "dumplings_delight:calamari"
+        ],
+        "resultItems": "oceanic_delight:squid_tentacles"
+    },
+    {
+        "matchItems": [
+            "crabbersdelight:raw_glow_squid_tentacles"
+        ],
+        "resultItems": "oceanic_delight:glow_squid_tentacles"
+    },
+    {
+        "matchItems": [
+            "crabbersdelight:cooked_squid_tentacles",
+            "minersdelight:baked_tentacles",
+            "culturaldelights:cooked_calamari"
+        ],
+        "resultItems": "oceanic_delight:grilled_squid_tentacles"
+    }
+]

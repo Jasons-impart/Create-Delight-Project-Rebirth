@@ -1,0 +1,20 @@
+{
+  "type": "createmetallurgy:entity_melting",
+  "entity": {
+    "type": "minecraft:piglin_brute",
+    "damage": 4
+  },
+  "ingredients": [],
+  "minHeatRequirement": 6,
+  "results": [
+    {
+      "amount": 20,
+      "id": "createmetallurgy:molten_gold"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}
