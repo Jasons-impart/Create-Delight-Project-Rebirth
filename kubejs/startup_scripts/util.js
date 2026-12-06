@@ -80,3 +80,99 @@ global.getFluidIdsInTag = function (tag) {
   const id = String(tag);
   return global.getFluidIdsInIngredient(id.startsWith('#') ? id : `#${id}`);
 };
+
+// 注册防撞：CDC 2.0.0.7 已存在同名条目时返回空壳 builder，避免 "Adding duplicate key" 崩档
+global.cdRegistryAnyExists = function (id) {
+  const s = String(id);
+  const short = s.indexOf(':') >= 0 ? s.split(':').pop() : s;
+  if (global.CDC_IDS && global.CDC_IDS.has(short)) return true;
+  try {
+    const key = ResourceLocation.parse(s);
+    return (
+      BuiltInRegistries.ITEM.containsKey(key) ||
+      BuiltInRegistries.BLOCK.containsKey(key) ||
+      BuiltInRegistries.FLUID.containsKey(key) ||
+      BuiltInRegistries.MOB_EFFECT.containsKey(key) ||
+      BuiltInRegistries.SOUND_EVENT.containsKey(key) ||
+      BuiltInRegistries.ATTRIBUTE.containsKey(key) ||
+      BuiltInRegistries.PARTICLE_TYPE.containsKey(key)
+    );
+  } catch (err) {
+    return false;
+  }
+};
+
+global.cdSafeCreate = function (event, id) {
+  if (!global.cdRegistryAnyExists(id)) {
+    return arguments.length > 2
+      ? event.create.apply(event, Array.prototype.slice.call(arguments, 1))
+      : event.create(id);
+  }
+  const stub = {};
+  const noop = function () {
+    return stub;
+  };
+  [
+    'translationKey',
+    'texture',
+    'maxStackSize',
+    'unstackable',
+    'glow',
+    'food',
+    'maxDamage',
+    'burnTime',
+    'tooltip',
+    'rarity',
+    'group',
+    'tag',
+    'tagBlock',
+    'color',
+    'parentModel',
+    'modelJson',
+    'type',
+    'form',
+    'useDuration',
+    'useAnimation',
+    'container',
+    'attachCapability',
+    'thinTexture',
+    'thickTexture',
+    'noBlock',
+    'noBucket',
+    'bucketColor',
+    'flowingTexture',
+    'stillTexture',
+    'displayName',
+    'temperature',
+    'viscosity',
+    'fluidType',
+    'soundType',
+    'hardness',
+    'resistance',
+    'requiresTool',
+    'item',
+    'textureAll',
+    'stoneSound',
+    'defaultCutout',
+    'copyParent',
+    'noItem',
+    'renderType',
+    'property',
+    'tab',
+    'waterlogged',
+    'randomTick',
+    'instrument',
+    'noteBlockSound',
+    'modifyAttribute',
+    'beneficial',
+    'harmful',
+    'effect',
+    'category',
+    'attribute',
+    'value',
+    'operation',
+  ].forEach(function (name) {
+    stub[name] = noop;
+  });
+  return stub;
+};
