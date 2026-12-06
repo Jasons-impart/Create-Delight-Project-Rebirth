@@ -1,0 +1,1012 @@
+[
+  {
+    "key": "acceleratedrendering",
+    "name": "Accelerated Rendering",
+    "side": "client",
+    "vv_jar": "acceleratedrendering-1.0.16-1.21.1-alpha.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.21.1 另有版本，Vv 已带"
+  },
+  {
+    "key": "advancements_tracker",
+    "name": "Advancements Tracker and  Overview",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "alex_cave_addon",
+    "name": "alex's caves addon",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "alexs-caves-spellbooks",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "alexs_caves_spellbooks-1.1.5 (1).jar",
+    "url": "https://cdn.modrinth.com/data/QCoNxBkG/versions/JTIFzJzl/alexs_caves_spellbooks-1.1.5%20%281%29.jar"
+  },
+  {
+    "key": "apokinetics",
+    "name": "Create: Apokinetics",
+    "side": "both",
+    "vv_jar": "apokinetics-1.0.12.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "Apotheosis",
+    "name": "Apotheosis",
+    "side": "both",
+    "vv_jar": "[神化] Apotheosis-1.21.1-8.9.0.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "bc-particle",
+    "name": "Better Combat Particle",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "better-combat-particle",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "bc_particle-0.0.2-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Nc3f2m7t/versions/ei0rju1s/bc_particle-0.0.2-1.21.1.jar"
+  },
+  {
+    "key": "BeeFix",
+    "name": "Bee Fix",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.21.1 原版已修"
+  },
+  {
+    "key": "biomereplacer",
+    "name": "Biome Replacer",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "biome-replacer",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "biomereplacer-3.1-hippo-neo.jar",
+    "url": "https://cdn.modrinth.com/data/DAXbR0Wj/versions/JPQjsOqi/biomereplacer-3.1-hippo-neo.jar"
+  },
+  {
+    "key": "bits_n_bobs",
+    "name": "Create: Bits 'n' Bobs",
+    "side": "both",
+    "vv_jar": "bits_n_bobs-2.3.5.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "black-knight-armor-and-food",
+    "name": "Ice and Fire: Black Knight Expansion",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "botarium",
+    "name": "Botarium",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "Cave-Delight",
+    "name": "Cave Delight",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "centralvintage",
+    "name": "Central Vintage",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "cmpackagecouriers",
+    "name": "Create More: Package Couriers",
+    "side": "both",
+    "vv_jar": "cmpackagecouriers-neoforge-2.3.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "cmparallelpipes",
+    "name": "Create More: Parallel Pipes",
+    "side": "both",
+    "vv_jar": "cmparallelpipes-neoforge-2.0.2.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "CobbleForDays",
+    "name": "CobbleForDays",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "collections-of-optimizations",
+    "name": "Collections Of Optimizations",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.20.1 专用优化集合，1.21.1 不适用"
+  },
+  {
+    "key": "colorwheel",
+    "name": "Colorwheel",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "Sodium 时代着色器方案变更，已有替代"
+  },
+  {
+    "key": "colorwheel_patcher",
+    "name": "Colorwheel Patcher",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "同上"
+  },
+  {
+    "key": "crash-assistant",
+    "name": "Crash Assistant",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.20.1 专用崩溃辅助"
+  },
+  {
+    "key": "CullLessLeaves-Reforged",
+    "name": "CullLessLeaves Reforged (Unofficial)",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.21.1 由 Sodium/Embeddium 内建剔除"
+  },
+  {
+    "key": "curiouslanterns",
+    "name": "Curious Lanterns",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "customskinloader-bootstrap",
+    "name": "CustomSkinLoader",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "此前已确认禁用（1.21.1 会崩客户端）"
+  },
+  {
+    "key": "damage-trace",
+    "name": "Damage Trace",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "dragonlib",
+    "name": "DragonLib",
+    "side": "both",
+    "vv_jar": "dragonlib-3.0.29+mc1.21.1-neoforge.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "dreadsteel",
+    "name": "Dreadsteel",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "embeddium",
+    "name": "Embeddium",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.21.1 由 Sodium/NeoForge 渲染替代"
+  },
+  {
+    "key": "endergetic",
+    "name": "The Endergetic Expansion",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "EuphoriaPatcher",
+    "name": "Euphoria Patches",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "着色器补丁，随 Iris 版本变更"
+  },
+  {
+    "key": "fallen-gems-affixes",
+    "name": "Fallen Gems & Affixes",
+    "side": "both",
+    "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "fallen-lib",
+    "name": "Fallen Lib",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "fancy-entity-renderer",
+    "name": "Fancy Entity Renderer",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.20.1 渲染增强，1.21.1 未跟进"
+  },
+  {
+    "key": "farmers-spell",
+    "name": "Farmer's Spell 'n Spell Book",
+    "side": "both",
+    "vv_jar": "farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "farmersrespite",
+    "name": "Farmer's Respite",
+    "side": "both",
+    "vv_jar": "farmersrespite-1.21.1-3.0.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "fast-recipe-search",
+    "name": "Fast Recipe Search",
+    "side": "both",
+    "vv_jar": "fastrecipesearch-1.21.1-26.8.4-neoforge.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "festival_delicacies",
+    "name": "Festival Delicacies",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "fluidlogistics",
+    "name": "Create: FluidLogistics",
+    "side": "both",
+    "vv_jar": "fluidlogistics-1.3.2-mc1.21.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "frycooks_delight",
+    "name": "Frycook's Delight",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "ftbquestlocalizer",
+    "name": "FTB Quest Localizer",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "futurevillagertradesvisible",
+    "name": "Future Villager Trades Visible",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "Harium",
+    "name": "Harium (Update 2.0)",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "iafdragonfix",
+    "name": "IAF dragon fix",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "IAS",
+    "name": "In-Game Account Switcher",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "In-Game Account Switcher，1.20.1 专用"
+  },
+  {
+    "key": "Icterine",
+    "name": "Icterine",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.20.1 专用渲染兼容"
+  },
+  {
+    "key": "immediatelyfast",
+    "name": "ImmediatelyFast",
+    "side": "client",
+    "vv_jar": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "integrated-cataclysm",
+    "name": "Integrated Cataclysm",
+    "side": "both",
+    "vv_jar": "integrated_cataclysm-1.0.6+1.21.1-neoforge.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "irons-lib",
+    "name": "Iron's Lib",
+    "side": "both",
+    "vv_jar": "irons_lib-1.21.1-2.4.0.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "irons-spellbooks",
+    "name": "Iron's Spells 'n Spellbooks",
+    "side": "both",
+    "vv_jar": "irons_spellbooks-1.21.1-3.16.3.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "item-filters",
+    "name": "Item Filters",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "ixeris",
+    "name": "Ixeris",
+    "side": "client",
+    "vv_jar": "Ixeris-4.6.11-1.21.1-neoforge.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "JEI Tetra",
+    "name": "JEI Tetra",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "jei-optimize",
+    "name": "Just Enough Threads [JEI Startup Optimize]",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "jei-plus-plus",
+    "name": "JEI++(JEI Plus)",
+    "side": "client",
+    "vv_jar": "jei_plus_plus-1.1.0-1.21.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "just-enough-lightmans-trades-unofficial",
+    "name": "Just Enough Lightman's Trades [Unofficial]",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "just_enough_couriers",
+    "name": "Just Enough Couriers",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "kinetic_pixel",
+    "name": "Create Firearms Patch (kinetic pixel)",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "Kiwi",
+    "name": "Kiwi 馃 (Neo/Forge)",
+    "side": "both",
+    "vv_jar": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "L_Enders_Cataclysm",
+    "name": "L_Ender 's Cataclysm",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "l_enders-cataclysm-delight",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "lendersdelight-1.21.1-1.0.10d.jar",
+    "url": "https://cdn.modrinth.com/data/a48R8AGk/versions/57Kh7lwK/lendersdelight-1.21.1-1.0.10d.jar"
+  },
+  {
+    "key": "letsdo-nethervinery",
+    "name": "[Let's Do] NetherVinery (unsupported)",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "lionfishapi",
+    "name": "Lionfish API",
+    "side": "both",
+    "vv_jar": "lionfishapi-3.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "lucent",
+    "name": "Lucent",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.20.1 光影前置"
+  },
+  {
+    "key": "MEED",
+    "name": "Moderately Enough Effect Descriptions (MEED)",
+    "side": "both",
+    "vv_jar": "meed-1.21.1-8.1.0.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "midnightlib",
+    "name": "MidnightLib",
+    "side": "both",
+    "vv_jar": "midnightlib-neoforge-1.10.0+1.21.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "moddev-mcp",
+    "name": "ModDev MCP",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "开发期 MCP 调试模组，运行包不需要"
+  },
+  {
+    "key": "ModernUI",
+    "name": "Modern UI",
+    "side": "client",
+    "vv_jar": "ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "moestweaks",
+    "name": "MoesTweaks",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "MoreRequirement",
+    "name": "MoreRequirement",
+    "side": "both",
+    "vv_jar": "morerequirement-1.21-1.21.1-1.2.2.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "nebulusbetterportals",
+    "name": "Nebulus better portals",
+    "side": "both",
+    "vv_jar": "nebulusbetterportals-1.0.8-neoforge-1.21.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "neruina",
+    "name": "Neruina - Ticking Entity Fixer",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "neruina",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "neruina-3.3.5+1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/1s5x833P/versions/zGwTcpmb/neruina-3.3.5%2B1.21.1-neoforge.jar"
+  },
+  {
+    "key": "oceanic_delight",
+    "name": "Oceanic Delight",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "oculus",
+    "name": "Oculus",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "1.21.1 由 Iris 替代"
+  },
+  {
+    "key": "OELib",
+    "name": "One Enough Lib",
+    "side": "both",
+    "vv_jar": "OELib-neoforge-1.21.1-0.2.3.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "OneEnoughItem",
+    "name": "One Enough Item",
+    "side": "both",
+    "vv_jar": "oneenoughitem-neoforge-1.21.1-1.0.8.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "OneEnoughValue",
+    "name": "One Enough Value",
+    "side": "both",
+    "vv_jar": "OneEnoughValue-1.21.1-neoforge-1.1.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "powerfuljs",
+    "name": "PowerfulJS",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "quantified-api",
+    "name": "Quantified API",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "quantifiedapi",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "quantified api-omni-2.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/z4G4OIuV/versions/xuxlRph3/quantified%20api-omni-2.2.0.jar"
+  },
+  {
+    "key": "questsadditions",
+    "name": "Quests Additions (Forge)",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "radiantgear",
+    "name": "Radiant Gear (Fabric/Forge/Quilt)",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "savemyrecipebook",
+    "name": "SaveMyRecipeBook",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "seasonals",
+    "name": "Seasonals",
+    "side": "both",
+    "vv_jar": "seasonals-6.0.0.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "serverwarashi",
+    "name": "ServerWarashi",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "shadowizardlib",
+    "name": "ShadowizardLib",
+    "side": "both",
+    "vv_jar": "shadowizardlib-1.3.3.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "smsn",
+    "name": "Save My Shaky Network",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "solapplepie",
+    "name": "Spice of Life: Apple Pie Edition",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "solardimensionaddon",
+    "name": "Create Solar Dimension Efficiency",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "sparse-structures",
+    "name": "Sparse Structures",
+    "side": "both",
+    "vv_jar": "sparsestructures-neoforge-1.21.1-3.0.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "sqlite-jdbc",
+    "name": "SQLite JDBC (Fabric/Forge)",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "minecraft-sqlite-jdbc",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "sqlite-jdbc-3.53.4.0+2026-08-27-all.jar",
+    "url": "https://cdn.modrinth.com/data/bTTf2DEw/versions/BuADfzuz/sqlite-jdbc-3.53.4.0%2B2026-08-27-all.jar"
+  },
+  {
+    "key": "Steam_Rails",
+    "name": "Create: Steam 'n' Rails",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "tacz-js",
+    "name": "TaCZ JS",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "tacz-js",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "taczjs-neoforge-1.5.0-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/pAcsgLW2/versions/zWUTgff5/taczjs-neoforge-1.5.0-mc1.21.1.jar"
+  },
+  {
+    "key": "tacza",
+    "name": "[TaCZ:Accel] Timeless and Classics Zero Guns: Accelerated[Performance Optimisation]",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "taczaddon",
+    "name": "TaCZ addon",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "taczaddon",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "taczaddon-1.2.0-hotfix-neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/3Ihyt5WL/versions/PRLossw6/taczaddon-1.2.0-hotfix-neoforge-1.21.1.jar"
+  },
+  {
+    "key": "terraingraph",
+    "name": "TerrainGraph",
+    "side": "both",
+    "vv_jar": "terraingraph-1.21.1-neoforge-0.1.3.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "traveloptics",
+    "name": "T.O Magic 'n Extras - Iron's Spells Addon",
+    "side": "both",
+    "vv_jar": "traveloptics-1.21.1-7.2.0.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "vanillin",
+    "name": "Vanillin",
+    "side": "client",
+    "vv_jar": "",
+    "slug": "flw-vanillin",
+    "cdr_refs": null,
+    "availability": "downloadable",
+    "note": "",
+    "file": "vanillin-neoforge-1.21.1-1.1.3.jar",
+    "url": "https://cdn.modrinth.com/data/6qTrsXCy/versions/Qn76dRvj/vanillin-neoforge-1.21.1-1.1.3.jar"
+  },
+  {
+    "key": "vintage_kubejs",
+    "name": "Vintage KubeJS",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "no-version",
+    "note": ""
+  },
+  {
+    "key": "vvaddon",
+    "name": "VVAddon",
+    "side": "both",
+    "vv_jar": "vvaddon-1.21-3.0.1.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "zfastnoise",
+    "name": "Fast Noise",
+    "side": "both",
+    "vv_jar": "zfastnoise-1.0.13+1.21.1+neoforge.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  },
+  {
+    "key": "zRemove_SDL_Intro",
+    "name": "Remove Stardust Labs Intro Message",
+    "side": "both",
+    "vv_jar": "",
+    "slug": "sk4iFZGy",
+    "cdr_refs": null,
+    "availability": "not-needed",
+    "note": "启动画面移除，1.21.1 已有替代"
+  },
+  {
+    "key": "zstdnet",
+    "name": "ZSTDNET",
+    "side": "both",
+    "vv_jar": "zstdnet-1.21.1-neoforge-1.5.0.jar",
+    "slug": "",
+    "cdr_refs": null,
+    "availability": "from-vv",
+    "note": ""
+  }
+]

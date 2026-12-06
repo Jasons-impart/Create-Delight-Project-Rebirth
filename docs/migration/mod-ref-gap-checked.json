@@ -1,0 +1,674 @@
+[
+  {
+    "modid": "alexscaves",
+    "refs": 680,
+    "files": 101,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "alexscavesneo",
+        "title": "Alexs Caves Neo",
+        "downloads": 2188
+      },
+      {
+        "slug": "alexs-caves-unofficial-port",
+        "title": "Alex's Caves (Unofficial Port)",
+        "downloads": 377402
+      },
+      {
+        "slug": "alexs-caves-continued",
+        "title": "Alex's Caves Continued",
+        "downloads": 87590
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "cataclysm",
+    "refs": 220,
+    "files": 28,
+    "in_vv": true,
+    "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "modrinth": [
+      {
+        "slug": "l_enders-cataclysm",
+        "title": "L_Ender's Cataclysm",
+        "downloads": 19665907
+      },
+      {
+        "slug": "l_enders-cataclysm-delight",
+        "title": "L_Ender 's Cataclysm Delight",
+        "downloads": 1306456
+      },
+      {
+        "slug": "goety-cataclysm",
+        "title": "Goety Cataclysm",
+        "downloads": 1231415
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "festival_delicacies",
+    "refs": 220,
+    "files": 35,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "applied_armorer",
+    "refs": 115,
+    "files": 2,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "alexsmobs",
+    "refs": 113,
+    "files": 30,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "alexs-mobs-1.21.1",
+        "title": "Alex's Mobs (Unofficial Port)",
+        "downloads": 540330
+      },
+      {
+        "slug": "alexs-mobs-continued",
+        "title": "Alex's Mobs Continued",
+        "downloads": 401637
+      },
+      {
+        "slug": "alexs-mobs-extra-music",
+        "title": "Alex's Mobs Extra Music",
+        "downloads": 202726
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "blackknightarmor",
+    "refs": 85,
+    "files": 15,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "oceanic_delight",
+    "refs": 74,
+    "files": 32,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "cavedelight",
+    "refs": 67,
+    "files": 28,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "alexs-caves-continued-delight",
+        "title": "Alex's Caves Continued Delight",
+        "downloads": 11976
+      },
+      {
+        "slug": "caves-delights",
+        "title": "Cave's Delight",
+        "downloads": 4328
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "kinetic_pixel",
+    "refs": 65,
+    "files": 12,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "dreadsteel",
+    "refs": 62,
+    "files": 44,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "attributeslib",
+    "refs": 57,
+    "files": 26,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "apothic-attributes",
+        "title": "Apothic Attributes",
+        "downloads": 499200
+      },
+      {
+        "slug": "apothic-attributes-more-customize",
+        "title": "Apothic Attributes: More Customize",
+        "downloads": 575
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "create_armorer",
+    "refs": 42,
+    "files": 4,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "create-immersive-armorer-integration",
+        "title": "Create: Immersive Armorer Integration",
+        "downloads": 10136
+      },
+      {
+        "slug": "create-immersive-tacz-integration",
+        "title": "Create: Immersive TaCZ Integration",
+        "downloads": 164977
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "frycooks_delight",
+    "refs": 31,
+    "files": 13,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "seasonals",
+    "refs": 31,
+    "files": 9,
+    "in_vv": true,
+    "vv_jar": "seasonals-6.0.0.jar",
+    "modrinth": [
+      {
+        "slug": "seasonals-ported",
+        "title": "Seasonals Ported",
+        "downloads": 194
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "fallen_gems_affixes",
+    "refs": 20,
+    "files": 1,
+    "in_vv": true,
+    "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "create_oppenheimered",
+    "refs": 20,
+    "files": 4,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "irons_spellbooks",
+    "refs": 19,
+    "files": 12,
+    "in_vv": true,
+    "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "modrinth": [
+      {
+        "slug": "dark-doppelganger",
+        "title": "Dark Doppelganger - Irons Spells And Spellbooks Addon",
+        "downloads": 469719
+      },
+      {
+        "slug": "irons-spells-n-spellbooks-restricitons",
+        "title": "Irons Spells 'n Spellbooks Restrictions",
+        "downloads": 137717
+      },
+      {
+        "slug": "irons-spells-n-spellbooks",
+        "title": "Iron's Spells 'n Spellbooks",
+        "downloads": 6231278
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "alexcaves_delight",
+    "refs": 13,
+    "files": 5,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "alexs-caves-continued-delight",
+        "title": "Alex's Caves Continued Delight",
+        "downloads": 11976
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "vvaddon",
+    "refs": 8,
+    "files": 6,
+    "in_vv": true,
+    "vv_jar": "vvaddon-1.21-3.0.1.jar",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "iafdragonfix",
+    "refs": 8,
+    "files": 8,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "createdelight_armorer",
+    "refs": 8,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  },
+  {
+    "modid": "endergetic",
+    "refs": 5,
+    "files": 2,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "feywild",
+    "refs": 4,
+    "files": 4,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "feywild",
+        "title": "Feywild",
+        "downloads": 3037
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "createdelight_sa",
+    "refs": 4,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  },
+  {
+    "modid": "quality_food_fluids",
+    "refs": 3,
+    "files": 2,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "immersiveengineering",
+    "refs": 2,
+    "files": 2,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "immersiveengineering",
+        "title": "Immersive Engineering",
+        "downloads": 3762716
+      },
+      {
+        "slug": "almost-unified-ie",
+        "title": "AU: Immersive Engineering",
+        "downloads": 32213
+      },
+      {
+        "slug": "immersive-aircraft-x-immersive-engineering",
+        "title": "Immersive Aircraft x Immersive Engineering",
+        "downloads": 17204
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "createdelight_connected",
+    "refs": 2,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  },
+  {
+    "modid": "createdelightoreexcavation",
+    "refs": 2,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  },
+  {
+    "modid": "fluid_transporter",
+    "refs": 2,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "design_decor",
+    "refs": 2,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "create-design-n-decor",
+        "title": "Create: Design n' Decor",
+        "downloads": 5080735
+      },
+      {
+        "slug": "create-design-n-decor-aeronautics-compat",
+        "title": "Create: Design n' Decor - Aeronautics Compat",
+        "downloads": 79438
+      },
+      {
+        "slug": "design-n-decor-wheel-compat",
+        "title": "Design N' Decor Wheel Compat",
+        "downloads": 1622
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "bits_n_bobs",
+    "refs": 1,
+    "files": 1,
+    "in_vv": true,
+    "vv_jar": "bits_n_bobs-2.3.5.jar",
+    "modrinth": [
+      {
+        "slug": "create-bits-n-bobs",
+        "title": "Create: Bits 'n' Bobs",
+        "downloads": 2300264
+      },
+      {
+        "slug": "create-dions-bits-n-bobs",
+        "title": "Create: Dion's Bits 'n' Bobs!",
+        "downloads": 809
+      },
+      {
+        "slug": "create-bits-n-tracks",
+        "title": "Create: Bits 'n' Tracks",
+        "downloads": 86340
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "bakery",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "lets-do-bakery-farmcharm-compat",
+        "title": "[Let's Do] Bakery - Farm&Charm Compat",
+        "downloads": 7122537
+      },
+      {
+        "slug": "bakery-villager-trader",
+        "title": "Bakery Villager Trader",
+        "downloads": 46127
+      },
+      {
+        "slug": "bobs-bakery",
+        "title": "Bob's Bakery",
+        "downloads": 5624
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "butcher",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "butchery",
+        "title": "Butchery",
+        "downloads": 1207699
+      },
+      {
+        "slug": "butchercraft",
+        "title": "Butchercraft",
+        "downloads": 147445
+      },
+      {
+        "slug": "villager-butcher-house",
+        "title": "Villager Butcher House",
+        "downloads": 44996
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "kaleidoscope_cookery",
+    "refs": 1,
+    "files": 1,
+    "in_vv": true,
+    "vv_jar": "Kaleidoscope Texture Expansion-2.8.0-1.21.1.jar",
+    "modrinth": [
+      {
+        "slug": "kaleidoscope-cookery",
+        "title": "Kaleidoscope Cookery",
+        "downloads": 7062064
+      },
+      {
+        "slug": "ponder-for-kaleidoscope-cookery",
+        "title": "Ponder For Kaleidoscope Cookery",
+        "downloads": 28088
+      },
+      {
+        "slug": "kaleidoscope-cookery-satiated-shield-tuner",
+        "title": "Kaleidoscope Cookery: Satiated Shield Tuner",
+        "downloads": 7532
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "eeeabsmobs",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "eeeabs-mobs-nameless-guardian-returns",
+        "title": "EEEAB's Mobs - Nameless Guardian Returns!",
+        "downloads": 1493
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "upgrade_aquatic",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "upgrade-aquatic",
+        "title": "Upgrade Aquatic",
+        "downloads": 3009881
+      },
+      {
+        "slug": "macaws-abnormals",
+        "title": "Macaw's Abnormals",
+        "downloads": 29601
+      },
+      {
+        "slug": "upgrade-spawnquatic",
+        "title": "Upgrade Spawnquatic",
+        "downloads": 154
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "atmospheric",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "atmospheric",
+        "title": "Atmospheric",
+        "downloads": 2815212
+      },
+      {
+        "slug": "atmospherics",
+        "title": "ATMOSPHERICS",
+        "downloads": 1249783
+      },
+      {
+        "slug": "atmospheric-paintings",
+        "title": "Atmospheric Paintings",
+        "downloads": 52376
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "lychee",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "lychee",
+        "title": "Lychee",
+        "downloads": 860253
+      },
+      {
+        "slug": "lychee-oritech",
+        "title": "Lychee Oritech",
+        "downloads": 181
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "cobblefordays",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [],
+    "status": "notfound"
+  },
+  {
+    "modid": "amfd",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  },
+  {
+    "modid": "createdelightdeco",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  },
+  {
+    "modid": "craete_sa",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  },
+  {
+    "modid": "ldlib",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "modrinth": [
+      {
+        "slug": "ldlib",
+        "title": "LDLib",
+        "downloads": 2613094
+      },
+      {
+        "slug": "kilagraph",
+        "title": "KilaGraph",
+        "downloads": 34564
+      },
+      {
+        "slug": "easy-block-editor",
+        "title": "Easy Block Editor",
+        "downloads": 2496
+      }
+    ],
+    "status": "found"
+  },
+  {
+    "modid": "mypersonaldelight",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  },
+  {
+    "modid": "meng",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self"
+  }
+]

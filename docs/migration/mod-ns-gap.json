@@ -1,0 +1,434 @@
+[
+  {
+    "modid": "alexscaves",
+    "refs": 680,
+    "files": 101,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+    "status": "take-from-vv"
+  },
+  {
+    "modid": "cataclysm",
+    "refs": 220,
+    "files": 28,
+    "in_vv": true,
+    "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "cdpr_ns": null,
+    "vv_ns": "integrated_cataclysm-1.0.6+1.21.1-neoforge.jar",
+    "status": "take-from-vv"
+  },
+  {
+    "modid": "festival_delicacies",
+    "refs": 220,
+    "files": 35,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "applied_armorer",
+    "refs": 115,
+    "files": 2,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "alexsmobs",
+    "refs": 113,
+    "files": 30,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": "alexsdelight-1.6.jar",
+    "vv_ns": "alexsdelight-1.6.jar",
+    "status": "covered"
+  },
+  {
+    "modid": "blackknightarmor",
+    "refs": 85,
+    "files": 15,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "oceanic_delight",
+    "refs": 74,
+    "files": 32,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "cavedelight",
+    "refs": 67,
+    "files": 28,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "kinetic_pixel",
+    "refs": 65,
+    "files": 12,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "dreadsteel",
+    "refs": 62,
+    "files": 44,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "attributeslib",
+    "refs": 57,
+    "files": 26,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "create_armorer",
+    "refs": 42,
+    "files": 4,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "frycooks_delight",
+    "refs": 31,
+    "files": 13,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "seasonals",
+    "refs": 31,
+    "files": 9,
+    "in_vv": true,
+    "vv_jar": "seasonals-6.0.0.jar",
+    "cdpr_ns": "collectorsreap-1.21.1-1.5.5.jar",
+    "vv_ns": "collectorsreap-1.21.1-1.5.5.jar",
+    "status": "covered"
+  },
+  {
+    "modid": "fallen_gems_affixes",
+    "refs": 20,
+    "files": 1,
+    "in_vv": true,
+    "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "cdpr_ns": null,
+    "vv_ns": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "status": "take-from-vv"
+  },
+  {
+    "modid": "create_oppenheimered",
+    "refs": 20,
+    "files": 4,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "irons_spellbooks",
+    "refs": 19,
+    "files": 12,
+    "in_vv": true,
+    "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "cdpr_ns": null,
+    "vv_ns": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+    "status": "take-from-vv"
+  },
+  {
+    "modid": "alexcaves_delight",
+    "refs": 13,
+    "files": 5,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "vvaddon",
+    "refs": 8,
+    "files": 6,
+    "in_vv": true,
+    "vv_jar": "vvaddon-1.21-3.0.1.jar",
+    "cdpr_ns": null,
+    "vv_ns": "vvaddon-1.21-3.0.1.jar",
+    "status": "take-from-vv"
+  },
+  {
+    "modid": "iafdragonfix",
+    "refs": 8,
+    "files": 8,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "createdelight_armorer",
+    "refs": 8,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  },
+  {
+    "modid": "endergetic",
+    "refs": 5,
+    "files": 2,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "feywild",
+    "refs": 4,
+    "files": 4,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "createdelight_sa",
+    "refs": 4,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  },
+  {
+    "modid": "quality_food_fluids",
+    "refs": 3,
+    "files": 2,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": "createdelightcore-2.0.0.7.jar",
+    "vv_ns": "createdelightcore-2.0.0.7.jar",
+    "status": "covered"
+  },
+  {
+    "modid": "immersiveengineering",
+    "refs": 2,
+    "files": 2,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": "createdieselgenerators-1.21.1-1.3.11.jar",
+    "vv_ns": "createdieselgenerators-1.21.1-1.3.15.jar",
+    "status": "covered"
+  },
+  {
+    "modid": "createdelight_connected",
+    "refs": 2,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  },
+  {
+    "modid": "createdelightoreexcavation",
+    "refs": 2,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  },
+  {
+    "modid": "fluid_transporter",
+    "refs": 2,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "design_decor",
+    "refs": 2,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "bits_n_bobs",
+    "refs": 1,
+    "files": 1,
+    "in_vv": true,
+    "vv_jar": "bits_n_bobs-2.3.5.jar",
+    "cdpr_ns": null,
+    "vv_ns": "bits_n_bobs-2.3.5.jar",
+    "status": "take-from-vv"
+  },
+  {
+    "modid": "bakery",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "butcher",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "kaleidoscope_cookery",
+    "refs": 1,
+    "files": 1,
+    "in_vv": true,
+    "vv_jar": "Kaleidoscope Texture Expansion-2.8.0-1.21.1.jar",
+    "cdpr_ns": null,
+    "vv_ns": "farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar",
+    "status": "take-from-vv"
+  },
+  {
+    "modid": "eeeabsmobs",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "upgrade_aquatic",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": "abnormals_delight-1.21.1-6.0.2.jar",
+    "vv_ns": "abnormals_delight-1.21.1-6.0.2.jar",
+    "status": "covered"
+  },
+  {
+    "modid": "atmospheric",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": "abnormals_delight-1.21.1-6.0.2.jar",
+    "vv_ns": "abnormals_delight-1.21.1-6.0.2.jar",
+    "status": "covered"
+  },
+  {
+    "modid": "lychee",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": "amendments-1.21-2.1.10-neoforge.jar",
+    "vv_ns": "amendments-1.21-2.2.7-neoforge.jar",
+    "status": "covered"
+  },
+  {
+    "modid": "cobblefordays",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": null,
+    "vv_ns": null,
+    "status": "missing"
+  },
+  {
+    "modid": "amfd",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  },
+  {
+    "modid": "createdelightdeco",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  },
+  {
+    "modid": "craete_sa",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  },
+  {
+    "modid": "ldlib",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "cdpr_ns": "createdelightcore-2.0.0.7.jar",
+    "vv_ns": "createdelightcore-2.0.0.7.jar",
+    "status": "covered"
+  },
+  {
+    "modid": "mypersonaldelight",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  },
+  {
+    "modid": "meng",
+    "refs": 1,
+    "files": 1,
+    "in_vv": false,
+    "vv_jar": "",
+    "status": "self-ns"
+  }
+]

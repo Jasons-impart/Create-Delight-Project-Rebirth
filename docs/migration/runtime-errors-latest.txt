@@ -1,0 +1,344 @@
+CDPR 移植运行期错误汇总（自动生成）
+来源日志: D:\CDPR移植\Create-Delight-Project-Rebirth\logs\latest.log
+说明: 只统计 ERROR/WARN 中带脚本定位的错误；同一 file#line 聚合计数。
+
+=== 一、KubeJS 脚本错误（按 file#line 聚合，共 578 行 / 163 个唯一源） ===
+[ 101] ported_cdr/_root/00_java_classes.js#7
+        Loaded Java class 'io.github.lightman314.lightmanscurrency.common.traders.auction.tradedata.AuctionTradeData'
+[  52] server_scripts:ported_cdr/farmersrespite/milk_tea.js#57
+        Error parsing recipe createcafe:mixing/lemon_tea_mixing (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (3) than supported (2).
+[  28] server_scripts:ported_cdr/cosmopolitan/recipe.js#97
+        Failed to read alexscaves:sweetberry_ice_cream_scoop (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from alexscaves:sweetberry_ice_cream_scoop: Fluid with ID alexscaves:sweetberry_ice_cream_s
+[  28] server_scripts:ported_cdr/cosmopolitan/recipe.js#112
+        Failed to read alexscaves:sweetberry_ice_cream_scoop (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from alexscaves:sweetberry_ice_cream_scoop: Fluid with ID alexscaves:sweetberry_ice_cream_s
+[  19] server_scripts:ported_cdr/util/brewinandchewin.js#147
+        Failed to create custom recipe from json {"type":"brewinandchewin:fermenting","basefluid":{"count":1000,"fluid":"brewinandchewin:egg_grog"},"fermentingtime":2400,"experience":1,"ingredients":[{"item":"minecraft:nether_wa
+[  19] server_scripts:ported_cdr/util/brewinandchewin.js#39
+        Failed to create custom recipe from json {"type":"createdieselgenerators:basin_fermenting","ingredients":[{"fluid":"brewinandchewin:egg_grog","amount":1000},{"item":"minecraft:nether_wart"},{"item":"minecraft:turtle_egg"
+[  19] server_scripts:ported_cdr/util/brewinandchewin.js#46
+        Failed to create custom recipe from json {"type":"createdieselgenerators:bulk_fermenting","ingredients":[{"fluid":"brewinandchewin:egg_grog","amount":1000},{"item":"minecraft:nether_wart"},{"item":"minecraft:turtle_egg"}
+[  18] 00_client_java_classes.js#34
+        Loaded Java class 'com.github.alexmodguy.alexscaves.client.particle.ACParticleRegistry'
+[  17] ported_cdr/_root/00_java_classes.js#9
+        [CDPort] class missing: com.tarinoita.solsweetpotato.tracking.FoodInstance
+[  10] server_scripts:ported_cdr/util/ratatouille.js#20
+        Failed to create a 'refurbished_furniture:freezer_solidifying' recipe from args [minecraft:snow_block, minecraft:ice, blocks, 200.0]: Constructor for refurbished_furniture:freezer_solidifying with 4 arguments not found!
+[  10] server_scripts:ported_cdr/util/respite.js#18
+        Failed to create a 'farmersrespite:brewing' recipe from args [{fluid: farmersrespite:yellow_tea, count: 1000.0}, dev.latvian.mods.rhino.NativeArray@6cb5a696, {fluid: fruitsdelight:peach_tea, count: 1000.0}, 200.0, 0.35]:
+[  10] server_scripts:ported_cdr/util/respite.js#21
+        Failed to create a 'farmersrespite:kettle_pouring' recipe from args [fruitsdelight:peach_tea, fruitsdelight:peach_tea, minecraft:glass_bottle, 250.0]: Constructor for farmersrespite:kettle_pouring with 4 arguments not fo
+[   7] server_scripts:ported_cdr/custom/unified_loot.js#743
+        [unified_loot] skipped invalid pooled item 'create:andesite_alloy': TypeError: Cannot find function customFunction in object com.almostreliable.lootjs.core.entry.ItemLootEntry@2b6cf006.
+[   6] server_scripts:ported_cdr/custom/cookie.js#82
+        Error parsing recipe createdelightcore:mixing/bat_cookie_dough (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (3) than supported (2).
+[   5] server_scripts:ported_cdr/butchercraft/food.js#18
+        Failed to read festival_delicacies:greenonion (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from festival_delicacies:greenonion: Fluid with ID festival_delicacies:greenonion does not exist!
+[   5] server_scripts:ported_cdr/cosmopolitan/recipe.js#100
+        Failed to create a 'kubejs:shapeless' recipe from args [cosmopolitan:seasonal_ice_cream, dev.latvian.mods.rhino.NativeArray@4a8a3744]: Unable to set 'ingredients: ingredient[]' to 'dev.latvian.mods.rhino.NativeArray@4a8a
+[   5] server_scripts:ported_cdr/createfantasizing/recipe.js#47
+        Failed to read alexscaves:sea_glass_shards (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from alexscaves:sea_glass_shards: Fluid with ID alexscaves:sea_glass_shards does not exist!
+[   5] server_scripts:ported_cdr/createnewage/energising.js#77
+        Failed to read alexscaves:tesla_bulb (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from alexscaves:tesla_bulb: Fluid with ID alexscaves:tesla_bulb does not exist!
+[   5] server_scripts:ported_cdr/createnewage/motor.js#62
+        Failed to read createaddition:superconducting_spool (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from createaddition:superconducting_spool: Fluid with ID createaddition:superconducting_spoo
+[   5] server_scripts:ported_cdr/createnewage/nuclear.js#18
+        Failed to read alexscaves:polymer_plate (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from alexscaves:polymer_plate: Fluid with ID alexscaves:polymer_plate does not exist!
+[   5] server_scripts:util/legacy_recipes.js#312
+        Failed to read some_assembly_required:chopped_beetroot (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from some_assembly_required:chopped_beetroot: Fluid with ID some_assembly_required:choppe
+[   4] server_scripts:util/recipes.js#26
+        Failed to read ingredient from dev.latvian.mods.rhino.NativeArray@7452470f: Failed to parse ingredient list: cavedelight:fiddlehead_tea: Item with ID cavedelight:fiddlehead_tea does not exist!
+[   4] server_scripts:ported_cdr/cosmopolitan/recipe.js#120
+        Failed to create a 'kubejs:shaped' recipe from args [cosmopolitan:seasonal_ice_cream_sandwich, dev.latvian.mods.rhino.NativeArray@2ee94623, {A: cosmopolitan:wafer, B: alexscaves:sweetberry_ice_cream_scoop, C: createdelig
+[   4] server_scripts:ported_cdr/createdelight/snowman_cooler.js#24
+        Failed to read alexscaves:block_of_chocolate (left: create:processing_output)!: Failed to read item stack from alexscaves:block_of_chocolate: Item with ID alexscaves:block_of_chocolate does not exist!
+[   4] server_scripts:ported_cdr/createnewage/nuclear.js#45
+        Failed to read alexscaves:unrefined_waste (left: create:processing_output)!: Failed to read item stack from alexscaves:unrefined_waste: Item with ID alexscaves:unrefined_waste does not exist!
+[   4] server_scripts:ported_cdr/custom/icecream.js#20
+        Failed to read alexscaves:chocolate_ice_cream_scoop (left: create:processing_output)!: Failed to read item stack from alexscaves:chocolate_ice_cream_scoop: Item with ID alexscaves:chocolate_ice_cream_scoop does not exist
+[   3] server_scripts:ported_cdr/butchercraft/food.js#42
+        Failed to read festival_delicacies:chinese_cabbage (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from festival_delicacies:chinese_cabbage: Fluid with ID festival_delicacies:chinese_cabbage d
+[   3] server_scripts:util/recipes.js#37
+        Failed to read ingredient from dev.latvian.mods.rhino.NativeArray@4c9bdd29: Failed to parse ingredient list: cavedelight:pinenut_pie: Item with ID cavedelight:pinenut_pie does not exist!; cavedelight:tectonic_cheesecake:
+[   3] server_scripts:ported_cdr/createnewage/magnet.js#23
+        Failed to read alexscaves:energized_galena_neutral (left: create:sized_fluid_ingredient)!: Failed to read SizedFluidIngredient from alexscaves:energized_galena_neutral: Fluid with ID alexscaves:energized_galena_neutral d
+[   3] server_scripts:ported_cdr/util/refurbished_furniture.js#16
+        Error in 'ServerEvents.recipes': Failed to read ingredient from bakeries:pizza_flatbread: Item with ID bakeries:pizza_flatbread does not exist!
+[   2]  ported_cdr/tetra/apotheosis_fallen_compat.js#6
+        [tetra] mmt staff 掉落分类注入失败: InternalError: TypeError: redeclaration of var cdFallensClasses.
+[   2] server_scripts:ported_cdr/custom/tin.js#22
+        Error parsing recipe minecraft:kjs/createdelightcore_tin_block (details below this line): com.google.gson.JsonParseException: Not a JSON object: "createdelightcore:tin_block"
+[   2] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#129
+        Error parsing recipe createdelightcore:test/component/copper_fluid_from_hydraulic_engine (details below this line): com.google.gson.JsonParseException: Not a JSON object: "8x createdelightcore:copper_fluid_component"
+[   2] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#138
+        Error parsing recipe createdelightcore:test/component/kinetic_transmission_from_heat_engine (details below this line): com.google.gson.JsonParseException: Not a JSON object: "4x createdelightcore:kinetic_transmission_com
+[   2] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#141
+        Error parsing recipe createdelightcore:test/component/kinetic_transmission_from_steam_engine (details below this line): com.google.gson.JsonParseException: Not a JSON object: "8x createdelightcore:kinetic_transmission_co
+[   2] server_scripts:ported_cdr/custom/muffin.js#75
+        Error parsing recipe createdelightcore:unbaked_chocolate_pumpkin_muffin (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (1) than supported (0).
+[   2] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#135
+        Error parsing recipe createdelightcore:test/component/brass_control_from_steam_engine (details below this line): com.google.gson.JsonParseException: Not a JSON object: "8x createdelightcore:brass_control_component"
+[   2] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#132
+        Error parsing recipe createdelightcore:test/component/sealed_joint_from_hydraulic_engine (details below this line): com.google.gson.JsonParseException: Not a JSON object: "8x createdelightcore:sealed_joint_component"
+[   2] server_scripts:ported_cdr/custom/tin.js#20
+        Error parsing recipe minecraft:kjs/createdelightcore_tin_ingot (details below this line): com.google.gson.JsonParseException: Not a JSON object: "createdelightcore:tin_ingot"
+[   2] server_scripts:ported_cdr/custom/tin.js#23
+        Error parsing recipe minecraft:kjs/createdelightcore_tin_block_2 (details below this line): com.google.gson.JsonParseException: Not a JSON object: "createdelightcore:tin_block"
+[   2] server_scripts:ported_cdr/custom/icecream.js#16
+        Error parsing recipe createdelightcore:cooling_mixing/chocolate_ice_cream (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (3) than supported (2).
+[   2] server_scripts:ported_cdr/seasonals/recipe.js#24
+        Error parsing recipe createdelightcore:deploying/sweet_berry_cake (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (1) than supported (0).
+[   2] server_scripts:ported_cdr/youkaishomecoming/tea.js#29
+        Error parsing recipe youkaishomecoming:oolong_tea_leaves_from_white_tea_leaves_campfire (details below this line): com.google.gson.JsonParseException: Not a JSON object: "farmersrespite:yellow_tea_leaves"
+[   2] server_scripts:ported_cdr/util/refurbished_furniture.js#57
+        Error parsing recipe createdelightcore:baking/bat_cookie_from_bat_cookie_dough (details below this line): com.google.gson.JsonParseException: Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: miners_d
+[   2] server_scripts:ported_cdr/custom/muffin.js#90
+        Error parsing recipe createdelightcore:unbaked_mixed_berry_muffin (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (1) than supported (0).
+[   2] server_scripts:ported_cdr/createfantasizing/recipe.js#63
+        Error parsing recipe createdelightcore:compact_wind_engine (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (1) than supported (0).
+[   2] server_scripts:ported_cdr/createnewage/nuclear.js#25
+        Error parsing recipe createdelightcore:item_application/reactor_glass (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (1) than supported (0).
+[   2] server_scripts:ported_cdr/createnewage/motor.js#48
+        Error parsing recipe createdelightcore:sequenced_assembly/advanced_motor (details below this line): com.google.gson.JsonParseException: Recipe has more fluid inputs (1) than supported (0).
+[   2] server_scripts:ported_cdr/custom/tin.js#21
+        Error parsing recipe minecraft:kjs/createdelightcore_tin_ingot_2 (details below this line): com.google.gson.JsonParseException: Not a JSON object: "createdelightcore:tin_ingot"
+[   2] server_scripts:util/legacy_recipes.js#91
+        Error parsing recipe createdelightcore:blasting/roasted_coffee_beans_from_blasting_coffee_beans (details below this line): com.google.gson.JsonParseException: Not a JSON object: "createcafe:roasted_coffee_beans"
+[   2] server_scripts:ported_cdr/youkaishomecoming/tea.js#50
+        Error parsing recipe createdelightcore:smoking/oolong_tea_leaves (details below this line): com.google.gson.JsonParseException: Not a JSON object: "farmersrespite:yellow_tea_leaves"
+[   2] server_scripts:ported_cdr/util/ratatouille.js#14
+        Error parsing recipe createdelightcore:freezing/powdered_obsidian (details below this line): com.google.gson.JsonParseException: Recipe has more item outputs (2) than supported (1).
+[   2] server_scripts:util/legacy_recipes.js#94
+        Error parsing recipe createdelightcore:smelting/roasted_coffee_beans_from_melting_coffee_beans (details below this line): com.google.gson.JsonParseException: Not a JSON object: "createcafe:roasted_coffee_beans"
+[   2] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#126
+        Error parsing recipe createdelightcore:test/component/andesite_structure_from_heat_engine (details below this line): com.google.gson.JsonParseException: Not a JSON object: "8x createdelightcore:andesite_structure_compone
+[   2] server_scripts:ported_cdr/custom/roll.js#106
+        Error parsing recipe createdelightcore:empty_riceball_from_rice (details below this line): com.google.gson.JsonParseException: Not a JSON object: "createdelightcore:empty_riceball"
+[   2] server_scripts:ported_cdr/custom/unified_loot.js#780
+        [unified_loot] skipped empty pool 'tech_salvage' for idas:chests/abandonedhouse/abandonedhouse
+[   2] ported_cdr/creative_tab/minecraft.js#2
+        Error in 'StartupEvents.modifyCreativeTab': Failed to read ingredient from dev.latvian.mods.rhino.NativeArray@1d1ce4c2: Failed to parse ingredient list: farmersrespite:long_coffee: Item with ID farmersrespite:long_coffee
+[   2]  ported_cdr/creative_tab/createdieselgenerators.js#2
+        Error in 'StartupEvents.modifyCreativeTab': dev.latvian.mods.rhino.EvaluatorException: Cannot convert {Mold:"createdieselgenerators:bowl"} to int
+[   2] ported_cdr/creative_tab/youkaishomecoming.js#2
+        Error in 'StartupEvents.modifyCreativeTab': Failed to read ingredient from dev.latvian.mods.rhino.NativeArray@350ae99: Failed to parse ingredient list: youkaishomecoming:moon_rocket: Item with ID youkaishomecoming:moon_r
+[   2]  ported/creative_tab/tetra.js#6
+        Error in 'StartupEvents.modifyCreativeTab': dev.latvian.mods.rhino.EvaluatorException: Cannot convert {Damage:0,HideFlags:1,"double/basic_hammer_left_material":"basic_hammer/netherite","double/basic_hammer_right_material
+[   2] ported_cdr/creative_tab/kubejs.js#2
+        Error in 'StartupEvents.modifyCreativeTab': Failed to read ingredient from dev.latvian.mods.rhino.NativeArray@ee662d3: Failed to parse ingredient list: createdelightcore:fire_dragonsteel_armorplate: Item with ID createde
+[   2] ported/creative_tab/ratatouille.js#6
+        Error in 'StartupEvents.modifyCreativeTab': Failed to read ingredient from dev.latvian.mods.rhino.NativeArray@efc94d3: Failed to parse ingredient list: ratatouille:bio_gas: Item with ID ratatouille:bio_gas does not exist
+[   2] ported/creative_tab/expatternprovider.js#43
+        Error in 'StartupEvents.modifyCreativeTab': Failed to read item stack from extendedae:infinity_cell: Item with ID extendedae:infinity_cell does not exist!
+[   2] ported/creative_tab/ae2.js#31
+        Error in 'StartupEvents.modifyCreativeTab': Failed to read item stack from extendedae_plus:entity_speed_card: Item with ID extendedae_plus:entity_speed_card does not exist!
+[   1] util.js#18
+        Loaded Java class 'dev.latvian.mods.kubejs.fluid.FluidWrapper'
+[   1] util.js#19
+        Loaded Java class 'dev.latvian.mods.kubejs.util.RegistryAccessContainer'
+[   1] ported_cdr/someassemblyrequired/spreads.js#6
+        Loaded Java class 'dev.architectury.platform.Platform'
+[   1] ported_cdr/someassemblyrequired/spreads.js#7
+        Loaded Java class 'java.lang.String'
+[   1] server_scripts:ported_cdr/northstar/virtual_satellite_navigation.js#22
+        [Create Delight] Satellite navigation UI skipped: ReferenceError: "UIProject" is not defined.
+[   1] server_scripts:ported_cdr/northstar/virtual_satellite_navigation.js#834
+        [Create Delight] LDLib2 UI API 不可用，跳过卫星导航界面注册
+[   1] ported_globals.js#10
+        Loaded Java class 'net.minecraft.core.registries.BuiltInRegistries'
+[   1] server_scripts:ported_cdr/ae2/infinity_cell.js#52
+        Error in 'ServerEvents.recipes': Failed to read item stack from expatternprovider:infinity_cell: Item with ID expatternprovider:infinity_cell does not exist!
+[   1] stuff.js#40
+        Failed to create a 'create:sequenced_assembly' recipe from args [ae2:entropy_manipulator, #forge:rods/iron, dev.latvian.mods.rhino.NativeArray@7530ded1]: Invalid component ingredient: ingredient - Component 'ingredient' 
+[   1] server_scripts:ported_cdr/alexsmobsup/recipe.js#8
+        Failed to create a 'kubejs:shapeless' recipe from args [alexsmobs:mosquito_repellent_stew, dev.latvian.mods.rhino.NativeArray@f90feea]: Unable to set 'ingredients: ingredient[]' to 'dev.latvian.mods.rhino.NativeArray@f90
+[   1] server_scripts:ported_cdr/alexsmobsup/recipe.js#23
+        Failed to create a 'kubejs:shapeless' recipe from args [alexsmobs:kangaroo_burger, dev.latvian.mods.rhino.NativeArray@7ddb2f2e]: Unable to set 'ingredients: ingredient[]' to 'dev.latvian.mods.rhino.NativeArray@7ddb2f2e' 
+[   1] server_scripts:ported_cdr/appliedcreate/recipe.js#37
+        Failed to create a 'create:mechanical_crafting' recipe from args [appliedcreate:brass_pattern_provider, dev.latvian.mods.rhino.NativeArray@1bc03ab4, {A: create:brass_sheet, B: northstar:martian_steel_sheet, C: create:bra
+[   1] server_scripts:ported_cdr/bakeries/recipe.js#102
+        Error in 'ServerEvents.recipes': Failed to read ingredient from bakeries:crispy_dough: Item with ID bakeries:crispy_dough does not exist!
+[   1] server_scripts:ported_cdr/brewinandchewin/recipe.js#185
+        Failed to create a 'vintagedelight:fermenting' recipe from args [2x brewinandchewin:pickled_pickles, dev.latvian.mods.rhino.NativeArray@55317b86, 2500.0]: Constructor for vintagedelight:fermenting with 3 arguments not fo
+[   1] server_scripts:ported_cdr/brewinandchewin/recipe.js#193
+        Failed to create a 'vintagedelight:fermenting' recipe @ [ingredients][3] from args [2x brewinandchewin:kippers, dev.latvian.mods.rhino.NativeArray@772c4d28]: Invalid component ingredients: ingredient[] - Component 'ingre
+[   1] server_scripts:ported_cdr/brewinandchewin/recipe.js#284
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@464766da, brewinandchewin:creamy_onion_soup, 1.0, 200.0, minecraft:bowl]: Unable to set 'result: item_stack' to '1.0' as 'i
+[   1]  ported_cdr/util/festival_delicacies.js#29
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot call method "stove" of undefined
+[   1] server_scripts:ported_cdr/butchercraft/food.js#32
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@2238edbe, createdelightcore:braised_intestines_in_brown_sauce, 1.0, 200.0, bowl]: Unable to set 'result: item_stack' to '1.
+[   1] server_scripts:ported_cdr/butchercraft/food.js#51
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@1e008bde, createdelightcore:boiling_water_cabbage, 1.0, 200.0, bowl]: Unable to set 'result: item_stack' to '1.0' as 'item_
+[   1] server_scripts:ported_cdr/casualnessdelight/cheese.js#27
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@42f918b3, 2x casualness_delight:phantom_puff, 1.0, 200.0]: Unable to set 'ingredients: ingredient[]' to '2x casualness_deli
+[   1] server_scripts:ported_cdr/casualnessdelight/frying.js#37
+        Failed to create a 'minecraft:crafting_shaped' recipe from args [casualness_delight:deep_frying_pan, dev.latvian.mods.rhino.NativeArray@411cf2ee, {A: minecraft:brick, B: minecraft:iron_bars, C: #forge:plates/iron, D: #fo
+[   1] server_scripts:ported_cdr/casualnessdelight/frying.js#45
+        Failed to create a 'minecraft:crafting_shaped' recipe from args [casualness_delight:deep_frying_pan, dev.latvian.mods.rhino.NativeArray@9bd9d28, {A: minecraft:brick, B: minecraft:iron_bars, C: #forge:plates/iron, D: crea
+[   1]  ported_cdr/casualnessdelight/frying.js#11
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot call method "deep_frying" of undefined
+[   1] server_scripts:ported_cdr/cavedelight/recipe.js#21
+        Error in 'ServerEvents.recipes': Failed to read ingredient from cavedelight:cooked_slam_slice: Item with ID cavedelight:cooked_slam_slice does not exist!
+[   1] server_scripts:ported_cdr/cosmopolitan/recipe.js#60
+        Failed to read ingredient from dev.latvian.mods.rhino.NativeArray@214d5f93: Failed to parse ingredient list: createdelightcore:lucuma_ice_cream_cone: Item with ID createdelightcore:lucuma_ice_cream_cone does not exist!; 
+[   1] crab.js#67
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "cutting" is not defined.
+[   1] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#74
+        Failed to create a 'kubejs:shapeless' recipe @ [ingredients][2] from args [2x createdelightcore:andesite_structure_component, dev.latvian.mods.rhino.NativeArray@17ae3312]: Invalid component ingredients: ingredient[] - Co
+[   1] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#83
+        Failed to create a 'kubejs:shapeless' recipe @ [ingredients][0] from args [2x createdelightcore:copper_fluid_component, dev.latvian.mods.rhino.NativeArray@6869015d]: Invalid component ingredients: ingredient[] - Componen
+[   1] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#92
+        Failed to create a 'kubejs:shapeless' recipe @ [ingredients][0] from args [2x createdelightcore:brass_control_component, dev.latvian.mods.rhino.NativeArray@5dfef035]: Invalid component ingredients: ingredient[] - Compone
+[   1] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#110
+        Failed to create a 'kubejs:shapeless' recipe @ [ingredients][0] from args [2x createdelightcore:sealed_joint_component, dev.latvian.mods.rhino.NativeArray@2496540c]: Invalid component ingredients: ingredient[] - Componen
+[   1] server_scripts:ported_cdr/create/machine_engine_test_recipes.js#44
+        Failed to create a 'minecraft:smithing_transform' recipe from args [2x create:stock_ticker, createdelightcore:logic_component, create:stock_link, #forge:glass]: Invalid component addition: ingredient - Component 'ingredi
+[   1]  ported_cdr/create/machine_engine_test_recipes.js#48
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EvaluatorException: Cannot convert {createdelight_test_machine:"mechanical_press"} to int
+[   1] server_scripts:ported_cdr/createbitterballen/recipe.js#95
+        Error in 'ServerEvents.recipes': Failed to read FluidStack from create_central_kitchen:tomato_sauce: Fluid with ID create_central_kitchen:tomato_sauce does not exist!
+[   1] server_scripts:ported_cdr/createcafe/recipe.js#74
+        Error in 'ServerEvents.recipes': Failed to read FluidStack from createdelightcore:coconut_syrup: Fluid with ID createdelightcore:coconut_syrup does not exist!
+[   1] server_scripts:ported_cdr/createconfectionery/caramel.js#33
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@25da51d4, corn_delight:caramel_popcorn, 1.0, 200.0]: Unable to set 'result: item_stack' to '1.0' as 'item_stack'! - Failed 
+[   1] server_scripts:ported_cdr/createdelight/recipe.js#43
+        Error in 'ServerEvents.recipes': .withChance() is no longer supported on Minecraft 1.21! Please use the chance item implementation of the relevant mod addon (such as CreateItem.of(item, chance) for KubeJS Create) instead
+[   1] server_scripts:ported_cdr/createfantasizing/recipe.js#17
+        Failed to create a 'kubejs:shaped' recipe from args [create_fantasizing:sturdy_conduit, dev.latvian.mods.rhino.NativeArray@f9f2428, {A: alexscaves:enigmatic_engine, B: create_sa:hydraulic_engine, C: create:sturdy_sheet}]
+[   1] server_scripts:ported_cdr/createintegratedfarming/recipe.js#27
+        Failed to create a 'kubejs:shaped' recipe from args [create_integrated_farming:vacuum_harvester, dev.latvian.mods.rhino.NativeArray@48aa5cc2, {A: create:brass_sheet, B: create:mechanical_harvester, C: create:nozzle, D: c
+[   1]  ported_cdr/createmetallurgy/recipe.js#27
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "metal_production_line_5" is not defined.
+[   1] server_scripts:ported_cdr/culturaldelights/corn.js#84
+        Error in 'ServerEvents.recipes': .withChance() is no longer supported on Minecraft 1.21! Please use the chance item implementation of the relevant mod addon (such as CreateItem.of(item, chance) for KubeJS Create) instead
+[   1]  ported_cdr/custom/butter.js#34
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "centrifugation" is not defined.
+[   1]  ported_cdr/custom/chips.js#3
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "cutting" is not defined.
+[   1] server_scripts:ported_cdr/util/refurbished_furniture.js#61
+        Error in 'ServerEvents.recipes': Failed to read item stack from miners_delight:bat_cookie: Item with ID miners_delight:bat_cookie does not exist!
+[   1]  ported_cdr/custom/icecream.js#80
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot call method "big_centrifugation" of undefined
+[   1]  ported_cdr/custom/paper.js#26
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "fermenting" is not defined.
+[   1] server_scripts:ported_cdr/custom/popsicle.js#62
+        Error in 'ServerEvents.recipes': Failed to read FluidStack from create_central_kitchen:limeade: Fluid with ID create_central_kitchen:limeade does not exist!
+[   1]  ported_cdr/custom/roll.js#11
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "cutting" is not defined.
+[   1] server_scripts:ported_cdr/custom/vanilla.js#53
+        Error in 'ServerEvents.recipes': .withChance() is no longer supported on Minecraft 1.21! Please use the chance item implementation of the relevant mod addon (such as CreateItem.of(item, chance) for KubeJS Create) instead
+[   1] board.js#26
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@6a213271, farmersdelight:vegetable_noodles, 1.0, 200.0]: Unable to set 'result: item_stack' to '1.0' as 'item_stack'! - Fai
+[   1] board.js#40
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@692509e7, farmersdelight:noodle_soup, 1.0, 200.0]: Unable to set 'result: item_stack' to '1.0' as 'item_stack'! - Failed to
+[   1] board.js#56
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@1b3c351, casualness_delight:beef_noodles, 1.0, 200.0]: Unable to set 'ingredients: ingredient[]' to 'casualness_delight:bee
+[   1] board.js#66
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "cutting" is not defined.
+[   1]  ported_cdr/dungeonsdelight/recipe.js#11
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "cutting" is not defined.
+[   1] server_scripts:ported_cdr/farmersrespite/coffee.js#36
+        Failed to create a 'ratatouille:baking' recipe from args [createcafe:roasted_coffee_beans, createcafe:coffee_beans, 200.0]: Constructor for ratatouille:baking with 3 arguments not found!
+[   1] server_scripts:ported_cdr/farmersrespite/compat.js#89
+        Error in 'ServerEvents.recipes': Failed to read FluidStack from create_central_kitchen:chorus_flower_tea: Fluid with ID create_central_kitchen:chorus_flower_tea does not exist!
+[   1] server_scripts:ported_cdr/farmersrespite/tea.js#51
+        Failed to create a 'farmersrespite:brewing' recipe from args [{fluid: minecraft:water, count: 1000.0}, dev.latvian.mods.rhino.NativeArray@1e4ae3f, {fluid: farmersrespite:gamblers_tea, count: 1000.0}, 200.0, 0.35]: Constr
+[   1] server_scripts:ported_cdr/festival_delicacies/compat.js#15
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@43217633, 2x festival_delicacies:meat_zongzi, 1.0, 200.0]: Unable to set 'ingredients: ingredient[]' to '2x festival_delica
+[   1]  ported_cdr/festival_delicacies/compat.js#17
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "cutting" is not defined.
+[   1]  ported_cdr/util/festival_delicacies.js#13
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot call method "stove" of undefined
+[   1]  ported_cdr/iceandfire/dragon_steel.js#8
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "metal_production_line_7" is not defined.
+[   1] server_scripts:ported_cdr/immersiveaircraft/craft.js#31
+        Failed to create a 'create:mechanical_crafting' recipe from args [immersive_aircraft:quadrocopter, dev.latvian.mods.rhino.NativeArray@3db6b357, {A: immersive_aircraft:propeller, B: quark:bamboo_planks, C: minecraft:scaff
+[   1] server_scripts:ported_cdr/immersiveaircraft/craft.js#92
+        Failed to create a 'kubejs:shaped' recipe from args [immersive_aircraft:industrial_gears, dev.latvian.mods.rhino.NativeArray@5f0a7cf1, {A: create:large_cogwheel, B: create:cogwheel, C: 63x create:shaft}]: Unable to set '
+[   1]  ported_cdr/utils/money.js#10
+        [money] 读取 moneyChain 失败，回退默认值 main: InternalError: Java class "io.github.jasonsimpart.Config" has no public instance field or method named "moneyChain".
+[   1] server_scripts:ported_cdr/mbd2/mbd2.js#151
+        Failed to create a 'kubejs:shaped' recipe from args [createdelightcore:life_matter_extractor, dev.latvian.mods.rhino.NativeArray@2afe6df9, {A: create:brass_sheet, B: create:brass_funnel, C: create:brass_casing, D: create
+[   1] server_scripts:ported_cdr/mbd2/mbd2.js#166
+        Failed to create a 'create:mechanical_crafting' recipe from args [createdelightcore:big_centrifuge, dev.latvian.mods.rhino.NativeArray@252bd174, {A: createdelightcore:steel_casing, B: createdelightcore:magnetic_mechanism
+[   1] server_scripts:ported_cdr/mbd2/mbd2.js#188
+        Failed to create a 'create:mechanical_crafting' recipe from args [createdelightcore:fission_fuel_assembly, dev.latvian.mods.rhino.NativeArray@6209e3b6, {A: create_new_age:reactor_casing, B: alexscaves:uranium_rod, C: ale
+[   1] server_scripts:ported_cdr/mbd2/mbd2.js#201
+        Failed to create a 'create:mechanical_crafting' recipe from args [createdelightcore:fission_reactor, dev.latvian.mods.rhino.NativeArray@4285f6fe, {A: create_new_age:reactor_casing, B: northstar:circuit, C: alexscaves:fis
+[   1] server_scripts:ported_cdr/minersdelight/recipe.js#21
+        Error in 'ServerEvents.recipes': .withChance() is no longer supported on Minecraft 1.21! Please use the chance item implementation of the relevant mod addon (such as CreateItem.of(item, chance) for KubeJS Create) instead
+[   1]  ported_cdr/mynethersdelight/compat.js#6
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "cutting" is not defined.
+[   1]  ported_cdr/netherexp/recipe.js#29
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "cutting" is not defined.
+[   1] server_scripts:ported_cdr/northstar/recipe.js#65
+        Failed to read ingredient from dev.latvian.mods.rhino.NativeArray@6c8100b6: Failed to parse ingredient list: northstar:iron_space_suit_chestplate: Item with ID northstar:iron_space_suit_chestplate does not exist!
+[   1] server_scripts:ported_cdr/northstar/recipe.js#113
+        Failed to create a 'kubejs:shaped' recipe from args [ncc:oxygen_tank, dev.latvian.mods.rhino.NativeArray@49804c4, {A: #minecraft:wool, B: create_sa:small_filling_tank, C: northstar:moon_sand, D: northstar:titanium_sheet}
+[   1] server_scripts:ported_cdr/northstar/recipe.js#122
+        Failed to create a 'kubejs:shaped' recipe from args [ncc:sturdy_oxygen_tank, dev.latvian.mods.rhino.NativeArray@4bfdaee6, {A: #minecraft:wool, B: create_sa:medium_fueling_tank, C: northstar:venus_gravel, D: northstar:mar
+[   1] server_scripts:ported_cdr/northstar/recipe.js#138
+        Error in 'ServerEvents.recipes': .withChance() is no longer supported on Minecraft 1.21! Please use the chance item implementation of the relevant mod addon (such as CreateItem.of(item, chance) for KubeJS Create) instead
+[   1] server_scripts:ported_cdr/ratatouille/chocolate.js#90
+        Failed to create a 'farmersrespite:brewing' recipe from args [{fluid: minecraft:milk, count: 1000.0}, dev.latvian.mods.rhino.NativeArray@591fe489, {fluid: farmersrespite:hot_cocoa, count: 1000.0}, 200.0, 0.35]: Construct
+[   1] server_scripts:ported_cdr/ratatouille/chocolate.js#193
+        Error in 'ServerEvents.recipes': .withChance() is no longer supported on Minecraft 1.21! Please use the chance item implementation of the relevant mod addon (such as CreateItem.of(item, chance) for KubeJS Create) instead
+[   1] server_scripts:ported_cdr/ratatouille/tart.js#7
+        Failed to create a 'bakeries:dough_crafting_table' recipe from args [bakeries:egg_tart_shell, createdelightcore:puff_pastry, 3.0]: Constructor for bakeries:dough_crafting_table with 3 arguments not found!
+[   1] rice.js#42
+        Error in 'ServerEvents.recipes': .withChance() is no longer supported on Minecraft 1.21! Please use the chance item implementation of the relevant mod addon (such as CreateItem.of(item, chance) for KubeJS Create) instead
+[   1] server_scripts:ported_cdr/refurbishedfurniture/workbench.js#36
+        Loaded Java class 'net.minecraft.world.item.DyeColor'
+[   1]  ported_cdr/someassemblyrequired/sandwich_spouting.js#6
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot call method "sandwich_spouting" of undefined
+[   1] server_scripts:ported_cdr/tetra/recipe.js#21
+        Error in 'ServerEvents.recipes': .withChance() is no longer supported on Minecraft 1.21! Please use the chance item implementation of the relevant mod addon (such as CreateItem.of(item, chance) for KubeJS Create) instead
+[   1] server_scripts:ported_cdr/theend/craft.js#20
+        Failed to create a 'farmersdelight:cooking' recipe from args [dev.latvian.mods.rhino.NativeArray@5529782c, ends_delight:ender_noodle, 1.0, 200.0]: Unable to set 'result: item_stack' to '1.0' as 'item_stack'! - Failed to 
+[   1] server_scripts:ported_cdr/util/respite.js#38
+        Failed to create a 'farmersrespite:kettle_pouring' recipe from args [createdelightcore:apple_juice, vinery:apple_juice, vinery:wine_bottle, 250.0]: Constructor for farmersrespite:kettle_pouring with 4 arguments not found
+[   1] server_scripts:ported_cdr/util/respite.js#41
+        Failed to create a 'brewinandchewin:keg_pouring' recipe from args [createdelightcore:apple_juice, vinery:apple_juice, 250.0, true, vinery:wine_bottle, false]: Constructor for brewinandchewin:keg_pouring with 6 arguments 
+[   1] server_scripts:ported_cdr/vinery/recipe.js#12
+        Failed to create a 'kubejs:shapeless' recipe from args [9x nethervinery:warped_grape, nethervinery:warped_grape_crate]: Unable to set 'result: item_stack' to '9x nethervinery:warped_grape' as 'item_stack'! - Failed to re
+[   1] server_scripts:ported_cdr/vinery/recipe.js#15
+        Failed to create a 'kubejs:shapeless' recipe from args [9x nethervinery:crimson_grape, nethervinery:crimson_grape_crate]: Unable to set 'result: item_stack' to '9x nethervinery:crimson_grape' as 'item_stack'! - Failed to
+[   1]  ported_cdr/youkaishomecoming/recipe.js#139
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EvaluatorException: The choice of Java method net.minecraft.world.item.ItemStack.is matching JavaScript argument types (string) is ambiguous; candidate methods are:
+[   1] server_scripts:ported_cdr/youkaishomecoming/tea.js#24
+        Failed to create a 'youkaishomecoming:steaming' recipe from args [farmersrespite:green_tea_leaves, youkaishomecoming:tea_leaves, 200.0]: Constructor for youkaishomecoming:steaming with 3 arguments not found!
+[   1] server_scripts:ported_cdr/youkaishomecoming/tea.js#38
+        Failed to create a 'youkaishomecoming:simple_fermentation' recipe from args [dev.latvian.mods.rhino.NativeArray@631e537f, 0 minecraft:empty, 0 minecraft:empty, dev.latvian.mods.rhino.NativeArray@6bf06923, 1800.0]: Constr
+[   1]  ported_cdr/youkaishomecoming/tea.js#51
+        Error in 'ServerEvents.recipes': dev.latvian.mods.rhino.EcmaError: ReferenceError: "fermenting" is not defined.
+[   1]  ported_cdr/createbitterballen/recipe.js#305
+        Error in 'LootJS.modifiers': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot find function addBlockLootModifier in object com.almostreliable.lootjs.kube.LootModificationEventJS@d3d4ce4.
+[   1]  ported_cdr/culturaldelights/corn.js#2
+        Error in 'LootJS.modifiers': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot find function addBlockLootModifier in object com.almostreliable.lootjs.kube.LootModificationEventJS@d3d4ce4.
+[   1]  ported_cdr/custom/unified_loot.js#787
+        Error in 'LootJS.modifiers': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot find function addLootTableModifier in object com.almostreliable.lootjs.kube.LootModificationEventJS@d3d4ce4.
+[   1]  ported_cdr/mbd2/order_deliverer.js#540
+        Error in 'LootJS.modifiers': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot find function addBlockLootModifier in object com.almostreliable.lootjs.kube.LootModificationEventJS@d3d4ce4.
+[   1] server_scripts:ported_cdr/util/trade.js#25
+        Error in 'MoreJS.villagerTrades': Failed to read item stack from 32x frycooks_delight:canola: Item with ID frycooks_delight:canola does not exist!
+[   1]  ported_cdr/iceandfire/trade.js#2
+        Error in 'MoreJS.villagerTrades': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot find function removeModdedTrades in object com.almostreliable.morejs.features.villager.events.VillagerTradingEventJS@7bd8ec24.
+[   1]  ported_cdr/lightmanscurrency/economic.js#50
+        Error in 'MoreJS.villagerTrades': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot find function removeModdedTrades in object com.almostreliable.morejs.features.villager.events.VillagerTradingEventJS@7bd8ec24.
+[   1] server_scripts:ported_cdr/oneenoughvalue/base_value.js#5
+        Error in 'OEVEvents.addItemValue': Failed to read ingredient from alexscaves:pine_nuts: Item with ID alexscaves:pine_nuts does not exist!
+[   1]  ported_cdr/improvedmobs/system.js#9
+        Error in 'PlayerEvents.loggedIn': dev.latvian.mods.rhino.EcmaError: TypeError: Cannot find function getPlayerDifficultyData in object io.github.flemmli97.improvedmobs.neoforge.platform.CrossPlatformStuffImpl@4b46a1c5.
+
+=== 二、KubeJS 自定义配方解析失败（按 type 聚合，共 61 条） ===
+[  19] brewinandchewin:fermenting
+[  19] createdieselgenerators:basin_fermenting
+[  19] createdieselgenerators:bulk_fermenting
+[   4] create:filling
+
+=== 三、其它错误分类计数 ===
+战利品表解析失败: 0
+模型缺失(ModelManager): 37
+Tetra DataStore: 95
+GuideME 图标缺失: 4
+Game crashed: 0
