@@ -1,13 +1,9 @@
-name = "Create Delight Core 2.0.0.7+1.21.1 for Minecraft 1.21.1"
-filename = "createdelightcore-2.0.0.7+1.21.1.jar"
+name = "Create Delight Core"
+filename = "createdelightcore-2.0.0.7.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "49bb22a39920b5560ee692c429b8390b4fcdcd48"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8962327
-project-id = 1062344
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/createdelightcore-2.0.0.7.jar"
+hash-format = "sha256"
+hash = "168e8ba5484be499adc812504c3ed31633ac5bd8667f601128e2a9a18f0003e3"
+mode = "url"
