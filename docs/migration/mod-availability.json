@@ -1,0 +1,683 @@
+{
+  "alexscaves": {
+    "zh": "Alex's Caves 深渊裂隙",
+    "checked": [
+      {
+        "slug": "alexscavesneo",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "alexscavesneo",
+      "versions": [
+        {
+          "version": "2.0.4+neoforge-1.21.1",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-11-13",
+          "file": "alexscaves-2.0.4.jar",
+          "url": "https://cdn.modrinth.com/data/EWeLZ8Wp/versions/CmTmcM4O/alexscaves-2.0.4.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "alexsmobs": {
+    "zh": "Alex's Mobs 异形生物",
+    "checked": [
+      {
+        "slug": "alexs-mobs-1.21.1",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "alexs-mobs-1.21.1",
+      "versions": [
+        {
+          "version": "1.22.17",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-01-26",
+          "file": "alexsmobs-1.22.17.jar",
+          "url": "https://cdn.modrinth.com/data/EmNhnNnt/versions/KSgki4uc/alexsmobs-1.22.17.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "festival_delicacies": {
+    "zh": "节日乐事",
+    "checked": [
+      {
+        "slug": "festival-delicacies",
+        "err": null,
+        "count": 0
+      },
+      {
+        "slug": "festivaldelicacies",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "applied_armorer": {
+    "zh": "Applied Armorer 应用装甲",
+    "checked": [
+      {
+        "slug": "applied-armorer",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "blackknightarmor": {
+    "zh": "黑骑士护甲",
+    "checked": [
+      {
+        "slug": "black-knight-armor",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      },
+      {
+        "slug": "blackknightarmor",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "oceanic_delight": {
+    "zh": "海洋乐事",
+    "checked": [
+      {
+        "slug": "oceanic-delight",
+        "err": null,
+        "count": 0
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "cavedelight": {
+    "zh": "洞穴乐事",
+    "checked": [
+      {
+        "slug": "cave-delight",
+        "err": null,
+        "count": 0
+      },
+      {
+        "slug": "caves-delights",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "caves-delights",
+      "versions": [
+        {
+          "version": "1.4.0-snapshot-1.1",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-07-07",
+          "file": "cavesdelight-1.4.0-snapshot-1.1-neoforge-1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/6N1cZMWh/versions/nn4agJF7/cavesdelight-1.4.0-snapshot-1.1-neoforge-1.21.1.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "kinetic_pixel": {
+    "zh": "Kinetic Pixel 动态像素",
+    "checked": [
+      {
+        "slug": "kinetic-pixel",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "dreadsteel": {
+    "zh": "Dreadsteel 恐惧钢",
+    "checked": [
+      {
+        "slug": "dreadsteel",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "attributeslib": {
+    "zh": "Apothic Attributes 属性库",
+    "checked": [
+      {
+        "slug": "apothic-attributes",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "apothic-attributes",
+      "versions": [
+        {
+          "version": "1.21.1-2.11.0",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-09-29",
+          "file": "ApothicAttributes-1.21.1-2.11.0.jar",
+          "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/64fZbLnj/ApothicAttributes-1.21.1-2.11.0.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "create_armorer": {
+    "zh": "Create 装甲",
+    "checked": [
+      {
+        "slug": "create-armorer",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      },
+      {
+        "slug": "create-armorer-integration",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "frycooks_delight": {
+    "zh": "油炸乐事",
+    "checked": [
+      {
+        "slug": "frycooks-delight",
+        "err": null,
+        "count": 0
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "create_oppenheimered": {
+    "zh": "Create 奥本海默",
+    "checked": [
+      {
+        "slug": "create-oppenheimered",
+        "err": null,
+        "count": 0
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "irons_spellbooks": {
+    "zh": "Iron's Spells 法术书",
+    "checked": [
+      {
+        "slug": "irons-spells-n-spellbooks",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "irons-spells-n-spellbooks",
+      "versions": [
+        {
+          "version": "1.21.1-3.16.4",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-11-19",
+          "file": "irons_spellbooks-1.21.1-3.16.4.jar",
+          "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/Gzh2DpBL/irons_spellbooks-1.21.1-3.16.4.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "alexcaves_delight": {
+    "zh": "深渊乐事",
+    "checked": [
+      {
+        "slug": "alexs-caves-delight",
+        "err": null,
+        "count": 0
+      },
+      {
+        "slug": "alexs-caves-continued-delight",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "alexs-caves-continued-delight",
+      "versions": [
+        {
+          "version": "1.0.0+1.21.1-neoforge",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-08-21",
+          "file": "accdelight-1.0.0-neoforge+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/7sC7Bn8p/versions/PUv3omh9/accdelight-1.0.0-neoforge%2B1.21.1.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "iafdragonfix": {
+    "zh": "冰火巨龙修复",
+    "checked": [
+      {
+        "slug": "ice-and-fire-dragon-fix",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      },
+      {
+        "slug": "iaf-dragon-fix",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "endergetic": {
+    "zh": "末地扩展",
+    "checked": [
+      {
+        "slug": "endergetic-expansion",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      },
+      {
+        "slug": "endergetic",
+        "err": null,
+        "count": 0
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "feywild": {
+    "zh": "妖精荒野",
+    "checked": [
+      {
+        "slug": "feywild",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "feywild",
+      "versions": [
+        {
+          "version": "1.21.1-5.6.4",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-10-25",
+          "file": "feywild-1.21.1-5.6.4.jar",
+          "url": "https://cdn.modrinth.com/data/BCfFCoTU/versions/9KU0gfux/feywild-1.21.1-5.6.4.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "quality_food_fluids": {
+    "zh": "品质食物流体",
+    "checked": [
+      {
+        "slug": "quality-food-fluids",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "immersiveengineering": {
+    "zh": "沉浸工程",
+    "checked": [
+      {
+        "slug": "immersiveengineering",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "immersiveengineering",
+      "versions": [
+        {
+          "version": "12.4.2-194",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2025-07-05",
+          "file": "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
+          "url": "https://cdn.modrinth.com/data/tIm2nV03/versions/uNRARSH2/ImmersiveEngineering-1.21.1-12.4.2-194.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "fluid_transporter": {
+    "zh": "流体运输器",
+    "checked": [
+      {
+        "slug": "fluid-transporter",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "design_decor": {
+    "zh": "Create 设计装饰",
+    "checked": [
+      {
+        "slug": "create-design-n-decor",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "create-design-n-decor",
+      "versions": [
+        {
+          "version": "2.2b",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-05-28",
+          "file": "Design-n-Decor-1.21.1-2.2b.jar",
+          "url": "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "bits_n_bobs": {
+    "zh": "Create 零碎杂物",
+    "checked": [
+      {
+        "slug": "create-bits-n-bobs",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "create-bits-n-bobs",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-09-15",
+          "file": "bits_n_bobs-2.3.5.jar",
+          "url": "https://cdn.modrinth.com/data/T8bvmqVZ/versions/g9Lmjjc5/bits_n_bobs-2.3.5.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "bakery": {
+    "zh": "Let's Do 烘焙坊",
+    "checked": [
+      {
+        "slug": "lets-do-bakery",
+        "err": null,
+        "count": 0
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "butcher": {
+    "zh": "屠夫乐事",
+    "checked": [
+      {
+        "slug": "butchers-delight",
+        "err": null,
+        "count": 0
+      },
+      {
+        "slug": "butchery",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "butchery",
+      "versions": [
+        {
+          "version": "5.3.1",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-10-09",
+          "file": "butchery-5.3.1-neoforge-1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/6YfOmC9t/versions/ln41xz3j/butchery-5.3.1-neoforge-1.21.1.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "kaleidoscope_cookery": {
+    "zh": "万花筒烹饪",
+    "checked": [
+      {
+        "slug": "kaleidoscope-cookery",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "kaleidoscope-cookery",
+      "versions": [
+        {
+          "version": "1.7.0-neoforge+mc1.21.1",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-11-24",
+          "file": "kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/v17FatAc/versions/COtTVhOl/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "eeeabsmobs": {
+    "zh": "EEEABs 生物",
+    "checked": [
+      {
+        "slug": "eeeabs-mobs",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "upgrade_aquatic": {
+    "zh": "水境升级",
+    "checked": [
+      {
+        "slug": "upgrade-aquatic",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "upgrade-aquatic",
+      "versions": [
+        {
+          "version": "7.0.2",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-09-16",
+          "file": "upgrade_aquatic-1.21.1-7.0.2.jar",
+          "url": "https://cdn.modrinth.com/data/gTuTFFyz/versions/9zf6y4e4/upgrade_aquatic-1.21.1-7.0.2.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "atmospheric": {
+    "zh": "大气环境",
+    "checked": [
+      {
+        "slug": "atmospheric",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "atmospheric",
+      "versions": [
+        {
+          "version": "7.0.1",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2025-10-18",
+          "file": "atmospheric-1.21.1-7.0.1.jar",
+          "url": "https://cdn.modrinth.com/data/U9sJOFmJ/versions/XIvPRE4O/atmospheric-1.21.1-7.0.1.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "lychee": {
+    "zh": "Lychee 事件库",
+    "checked": [
+      {
+        "slug": "lychee",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "lychee",
+      "versions": [
+        {
+          "version": "6.7.4+neoforge",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-12-03",
+          "file": "Lychee-1.21.1-NeoForge-6.7.4.jar",
+          "url": "https://cdn.modrinth.com/data/TdN6LxjM/versions/2BJCZeon/Lychee-1.21.1-NeoForge-6.7.4.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "cobblefordays": {
+    "zh": "CobbleForDays 刷石机",
+    "checked": [
+      {
+        "slug": "cobble-for-days",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "seasonals": {
+    "zh": "季节",
+    "checked": [
+      {
+        "slug": "seasonals-ported",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "seasonals-ported",
+      "versions": [
+        {
+          "version": "6.0.0",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-09-15",
+          "file": "seasonals-6.0.0.jar",
+          "url": "https://cdn.modrinth.com/data/lWlBcEy7/versions/JqirP6w7/seasonals-6.0.0.jar"
+        }
+      ]
+    },
+    "status": "available"
+  },
+  "fallen_gems_affixes": {
+    "zh": "堕落宝石词缀",
+    "checked": [
+      {
+        "slug": "fallen-gems-affixes",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "vvaddon": {
+    "zh": "Vv 附属",
+    "checked": [
+      {
+        "slug": "vvaddon",
+        "err": "HTTP Error 404: Not Found",
+        "count": null
+      }
+    ],
+    "result": null,
+    "status": "unavailable"
+  },
+  "cataclysm": {
+    "zh": "灾厄",
+    "checked": [
+      {
+        "slug": "l_enders-cataclysm",
+        "err": null,
+        "count": 1
+      }
+    ],
+    "result": {
+      "slug": "l_enders-cataclysm",
+      "versions": [
+        {
+          "version": "3.33",
+          "loaders": [
+            "neoforge"
+          ],
+          "date": "2026-09-20",
+          "file": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+          "url": "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+        }
+      ]
+    },
+    "status": "available"
+  }
+}

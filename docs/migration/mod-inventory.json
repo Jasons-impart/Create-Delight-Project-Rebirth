@@ -1,0 +1,1329 @@
+{
+  "counts": {
+    "cdr": 398,
+    "cdpr": 423,
+    "vv": 539,
+    "present": 183,
+    "in_vv_only": 25,
+    "missing": 190
+  },
+  "in_vv_not_cdpr": [
+    {
+      "key": "acceleratedrendering",
+      "file": "acceleratedrendering-1.0.14-1.20.1-alpha.jar",
+      "slug": "",
+      "name": "Accelerated Rendering",
+      "vv_jar": "acceleratedrendering-1.0.16-1.21.1-alpha.jar"
+    },
+    {
+      "key": "apokinetics",
+      "file": "apokinetics-1.20.1-1.0.6-forge.jar",
+      "slug": "",
+      "name": "Create: Apokinetics",
+      "vv_jar": "apokinetics-1.0.12.jar"
+    },
+    {
+      "key": "bitsnbobs",
+      "file": "bits_n_bobs-0.0.41.jar",
+      "slug": "",
+      "name": "Create: Bits 'n' Bobs",
+      "vv_jar": "bits_n_bobs-2.3.5.jar"
+    },
+    {
+      "key": "createmobspawners",
+      "file": "create_mob_spawners-1.20.1-3.3.0.jar",
+      "slug": "",
+      "name": "Create: Mob Spawners",
+      "vv_jar": "create_mob_spawners-1.1.0.jar"
+    },
+    {
+      "key": "fallengemsaffixes",
+      "file": "fallen_gems_affixes-1.20.1-2.1.5.jar",
+      "slug": "",
+      "name": "Fallen Gems & Affixes",
+      "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar"
+    },
+    {
+      "key": "farmersspell",
+      "file": "farmers_spell-1.0.5-1.20.1-all.jar",
+      "slug": "",
+      "name": "Farmer's Spell 'n Spell Book",
+      "vv_jar": "farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar"
+    },
+    {
+      "key": "fastrecipesearch",
+      "file": "fastrecipesearch-1.20.1-26.1-forge.jar",
+      "slug": "",
+      "name": "Fast Recipe Search",
+      "vv_jar": "fastrecipesearch-1.21.1-26.8.4-neoforge.jar"
+    },
+    {
+      "key": "fluidlogistics",
+      "file": "fluidlogistics-1.3.2-mc1.20.1.jar",
+      "slug": "",
+      "name": "Create: FluidLogistics",
+      "vv_jar": "fluidlogistics-1.3.2-mc1.21.1.jar"
+    },
+    {
+      "key": "ironslib",
+      "file": "irons_lib-1.20.1-2.1.0.jar",
+      "slug": "",
+      "name": "Iron's Lib",
+      "vv_jar": "irons_lib-1.21.1-2.4.0.jar"
+    },
+    {
+      "key": "ironsspellbooks",
+      "file": "irons_spellbooks-1.20.1-3.16.3.jar",
+      "slug": "",
+      "name": "Iron's Spells 'n Spellbooks",
+      "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar"
+    },
+    {
+      "key": "jeiplusplus",
+      "file": "jei_plus_plus-1.0.6-1.20.1.jar",
+      "slug": "",
+      "name": "JEI++(JEI Plus)",
+      "vv_jar": "jei_plus_plus-1.1.0-1.21.1.jar"
+    },
+    {
+      "key": "kiwi",
+      "file": "Kiwi-1.20.1-Forge-11.10.3.jar",
+      "slug": "",
+      "name": "Kiwi 馃 (Neo/Forge)",
+      "vv_jar": "Kiwi-1.21.1-NeoForge-15.8.7.jar"
+    },
+    {
+      "key": "lionfishapi",
+      "file": "lionfishapi-2.7.jar",
+      "slug": "",
+      "name": "Lionfish API",
+      "vv_jar": "lionfishapi-3.1.jar"
+    },
+    {
+      "key": "meed",
+      "file": "meed-1.20.1-8.0.1.jar",
+      "slug": "",
+      "name": "Moderately Enough Effect Descriptions (MEED)",
+      "vv_jar": "meed-1.21.1-8.1.0.jar"
+    },
+    {
+      "key": "morerequirement",
+      "file": "MoreRequirement-1.2.3.jar",
+      "slug": "",
+      "name": "MoreRequirement",
+      "vv_jar": "morerequirement-1.21-1.21.1-1.2.2.jar"
+    },
+    {
+      "key": "nebulusbetterportals",
+      "file": "nebulusbetterportals-1.0.8-forge-1.20.1.jar",
+      "slug": "",
+      "name": "Nebulus better portals",
+      "vv_jar": "nebulusbetterportals-1.0.8-neoforge-1.21.1.jar"
+    },
+    {
+      "key": "oneenoughitem",
+      "file": "OneEnoughItem-1.0.7-hotfix.jar",
+      "slug": "",
+      "name": "One Enough Item",
+      "vv_jar": "oneenoughitem-neoforge-1.21.1-1.0.8.jar"
+    },
+    {
+      "key": "oneenoughvalue",
+      "file": "OneEnoughValue-1.0.2.jar",
+      "slug": "",
+      "name": "One Enough Value",
+      "vv_jar": "OneEnoughValue-1.21.1-neoforge-1.1.1.jar"
+    },
+    {
+      "key": "seasonals",
+      "file": "seasonals-1.20.1-5.0.2.jar",
+      "slug": "",
+      "name": "Seasonals",
+      "vv_jar": "seasonals-6.0.0.jar"
+    },
+    {
+      "key": "shadowizardlib",
+      "file": "shadowizardlib-1.20.1-1.3.1.jar",
+      "slug": "",
+      "name": "ShadowizardLib",
+      "vv_jar": "shadowizardlib-1.3.3.jar"
+    },
+    {
+      "key": "terraingraph",
+      "file": "terraingraph-1.20.1-forge-0.1.3.jar",
+      "slug": "",
+      "name": "TerrainGraph",
+      "vv_jar": "terraingraph-1.21.1-neoforge-0.1.3.jar"
+    },
+    {
+      "key": "traveloptics",
+      "file": "traveloptics-6.3.0-1.20.1.jar",
+      "slug": "",
+      "name": "T.O Magic 'n Extras - Iron's Spells Addon",
+      "vv_jar": "traveloptics-1.21.1-7.2.0.jar"
+    },
+    {
+      "key": "vvaddon",
+      "file": "vvaddon-1.20.1-alpha3.0.1.jar",
+      "slug": "",
+      "name": "VVAddon",
+      "vv_jar": "vvaddon-1.21-3.0.1.jar"
+    },
+    {
+      "key": "zfastnoise",
+      "file": "zfastnoise-1.0.13+1.20+forge.jar",
+      "slug": "",
+      "name": "Fast Noise",
+      "vv_jar": "zfastnoise-1.0.13+1.21.1+neoforge.jar"
+    },
+    {
+      "key": "zstdnet",
+      "file": "zstdnet-1.20.1-forge-1.5.0.jar",
+      "slug": "",
+      "name": "ZSTDNET",
+      "vv_jar": "zstdnet-1.21.1-neoforge-1.5.0.jar"
+    }
+  ],
+  "missing_both": [
+    {
+      "key": "0world2createuniversal",
+      "file": "0World2Create-Universal-1.19-1.20.X-1.0.0.jar",
+      "slug": "",
+      "name": "OWorld2Create"
+    },
+    {
+      "key": "accessoriesneoforge",
+      "file": "accessories-neoforge-1.0.0-beta.48+1.20.1.jar",
+      "slug": "",
+      "name": "Accessories"
+    },
+    {
+      "key": "advancedlootinfoforge",
+      "file": "AdvancedLootInfo-forge-1.20.1-1.12.0.jar",
+      "slug": "",
+      "name": "Advanced Loot Info"
+    },
+    {
+      "key": "advancementstracker",
+      "file": "advancements_tracker_1.20.1-6.1.0.jar",
+      "slug": "",
+      "name": "Advancements Tracker and  Overview"
+    },
+    {
+      "key": "ae2networkanalyzer",
+      "file": "AE2NetworkAnalyzer-1.20-1.0.6-forge.jar",
+      "slug": "",
+      "name": "AE2 Network Analyser"
+    },
+    {
+      "key": "alexcaveaddon",
+      "file": "alex_cave_addon-5.1.0-1.20.1.jar",
+      "slug": "",
+      "name": "alex's caves addon"
+    },
+    {
+      "key": "alexscaves",
+      "file": "alexscaves-2.0.2.jar",
+      "slug": "",
+      "name": "Alex's Caves"
+    },
+    {
+      "key": "alexsmobs",
+      "file": "alexsmobs-1.22.9.jar",
+      "slug": "",
+      "name": "Alex's Mobs"
+    },
+    {
+      "key": "appleskinforgemc1201",
+      "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+      "slug": "",
+      "name": "AppleSkin"
+    },
+    {
+      "key": "appliedenergistics2forge",
+      "file": "appliedenergistics2-forge-15.4.10.jar",
+      "slug": "",
+      "name": "Applied Energistics 2"
+    },
+    {
+      "key": "attributefixforge",
+      "file": "AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "slug": "",
+      "name": "AttributeFix"
+    },
+    {
+      "key": "balmforge",
+      "file": "balm-forge-1.20.1-7.3.41-all.jar",
+      "slug": "",
+      "name": "Balm"
+    },
+    {
+      "key": "bcparticle",
+      "file": "bc_particle-0.0.6-forge-1.20.1.jar",
+      "slug": "",
+      "name": "Better Combat Particle"
+    },
+    {
+      "key": "beefix",
+      "file": "BeeFix-1.20-1.0.7.jar",
+      "slug": "",
+      "name": "Bee Fix"
+    },
+    {
+      "key": "betteradvancementsneoforge",
+      "file": "BetterAdvancements-NeoForge-1.20.1-0.4.2.25.jar",
+      "slug": "",
+      "name": "Better Advancements"
+    },
+    {
+      "key": "bettercombatforge",
+      "file": "bettercombat-forge-1.9.0+1.20.1.jar",
+      "slug": "",
+      "name": "Better Combat [Fabric & Forge]"
+    },
+    {
+      "key": "bettercompatibilitychecker",
+      "file": "BetterCompatibilityChecker-3.0.1-build.58+mc1.20.jar",
+      "slug": "",
+      "name": "Better Compatibility Checker"
+    },
+    {
+      "key": "biomereplacer",
+      "file": "biomereplacer-2.2-hippo-forge.jar",
+      "slug": "",
+      "name": "Biome Replacer"
+    },
+    {
+      "key": "blackknightarmor",
+      "file": "blackknightarmor-1.0.9.jar",
+      "slug": "",
+      "name": "Ice and Fire: Black Knight Expansion"
+    },
+    {
+      "key": "bookshelfforge",
+      "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "slug": "",
+      "name": "Bookshelf"
+    },
+    {
+      "key": "botariumforge",
+      "file": "botarium-forge-1.20.1-2.3.4.jar",
+      "slug": "",
+      "name": "Botarium"
+    },
+    {
+      "key": "caelusforge",
+      "file": "caelus-forge-3.2.0+1.20.1.jar",
+      "slug": "",
+      "name": "Caelus API"
+    },
+    {
+      "key": "carryonforge",
+      "file": "carryon-forge-1.20.1-2.1.2.7.jar",
+      "slug": "",
+      "name": "Carry On"
+    },
+    {
+      "key": "catalogueforge",
+      "file": "catalogue-forge-1.20.1-1.8.0.jar",
+      "slug": "",
+      "name": "Catalogue"
+    },
+    {
+      "key": "cavedelight",
+      "file": "Cave-Delight-1.20.1-2.0.1.jar",
+      "slug": "",
+      "name": "Cave Delight"
+    },
+    {
+      "key": "centralvintage",
+      "file": "centralvintage-1.2.1.jar",
+      "slug": "",
+      "name": "Central Vintage"
+    },
+    {
+      "key": "certainquestingadditionsforge",
+      "file": "certain_questing_additions-forge-1.1.6+mc1.20.1.jar",
+      "slug": "",
+      "name": "Certain Questing Additions"
+    },
+    {
+      "key": "charmofundyingforge",
+      "file": "charmofundying-forge-6.5.0+1.20.1.jar",
+      "slug": "",
+      "name": "Charm of Undying (Fabric/Forge/Quilt)"
+    },
+    {
+      "key": "citadel",
+      "file": "citadel-2.6.3-1.20.1.jar",
+      "slug": "",
+      "name": "Citadel"
+    },
+    {
+      "key": "clumpsforge",
+      "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "slug": "",
+      "name": "Clumps"
+    },
+    {
+      "key": "cmpackagecouriersforge",
+      "file": "cmpackagecouriers-forge-2.2.2.jar",
+      "slug": "",
+      "name": "Create More: Package Couriers"
+    },
+    {
+      "key": "cmparallelpipesforge",
+      "file": "cmparallelpipes-forge-2.0.3.jar",
+      "slug": "",
+      "name": "Create More: Parallel Pipes"
+    },
+    {
+      "key": "cobblefordays",
+      "file": "CobbleForDays-1.8.0.jar",
+      "slug": "",
+      "name": "CobbleForDays"
+    },
+    {
+      "key": "cobwebforge",
+      "file": "cobweb-forge-1.20.1-1.0.1.jar",
+      "slug": "",
+      "name": "Cobweb"
+    },
+    {
+      "key": "collectionsofoptimizations",
+      "file": "collections_of_optimizations-2.7-all.jar",
+      "slug": "",
+      "name": "Collections Of Optimizations"
+    },
+    {
+      "key": "colorfulheartsforge",
+      "file": "colorfulhearts-forge-1.20.1-4.3.16.jar",
+      "slug": "",
+      "name": "Colorful Hearts"
+    },
+    {
+      "key": "colorwheelforge",
+      "file": "colorwheel-forge-1.3.2-mc1.20.1.jar",
+      "slug": "",
+      "name": "Colorwheel"
+    },
+    {
+      "key": "colorwheelpatcherforge",
+      "file": "colorwheel_patcher-forge-1.0.5+mc1.20.1.jar",
+      "slug": "",
+      "name": "Colorwheel Patcher"
+    },
+    {
+      "key": "comfortsforge",
+      "file": "comforts-forge-6.4.0+1.20.1.jar",
+      "slug": "",
+      "name": "Comforts"
+    },
+    {
+      "key": "configuredforge",
+      "file": "configured-forge-1.20.1-2.2.3.jar",
+      "slug": "",
+      "name": "Configured"
+    },
+    {
+      "key": "controllingforge",
+      "file": "Controlling-forge-1.20.1-12.0.2.jar",
+      "slug": "",
+      "name": "Controlling"
+    },
+    {
+      "key": "coroutilforge",
+      "file": "coroutil-forge-1.20.1-1.3.7.jar",
+      "slug": "",
+      "name": "CoroUtil"
+    },
+    {
+      "key": "crashassistantforge",
+      "file": "CrashAssistant-forge-1.19-1.20.1-1.11.11.jar",
+      "slug": "",
+      "name": "Crash Assistant"
+    },
+    {
+      "key": "createbetterstoragesforge",
+      "file": "Create-Better-Storages-Forge-1.20.1-1.0b.Release.jar",
+      "slug": "",
+      "name": "Create: Bigger Storage"
+    },
+    {
+      "key": "createbicbitforge",
+      "file": "createbicbit-forge-1.20.1-1.0.2B.jar",
+      "slug": "",
+      "name": "Create: Bitterballen"
+    },
+    {
+      "key": "createbiggerstoragetocreate6",
+      "file": "createbiggerstoragetocreate6-1.1.jar",
+      "slug": "",
+      "name": "Create: Bigger Storage Updated to Create 6"
+    },
+    {
+      "key": "createconfectionery1201v113",
+      "file": "create-confectionery1.20.1_v1.1.3.jar",
+      "slug": "",
+      "name": "Create Confectionery"
+    },
+    {
+      "key": "createdeepfriedforge",
+      "file": "create_deepfried-forge-1.20.1-0.1.3C.jar",
+      "slug": "",
+      "name": "Create: Deepfried"
+    },
+    {
+      "key": "createidlx",
+      "file": "createidlx-1.20.1-1.3.jar",
+      "slug": "",
+      "name": "Create: Improved Display Link Experience"
+    },
+    {
+      "key": "createjetpackforge",
+      "file": "create_jetpack-forge-4.4.6.jar",
+      "slug": "",
+      "name": "Create Jetpack"
+    },
+    {
+      "key": "createoppenheimered",
+      "file": "create_oppenheimered-1.0.5.jar",
+      "slug": "",
+      "name": "Create: Oppenheimered"
+    },
+    {
+      "key": "createrailwaysnavigatorforge",
+      "file": "createrailwaysnavigator-forge-1.20.1-alpha-0.9.0-C6+2.jar",
+      "slug": "",
+      "name": "Create Railways Navigator"
+    },
+    {
+      "key": "createratatouille",
+      "file": "create_ratatouille-1.20.1-1.3.8.jar",
+      "slug": "",
+      "name": "Create: Ratatouille"
+    },
+    {
+      "key": "createstuffadditions1201v212",
+      "file": "create-stuff-additions1.20.1_v2.1.2.jar",
+      "slug": "",
+      "name": "Create Stuff 'N Additions"
+    },
+    {
+      "key": "createutilitiesj",
+      "file": "Create-Utilities-J-1.20.1-0.3.3.jar",
+      "slug": "",
+      "name": "Create Utilities J"
+    },
+    {
+      "key": "creativecoreforgev21235mc1201",
+      "file": "CreativeCore_FORGE_v2.12.35_mc1.20.1.jar",
+      "slug": "",
+      "name": "CreativeCore"
+    },
+    {
+      "key": "culllessleavesreforged",
+      "file": "CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+      "slug": "",
+      "name": "CullLessLeaves Reforged (Unofficial)"
+    },
+    {
+      "key": "curiosforge",
+      "file": "curios-forge-5.14.1+1.20.1.jar",
+      "slug": "",
+      "name": "Curios API (Forge/NeoForge)"
+    },
+    {
+      "key": "curiouslanterns",
+      "file": "curiouslanterns-1.20.1-1.3.7.jar",
+      "slug": "",
+      "name": "Curious Lanterns"
+    },
+    {
+      "key": "customportalapi",
+      "file": "customportalapi-1.0.1-forge-1.20.1.jar",
+      "slug": "",
+      "name": "Custom Portal API [Forge]"
+    },
+    {
+      "key": "customskinloaderforgev2",
+      "file": "CustomSkinLoader_ForgeV2-14.28.jar",
+      "slug": "",
+      "name": "CustomSkinLoader"
+    },
+    {
+      "key": "damagetrace",
+      "file": "damage_trace-1.20.1-0.1.0.jar",
+      "slug": "",
+      "name": "Damage Trace"
+    },
+    {
+      "key": "dragonlibforge",
+      "file": "dragonlib-forge-1.20.1-beta-3.0.24.jar",
+      "slug": "",
+      "name": "DragonLib"
+    },
+    {
+      "key": "dramaticdoorsquifabrge",
+      "file": "DramaticDoors-QuiFabrge-1.20.1-3.3.3.jar",
+      "slug": "",
+      "name": "Dramatic Doors"
+    },
+    {
+      "key": "dreadsteel",
+      "file": "dreadsteel-1.20.1-1.2.0.jar",
+      "slug": "",
+      "name": "Dreadsteel"
+    },
+    {
+      "key": "drippyloadingscreenforge",
+      "file": "drippyloadingscreen_forge_3.1.2_MC_1.20.1.jar",
+      "slug": "",
+      "name": "Drippy Loading Screen"
+    },
+    {
+      "key": "elytraslotforge",
+      "file": "elytraslot-forge-6.4.4+1.20.1.jar",
+      "slug": "",
+      "name": "Elytra Slot"
+    },
+    {
+      "key": "enchantmentdescriptionsforge",
+      "file": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "slug": "",
+      "name": "Enchantment Descriptions"
+    },
+    {
+      "key": "endergetic",
+      "file": "endergetic-1.20.1-5.0.1.jar",
+      "slug": "",
+      "name": "The Endergetic Expansion"
+    },
+    {
+      "key": "entitycullingforge",
+      "file": "entityculling-forge-1.10.5-mc1.20.1.jar",
+      "slug": "",
+      "name": "Entity Culling Fabric/Forge"
+    },
+    {
+      "key": "euphoriapatcher",
+      "file": "EuphoriaPatcher-1.10.5-r5.9.3-forge.jar",
+      "slug": "",
+      "name": "Euphoria Patches"
+    },
+    {
+      "key": "fallenlib",
+      "file": "fallen_lib-1.4.6.jar",
+      "slug": "",
+      "name": "Fallen Lib"
+    },
+    {
+      "key": "fancyentityrendererforge",
+      "file": "fancy-entity-renderer-forge-1.20.1-0.4.6.jar",
+      "slug": "",
+      "name": "Fancy Entity Renderer"
+    },
+    {
+      "key": "fancymenuforge",
+      "file": "fancymenu_forge_3.9.8_MC_1.20.1.jar",
+      "slug": "",
+      "name": "FancyMenu"
+    },
+    {
+      "key": "festivaldelicacies",
+      "file": "festival_delicacies-2.0.0-beta+forge.1.20.1.jar",
+      "slug": "",
+      "name": "Festival Delicacies"
+    },
+    {
+      "key": "fleroviumforge",
+      "file": "flerovium-forge-1.20.1-1.2.19-all.jar",
+      "slug": "",
+      "name": "Flerovium"
+    },
+    {
+      "key": "forgedungeonsdelight",
+      "file": "forge-dungeonsdelight-1.20.1-1.3.0.jar",
+      "slug": "",
+      "name": "Dungeons Delight"
+    },
+    {
+      "key": "forgeruniclib",
+      "file": "forge-runiclib-1.20.1-4.3.11.jar",
+      "slug": "",
+      "name": "RunicLib"
+    },
+    {
+      "key": "fragmentumforge",
+      "file": "fragmentum-forge-1.20.1-1.3.0.jar",
+      "slug": "",
+      "name": "Fragmentum [Forge Edition]"
+    },
+    {
+      "key": "frameworkforge",
+      "file": "framework-forge-1.20.1-0.8.0.jar",
+      "slug": "",
+      "name": "Framework"
+    },
+    {
+      "key": "frycooksdelight",
+      "file": "frycooks_delight-1.20.1-1.0.1.jar",
+      "slug": "",
+      "name": "Frycook's Delight"
+    },
+    {
+      "key": "ftbchunksforge",
+      "file": "ftb-chunks-forge-2001.3.8.jar",
+      "slug": "",
+      "name": "FTB Chunks (NeoForge)"
+    },
+    {
+      "key": "ftbessentialsforge",
+      "file": "ftb-essentials-forge-2001.2.4.jar",
+      "slug": "",
+      "name": "FTB Essentials (Forge & Fabric)"
+    },
+    {
+      "key": "ftblibraryforge",
+      "file": "ftb-library-forge-2001.2.13.jar",
+      "slug": "",
+      "name": "FTB Library (NeoForge)"
+    },
+    {
+      "key": "ftbquestlocalizer",
+      "file": "ftbquestlocalizer-1.20.1-forge-3.2.3.jar",
+      "slug": "",
+      "name": "FTB Quest Localizer"
+    },
+    {
+      "key": "ftbquestsforge",
+      "file": "ftb-quests-forge-2001.4.22.jar",
+      "slug": "",
+      "name": "FTB Quests (NeoForge)"
+    },
+    {
+      "key": "ftbranksforge",
+      "file": "ftb-ranks-forge-2001.1.7.jar",
+      "slug": "",
+      "name": "FTB Ranks (NeoForge)"
+    },
+    {
+      "key": "ftbteamsforge",
+      "file": "ftb-teams-forge-2001.3.2.jar",
+      "slug": "",
+      "name": "FTB Teams (NeoForge)"
+    },
+    {
+      "key": "ftbultimineforge",
+      "file": "ftb-ultimine-forge-2001.1.8.jar",
+      "slug": "",
+      "name": "FTB Ultimine (NeoForge)"
+    },
+    {
+      "key": "ftbxaerocompatforge",
+      "file": "ftbxaerocompat-forge-1.1.3.jar",
+      "slug": "",
+      "name": "FTB Chunks x Xaero's Compat"
+    },
+    {
+      "key": "ftbxmodcompatforge",
+      "file": "ftb-xmod-compat-forge-2.1.3.jar",
+      "slug": "",
+      "name": "FTB XMod Compat"
+    },
+    {
+      "key": "futurevillagertradesvisible",
+      "file": "futurevillagertradesvisible-0.1.6+forge1.20.1.jar",
+      "slug": "",
+      "name": "Future Villager Trades Visible"
+    },
+    {
+      "key": "gatewaystoeternity",
+      "file": "GatewaysToEternity-1.20.1-4.2.6.jar",
+      "slug": "",
+      "name": "Gateways to Eternity"
+    },
+    {
+      "key": "geckolibforge",
+      "file": "geckolib-forge-1.20.1-4.8.4.jar",
+      "slug": "",
+      "name": "GeckoLib"
+    },
+    {
+      "key": "hariummc1201",
+      "file": "Harium-mc1.20.1-2.0-pactched-v5.jar",
+      "slug": "",
+      "name": "Harium (Update 2.0)"
+    },
+    {
+      "key": "iafdragonfix",
+      "file": "iafdragonfix-2.0.0.jar",
+      "slug": "",
+      "name": "IAF dragon fix"
+    },
+    {
+      "key": "iasforge",
+      "file": "IAS-Forge-1.20.1-9.0.0.jar",
+      "slug": "",
+      "name": "In-Game Account Switcher"
+    },
+    {
+      "key": "icterineforge",
+      "file": "Icterine-forge-1.20.0-1-1.3.0.jar",
+      "slug": "",
+      "name": "Icterine"
+    },
+    {
+      "key": "idasforge",
+      "file": "idas_forge-1.13.0+1.20.1.jar",
+      "slug": "",
+      "name": "Integrated Dungeons and Structures"
+    },
+    {
+      "key": "immediatelyfastforge",
+      "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "slug": "",
+      "name": "ImmediatelyFast"
+    },
+    {
+      "key": "integratedcataclysmforge",
+      "file": "integrated_cataclysm_forge-1.0.5+1.20.1.jar",
+      "slug": "",
+      "name": "Integrated Cataclysm"
+    },
+    {
+      "key": "itemfiltersforge",
+      "file": "item-filters-forge-2001.1.0-build.59.jar",
+      "slug": "",
+      "name": "Item Filters"
+    },
+    {
+      "key": "itemphysicliteforgev166mc1201",
+      "file": "ItemPhysicLite_FORGE_v1.6.6_mc1.20.1.jar",
+      "slug": "",
+      "name": "ItemPhysic Lite"
+    },
+    {
+      "key": "ixeris",
+      "file": "Ixeris-4.6.0+1.20.1-forge.jar",
+      "slug": "",
+      "name": "Ixeris"
+    },
+    {
+      "key": "jadensnetherexpansion",
+      "file": "Jadens-Nether-Expansion-2.3.5.jar",
+      "slug": "",
+      "name": "Jaden's Nether Expansion"
+    },
+    {
+      "key": "jeioptimizeforge",
+      "file": "jei_optimize-forge-0.5.0+1.20.1.jar",
+      "slug": "",
+      "name": "Just Enough Threads [JEI Startup Optimize]"
+    },
+    {
+      "key": "jeitetra",
+      "file": "JEI Tetra-6.9.0-1.2.2.1.jar",
+      "slug": "",
+      "name": "JEI Tetra"
+    },
+    {
+      "key": "justenoughbreedingforge",
+      "file": "justenoughbreeding-forge-1.20.1-3.0.1.jar",
+      "slug": "",
+      "name": "Just Enough Breeding (JEBr)"
+    },
+    {
+      "key": "justenoughcouriers",
+      "file": "just_enough_couriers-1.0.1.jar",
+      "slug": "",
+      "name": "Just Enough Couriers"
+    },
+    {
+      "key": "justenoughlightmanstrades",
+      "file": "just_enough_lightmans_trades-1.20.1-1.0.2.jar",
+      "slug": "",
+      "name": "Just Enough Lightman's Trades [Unofficial]"
+    },
+    {
+      "key": "kineticpixel",
+      "file": "kinetic_pixel-1.0.3-forge-1.20.1.jar",
+      "slug": "",
+      "name": "Create Firearms Patch (kinetic pixel)"
+    },
+    {
+      "key": "konkreteforge",
+      "file": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "slug": "",
+      "name": "Konkrete"
+    },
+    {
+      "key": "kubejscreateforge",
+      "file": "kubejs-create-forge-2001.3.0-build.8.jar",
+      "slug": "",
+      "name": "KubeJS Create"
+    },
+    {
+      "key": "kubejsforge",
+      "file": "kubejs-forge-2001.6.5-build.16.jar",
+      "slug": "",
+      "name": "KubeJS"
+    },
+    {
+      "key": "ldlibforge",
+      "file": "ldlib-forge-1.20.1-1.0.50.jar",
+      "slug": "",
+      "name": "LDLib"
+    },
+    {
+      "key": "lenderscataclysm",
+      "file": "L_Enders_Cataclysm-3.16.jar",
+      "slug": "",
+      "name": "L_Ender 's Cataclysm"
+    },
+    {
+      "key": "letsdonethervineryforge",
+      "file": "letsdo-nethervinery-forge-1.2.19.jar",
+      "slug": "",
+      "name": "[Let's Do] NetherVinery (unsupported)"
+    },
+    {
+      "key": "letsdovineryforge",
+      "file": "letsdo-vinery-forge-1.4.41.jar",
+      "slug": "",
+      "name": "[Let's Do] Vinery"
+    },
+    {
+      "key": "lithostitchedforge",
+      "file": "lithostitched-forge-1.20.1-1.4.11.jar",
+      "slug": "",
+      "name": "Lithostitched"
+    },
+    {
+      "key": "lootjsforge",
+      "file": "lootjs-forge-1.20.1-2.13.1.jar",
+      "slug": "",
+      "name": "LootJS: KubeJS Addon"
+    },
+    {
+      "key": "lootrforge",
+      "file": "lootr-forge-1.20-0.7.35.94.jar",
+      "slug": "",
+      "name": "Lootr (Forge & NeoForge)"
+    },
+    {
+      "key": "lucent",
+      "file": "lucent-1.20.1-1.5.5.jar",
+      "slug": "",
+      "name": "Lucent"
+    },
+    {
+      "key": "megacellsforge",
+      "file": "megacells-forge-2.4.6-1.20.1.jar",
+      "slug": "",
+      "name": "MEGA Cells"
+    },
+    {
+      "key": "melodyforge",
+      "file": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "slug": "",
+      "name": "Melody"
+    },
+    {
+      "key": "midnightlibforge",
+      "file": "midnightlib-forge-1.9.2+1.20.1.jar",
+      "slug": "",
+      "name": "MidnightLib"
+    },
+    {
+      "key": "minecraftmcp",
+      "file": "minecraft-mcp-1.20.1-forge-v0.2.1.jar",
+      "slug": "",
+      "name": "ModDev MCP"
+    },
+    {
+      "key": "modernfixforge",
+      "file": "modernfix-forge-5.27.66+mc1.20.1.jar",
+      "slug": "",
+      "name": "ModernFix"
+    },
+    {
+      "key": "modernuiforge",
+      "file": "ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
+      "slug": "",
+      "name": "Modern UI"
+    },
+    {
+      "key": "moestweaksforge",
+      "file": "moestweaks-forge-1.20.1-1.1.2.jar",
+      "slug": "",
+      "name": "MoesTweaks"
+    },
+    {
+      "key": "morejsforge",
+      "file": "morejs-forge-1.20.1-0.10.1.jar",
+      "slug": "",
+      "name": "MoreJS"
+    },
+    {
+      "key": "mousetweaksforgemc1201",
+      "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "slug": "",
+      "name": "Mouse Tweaks"
+    },
+    {
+      "key": "multiblocked2",
+      "file": "multiblocked2-1.20.1-1.0.38.a.jar",
+      "slug": "",
+      "name": "Multiblocked2"
+    },
+    {
+      "key": "neruina",
+      "file": "neruina-3.3.3+1.20.1-forge.jar",
+      "slug": "",
+      "name": "Neruina - Ticking Entity Fixer"
+    },
+    {
+      "key": "nochatreportsforge",
+      "file": "NoChatReports-FORGE-1.20.1-v2.2.2.jar",
+      "slug": "",
+      "name": "No Chat Reports"
+    },
+    {
+      "key": "obscuretooltipsforge",
+      "file": "obscure_tooltips-forge-1.20.1-3.10.0.jar",
+      "slug": "",
+      "name": "Obscure Tooltips"
+    },
+    {
+      "key": "oceanicdelight",
+      "file": "oceanic_delight-1.0.3-forge-1.20.1.jar",
+      "slug": "",
+      "name": "Oceanic Delight"
+    },
+    {
+      "key": "oculusmc1201",
+      "file": "oculus-mc1.20.1-1.8.0.jar",
+      "slug": "",
+      "name": "Oculus"
+    },
+    {
+      "key": "oelibforge",
+      "file": "OELib-forge-1.20.1-0.2.3.jar",
+      "slug": "",
+      "name": "One Enough Lib"
+    },
+    {
+      "key": "pickupnotifierv800",
+      "file": "PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+      "slug": "",
+      "name": "Pick Up Notifier"
+    },
+    {
+      "key": "playeranimationlibforge",
+      "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "slug": "",
+      "name": "playerAnimator"
+    },
+    {
+      "key": "polyengforge",
+      "file": "polyeng-forge-0.1.1-1.20.1.jar",
+      "slug": "",
+      "name": "Polymorphic Energistics"
+    },
+    {
+      "key": "polymorphforge",
+      "file": "polymorph-forge-0.49.10+1.20.1.jar",
+      "slug": "",
+      "name": "Polymorph (Fabric/Forge/Quilt)"
+    },
+    {
+      "key": "powerfuljs",
+      "file": "powerfuljs-1.6.1.jar",
+      "slug": "",
+      "name": "PowerfulJS"
+    },
+    {
+      "key": "puzzleslibv8133",
+      "file": "PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+      "slug": "",
+      "name": "Puzzles Lib"
+    },
+    {
+      "key": "qualityfoodfluids",
+      "file": "quality_food_fluids-1.20.1-0.1.4.jar",
+      "slug": "",
+      "name": "Quality Food Fluids"
+    },
+    {
+      "key": "quantifiedapiomni",
+      "file": "quantified api-omni-2.2.3.jar",
+      "slug": "",
+      "name": "Quantified API"
+    },
+    {
+      "key": "questsadditions",
+      "file": "questsadditions-1.4.7.jar",
+      "slug": "",
+      "name": "Quests Additions (Forge)"
+    },
+    {
+      "key": "radiantgearforge",
+      "file": "radiantgear-forge-2.2.0+1.20.1.jar",
+      "slug": "",
+      "name": "Radiant Gear (Fabric/Forge/Quilt)"
+    },
+    {
+      "key": "refurbishedfurnitureforge",
+      "file": "refurbished_furniture-forge-1.20.1-1.0.20.jar",
+      "slug": "",
+      "name": "MrCrayfish's Furniture Mod: Refurbished"
+    },
+    {
+      "key": "renderjsforge",
+      "file": "renderjs-forge-2001.2.1.jar",
+      "slug": "",
+      "name": "RenderJS"
+    },
+    {
+      "key": "resourcefulconfigforge",
+      "file": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "slug": "",
+      "name": "Resourceful Config"
+    },
+    {
+      "key": "resourcefullibforge",
+      "file": "resourcefullib-forge-1.20.1-2.1.29.jar",
+      "slug": "",
+      "name": "Resourceful Lib"
+    },
+    {
+      "key": "resourcify1201forge",
+      "file": "Resourcify (1.20.1-forge)-1.8.5.jar",
+      "slug": "",
+      "name": "Resourcify"
+    },
+    {
+      "key": "rhinoforge",
+      "file": "rhino-forge-2001.2.3-build.10.jar",
+      "slug": "",
+      "name": "Rhino"
+    },
+    {
+      "key": "searchablesforge",
+      "file": "Searchables-forge-1.20.1-1.0.3.jar",
+      "slug": "",
+      "name": "Searchables"
+    },
+    {
+      "key": "seasonhudforge",
+      "file": "seasonhud-forge-1.20.1-2.0.6.jar",
+      "slug": "",
+      "name": "SeasonHud"
+    },
+    {
+      "key": "servercoreforge",
+      "file": "servercore-forge-1.5.2+1.20.1.jar",
+      "slug": "",
+      "name": "ServerCore"
+    },
+    {
+      "key": "serverwarashi",
+      "file": "serverwarashi-1.20.1-2.0.4.1-all.jar",
+      "slug": "",
+      "name": "ServerWarashi"
+    },
+    {
+      "key": "shouldersurfingforge",
+      "file": "ShoulderSurfing-Forge-1.20.1-5.0.7.jar",
+      "slug": "",
+      "name": "Shoulder Surfing Reloaded"
+    },
+    {
+      "key": "silentsdelightforge",
+      "file": "silentsdelight-forge-1.0.1-1.20.1.jar",
+      "slug": "",
+      "name": "Silent's Delight"
+    },
+    {
+      "key": "simplehatsforge",
+      "file": "simplehats-forge-1.20.1-0.4.0a.jar",
+      "slug": "",
+      "name": "Simple Hats"
+    },
+    {
+      "key": "skinlayers3dforge",
+      "file": "skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+      "slug": "",
+      "name": "3d-Skin-Layers"
+    },
+    {
+      "key": "smrb",
+      "file": "smrb-1.0.0.jar",
+      "slug": "",
+      "name": "SaveMyRecipeBook"
+    },
+    {
+      "key": "smsnforge",
+      "file": "smsn-forge-1.4.3-1.20.1.jar",
+      "slug": "",
+      "name": "Save My Shaky Network"
+    },
+    {
+      "key": "sodiumextrasforge",
+      "file": "sodiumextras-forge-1.0.7-1.20.1.jar",
+      "slug": "",
+      "name": "Sodium/Embeddium Extras"
+    },
+    {
+      "key": "solapplepie",
+      "file": "solapplepie-1.20.1-2.3.0.jar",
+      "slug": "",
+      "name": "Spice of Life: Apple Pie Edition"
+    },
+    {
+      "key": "solardimensionaddon",
+      "file": "solardimensionaddon-1.2.0.jar",
+      "slug": "",
+      "name": "Create Solar Dimension Efficiency"
+    },
+    {
+      "key": "soulfiredforge",
+      "file": "soul-fire-d-forge-1.20.1-4.0.11.jar",
+      "slug": "",
+      "name": "Soul fire'd"
+    },
+    {
+      "key": "sparsestructuresforge",
+      "file": "sparsestructures-forge-1.20.1-3.0.jar",
+      "slug": "",
+      "name": "Sparse Structures"
+    },
+    {
+      "key": "sqlitejdbc",
+      "file": "sqlite-jdbc-3.36.0.3+20211227-all.jar",
+      "slug": "",
+      "name": "SQLite JDBC (Fabric/Forge)"
+    },
+    {
+      "key": "steamrails",
+      "file": "Steam_Rails-1.7.2+forge-mc1.20.1.jar",
+      "slug": "",
+      "name": "Create: Steam 'n' Rails"
+    },
+    {
+      "key": "taczaccel",
+      "file": "taczaccel-1.2.0.jar",
+      "slug": "",
+      "name": "[TaCZ:Accel] Timeless and Classics Zero Guns: Accelerated[Performance Optimisation]"
+    },
+    {
+      "key": "taczaddon",
+      "file": "taczaddon.jar",
+      "slug": "",
+      "name": "TaCZ addon"
+    },
+    {
+      "key": "taczjsforge",
+      "file": "taczjs-forge-1.4.2+mc1.20.1.jar",
+      "slug": "",
+      "name": "TaCZ JS"
+    },
+    {
+      "key": "tetraapothiclink",
+      "file": "tetra_apothic_link-0.1.1.jar",
+      "slug": "",
+      "name": "Tetra Apothic Link"
+    },
+    {
+      "key": "tipsforge",
+      "file": "Tips-Forge-1.20.1-12.1.9.jar",
+      "slug": "",
+      "name": "Tips"
+    },
+    {
+      "key": "totwmoddedforge",
+      "file": "totw_modded-forge-1.20.1-1.0.6.jar",
+      "slug": "",
+      "name": "Towers of the Wild Modded"
+    },
+    {
+      "key": "townsandtowers",
+      "file": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+      "slug": "",
+      "name": "Towns and Towers"
+    },
+    {
+      "key": "trashslotforge",
+      "file": "trashslot-forge-1.20.1-15.1.5.jar",
+      "slug": "",
+      "name": "TrashSlot"
+    },
+    {
+      "key": "vanillinforge",
+      "file": "vanillin-forge-1.20.1-1.1.3.jar",
+      "slug": "",
+      "name": "Vanillin"
+    },
+    {
+      "key": "vintagekubejs",
+      "file": "vintage_kubejs-1.20.1-1.0.0rc-2.jar",
+      "slug": "",
+      "name": "Vintage KubeJS"
+    },
+    {
+      "key": "watutforge",
+      "file": "watut-forge-1.20.1-1.2.3.jar",
+      "slug": "",
+      "name": "What Are They Up To (Watut)"
+    },
+    {
+      "key": "waystonesforge",
+      "file": "waystones-forge-1.20.1-14.1.20.jar",
+      "slug": "",
+      "name": "Waystones"
+    },
+    {
+      "key": "xaerominimapforge",
+      "file": "xaerominimap-forge-1.20.1-26.4.2.jar",
+      "slug": "",
+      "name": "Xaero's Minimap"
+    },
+    {
+      "key": "xaeroworldmapforge",
+      "file": "xaeroworldmap-forge-1.20.1-1.44.2.jar",
+      "slug": "",
+      "name": "Xaero's World Map"
+    },
+    {
+      "key": "yeetusexperimentusforge",
+      "file": "YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+      "slug": "",
+      "name": "Yeetus Experimentus"
+    },
+    {
+      "key": "youkaishomecomingcurios",
+      "file": "youkaishomecoming_curios-0.03.jar",
+      "slug": "",
+      "name": "YoukaisHomeComingCurios"
+    },
+    {
+      "key": "yungsbettermineshafts",
+      "file": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+      "slug": "",
+      "name": "YUNG's Better Mineshafts (Forge/NeoForge)"
+    },
+    {
+      "key": "yungsbetterwitchhuts",
+      "file": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+      "slug": "",
+      "name": "YUNG's Better Witch Huts (Forge/NeoForge)"
+    },
+    {
+      "key": "zremovesdlintrov122",
+      "file": "zRemove_SDL_Intro_v1.2.2.jar",
+      "slug": "sk4iFZGy",
+      "name": "Remove Stardust Labs Intro Message"
+    }
+  ]
+}

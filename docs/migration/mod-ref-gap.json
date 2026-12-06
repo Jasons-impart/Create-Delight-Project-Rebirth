@@ -1,0 +1,336 @@
+{
+  "cdpr_mod_count": 423,
+  "vv_mod_count": 539,
+  "cdr_referenced_mods": 160,
+  "missing_mods": [
+    {
+      "modid": "alexscaves",
+      "refs": 680,
+      "files": 101,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "cataclysm",
+      "refs": 220,
+      "files": 28,
+      "in_vv": true,
+      "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar"
+    },
+    {
+      "modid": "festival_delicacies",
+      "refs": 220,
+      "files": 35,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "applied_armorer",
+      "refs": 115,
+      "files": 2,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "alexsmobs",
+      "refs": 113,
+      "files": 30,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "blackknightarmor",
+      "refs": 85,
+      "files": 15,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "oceanic_delight",
+      "refs": 74,
+      "files": 32,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "cavedelight",
+      "refs": 67,
+      "files": 28,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "kinetic_pixel",
+      "refs": 65,
+      "files": 12,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "dreadsteel",
+      "refs": 62,
+      "files": 44,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "attributeslib",
+      "refs": 57,
+      "files": 26,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "create_armorer",
+      "refs": 42,
+      "files": 4,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "frycooks_delight",
+      "refs": 31,
+      "files": 13,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "seasonals",
+      "refs": 31,
+      "files": 9,
+      "in_vv": true,
+      "vv_jar": "seasonals-6.0.0.jar"
+    },
+    {
+      "modid": "fallen_gems_affixes",
+      "refs": 20,
+      "files": 1,
+      "in_vv": true,
+      "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar"
+    },
+    {
+      "modid": "create_oppenheimered",
+      "refs": 20,
+      "files": 4,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "irons_spellbooks",
+      "refs": 19,
+      "files": 12,
+      "in_vv": true,
+      "vv_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar"
+    },
+    {
+      "modid": "alexcaves_delight",
+      "refs": 13,
+      "files": 5,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "https",
+      "refs": 9,
+      "files": 2,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "vvaddon",
+      "refs": 8,
+      "files": 6,
+      "in_vv": true,
+      "vv_jar": "vvaddon-1.21-3.0.1.jar"
+    },
+    {
+      "modid": "iafdragonfix",
+      "refs": 8,
+      "files": 8,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "createdelight_armorer",
+      "refs": 8,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "conditional",
+      "refs": 8,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "endergetic",
+      "refs": 5,
+      "files": 2,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "feywild",
+      "refs": 4,
+      "files": 4,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "createdelight_sa",
+      "refs": 4,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "quality_food_fluids",
+      "refs": 3,
+      "files": 2,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "immersiveengineering",
+      "refs": 2,
+      "files": 2,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "createdelight_connected",
+      "refs": 2,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "createdelightoreexcavation",
+      "refs": 2,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "fluid_transporter",
+      "refs": 2,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "design_decor",
+      "refs": 2,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "bits_n_bobs",
+      "refs": 1,
+      "files": 1,
+      "in_vv": true,
+      "vv_jar": "bits_n_bobs-2.3.5.jar"
+    },
+    {
+      "modid": "bakery",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "butcher",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "kaleidoscope_cookery",
+      "refs": 1,
+      "files": 1,
+      "in_vv": true,
+      "vv_jar": "Kaleidoscope Texture Expansion-2.8.0-1.21.1.jar"
+    },
+    {
+      "modid": "eeeabsmobs",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "upgrade_aquatic",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "atmospheric",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "lychee",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "cobblefordays",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "amfd",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "createdelightdeco",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "craete_sa",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "ldlib",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "mypersonaldelight",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    },
+    {
+      "modid": "meng",
+      "refs": 1,
+      "files": 1,
+      "in_vv": false,
+      "vv_jar": ""
+    }
+  ]
+}

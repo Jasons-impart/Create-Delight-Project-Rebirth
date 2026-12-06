@@ -1,0 +1,4992 @@
+{
+  "cdr_total": 398,
+  "cdpr_jar_total": 401,
+  "vv_jar_total": 440,
+  "installed": 350,
+  "missing": 48,
+  "missing_in_vv": 1,
+  "rows": [
+    {
+      "key": "0World2Create",
+      "name": "OWorld2Create",
+      "filename": "0World2Create-Universal-1.19-1.20.X-1.0.0.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "0world2create-neoforge-1.21.1-1.0.0.jar",
+      "cdpr_modids": [
+        "oworld2create"
+      ]
+    },
+    {
+      "key": "abnormals_delight",
+      "name": "Abnormals Delight",
+      "filename": "abnormals_delight-1.20.1-5.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "abnormals_delight-1.21.1-6.0.2.jar",
+      "cdpr_modids": [
+        "abnormals_delight"
+      ]
+    },
+    {
+      "key": "acceleratedrendering",
+      "name": "Accelerated Rendering",
+      "filename": "acceleratedrendering-1.0.14-1.20.1-alpha.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": "acceleratedrendering-1.0.16-1.21.1-alpha.jar"
+    },
+    {
+      "key": "accessories",
+      "name": "Accessories",
+      "filename": "accessories-neoforge-1.0.0-beta.48+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "accessories-neoforge-1.1.0-beta.53+1.21.1.jar",
+      "cdpr_modids": [
+        "accessories"
+      ]
+    },
+    {
+      "key": "AdvancedLootInfo",
+      "name": "Advanced Loot Info",
+      "filename": "AdvancedLootInfo-forge-1.20.1-1.12.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "AdvancedLootInfo-neoforge-1.21.1-2.2.0.jar",
+      "cdpr_modids": [
+        "ali"
+      ]
+    },
+    {
+      "key": "AdvancementPlaques",
+      "name": "Advancement Plaques [Neo/Forge]",
+      "filename": "AdvancementPlaques-1.20.1-forge-1.6.9.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
+      "cdpr_modids": [
+        "advancementplaques"
+      ]
+    },
+    {
+      "key": "advancements_tracker",
+      "name": "Advancements Tracker and  Overview",
+      "filename": "advancements_tracker_1.20.1-6.1.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "ae2ct",
+      "name": "AE2: Crafting Tree",
+      "filename": "ae2ct-1.20.1-1.1.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ae2ct-1.21.1-1.1.1.jar",
+      "cdpr_modids": [
+        "ae2ct"
+      ]
+    },
+    {
+      "key": "AE2NetworkAnalyzer",
+      "name": "AE2 Network Analyser",
+      "filename": "AE2NetworkAnalyzer-1.20-1.0.6-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "AE2NetworkAnalyzer-1.21-2.1.5-neoforge.jar",
+      "cdpr_modids": [
+        "ae2netanalyser"
+      ]
+    },
+    {
+      "key": "ae2omnicells",
+      "name": "OMNI Cells",
+      "filename": "ae2omnicells-1.20.1-forge-1.1.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ae2omnicells-1.21.1-neoforge-1.1.6.jar",
+      "cdpr_modids": [
+        "ae2omnicells"
+      ]
+    },
+    {
+      "key": "ae2wtlib",
+      "name": "Applied Energistics 2 Wireless Terminals",
+      "filename": "ae2wtlib-15.3.3-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ae2wtlib-19.5.1.jar",
+      "cdpr_modids": [
+        "ae2wtlib"
+      ]
+    },
+    {
+      "key": "alex_cave_addon",
+      "name": "alex's caves addon",
+      "filename": "alex_cave_addon-5.1.0-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "alexscaves",
+      "name": "Alex's Caves",
+      "filename": "alexscaves-2.0.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:alexscavesup",
+      "cdpr_jar": "alexscavesup-0.1.1.jar",
+      "cdpr_modids": [
+        "alexscavesup"
+      ]
+    },
+    {
+      "key": "alexsdelight",
+      "name": "Alex's Delight",
+      "filename": "alexsdelight-1.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "alexsdelight-1.6.jar",
+      "cdpr_modids": [
+        "alexsdelight"
+      ]
+    },
+    {
+      "key": "alexsmobs",
+      "name": "Alex's Mobs",
+      "filename": "alexsmobs-1.22.9.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:alexsmobsup",
+      "cdpr_jar": "alexsmobsup-0.2.8.jar",
+      "cdpr_modids": [
+        "alexsmobsup"
+      ]
+    },
+    {
+      "key": "AlwaysEat",
+      "name": "AlwaysEat",
+      "filename": "AlwaysEat-5.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "AlwaysEat-neoforge-1.0.0.jar",
+      "cdpr_modids": [
+        "always_eat"
+      ]
+    },
+    {
+      "key": "amendments",
+      "name": "Amendments",
+      "filename": "amendments-1.20-2.2.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "amendments-1.21-2.1.10-neoforge.jar",
+      "cdpr_modids": [
+        "amendments"
+      ]
+    },
+    {
+      "key": "apokinetics",
+      "name": "Create: Apokinetics",
+      "filename": "apokinetics-1.20.1-1.0.6-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "apokinetics-1.0.12.jar",
+      "cdpr_modids": [
+        "apokinetics"
+      ]
+    },
+    {
+      "key": "Apotheosis",
+      "name": "Apotheosis",
+      "filename": "Apotheosis-1.20.1-7.4.8.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "[神化] Apotheosis-1.21.1-8.9.0.jar",
+      "cdpr_modids": [
+        "apotheosis"
+      ]
+    },
+    {
+      "key": "ApothicAttributes",
+      "name": "Apothic Attributes",
+      "filename": "ApothicAttributes-1.20.1-1.3.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ApothicAttributes-1.21.1-2.10.1.jar",
+      "cdpr_modids": [
+        "apothic_attributes"
+      ]
+    },
+    {
+      "key": "appleskin",
+      "name": "AppleSkin",
+      "filename": "appleskin-forge-mc1.20.1-2.5.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "cdpr_modids": [
+        "appleskin"
+      ]
+    },
+    {
+      "key": "appliedcreate",
+      "name": "Applied Create",
+      "filename": "appliedcreate-1.20.1-1.1.6.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "appliedcreate-1.21.1-1.1.7.jar",
+      "cdpr_modids": [
+        "appliedcreate"
+      ]
+    },
+    {
+      "key": "appliedenergistics2",
+      "name": "Applied Energistics 2",
+      "filename": "appliedenergistics2-forge-15.4.10.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "appliedenergistics2-19.2.17.jar",
+      "cdpr_modids": [
+        "ae2"
+      ]
+    },
+    {
+      "key": "architectury",
+      "name": "Architectury API",
+      "filename": "architectury-9.2.14-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "architectury-13.0.11-neoforge.jar",
+      "cdpr_modids": [
+        "architectury"
+      ]
+    },
+    {
+      "key": "AttributeFix",
+      "name": "AttributeFix",
+      "filename": "AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "attributefix-neoforge-1.21.1-21.1.3.jar",
+      "cdpr_modids": [
+        "attributefix"
+      ]
+    },
+    {
+      "key": "bakeries",
+      "name": "Bakeries",
+      "filename": "bakeries-1.20.1-forge-1.2.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "bakeries-1.21.1-NeoForge-1.0.4.jar",
+      "cdpr_modids": [
+        "bakeries"
+      ]
+    },
+    {
+      "key": "balm",
+      "name": "Balm",
+      "filename": "balm-forge-1.20.1-7.3.41-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "balm-neoforge-1.21.1-21.0.65.jar",
+      "cdpr_modids": [
+        "balm"
+      ]
+    },
+    {
+      "key": "bc-particle",
+      "name": "Better Combat Particle",
+      "filename": "bc_particle-0.0.6-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "[更好的战斗粒子] bc_particle-0.0.2-1.21.1.jar",
+      "cdpr_modids": [
+        "[更好的战斗粒子] bc_particle"
+      ]
+    },
+    {
+      "key": "BeeFix",
+      "name": "Bee Fix",
+      "filename": "BeeFix-1.20-1.0.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "BetterAdvancements",
+      "name": "Better Advancements",
+      "filename": "BetterAdvancements-NeoForge-1.20.1-0.4.2.25.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
+      "cdpr_modids": [
+        "betteradvancements"
+      ]
+    },
+    {
+      "key": "bettercombat",
+      "name": "Better Combat [Fabric & Forge]",
+      "filename": "bettercombat-forge-1.9.0+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "bettercombat-neoforge-2.0.4+1.21.1.jar",
+      "cdpr_modids": [
+        "bettercombat"
+      ]
+    },
+    {
+      "key": "BetterCompatibilityChecker",
+      "name": "Better Compatibility Checker",
+      "filename": "BetterCompatibilityChecker-3.0.1-build.58+mc1.20.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "better-compatability-checker-neoforge-21.1.8.jar",
+      "cdpr_modids": [
+        "bcc"
+      ]
+    },
+    {
+      "key": "biomereplacer",
+      "name": "Biome Replacer",
+      "filename": "biomereplacer-2.2-hippo-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "[群系替换器] biomereplacer-2.1-hippo-neo.jar",
+      "cdpr_modids": [
+        "biome_replacer"
+      ]
+    },
+    {
+      "key": "biomespy",
+      "name": "BiomeSpy",
+      "filename": "biomespy-1.3.3-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "biomespy-neoforge-1.21.1-1.3.3.jar",
+      "cdpr_modids": [
+        "biomespy"
+      ]
+    },
+    {
+      "key": "bits_n_bobs",
+      "name": "Create: Bits 'n' Bobs",
+      "filename": "bits_n_bobs-0.0.41.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "bits_n_bobs-2.3.5.jar",
+      "cdpr_modids": [
+        "bits_n_bobs"
+      ]
+    },
+    {
+      "key": "black-knight-armor-and-food",
+      "name": "Ice and Fire: Black Knight Expansion",
+      "filename": "blackknightarmor-1.0.9.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "blueprint",
+      "name": "Blueprint",
+      "filename": "blueprint-1.20.1-7.1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "blueprint-1.21.1-8.2.0.jar",
+      "cdpr_modids": [
+        "blueprint"
+      ]
+    },
+    {
+      "key": "Bookshelf",
+      "name": "Bookshelf",
+      "filename": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "cdpr_modids": [
+        "bookshelf"
+      ]
+    },
+    {
+      "key": "botarium",
+      "name": "Botarium",
+      "filename": "botarium-forge-1.20.1-2.3.4.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "Bountiful",
+      "name": "Bountiful",
+      "filename": "Bountiful-6.0.4+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "bountiful-neoforge-8.0.0-beta.2.jar",
+      "cdpr_modids": [
+        "bountiful"
+      ]
+    },
+    {
+      "key": "BrewinAndChewin",
+      "name": "Brewin' And Chewin'",
+      "filename": "BrewinAndChewin-1.20.1-3.2.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+      "cdpr_modids": [
+        "brewinandchewin"
+      ]
+    },
+    {
+      "key": "butchercraft",
+      "name": "Butchercraft",
+      "filename": "butchercraft-2.4.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "butchercraft-2.6.5.jar",
+      "cdpr_modids": [
+        "butchercraft"
+      ]
+    },
+    {
+      "key": "bye-pregen",
+      "name": "Bye?Pregen!",
+      "filename": "byepregen-1.20.1-1.1.2.4-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "byepregen-1.21.1-1.1.2.4.jar",
+      "cdpr_modids": [
+        "byepregen"
+      ]
+    },
+    {
+      "key": "caelus",
+      "name": "Caelus API",
+      "filename": "caelus-forge-3.2.0+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "caelus-neoforge-7.0.1+1.21.1.jar",
+      "cdpr_modids": [
+        "caelus"
+      ]
+    },
+    {
+      "key": "carryon",
+      "name": "Carry On",
+      "filename": "carryon-forge-1.20.1-2.1.2.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "cdpr_modids": [
+        "carryon"
+      ]
+    },
+    {
+      "key": "casualness_delight",
+      "name": "Casualness Delight",
+      "filename": "casualness_delight-1.20.1-0.4n.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "casualnessdelight-0.6.jar",
+      "cdpr_modids": [
+        "casualnessdelight"
+      ]
+    },
+    {
+      "key": "catalogue",
+      "name": "Catalogue",
+      "filename": "catalogue-forge-1.20.1-1.8.0.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "catalogue-neoforge-1.21.1-1.11.2.jar",
+      "cdpr_modids": [
+        "catalogue"
+      ]
+    },
+    {
+      "key": "Cave-Delight",
+      "name": "Cave Delight",
+      "filename": "Cave-Delight-1.20.1-2.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "centralvintage",
+      "name": "Central Vintage",
+      "filename": "centralvintage-1.2.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "certain_questing_additions",
+      "name": "Certain Questing Additions",
+      "filename": "certain_questing_additions-forge-1.1.6+mc1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "certain_questing_additions-neoforge-1.2.0.4+mc1.21.1.jar",
+      "cdpr_modids": [
+        "certain_questing_additions"
+      ]
+    },
+    {
+      "key": "charmofundying",
+      "name": "Charm of Undying (Fabric/Forge/Quilt)",
+      "filename": "charmofundying-forge-6.5.0+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "charmofundying-neoforge-9.1.0+1.21.1.jar",
+      "cdpr_modids": [
+        "charmofundying"
+      ]
+    },
+    {
+      "key": "chat_heads",
+      "name": "Chat Heads",
+      "filename": "chat_heads-0.15.3-forge-1.20.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "chat_heads-0.15.7-neoforge-1.21.jar",
+      "cdpr_modids": [
+        "chat_heads"
+      ]
+    },
+    {
+      "key": "chefsdelight",
+      "name": "Chef's Delight [Forge] - Farmer's Delight Villagers",
+      "filename": "chefsdelight-1.0.4-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "chefsdelight-1.0.5-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "chefsdelight"
+      ]
+    },
+    {
+      "key": "citadel",
+      "name": "Citadel",
+      "filename": "citadel-2.6.3-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:citadelup",
+      "cdpr_jar": "citadelup-0.1.9.jar",
+      "cdpr_modids": [
+        "citadelup"
+      ]
+    },
+    {
+      "key": "cloth-config",
+      "name": "Cloth Config API (Fabric/Forge/NeoForge)",
+      "filename": "cloth-config-11.1.136-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cloth-config-15.0.140-neoforge.jar",
+      "cdpr_modids": [
+        "cloth_config"
+      ]
+    },
+    {
+      "key": "Clumps",
+      "name": "Clumps",
+      "filename": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "cdpr_modids": [
+        "clumps"
+      ]
+    },
+    {
+      "key": "cmpackagecouriers",
+      "name": "Create More: Package Couriers",
+      "filename": "cmpackagecouriers-forge-2.2.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cmpackagecouriers-neoforge-2.3.1.jar",
+      "cdpr_modids": [
+        "cmpackagecouriers"
+      ]
+    },
+    {
+      "key": "cmparallelpipes",
+      "name": "Create More: Parallel Pipes",
+      "filename": "cmparallelpipes-forge-2.0.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cmparallelpipes-neoforge-2.0.2.jar",
+      "cdpr_modids": [
+        "cmparallelpipes"
+      ]
+    },
+    {
+      "key": "CobbleForDays",
+      "name": "CobbleForDays",
+      "filename": "CobbleForDays-1.8.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "cobweb",
+      "name": "Cobweb",
+      "filename": "cobweb-forge-1.20.1-1.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cobweb-neoforge-1.21-1.4.0.jar",
+      "cdpr_modids": [
+        "cobweb"
+      ]
+    },
+    {
+      "key": "collections-of-optimizations",
+      "name": "Collections Of Optimizations",
+      "filename": "collections_of_optimizations-2.7-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "collectorsreap",
+      "name": "Collector's Reap",
+      "filename": "collectorsreap-1.20.1-1.5.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "collectorsreap-1.21.1-1.5.5.jar",
+      "cdpr_modids": [
+        "collectorsreap"
+      ]
+    },
+    {
+      "key": "colorfulhearts",
+      "name": "Colorful Hearts",
+      "filename": "colorfulhearts-forge-1.20.1-4.3.16.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "cdpr_modids": [
+        "colorfulhearts"
+      ]
+    },
+    {
+      "key": "colorwheel",
+      "name": "Colorwheel",
+      "filename": "colorwheel-forge-1.3.2-mc1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "colorwheel_patcher",
+      "name": "Colorwheel Patcher",
+      "filename": "colorwheel_patcher-forge-1.0.5+mc1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "comforts",
+      "name": "Comforts",
+      "filename": "comforts-forge-6.4.0+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "comforts-neoforge-9.0.5+1.21.1.jar",
+      "cdpr_modids": [
+        "comforts"
+      ]
+    },
+    {
+      "key": "configured",
+      "name": "Configured",
+      "filename": "configured-forge-1.20.1-2.2.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "configured-neoforge-1.21.1-2.6.3.jar",
+      "cdpr_modids": [
+        "configured"
+      ]
+    },
+    {
+      "key": "constructionwand",
+      "name": "Construction Wand",
+      "filename": "constructionwand-1.20.1-2.11.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ConstructionWandsRevived-1.21.1-4.0.5-NeoForge.jar",
+      "cdpr_modids": [
+        "constructionwand"
+      ]
+    },
+    {
+      "key": "Controlling",
+      "name": "Controlling",
+      "filename": "Controlling-forge-1.20.1-12.0.2.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "cdpr_modids": [
+        "controlling"
+      ]
+    },
+    {
+      "key": "copycats",
+      "name": "Create: Copycats+",
+      "filename": "copycats-3.0.7+mc.1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "copycats-3.0.9+mc.1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "copycats"
+      ]
+    },
+    {
+      "key": "corn_delight",
+      "name": "Corn Delight[Forge]",
+      "filename": "corn_delight-1.2.11-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "corn_delight-1.2.10-1.21.1.jar",
+      "cdpr_modids": [
+        "corn_delight"
+      ]
+    },
+    {
+      "key": "coroutil",
+      "name": "CoroUtil",
+      "filename": "coroutil-forge-1.20.1-1.3.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "coroutil-neoforge-1.21.0-1.3.9.jar",
+      "cdpr_modids": [
+        "coroutil"
+      ]
+    },
+    {
+      "key": "cosmeticarmorreworked",
+      "name": "Cosmetic Armor Reworked",
+      "filename": "cosmeticarmorreworked-1.20.1-v1a.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
+      "cdpr_modids": [
+        "cosmeticarmorreworked"
+      ]
+    },
+    {
+      "key": "cosmopolitan",
+      "name": "Cosmopolitan",
+      "filename": "cosmopolitan-1.20.1-1.5.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cosmopolitan-1.5.6-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "cosmopolitan"
+      ]
+    },
+    {
+      "key": "crabbersdelight",
+      "name": "Crabber's Delight",
+      "filename": "crabbersdelight-1.20.1-1.2.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "crabbersdelight-1.21.1-1.3.0.jar",
+      "cdpr_modids": [
+        "crabbersdelight"
+      ]
+    },
+    {
+      "key": "crash-assistant",
+      "name": "Crash Assistant",
+      "filename": "CrashAssistant-forge-1.19-1.20.1-1.11.11.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "cratedelight",
+      "name": "Crate Delight (Forge & Neoforge)",
+      "filename": "cratedelight-26.07.01-1.20-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cratedelight-26.07.01-1.21-neoforge.jar",
+      "cdpr_modids": [
+        "cratedelight"
+      ]
+    },
+    {
+      "key": "Create-Better-Storages",
+      "name": "Create: Bigger Storage",
+      "filename": "Create-Better-Storages-Forge-1.20.1-1.0b.Release.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "biggerstorage1.21.1-neoforge-1.0.0.jar",
+      "cdpr_modids": [
+        "create_bs"
+      ]
+    },
+    {
+      "key": "create-confectionery",
+      "name": "Create Confectionery",
+      "filename": "create-confectionery1.20.1_v1.1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create-confectionery1.21.1_v1.1.3b.jar",
+      "cdpr_modids": [
+        "create_confectionery"
+      ]
+    },
+    {
+      "key": "create-delight-core",
+      "name": "Create Delight Core",
+      "filename": "Create-Delight-Core-1.20.1-dev.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createdelightcore-2.0.0.7.jar",
+      "cdpr_modids": [
+        "createdelightcore"
+      ]
+    },
+    {
+      "key": "create-dragons-plus",
+      "name": "Create: Dragons Plus",
+      "filename": "CreateDragonsPlus-1.11.9.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "CreateDragonsPlus-1.11.9.jar",
+      "cdpr_modids": [
+        "create_dragons_plus"
+      ]
+    },
+    {
+      "key": "create-enhanced-schematicannon-unofficial-fixed",
+      "name": "Create: Enhanced Schematicannon (Unofficial Fixed Fork)",
+      "filename": "create_enhanced_schematicannon-1.0.5-fork.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:create",
+      "cdpr_jar": "create-1.21.1-6.0.10.jar",
+      "cdpr_modids": [
+        "create"
+      ]
+    },
+    {
+      "key": "create-integrated-farming",
+      "name": "Create Integrated Farming [Unofficial]",
+      "filename": "create-integrated-farming-1.4.3.4-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create-integrated-farming-1.2.6.jar",
+      "cdpr_modids": [
+        "create_integrated_farming"
+      ]
+    },
+    {
+      "key": "create-mob-spawners",
+      "name": "Create: Mob Spawners",
+      "filename": "create_mob_spawners-1.20.1-3.3.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:create",
+      "cdpr_jar": "create-1.21.1-6.0.10.jar",
+      "cdpr_modids": [
+        "create"
+      ]
+    },
+    {
+      "key": "create-new-age",
+      "name": "Create: New Age",
+      "filename": "create-new-age-1.2.0+forge-mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+      "cdpr_modids": [
+        "create_new_age"
+      ]
+    },
+    {
+      "key": "create-stuff-additions",
+      "name": "Create Stuff 'N Additions",
+      "filename": "create-stuff-additions1.20.1_v2.1.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "displayName",
+      "cdpr_jar": "create-stuff-additions1.21.1_v2.1.4b.jar",
+      "cdpr_modids": [
+        "create_sa"
+      ]
+    },
+    {
+      "key": "Create-Utilities-J",
+      "name": "Create Utilities J",
+      "filename": "Create-Utilities-J-1.20.1-0.3.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Create-Utilities-J-1.21.1-0.3.4+1.21.1.jar",
+      "cdpr_modids": [
+        "createutilities"
+      ]
+    },
+    {
+      "key": "create",
+      "name": "Create",
+      "filename": "create-1.20.1-6.0.8.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create-1.21.1-6.0.10.jar",
+      "cdpr_modids": [
+        "create"
+      ]
+    },
+    {
+      "key": "create_central_kitchen",
+      "name": "Create: Central Kitchen",
+      "filename": "create_central_kitchen-1.20.1-for-create-6.0.8-1.5.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create-central-kitchen-2.6.1.jar",
+      "cdpr_modids": [
+        "create_central_kitchen"
+      ]
+    },
+    {
+      "key": "create_compatible_storage",
+      "name": "Create: Compatible Storage",
+      "filename": "create_compatible_storage-2.11.0-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_compatible_storage-2.13.0-mc1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "create_compatible_storage"
+      ]
+    },
+    {
+      "key": "create_connected",
+      "name": "Create: Connected",
+      "filename": "create_connected-1.2.3-mc1.20.1-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_connected-1.1.14-mc1.21.1.jar",
+      "cdpr_modids": [
+        "create_connected"
+      ]
+    },
+    {
+      "key": "create_deepfried",
+      "name": "Create: Deepfried",
+      "filename": "create_deepfried-forge-1.20.1-0.1.3C.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_deepfried-forge-1.21.1-0.1.3C.jar",
+      "cdpr_modids": [
+        "create_deepfried"
+      ]
+    },
+    {
+      "key": "create_enchantment_industry",
+      "name": "Create: Enchantment Industry",
+      "filename": "create-enchantment-industry-2.5.4b.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create-enchantment-industry-2.5.4.jar",
+      "cdpr_modids": [
+        "create_enchantment_industry"
+      ]
+    },
+    {
+      "key": "create_fantasizing",
+      "name": "Create: Fantasizing Again",
+      "filename": "create_fantasizing-1.20.1-1.1.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_fantasizing-1.21.1-1.1.3.jar",
+      "cdpr_modids": [
+        "create_fantasizing"
+      ]
+    },
+    {
+      "key": "create_jetpack",
+      "name": "Create Jetpack",
+      "filename": "create_jetpack-forge-4.4.6.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_jetpack-forge-5.2.1.jar",
+      "cdpr_modids": [
+        "create_jetpack"
+      ]
+    },
+    {
+      "key": "create_jetpack_curios",
+      "name": "Create: Curios Jetpack & Backtank",
+      "filename": "create_jetpack_curios-1.2.0-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_jetpack_curios-1.2.0-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "create_jetpack_curios"
+      ]
+    },
+    {
+      "key": "create_oppenheimered",
+      "name": "Create: Oppenheimered",
+      "filename": "create_oppenheimered-1.0.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:create",
+      "cdpr_jar": "create-1.21.1-6.0.10.jar",
+      "cdpr_modids": [
+        "create"
+      ]
+    },
+    {
+      "key": "create_pattern_schematics",
+      "name": "Create: Pattern Schematics",
+      "filename": "create_pattern_schematics-1.3.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_pattern_schematics-2.0.10.jar",
+      "cdpr_modids": [
+        "create_pattern_schematics"
+      ]
+    },
+    {
+      "key": "create_ratatouille",
+      "name": "Create: Ratatouille",
+      "filename": "create_ratatouille-1.20.1-1.3.8.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:create",
+      "cdpr_jar": "create-1.21.1-6.0.10.jar",
+      "cdpr_modids": [
+        "create"
+      ]
+    },
+    {
+      "key": "create_rustic_structures",
+      "name": "Create: Rustic Structures",
+      "filename": "create_rustic_structures-1.0.0-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_rustic_structures-1.0.1-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "create_rustic_structures"
+      ]
+    },
+    {
+      "key": "create_structures_arise",
+      "name": "Create: Structures Arise",
+      "filename": "create_structures_arise-176.49.48 Forge 1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Create-Structures-Arise-1.21.1-NeoForge-176.49.49.jar",
+      "cdpr_modids": [
+        "create_structures_arise"
+      ]
+    },
+    {
+      "key": "createaddition",
+      "name": "Create Crafts & Additions",
+      "filename": "createaddition-1.20.1-1.3.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createaddition-1.5.10.jar",
+      "cdpr_modids": [
+        "createaddition"
+      ]
+    },
+    {
+      "key": "createadditionallogistics",
+      "name": "Create: Additional Logistics",
+      "filename": "createadditionallogistics-1.20.1-1.4.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createadditionallogistics-1.21.1-1.4.5.jar",
+      "cdpr_modids": [
+        "createadditionallogistics"
+      ]
+    },
+    {
+      "key": "createbetterfps",
+      "name": "Create Better FPS",
+      "filename": "createbetterfps-1.20.1-1.1.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createbetterfps-1.21.1-1.1.5.jar",
+      "cdpr_modids": [
+        "createbetterfps"
+      ]
+    },
+    {
+      "key": "createbicbit",
+      "name": "Create: Bitterballen",
+      "filename": "createbicbit-forge-1.20.1-1.0.2B.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "create_bitterballen+1.21.1-1.0.4.jar",
+      "cdpr_modids": [
+        "create_bic_bit"
+      ]
+    },
+    {
+      "key": "createbiggerstoragetocreate6",
+      "name": "Create: Bigger Storage Updated to Create 6",
+      "filename": "createbiggerstoragetocreate6-1.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:create",
+      "cdpr_jar": "create-1.21.1-6.0.10.jar",
+      "cdpr_modids": [
+        "create"
+      ]
+    },
+    {
+      "key": "createcafe",
+      "name": "Create Cafe",
+      "filename": "createcafe-1.3-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createcafe-1.4.3.jar",
+      "cdpr_modids": [
+        "createcafe"
+      ]
+    },
+    {
+      "key": "CreateCyberGoggles",
+      "name": "Create: Cyber Goggles",
+      "filename": "CreateCyberGoggles-1.20.1-7.2.2-Forge.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "CreateCyberGoggles-1.21.1-8.6.3-NeoForge.jar",
+      "cdpr_modids": [
+        "create_cyber_goggles"
+      ]
+    },
+    {
+      "key": "createdeco",
+      "name": "Create Deco",
+      "filename": "createdeco-2.0.3-1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createdeco-2.1.3.jar",
+      "cdpr_modids": [
+        "createdeco"
+      ]
+    },
+    {
+      "key": "createdieselgenerators",
+      "name": "Create: Diesel Generators",
+      "filename": "createdieselgenerators-1.20.1-1.3.12.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createdieselgenerators-1.21.1-1.3.11.jar",
+      "cdpr_modids": [
+        "createdieselgenerators"
+      ]
+    },
+    {
+      "key": "createfactorycontroller",
+      "name": "Create: Factory Controller",
+      "filename": "createfactorycontroller-1.2.1-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createfactorycontroller-1.2.1-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "createfactorycontroller"
+      ]
+    },
+    {
+      "key": "CreateFastSchematicCannon",
+      "name": "Create: Fast SchematicCannon",
+      "filename": "CreateFastSchematicCannon-1.4.1-6.0.x-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "CreateFastSchematicCannon-2.6.1-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "createfastschematiccannon"
+      ]
+    },
+    {
+      "key": "createidlx",
+      "name": "Create: Improved Display Link Experience",
+      "filename": "createidlx-1.20.1-1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:create",
+      "cdpr_jar": "create-1.21.1-6.0.10.jar",
+      "cdpr_modids": [
+        "create"
+      ]
+    },
+    {
+      "key": "CreateLazyTick",
+      "name": "Create:LazyTick",
+      "filename": "CreateLazyTick-2.6.25-6.0.x-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "CreateLazyTick-2.6.25-6.0.10-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "createlazytick"
+      ]
+    },
+    {
+      "key": "createliquidfuel",
+      "name": "Create: Liquid Fuel",
+      "filename": "createliquidfuel-2.2.0-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createliquidfuel-3.0.0-1.21.1.jar",
+      "cdpr_modids": [
+        "createliquidfuel"
+      ]
+    },
+    {
+      "key": "createmetallurgy",
+      "name": "Create: Metallurgy",
+      "filename": "createmetallurgy-1.0.1-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createmetallurgy-1.0.3-1.21.1.jar",
+      "cdpr_modids": [
+        "createmetallurgy"
+      ]
+    },
+    {
+      "key": "createoreexcavation",
+      "name": "Create Ore Excavation",
+      "filename": "createoreexcavation-1.20-1.6.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createoreexcavation-1.21-1.6.8.jar",
+      "cdpr_modids": [
+        "createoreexcavation"
+      ]
+    },
+    {
+      "key": "createprism",
+      "name": "Create: Prismatic Shine",
+      "filename": "createprism-1.20-1.1.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createprism-1.2.2.jar",
+      "cdpr_modids": [
+        "createprism"
+      ]
+    },
+    {
+      "key": "createrailwaysnavigator",
+      "name": "Create Railways Navigator",
+      "filename": "createrailwaysnavigator-forge-1.20.1-alpha-0.9.0-C6+2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:create",
+      "cdpr_jar": "create-1.21.1-6.0.10.jar",
+      "cdpr_modids": [
+        "create"
+      ]
+    },
+    {
+      "key": "createredstonelinkgui",
+      "name": "Create: Redstone Link GUI [Unofficial Port]",
+      "filename": "createredstonelinkgui-1.20.1-1.9.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createredstonelinkgui-1.21.1-1.9.2.jar",
+      "cdpr_modids": [
+        "createredstonelinkgui"
+      ]
+    },
+    {
+      "key": "createsolar",
+      "name": "Create: Solar Powered",
+      "filename": "createsolar-1.2.6-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createsolar-1.2.7.jar",
+      "cdpr_modids": [
+        "createsolar"
+      ]
+    },
+    {
+      "key": "createstockbridge",
+      "name": "Create Stock Bridge",
+      "filename": "createstockbridge-1.20-0.2.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createstockbridge-1.21.1-0.2.0.jar",
+      "cdpr_modids": [
+        "createstockbridge"
+      ]
+    },
+    {
+      "key": "createtransmission",
+      "name": "Create: Transmission!",
+      "filename": "createtransmission-1.2.1+forge-create6-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createtransmission-1.2.2+neoforge-create6-1.21.1.jar",
+      "cdpr_modids": [
+        "createtransmission"
+      ]
+    },
+    {
+      "key": "createultimine",
+      "name": "Create Ultimine",
+      "filename": "createultimine-1.20.1-forge-1.3.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "createultimine-1.21.1-neoforge-1.3.2.jar",
+      "cdpr_modids": [
+        "createultimine"
+      ]
+    },
+    {
+      "key": "CreativeCore",
+      "name": "CreativeCore",
+      "filename": "CreativeCore_FORGE_v2.12.35_mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "CreativeCore_NEOFORGE_v2.13.46_mc1.21.1.jar",
+      "cdpr_modids": [
+        "creativecore"
+      ]
+    },
+    {
+      "key": "creeperoverhaul",
+      "name": "Creeper Overhaul",
+      "filename": "creeperoverhaul-3.0.2-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
+      "cdpr_modids": [
+        "creeperoverhaul"
+      ]
+    },
+    {
+      "key": "cristellib",
+      "name": "Cristel Lib",
+      "filename": "cristellib-1.1.6-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cristellib-neoforge-1.21.1-3.1.7.jar",
+      "cdpr_modids": [
+        "cristellib"
+      ]
+    },
+    {
+      "key": "cuisinedelight",
+      "name": "Cuisine Delight",
+      "filename": "cuisinedelight-1.1.20.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "cuisinedelight-1.2.10.jar",
+      "cdpr_modids": [
+        "cuisinedelight"
+      ]
+    },
+    {
+      "key": "CullLessLeaves-Reforged",
+      "name": "CullLessLeaves Reforged (Unofficial)",
+      "filename": "CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "culturaldelights",
+      "name": "Cultural Delights",
+      "filename": "culturaldelights-0.16.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "culturaldelights-0.17.8.jar",
+      "cdpr_modids": [
+        "culturaldelights"
+      ]
+    },
+    {
+      "key": "curios",
+      "name": "Curios API (Forge/NeoForge)",
+      "filename": "curios-forge-5.14.1+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "curios-neoforge-9.5.1+1.21.1.jar",
+      "cdpr_modids": [
+        "curios"
+      ]
+    },
+    {
+      "key": "curiouslanterns",
+      "name": "Curious Lanterns",
+      "filename": "curiouslanterns-1.20.1-1.3.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "customportalapi",
+      "name": "Custom Portal API [Forge]",
+      "filename": "customportalapi-1.0.1-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:customportalapireforged",
+      "cdpr_jar": "cpapireforged-neo-1.21.1-1.2.2.jar",
+      "cdpr_modids": [
+        "cpapireforged"
+      ]
+    },
+    {
+      "key": "customskinloader-bootstrap",
+      "name": "CustomSkinLoader",
+      "filename": "CustomSkinLoader_ForgeV2-14.28.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "damage-trace",
+      "name": "Damage Trace",
+      "filename": "damage_trace-1.20.1-0.1.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "displaydelight",
+      "name": "Display Delight",
+      "filename": "displaydelight-1.7.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "displaydelight-1.7.0.jar",
+      "cdpr_modids": [
+        "displaydelight"
+      ]
+    },
+    {
+      "key": "dragonlib",
+      "name": "DragonLib",
+      "filename": "dragonlib-forge-1.20.1-beta-3.0.24.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "dragonlib-3.0.29+mc1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "dragonlib"
+      ]
+    },
+    {
+      "key": "DramaticDoors-QuiFabrge",
+      "name": "Dramatic Doors",
+      "filename": "DramaticDoors-QuiFabrge-1.20.1-3.3.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "displayName",
+      "cdpr_jar": "DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar",
+      "cdpr_modids": [
+        "dramaticdoors"
+      ]
+    },
+    {
+      "key": "dreadsteel",
+      "name": "Dreadsteel",
+      "filename": "dreadsteel-1.20.1-1.2.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "drippyloadingscreen",
+      "name": "Drippy Loading Screen",
+      "filename": "drippyloadingscreen_forge_3.1.2_MC_1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "drippyloadingscreen.jar",
+      "cdpr_modids": [
+        "drippyloadingscreen"
+      ]
+    },
+    {
+      "key": "dsbg",
+      "name": "Detected setBlock Be Gone",
+      "filename": "dsbg-1.0-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "dsbg-1.0-1.21.1.jar",
+      "cdpr_modids": [
+        "dsbg"
+      ]
+    },
+    {
+      "key": "dummmmmmy",
+      "name": "MmmMmmMmmMmm (Target Dummy)",
+      "filename": "dummmmmmy-1.20-2.0.12-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "dummmmmmy-1.21-2.1.2-neoforge.jar",
+      "cdpr_modids": [
+        "dummmmmmy"
+      ]
+    },
+    {
+      "key": "Dumplings Delight",
+      "name": "Dumplings Delight Reload",
+      "filename": "Dumplings Delight-1.20.1-Forge-1.3.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "DumplingsDelightRewrapped-1.21.1-1.4.1.jar",
+      "cdpr_modids": [
+        "dumplings_delight"
+      ]
+    },
+    {
+      "key": "dungeonsdelight",
+      "name": "Dungeons Delight",
+      "filename": "forge-dungeonsdelight-1.20.1-1.3.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "neoforge-dungeonsdelight-1.21.1-1.4.6.jar",
+      "cdpr_modids": [
+        "dungeonsdelight"
+      ]
+    },
+    {
+      "key": "dynamic-fps",
+      "name": "Dynamic FPS",
+      "filename": "dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "cdpr_modids": [
+        "dynamic_fps"
+      ]
+    },
+    {
+      "key": "dynamiccrosshair",
+      "name": "Dynamic Crosshair",
+      "filename": "dynamiccrosshair-9.10+1.20.1-forge.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "dynamiccrosshair-9.11+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "dynamiccrosshair"
+      ]
+    },
+    {
+      "key": "EclipticSeasons",
+      "name": "Ecliptic Seasons",
+      "filename": "Ecliptic-Seasons-1.20.1-forge-0.15.5-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "EclipticSeasons-1.21.1-neoforge-0.15.0-rc-3-1.jar",
+      "cdpr_modids": [
+        "eclipticseasons"
+      ]
+    },
+    {
+      "key": "ElysiumAPI",
+      "name": "Elysium API",
+      "filename": "ElysiumAPI-1.20.1-1.1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ElysiumAPI-1.21.1-2.0.1.jar",
+      "cdpr_modids": [
+        "elysium_api"
+      ]
+    },
+    {
+      "key": "elytraslot",
+      "name": "Elytra Slot",
+      "filename": "elytraslot-forge-6.4.4+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "elytraslot-neoforge-9.0.2+1.21.1.jar",
+      "cdpr_modids": [
+        "elytraslot"
+      ]
+    },
+    {
+      "key": "embeddium",
+      "name": "Embeddium",
+      "filename": "embeddium-0.3.31+mc1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "EnchantmentDescriptions",
+      "name": "Enchantment Descriptions",
+      "filename": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "enchdesc-neoforge-1.21.1-21.1.11.jar",
+      "cdpr_modids": [
+        "enchdesc"
+      ]
+    },
+    {
+      "key": "endergetic",
+      "name": "The Endergetic Expansion",
+      "filename": "endergetic-1.20.1-5.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "ends_delight",
+      "name": "End's Delight",
+      "filename": "ends_delight-2.6+forge.1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ends_delight-2.6.1+neoforge.1.21.1.jar",
+      "cdpr_modids": [
+        "ends_delight"
+      ]
+    },
+    {
+      "key": "enhanced_boss_bars",
+      "name": "Enhanced Boss Bars",
+      "filename": "enhanced_boss_bars-1.20.1-1.0.0.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "enhancedbossbars-1.0.0.jar",
+      "cdpr_modids": [
+        "enhancedbossbars"
+      ]
+    },
+    {
+      "key": "entityculling",
+      "name": "Entity Culling Fabric/Forge",
+      "filename": "entityculling-forge-1.10.5-mc1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "entityculling-neoforge-1.11.1-mc1.21.1.jar",
+      "cdpr_modids": [
+        "entityculling"
+      ]
+    },
+    {
+      "key": "EuphoriaPatcher",
+      "name": "Euphoria Patches",
+      "filename": "EuphoriaPatcher-1.10.5-r5.9.3-forge.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "ExplorersCompass",
+      "name": "Explorer's Compass",
+      "filename": "ExplorersCompass-1.20.1-1.4.0-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
+      "cdpr_modids": [
+        "explorerscompass"
+      ]
+    },
+    {
+      "key": "ExtendedAE",
+      "name": "ExtendedAE",
+      "filename": "ExtendedAE-1.20-1.4.18-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ExtendedAE-1.21-2.2.37-neoforge.jar",
+      "cdpr_modids": [
+        "extendedae"
+      ]
+    },
+    {
+      "key": "extendedae_plus",
+      "name": "ExtendedAE-Plus",
+      "filename": "extendedae_plus-1.5.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "extendedae_plus-1.6.4.1.jar",
+      "cdpr_modids": [
+        "extendedae_plus"
+      ]
+    },
+    {
+      "key": "extra_gauges",
+      "name": "Create: Extra Gauges",
+      "filename": "extra_gauges-2.0.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "extra_gauges-2.1.3.jar",
+      "cdpr_modids": [
+        "extra_gauges"
+      ]
+    },
+    {
+      "key": "fallen-gems-affixes",
+      "name": "Fallen Gems & Affixes",
+      "filename": "fallen_gems_affixes-1.20.1-2.1.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "fallen_gems_affixes-1.21.1-1.0.0.jar",
+      "cdpr_modids": [
+        "fallen_gems_affixes"
+      ]
+    },
+    {
+      "key": "fallen-lib",
+      "name": "Fallen Lib",
+      "filename": "fallen_lib-1.4.6.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "fancy-entity-renderer",
+      "name": "Fancy Entity Renderer",
+      "filename": "fancy-entity-renderer-forge-1.20.1-0.4.6.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "fancymenu",
+      "name": "FancyMenu",
+      "filename": "fancymenu_forge_3.9.8_MC_1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "fancymenu_neoforge_3.10.0_MC_1.21.1.jar",
+      "cdpr_modids": [
+        "fancymenu"
+      ]
+    },
+    {
+      "key": "farmers-spell",
+      "name": "Farmer's Spell 'n Spell Book",
+      "filename": "farmers_spell-1.0.5-1.20.1-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar",
+      "cdpr_modids": [
+        "farmers_spell"
+      ]
+    },
+    {
+      "key": "FarmersDelight",
+      "name": "Farmer's Delight",
+      "filename": "FarmersDelight-1.20.1-1.3.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "FarmersDelight-1.21.1-1.3.4.jar",
+      "cdpr_modids": [
+        "farmersdelight"
+      ]
+    },
+    {
+      "key": "farmersrespite",
+      "name": "Farmer's Respite",
+      "filename": "farmersrespite-1.20.1-2.1.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "farmersrespite-1.21.1-3.0.1.jar",
+      "cdpr_modids": [
+        "farmersrespite"
+      ]
+    },
+    {
+      "key": "fast-recipe-search",
+      "name": "Fast Recipe Search",
+      "filename": "fastrecipesearch-1.20.1-26.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "fastrecipesearch-1.21.1-26.8.4-neoforge.jar",
+      "cdpr_modids": [
+        "fastrecipesearch"
+      ]
+    },
+    {
+      "key": "fastboot",
+      "name": "FastBoot",
+      "filename": "fastboot-1.20.x-1.2.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "fastboot-1.21.x-v1.3neo.jar",
+      "cdpr_modids": [
+        "fastboot"
+      ]
+    },
+    {
+      "key": "ferritecore",
+      "name": "FerriteCore ((Neo)Forge)",
+      "filename": "ferritecore-6.0.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ferritecore-7.0.3-neoforge.jar",
+      "cdpr_modids": [
+        "ferritecore"
+      ]
+    },
+    {
+      "key": "festival_delicacies",
+      "name": "Festival Delicacies",
+      "filename": "festival_delicacies-2.0.0-beta+forge.1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "flerovium",
+      "name": "Flerovium",
+      "filename": "flerovium-forge-1.20.1-1.2.19-all.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "flerovium-neoforge-1.21.1-1.1.3-all.jar",
+      "cdpr_modids": [
+        "flerovium"
+      ]
+    },
+    {
+      "key": "fluidlogistics",
+      "name": "Create: FluidLogistics",
+      "filename": "fluidlogistics-1.3.2-mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "fluidlogistics-1.3.2-mc1.21.1.jar",
+      "cdpr_modids": [
+        "fluidlogistics"
+      ]
+    },
+    {
+      "key": "fragmentum",
+      "name": "Fragmentum [Forge Edition]",
+      "filename": "fragmentum-forge-1.20.1-1.3.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "fragmentum-5.0.0+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "fragmentum"
+      ]
+    },
+    {
+      "key": "framework",
+      "name": "Framework",
+      "filename": "framework-forge-1.20.1-0.8.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "framework-neoforge-1.21.1-0.13.11.jar",
+      "cdpr_modids": [
+        "framework"
+      ]
+    },
+    {
+      "key": "fruitsdelight",
+      "name": "Fruits Delight",
+      "filename": "fruitsdelight-1.1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "fruitsdelight-1.2.14.jar",
+      "cdpr_modids": [
+        "fruitsdelight"
+      ]
+    },
+    {
+      "key": "frycooks_delight",
+      "name": "Frycook's Delight",
+      "filename": "frycooks_delight-1.20.1-1.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "ftb-chunks",
+      "name": "FTB Chunks (NeoForge)",
+      "filename": "ftb-chunks-forge-2001.3.8.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftb-chunks-neoforge-2101.1.22.jar",
+      "cdpr_modids": [
+        "ftbchunks"
+      ]
+    },
+    {
+      "key": "ftb-essentials",
+      "name": "FTB Essentials (Forge & Fabric)",
+      "filename": "ftb-essentials-forge-2001.2.4.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftb-essentials-neoforge-2101.1.10.jar",
+      "cdpr_modids": [
+        "ftbessentials"
+      ]
+    },
+    {
+      "key": "ftb-library",
+      "name": "FTB Library (NeoForge)",
+      "filename": "ftb-library-forge-2001.2.13.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftb-library-neoforge-2101.1.36.jar",
+      "cdpr_modids": [
+        "ftblibrary"
+      ]
+    },
+    {
+      "key": "ftb-quests",
+      "name": "FTB Quests (NeoForge)",
+      "filename": "ftb-quests-forge-2001.4.22.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftb-quests-neoforge-2101.1.36.jar",
+      "cdpr_modids": [
+        "ftbquests"
+      ]
+    },
+    {
+      "key": "ftb-ranks",
+      "name": "FTB Ranks (NeoForge)",
+      "filename": "ftb-ranks-forge-2001.1.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftb-ranks-neoforge-2101.1.5.jar",
+      "cdpr_modids": [
+        "ftbranks"
+      ]
+    },
+    {
+      "key": "ftb-teams",
+      "name": "FTB Teams (NeoForge)",
+      "filename": "ftb-teams-forge-2001.3.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftb-teams-neoforge-2101.1.11.jar",
+      "cdpr_modids": [
+        "ftbteams"
+      ]
+    },
+    {
+      "key": "ftb-ultimine",
+      "name": "FTB Ultimine (NeoForge)",
+      "filename": "ftb-ultimine-forge-2001.1.8.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftb-ultimine-neoforge-2101.1.15.jar",
+      "cdpr_modids": [
+        "ftbultimine"
+      ]
+    },
+    {
+      "key": "ftb-xmod-compat",
+      "name": "FTB XMod Compat",
+      "filename": "ftb-xmod-compat-forge-2.1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftb-xmod-compat-neoforge-21.1.12.jar",
+      "cdpr_modids": [
+        "ftbxmodcompat"
+      ]
+    },
+    {
+      "key": "ftbquestlocalizer",
+      "name": "FTB Quest Localizer",
+      "filename": "ftbquestlocalizer-1.20.1-forge-3.2.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "ftbxaerocompat",
+      "name": "FTB Chunks x Xaero's Compat",
+      "filename": "ftbxaerocompat-forge-1.1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ftbxaerocompat-neoforge-1.1.4.jar",
+      "cdpr_modids": [
+        "ftbxaerocompat"
+      ]
+    },
+    {
+      "key": "functionalstorage",
+      "name": "Functional Storage",
+      "filename": "functionalstorage-1.20.1-1.2.14.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "functionalstorage-1.21.1-1.5.8.jar",
+      "cdpr_modids": [
+        "functionalstorage"
+      ]
+    },
+    {
+      "key": "futurevillagertradesvisible",
+      "name": "Future Villager Trades Visible",
+      "filename": "futurevillagertradesvisible-0.1.6+forge1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "futurevillagertradesvisible-0.1.0.jar",
+      "cdpr_modids": [
+        "futurevillagertradesvisible"
+      ]
+    },
+    {
+      "key": "GatewaysToEternity",
+      "name": "Gateways to Eternity",
+      "filename": "GatewaysToEternity-1.20.1-4.2.6.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "GatewaysToEternity-1.21.1-5.1.0.jar",
+      "cdpr_modids": [
+        "gateways"
+      ]
+    },
+    {
+      "key": "geckolib",
+      "name": "GeckoLib",
+      "filename": "geckolib-forge-1.20.1-4.8.4.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "cdpr_modids": [
+        "geckolib"
+      ]
+    },
+    {
+      "key": "Glodium",
+      "name": "Glodium",
+      "filename": "Glodium-1.20-1.5-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Glodium-1.21-2.2-neoforge.jar",
+      "cdpr_modids": [
+        "glodium"
+      ]
+    },
+    {
+      "key": "guideme",
+      "name": "GuideME",
+      "filename": "guideme-20.1.15.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "guideme-21.1.19.jar",
+      "cdpr_modids": [
+        "guideme"
+      ]
+    },
+    {
+      "key": "Harium",
+      "name": "Harium (Update 2.0)",
+      "filename": "Harium-mc1.20.1-2.0-pactched-v5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "hotai",
+      "name": "Hotai",
+      "filename": "hotai-1.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "hotai-2.0.jar",
+      "cdpr_modids": [
+        "hotai"
+      ]
+    },
+    {
+      "key": "iafdragonfix",
+      "name": "IAF dragon fix",
+      "filename": "iafdragonfix-2.0.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "IAS",
+      "name": "In-Game Account Switcher",
+      "filename": "IAS-Forge-1.20.1-9.0.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "iceandfire",
+      "name": "Ice and Fire: Dragons",
+      "filename": "iceandfire-2.1.13-1.20.1-beta-5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "IceAndFireCE-2.0-beta.16-1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "iceandfire"
+      ]
+    },
+    {
+      "key": "Iceberg",
+      "name": "Iceberg [Neo/Forge]",
+      "filename": "Iceberg-1.20.1-forge-1.1.25.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Iceberg-1.21.1-neoforge-1.3.2.jar",
+      "cdpr_modids": [
+        "iceberg"
+      ]
+    },
+    {
+      "key": "Icterine",
+      "name": "Icterine",
+      "filename": "Icterine-forge-1.20.0-1-1.3.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "idas",
+      "name": "Integrated Dungeons and Structures",
+      "filename": "idas_forge-1.13.0+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "idas-1.13.7+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "idas"
+      ]
+    },
+    {
+      "key": "IMBlocker",
+      "name": "IMBlocker",
+      "filename": "IMBlocker-5.5.4-forge+1.17-1.20.4.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "IMBlocker-5.6.1-neoforge+1.20.6-1.21.8.jar",
+      "cdpr_modids": [
+        "imblocker"
+      ]
+    },
+    {
+      "key": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "filename": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "cdpr_modids": [
+        "immediatelyfast"
+      ]
+    },
+    {
+      "key": "immersive_aircraft",
+      "name": "Immersive Aircraft [Fabric/Forge]",
+      "filename": "immersive_aircraft-1.4.0+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "immersive_aircraft-1.5.2+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "immersive_aircraft"
+      ]
+    },
+    {
+      "key": "immersive_paintings",
+      "name": "Immersive Paintings [Fabric/Forge]",
+      "filename": "immersive_paintings-0.6.11+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "immersive_paintings-neoforge-1.21.1-0.7.9.jar",
+      "cdpr_modids": [
+        "immersive_paintings"
+      ]
+    },
+    {
+      "key": "improvedmobs",
+      "name": "Improved Mobs (Forge, NeoForge)",
+      "filename": "improvedmobs-1.20.1-1.13.7-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "improvedmobs-1.21.1-1.15.2-neoforge.jar",
+      "cdpr_modids": [
+        "improvedmobs"
+      ]
+    },
+    {
+      "key": "Industrial Platform",
+      "name": "Industrial Platform",
+      "filename": "Industrial Platform-1.20.1-1.8.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Industrial Platform-1.21.1-1.8.0.jar",
+      "cdpr_modids": [
+        "industrial_platform"
+      ]
+    },
+    {
+      "key": "integrated-cataclysm",
+      "name": "Integrated Cataclysm",
+      "filename": "integrated_cataclysm_forge-1.0.5+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "integrated_cataclysm-1.0.6+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "integrated_cataclysm"
+      ]
+    },
+    {
+      "key": "integrated_api",
+      "name": "Integrated API",
+      "filename": "integrated_api-1.7.4+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "integrated_api-neoforge-1.21.1-1.8.2.jar",
+      "cdpr_modids": [
+        "integrated_api"
+      ]
+    },
+    {
+      "key": "integrated_stronghold",
+      "name": "Integrated Stronghold",
+      "filename": "integrated_stronghold-1.1.2+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "integrated_stronghold-1.1.4+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "integrated_stronghold"
+      ]
+    },
+    {
+      "key": "integrated_villages",
+      "name": "Integrated Villages",
+      "filename": "integrated_villages-1.3.2+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "integrated_villages-1.3.3+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "integrated_villages"
+      ]
+    },
+    {
+      "key": "iris_shader_folder",
+      "name": "Iris/Oculus Shader Folder",
+      "filename": "iris_shader_folder-1.3.3-forge.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "iris_shader_folder-1.4.2-neoforge.jar",
+      "cdpr_modids": [
+        "iris_shader_folder"
+      ]
+    },
+    {
+      "key": "irons-lib",
+      "name": "Iron's Lib",
+      "filename": "irons_lib-1.20.1-2.1.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "irons_lib-1.21.1-2.4.0.jar",
+      "cdpr_modids": [
+        "irons_lib"
+      ]
+    },
+    {
+      "key": "irons-spellbooks",
+      "name": "Iron's Spells 'n Spellbooks",
+      "filename": "irons_spellbooks-1.20.1-3.16.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "irons_spellbooks-1.21.1-3.16.3.jar",
+      "cdpr_modids": [
+        "irons_spellbooks"
+      ]
+    },
+    {
+      "key": "item-filters",
+      "name": "Item Filters",
+      "filename": "item-filters-forge-2001.1.0-build.59.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "ItemBorders",
+      "name": "Item Borders [Neo/Forge]",
+      "filename": "ItemBorders-1.20.1-forge-1.2.2.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ItemBorders-1.21-neoforge-1.2.5.jar",
+      "cdpr_modids": [
+        "itemborders"
+      ]
+    },
+    {
+      "key": "ItemPhysicLite",
+      "name": "ItemPhysic Lite",
+      "filename": "ItemPhysicLite_FORGE_v1.6.6_mc1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ItemPhysicLite_NEOFORGE_v1.6.11_mc1.21.1.jar",
+      "cdpr_modids": [
+        "itemphysiclite"
+      ]
+    },
+    {
+      "key": "ixeris",
+      "name": "Ixeris",
+      "filename": "Ixeris-4.6.0+1.20.1-forge.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Ixeris-4.6.11-1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "ixeris_dummy"
+      ]
+    },
+    {
+      "key": "Jade",
+      "name": "Jade 🔍",
+      "filename": "Jade-1.20.1-Forge-11.13.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "cdpr_modids": [
+        "jade"
+      ]
+    },
+    {
+      "key": "JadeAddons",
+      "name": "Jade Addons (Neo/Forge)",
+      "filename": "JadeAddons-1.20.1-Forge-5.5.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "JadeAddons-1.21.1-NeoForge-6.1.1.jar",
+      "cdpr_modids": [
+        "jadeaddons"
+      ]
+    },
+    {
+      "key": "Jadens-Nether-Expansion",
+      "name": "Jaden's Nether Expansion",
+      "filename": "Jadens-Nether-Expansion-2.3.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Jadens-Nether-Expansion-2.4.1.jar",
+      "cdpr_modids": [
+        "netherexp"
+      ]
+    },
+    {
+      "key": "jecharacters",
+      "name": "Just Enough Characters",
+      "filename": "jecharacters-1.20.1-forge-4.6.4.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "jecharacters-1.21.1-neoforge-4.5.29.jar",
+      "cdpr_modids": [
+        "jecharacters"
+      ]
+    },
+    {
+      "key": "jeed",
+      "name": "Just Enough Effect Descriptions (JEED)",
+      "filename": "jeed-1.20-2.2.5.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "jeed-1.21-2.3.4-neoforge.jar",
+      "cdpr_modids": [
+        "jeed"
+      ]
+    },
+    {
+      "key": "JEI Tetra",
+      "name": "JEI Tetra",
+      "filename": "JEI Tetra-6.9.0-1.2.2.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "jei-optimize",
+      "name": "Just Enough Threads [JEI Startup Optimize]",
+      "filename": "jei_optimize-forge-0.5.0+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "jei-plus-plus",
+      "name": "JEI++(JEI Plus)",
+      "filename": "jei_plus_plus-1.0.6-1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "jei_plus_plus-1.1.0-1.21.1.jar",
+      "cdpr_modids": [
+        "jei_plus_plus"
+      ]
+    },
+    {
+      "key": "jei",
+      "name": "Just Enough Items (JEI)",
+      "filename": "jei-1.20.1-forge-15.20.0.134.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "jei-1.21.1-neoforge-19.70.0.469.jar",
+      "cdpr_modids": [
+        "jei"
+      ]
+    },
+    {
+      "key": "jupiter",
+      "name": "Jupiter",
+      "filename": "jupiter-2.3.7-1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "jupiter-2.3.7-1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "jupiter"
+      ]
+    },
+    {
+      "key": "just-enough-lightmans-trades-unofficial",
+      "name": "Just Enough Lightman's Trades [Unofficial]",
+      "filename": "just_enough_lightmans_trades-1.20.1-1.0.2.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:justenoughlightmanstrades",
+      "cdpr_jar": "just_enough_lightmans_trades-1.20.1-1.0.2.jar",
+      "cdpr_modids": [
+        "just_enough_lightmans_trades"
+      ]
+    },
+    {
+      "key": "just_enough_couriers",
+      "name": "Just Enough Couriers",
+      "filename": "just_enough_couriers-1.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "justenoughbreeding",
+      "name": "Just Enough Breeding (JEBr)",
+      "filename": "justenoughbreeding-forge-1.20.1-3.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "justenoughbreeding-neoforge-1.21-1.21.1-1.6.2.jar",
+      "cdpr_modids": [
+        "justenoughbreeding"
+      ]
+    },
+    {
+      "key": "kaleidoscopedoll",
+      "name": "Kaleidoscope Doll",
+      "filename": "kaleidoscopedoll-1.3.1-forge+mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "kaleidoscopedoll-1.4.1-neoforge+mc1.21.1.jar",
+      "cdpr_modids": [
+        "kaleidoscope_doll"
+      ]
+    },
+    {
+      "key": "Kambrik",
+      "name": "Kambrik",
+      "filename": "Kambrik-6.1.1+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "kambrik-neoforge-8.0.0-beta.2.jar",
+      "cdpr_modids": [
+        "kambrik"
+      ]
+    },
+    {
+      "key": "kinetic_pixel",
+      "name": "Create Firearms Patch (kinetic pixel)",
+      "filename": "kinetic_pixel-1.0.3-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "Kiwi",
+      "name": "Kiwi 馃 (Neo/Forge)",
+      "filename": "Kiwi-1.20.1-Forge-11.10.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+      "cdpr_modids": [
+        "kiwi"
+      ]
+    },
+    {
+      "key": "konkrete",
+      "name": "Konkrete",
+      "filename": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "cdpr_modids": [
+        "konkrete"
+      ]
+    },
+    {
+      "key": "kotlinforforge",
+      "name": "Kotlin for Forge",
+      "filename": "kotlinforforge-4.12.0-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "kotlinforforge-5.12.0-all.jar",
+      "cdpr_modids": [
+        "kotlinforforge"
+      ]
+    },
+    {
+      "key": "kubejs-create",
+      "name": "KubeJS Create",
+      "filename": "kubejs-create-forge-2001.3.0-build.8.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "kubejs-create-neoforge-2101.3.1-build.18.jar",
+      "cdpr_modids": [
+        "kubejs_create"
+      ]
+    },
+    {
+      "key": "kubejs",
+      "name": "KubeJS",
+      "filename": "kubejs-forge-2001.6.5-build.16.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "kubejs-neoforge-2101.7.2-build.377.jar",
+      "cdpr_modids": [
+        "kubejs"
+      ]
+    },
+    {
+      "key": "kubejsdelight",
+      "name": "KubeJS Delight",
+      "filename": "kubejsdelight-1.20.1-1.1.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "kubejsdelight-1.1.6.jar",
+      "cdpr_modids": [
+        "kubejsdelight"
+      ]
+    },
+    {
+      "key": "L_Enders_Cataclysm",
+      "name": "L_Ender 's Cataclysm",
+      "filename": "L_Enders_Cataclysm-3.16.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:lenderscataclysm1211",
+      "cdpr_jar": "[灾变] L_Ender's Cataclysm 1.21.1-3.33.jar",
+      "cdpr_modids": [
+        "cataclysm"
+      ]
+    },
+    {
+      "key": "lctech",
+      "name": "Lightman's Currency Tech",
+      "filename": "lctech-1.20.1-0.2.2.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "lctech-1.21-0.2.2.7.jar",
+      "cdpr_modids": [
+        "lctech"
+      ]
+    },
+    {
+      "key": "ldlib",
+      "name": "LDLib",
+      "filename": "ldlib-forge-1.20.1-1.0.50.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:ldlib2",
+      "cdpr_jar": "ldlib2-neoforge-1.21.1-2.2.40-all.jar",
+      "cdpr_modids": [
+        "ldlib2"
+      ]
+    },
+    {
+      "key": "letsdo-nethervinery",
+      "name": "[Let's Do] NetherVinery (unsupported)",
+      "filename": "letsdo-nethervinery-forge-1.2.19.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "letsdo-vinery",
+      "name": "[Let's Do] Vinery",
+      "filename": "letsdo-vinery-forge-1.4.41.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "letsdo-vinery-neoforge-1.5.4.jar",
+      "cdpr_modids": [
+        "vinery"
+      ]
+    },
+    {
+      "key": "lightmanscurrency",
+      "name": "Lightman's Currency",
+      "filename": "lightmanscurrency-1.20.1-2.3.0.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "lightmanscurrency-1.21-2.3.0.5.jar",
+      "cdpr_modids": [
+        "lightmanscurrency"
+      ]
+    },
+    {
+      "key": "lionfishapi",
+      "name": "Lionfish API",
+      "filename": "lionfishapi-2.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "lionfishapi-3.1.jar",
+      "cdpr_modids": [
+        "lionfishapi"
+      ]
+    },
+    {
+      "key": "lithostitched",
+      "name": "Lithostitched",
+      "filename": "lithostitched-forge-1.20.1-1.4.11.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "lithostitched-1.8.0+beta6-neoforge-21.1.jar",
+      "cdpr_modids": [
+        "lithostitched"
+      ]
+    },
+    {
+      "key": "lootjs",
+      "name": "LootJS: KubeJS Addon",
+      "filename": "lootjs-forge-1.20.1-2.13.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "lootjs-neoforge-1.21.1-3.7.0.jar",
+      "cdpr_modids": [
+        "lootjs"
+      ]
+    },
+    {
+      "key": "lootr",
+      "name": "Lootr (Forge & NeoForge)",
+      "filename": "lootr-forge-1.20-0.7.35.94.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "lootr-neoforge-1.21.1-1.11.38.126.jar",
+      "cdpr_modids": [
+        "lootr"
+      ]
+    },
+    {
+      "key": "lucent",
+      "name": "Lucent",
+      "filename": "lucent-1.20.1-1.5.5.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "luncheon-meat-s-delight",
+      "name": "Luncheon Meat 'S Delight",
+      "filename": "luncheon-meat-s-delight-1.0.3-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "luncheon-meat-s-delight-1.0.6-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "luncheonmeatsdelight"
+      ]
+    },
+    {
+      "key": "man_of_many_planes",
+      "name": "Man of Many Planes",
+      "filename": "man_of_many_planes-0.2.0+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "man_of_many_planes-0.2.2+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "man_of_many_planes"
+      ]
+    },
+    {
+      "key": "mcwifipnp",
+      "name": "LAN World Plug-n-Play",
+      "filename": "mcwifipnp-1.7.6-1.20.1-forge.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "mcwifipnp-1.9.0-1.21-neoforge.jar",
+      "cdpr_modids": [
+        "mcwifipnp"
+      ]
+    },
+    {
+      "key": "MEED",
+      "name": "Moderately Enough Effect Descriptions (MEED)",
+      "filename": "meed-1.20.1-8.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "meed-1.21.1-8.1.0.jar",
+      "cdpr_modids": [
+        "meed"
+      ]
+    },
+    {
+      "key": "megacells",
+      "name": "MEGA Cells",
+      "filename": "megacells-forge-2.4.6-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "megacells-4.11.0.jar",
+      "cdpr_modids": [
+        "megacells"
+      ]
+    },
+    {
+      "key": "melody",
+      "name": "Melody",
+      "filename": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "melody_neoforge_1.0.10_MC_1.21.jar",
+      "cdpr_modids": [
+        "melody"
+      ]
+    },
+    {
+      "key": "midnightlib",
+      "name": "MidnightLib",
+      "filename": "midnightlib-forge-1.9.2+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "midnightlib-neoforge-1.10.0+1.21.1.jar",
+      "cdpr_modids": [
+        "midnightlib"
+      ]
+    },
+    {
+      "key": "MineMenu",
+      "name": "MineMenu",
+      "filename": "MineMenu-1.20.1-1.12.3.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "MineMenu-neoforge-1.21-1.14.2.jar",
+      "cdpr_modids": [
+        "minemenu"
+      ]
+    },
+    {
+      "key": "miners_delight",
+      "name": "Miner's Delight +",
+      "filename": "miners_delight-1.20.1-1.4.5-backport.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "minersdelight-1.21.1-1.4.5.jar",
+      "cdpr_modids": [
+        "minersdelight"
+      ]
+    },
+    {
+      "key": "moddev-mcp",
+      "name": "ModDev MCP",
+      "filename": "minecraft-mcp-1.20.1-forge-v0.2.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "modernfix",
+      "name": "ModernFix",
+      "filename": "modernfix-forge-5.27.66+mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "modernfix-neoforge-5.27.24+mc1.21.1.jar",
+      "cdpr_modids": [
+        "modernfix"
+      ]
+    },
+    {
+      "key": "ModernUI",
+      "name": "Modern UI",
+      "filename": "ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
+      "cdpr_modids": [
+        "modernui"
+      ]
+    },
+    {
+      "key": "moestweaks",
+      "name": "MoesTweaks",
+      "filename": "moestweaks-forge-1.20.1-1.1.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "moonlight",
+      "name": "Moonlight Lib",
+      "filename": "moonlight-1.20-2.16.27-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "moonlight-1.21.1-3.6.6-neoforge.jar",
+      "cdpr_modids": [
+        "moonlight"
+      ]
+    },
+    {
+      "key": "more_mod_tetra",
+      "name": "[MMT]More Materials Tetra New",
+      "filename": "more_mod_tetra-2.4.15-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "more_mod_tetra-1.21-1.21.1-2.4.22.jar",
+      "cdpr_modids": [
+        "more_mod_tetra"
+      ]
+    },
+    {
+      "key": "morejs",
+      "name": "MoreJS",
+      "filename": "morejs-forge-1.20.1-0.10.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "morejs-neoforge-1.21.1-0.16.0.jar",
+      "cdpr_modids": [
+        "morejs"
+      ]
+    },
+    {
+      "key": "MoreRequirement",
+      "name": "MoreRequirement",
+      "filename": "MoreRequirement-1.2.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "morerequirement-1.21-1.21.1-1.2.2.jar",
+      "cdpr_modids": [
+        "morerequirement"
+      ]
+    },
+    {
+      "key": "MouseTweaks",
+      "name": "Mouse Tweaks",
+      "filename": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "cdpr_modids": [
+        "mousetweaks"
+      ]
+    },
+    {
+      "key": "multiblocked2",
+      "name": "Multiblocked2",
+      "filename": "multiblocked2-1.20.1-1.0.38.a.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Multiblocked2-1.21-1.21.1-21.0.6.jar",
+      "cdpr_modids": [
+        "mbd2"
+      ]
+    },
+    {
+      "key": "mutil",
+      "name": "mutil",
+      "filename": "mutil-1.20.1-6.3.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "mutil-1.21.1-7.0.0.jar",
+      "cdpr_modids": [
+        "mutil"
+      ]
+    },
+    {
+      "key": "MyNethersDelight",
+      "name": "My Nether's Delight",
+      "filename": "MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "MyNethersDelight-1.21.1-1.10.4.1.jar",
+      "cdpr_modids": [
+        "mynethersdelight"
+      ]
+    },
+    {
+      "key": "mysterious_mountain_lib",
+      "name": "Mysterious Mountain Lib",
+      "filename": "mysterious_mountain_lib-1.6.34-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "mysterious_mountain_lib-1.2.15-1.21.1.jar",
+      "cdpr_modids": [
+        "mysterious_mountain_lib"
+      ]
+    },
+    {
+      "key": "NaturesCompass",
+      "name": "Nature's Compass",
+      "filename": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+      "cdpr_modids": [
+        "naturescompass"
+      ]
+    },
+    {
+      "key": "neapolitan",
+      "name": "Neapolitan",
+      "filename": "neapolitan-1.20.1-5.1.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "neapolitan-1.21.1-6.0.1.jar",
+      "cdpr_modids": [
+        "neapolitan"
+      ]
+    },
+    {
+      "key": "nebulusbetterportals",
+      "name": "Nebulus better portals",
+      "filename": "nebulusbetterportals-1.0.8-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "nebulusbetterportals-1.0.8-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "nebulusbetterportals"
+      ]
+    },
+    {
+      "key": "neruina",
+      "name": "Neruina - Ticking Entity Fixer",
+      "filename": "neruina-3.3.3+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "neruina-3.3.5+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "neruina"
+      ]
+    },
+    {
+      "key": "netmusic",
+      "name": "Net Music",
+      "filename": "netmusic-1.5.1-forge+mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "netmusic-1.5.2-neoforge+mc1.21.1.jar",
+      "cdpr_modids": [
+        "netmusic"
+      ]
+    },
+    {
+      "key": "NoChatReports",
+      "name": "No Chat Reports",
+      "filename": "NoChatReports-FORGE-1.20.1-v2.2.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+      "cdpr_modids": [
+        "nochatreports"
+      ]
+    },
+    {
+      "key": "northeast-china-delight",
+      "name": "Northeast China Delight",
+      "filename": "northeast_china_delight-4.1.0-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "northeast_china_delight-4.2.1-1.21.1.jar",
+      "cdpr_modids": [
+        "northeast_china_delight"
+      ]
+    },
+    {
+      "key": "northstar-curios-compat",
+      "name": "Northstar Curios Compat",
+      "filename": "northstar-curios-compat-1.4.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "northstar-curios-compat-neoforge-1.3.1.jar",
+      "cdpr_modids": [
+        "northstar_curios_compat"
+      ]
+    },
+    {
+      "key": "northstar",
+      "name": "Create: Northstar - Redux",
+      "filename": "Northstar-0.6.6+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Northstar-0.6.1+1.21.1.jar",
+      "cdpr_modids": [
+        "northstar"
+      ]
+    },
+    {
+      "key": "obscure_tooltips",
+      "name": "Obscure Tooltips",
+      "filename": "obscure_tooltips-forge-1.20.1-3.10.0.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "obscure_tooltips-neoforge-1.21.1-4.2.5.jar",
+      "cdpr_modids": [
+        "obscure_tooltips"
+      ]
+    },
+    {
+      "key": "observable",
+      "name": "Observable",
+      "filename": "observable-4.4.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "observable-5.4.4.jar",
+      "cdpr_modids": [
+        "observable"
+      ]
+    },
+    {
+      "key": "oceanic_delight",
+      "name": "Oceanic Delight",
+      "filename": "oceanic_delight-1.0.3-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "oculus",
+      "name": "Oculus",
+      "filename": "oculus-mc1.20.1-1.8.0.jar",
+      "side": "client",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "OELib",
+      "name": "One Enough Lib",
+      "filename": "OELib-forge-1.20.1-0.2.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "OELib-neoforge-1.21.1-0.2.3.jar",
+      "cdpr_modids": [
+        "oelib"
+      ]
+    },
+    {
+      "key": "OneEnoughItem",
+      "name": "One Enough Item",
+      "filename": "OneEnoughItem-1.0.7-hotfix.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "oneenoughitem-neoforge-1.21.1-1.0.8.jar",
+      "cdpr_modids": [
+        "oneenoughitem"
+      ]
+    },
+    {
+      "key": "OneEnoughValue",
+      "name": "One Enough Value",
+      "filename": "OneEnoughValue-1.0.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "OneEnoughValue-1.21.1-neoforge-1.1.1.jar",
+      "cdpr_modids": [
+        "oneenoughvalue"
+      ]
+    },
+    {
+      "key": "overloadedarmorbar",
+      "name": "Overloaded Armor Bar",
+      "filename": "overloadedarmorbar-1.20.1-1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "overloadedarmorbar-neoforge-1.21-2.jar",
+      "cdpr_modids": [
+        "overloadedarmorbar"
+      ]
+    },
+    {
+      "key": "packetfixer",
+      "name": "Packet Fixer",
+      "filename": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+      "cdpr_modids": [
+        "packetfixer"
+      ]
+    },
+    {
+      "key": "PickUpNotifier",
+      "name": "Pick Up Notifier",
+      "filename": "PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar",
+      "cdpr_modids": [
+        "pickupnotifier"
+      ]
+    },
+    {
+      "key": "Placebo",
+      "name": "Placebo",
+      "filename": "Placebo-1.20.1-8.6.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Placebo-1.21.1-9.9.2.jar",
+      "cdpr_modids": [
+        "placebo"
+      ]
+    },
+    {
+      "key": "player-animation-lib",
+      "name": "playerAnimator",
+      "filename": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "displayName",
+      "cdpr_jar": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "cdpr_modids": [
+        "playeranimator"
+      ]
+    },
+    {
+      "key": "polyeng",
+      "name": "Polymorphic Energistics",
+      "filename": "polyeng-forge-0.1.1-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "polyeng-0.4.1.jar",
+      "cdpr_modids": [
+        "polyeng"
+      ]
+    },
+    {
+      "key": "polymorph",
+      "name": "Polymorph (Fabric/Forge/Quilt)",
+      "filename": "polymorph-forge-0.49.10+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "polymorph-neoforge-1.2.0+1.21.1.jar",
+      "cdpr_modids": [
+        "polymorph"
+      ]
+    },
+    {
+      "key": "ponderjs",
+      "name": "Ponder for KubeJS",
+      "filename": "ponderjs-1.20.1-2.1.0.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ponderjs-neoforge-1.21.1-2.4.0.jar",
+      "cdpr_modids": [
+        "ponderjs"
+      ]
+    },
+    {
+      "key": "powerfuljs",
+      "name": "PowerfulJS",
+      "filename": "powerfuljs-1.6.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "PowerfulJS-2.4.0.jar",
+      "cdpr_modids": [
+        "powerfuljs"
+      ]
+    },
+    {
+      "key": "PresenceFootsteps",
+      "name": "Presence Footsteps (Forge)",
+      "filename": "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "cdpr_modids": [
+        "presencefootsteps"
+      ]
+    },
+    {
+      "key": "Prism",
+      "name": "Prism [Neo/Forge]",
+      "filename": "Prism-1.20.1-forge-1.0.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Prism-1.21.1-neoforge-1.0.11.jar",
+      "cdpr_modids": [
+        "prism"
+      ]
+    },
+    {
+      "key": "probejs",
+      "name": "ProbeJS",
+      "filename": "probejs-6.0.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ProbeJS-8.0.3.jar",
+      "cdpr_modids": [
+        "probejs"
+      ]
+    },
+    {
+      "key": "PuzzlesLib",
+      "name": "Puzzles Lib",
+      "filename": "PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "PuzzlesLib-v21.1.60-mc1.21.1-NeoForge.jar",
+      "cdpr_modids": [
+        "puzzleslib"
+      ]
+    },
+    {
+      "key": "quality-food-fluids",
+      "name": "Quality Food Fluids",
+      "filename": "quality_food_fluids-1.20.1-0.1.4.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:qualityfood",
+      "cdpr_jar": "quality_food-1.21.1-2.3.6-cdpr.2.jar",
+      "cdpr_modids": [
+        "quality_food"
+      ]
+    },
+    {
+      "key": "quality_food",
+      "name": "Quality Food",
+      "filename": "quality_food-1.20.1-2.4.3-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "quality_food-1.21.1-2.3.6-cdpr.2.jar",
+      "cdpr_modids": [
+        "quality_food"
+      ]
+    },
+    {
+      "key": "quantified-api",
+      "name": "Quantified API",
+      "filename": "quantified api-omni-2.2.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "quantified api-omni-2.2.4.jar",
+      "cdpr_modids": [
+        "quantified"
+      ]
+    },
+    {
+      "key": "Quark",
+      "name": "Quark",
+      "filename": "Quark-4.0-462.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Quark-4.1-485.jar",
+      "cdpr_modids": [
+        "quark"
+      ]
+    },
+    {
+      "key": "QuarkOddities",
+      "name": "Quark Oddities",
+      "filename": "QuarkOddities-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "QuarkOddities-1.21.1.jar",
+      "cdpr_modids": [
+        "quarkoddities"
+      ]
+    },
+    {
+      "key": "questsadditions",
+      "name": "Quests Additions (Forge)",
+      "filename": "questsadditions-1.4.7.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "radiantgear",
+      "name": "Radiant Gear (Fabric/Forge/Quilt)",
+      "filename": "radiantgear-forge-2.2.0+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "refurbished_furniture",
+      "name": "MrCrayfish's Furniture Mod: Refurbished",
+      "filename": "refurbished_furniture-forge-1.20.1-1.0.20.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "cdpr_modids": [
+        "refurbished_furniture"
+      ]
+    },
+    {
+      "key": "renderjs",
+      "name": "RenderJS",
+      "filename": "renderjs-forge-2001.2.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "renderjs-neoforge-2101.2.4.jar",
+      "cdpr_modids": [
+        "renderjs"
+      ]
+    },
+    {
+      "key": "resourcefulconfig",
+      "name": "Resourceful Config",
+      "filename": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "cdpr_modids": [
+        "resourcefulconfig"
+      ]
+    },
+    {
+      "key": "resourcefullib",
+      "name": "Resourceful Lib",
+      "filename": "resourcefullib-forge-1.20.1-2.1.29.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "cdpr_modids": [
+        "resourcefullib"
+      ]
+    },
+    {
+      "key": "Resourcify",
+      "name": "Resourcify",
+      "filename": "Resourcify (1.20.1-forge)-1.8.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Resourcify (1.21.1-neoforge)-1.8.6.jar",
+      "cdpr_modids": [
+        "resourcify"
+      ]
+    },
+    {
+      "key": "rhino",
+      "name": "Rhino",
+      "filename": "rhino-forge-2001.2.3-build.10.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "rhino-2101.2.8-build.91.jar",
+      "cdpr_modids": [
+        "rhino"
+      ]
+    },
+    {
+      "key": "runiclib",
+      "name": "RunicLib",
+      "filename": "forge-runiclib-1.20.1-4.3.11.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "neoforge-runiclib-1.21.1-5.0.7.jar",
+      "cdpr_modids": [
+        "runiclib"
+      ]
+    },
+    {
+      "key": "savemyrecipebook",
+      "name": "SaveMyRecipeBook",
+      "filename": "smrb-1.0.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "[救救我的配方书] smrb-1.0.0.jar",
+      "cdpr_modids": [
+        "smrb"
+      ]
+    },
+    {
+      "key": "screenshot_viewer",
+      "name": "Screenshot Viewer",
+      "filename": "screenshot_viewer-1.3.2-forge-mc1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "screenshot_viewer-1.3.4-neoforge-mc1.21.1.jar",
+      "cdpr_modids": [
+        "screenshot_viewer"
+      ]
+    },
+    {
+      "key": "Searchables",
+      "name": "Searchables",
+      "filename": "Searchables-forge-1.20.1-1.0.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "cdpr_modids": [
+        "searchables"
+      ]
+    },
+    {
+      "key": "seasonals",
+      "name": "Seasonals",
+      "filename": "seasonals-1.20.1-5.0.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "seasonals-6.0.0.jar",
+      "cdpr_modids": [
+        "seasonals"
+      ]
+    },
+    {
+      "key": "seasonhud",
+      "name": "SeasonHud",
+      "filename": "seasonhud-forge-1.20.1-2.0.6.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "seasonhud-neoforge-1.21.1-2.0.10.jar",
+      "cdpr_modids": [
+        "seasonhud"
+      ]
+    },
+    {
+      "key": "sequenced-pattern-provider",
+      "name": "Sequenced Pattern Provider",
+      "filename": "sequenced_pattern_provider-1.20.1-0.3.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "sequenced_pattern_provider-1.21.1-0.3.2.jar",
+      "cdpr_modids": [
+        "sequenced_pattern_provider"
+      ]
+    },
+    {
+      "key": "servercore",
+      "name": "ServerCore",
+      "filename": "servercore-forge-1.5.2+1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "servercore-neoforge-1.5.19+1.21.1.jar",
+      "cdpr_modids": [
+        "servercore"
+      ]
+    },
+    {
+      "key": "serverwarashi",
+      "name": "ServerWarashi",
+      "filename": "serverwarashi-1.20.1-2.0.4.1-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "serverwarashi-1.21.1-2.1.1.5.jar",
+      "cdpr_modids": [
+        "serverwarashi"
+      ]
+    },
+    {
+      "key": "shadowizardlib",
+      "name": "ShadowizardLib",
+      "filename": "shadowizardlib-1.20.1-1.3.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "shadowizardlib-1.3.3.jar",
+      "cdpr_modids": [
+        "shadowizardlib"
+      ]
+    },
+    {
+      "key": "ShoulderSurfing",
+      "name": "Shoulder Surfing Reloaded",
+      "filename": "ShoulderSurfing-Forge-1.20.1-5.0.7.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "ShoulderSurfing-NeoForge-1.21.1-5.0.11.jar",
+      "cdpr_modids": [
+        "shouldersurfing"
+      ]
+    },
+    {
+      "key": "silentsdelight",
+      "name": "Silent's Delight",
+      "filename": "silentsdelight-forge-1.0.1-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "silentsdelight-1.21.1-1.0.1.jar",
+      "cdpr_modids": [
+        "silentsdelight"
+      ]
+    },
+    {
+      "key": "SimpleBackups",
+      "name": "Simple Backups",
+      "filename": "SimpleBackups-1.20.1-3.1.24.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "SimpleBackups-1.21-4.0.30.jar",
+      "cdpr_modids": [
+        "simplebackups"
+      ]
+    },
+    {
+      "key": "simplehats",
+      "name": "Simple Hats",
+      "filename": "simplehats-forge-1.20.1-0.4.0a.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "simplehats-neoforge-1.21.1-0.4.0.jar",
+      "cdpr_modids": [
+        "simplehats"
+      ]
+    },
+    {
+      "key": "skinlayers3d",
+      "name": "3d-Skin-Layers",
+      "filename": "skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "skinlayers3d-neoforge-1.11.3-mc1.21.1.jar",
+      "cdpr_modids": [
+        "skinlayers3d"
+      ]
+    },
+    {
+      "key": "smsn",
+      "name": "Save My Shaky Network",
+      "filename": "smsn-forge-1.4.3-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "[救救我的答辩网络] smsn-neoforge-1.4.5-1.21.1.jar",
+      "cdpr_modids": [
+        "smsn"
+      ]
+    },
+    {
+      "key": "sodiumextras",
+      "name": "Sodium/Embeddium Extras",
+      "filename": "sodiumextras-forge-1.0.7-1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "sodiumextras-neoforge-1.0.8-1.21.1.jar",
+      "cdpr_modids": [
+        "sodiumextras"
+      ]
+    },
+    {
+      "key": "solapplepie",
+      "name": "Spice of Life: Apple Pie Edition",
+      "filename": "solapplepie-1.20.1-2.3.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "solardimensionaddon",
+      "name": "Create Solar Dimension Efficiency",
+      "filename": "solardimensionaddon-1.2.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "solardimensionaddon-1.1.0-1.21.jar",
+      "cdpr_modids": [
+        "solardimensionaddon"
+      ]
+    },
+    {
+      "key": "solcarrot",
+      "name": "Spice of Life: Carrot Edition",
+      "filename": "solcarrot-1.20.1-1.15.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "solcarrot-1.21.1-1.16.6.jar",
+      "cdpr_modids": [
+        "solcarrot"
+      ]
+    },
+    {
+      "key": "some-assembly-required",
+      "name": "Create: Some Assembly Required",
+      "filename": "some-assembly-required-1.20.1-4.2.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "someassemblyrequired-5.2.8.jar",
+      "cdpr_modids": [
+        "someassemblyrequired"
+      ]
+    },
+    {
+      "key": "sophisticatedbackpacks",
+      "name": "Sophisticated Backpacks",
+      "filename": "sophisticatedbackpacks-1.20.1-3.24.62.2017.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "sophisticatedbackpacks-1.21.1-3.26.3.2158.jar",
+      "cdpr_modids": [
+        "sophisticatedbackpacks"
+      ]
+    },
+    {
+      "key": "sophisticatedbackpackscreateintegration",
+      "name": "Sophisticated Backpacks Create Integration",
+      "filename": "sophisticatedbackpackscreateintegration-1.20.1-0.1.8.116.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "sophisticatedbackpackscreateintegration-1.21.1-0.2.0.168.jar",
+      "cdpr_modids": [
+        "sophisticatedbackpackscreateintegration"
+      ]
+    },
+    {
+      "key": "sophisticatedcore",
+      "name": "Sophisticated Core",
+      "filename": "sophisticatedcore-1.20.1-1.3.73.2192.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "sophisticatedcore-1.21.1-1.5.1.2341.jar",
+      "cdpr_modids": [
+        "sophisticatedcore"
+      ]
+    },
+    {
+      "key": "soul-fire-d",
+      "name": "Soul fire'd",
+      "filename": "soul-fire-d-forge-1.20.1-4.0.11.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "soul-fire-d-neoforge-1.21-6.1.0.jar",
+      "cdpr_modids": [
+        "soul_fire_d"
+      ]
+    },
+    {
+      "key": "spark",
+      "name": "spark",
+      "filename": "spark-1.10.53-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "spark-1.10.124-neoforge.jar",
+      "cdpr_modids": [
+        "spark"
+      ]
+    },
+    {
+      "key": "sparse-structures",
+      "name": "Sparse Structures",
+      "filename": "sparsestructures-forge-1.20.1-3.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "sparsestructures-neoforge-1.21.1-3.0.jar",
+      "cdpr_modids": [
+        "sparsestructures"
+      ]
+    },
+    {
+      "key": "sqlite-jdbc",
+      "name": "SQLite JDBC (Fabric/Forge)",
+      "filename": "sqlite-jdbc-3.36.0.3+20211227-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "steam-letters",
+      "name": "Create: Letter's in Steam",
+      "filename": "Steam-Letters-2.1.2-1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Steam-Letters-2.1.2-1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "steam_letters"
+      ]
+    },
+    {
+      "key": "Steam_Rails",
+      "name": "Create: Steam 'n' Rails",
+      "filename": "Steam_Rails-1.7.2+forge-mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "supermartijn642configlib",
+      "name": "SuperMartijn642's Config Lib",
+      "filename": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "cdpr_modids": [
+        "supermartijn642configlib"
+      ]
+    },
+    {
+      "key": "supermartijn642corelib",
+      "name": "SuperMartijn642's Core Lib",
+      "filename": "supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "supermartijn642corelib-1.1.24-neoforge-mc1.21.jar",
+      "cdpr_modids": [
+        "supermartijn642corelib"
+      ]
+    },
+    {
+      "key": "supplementaries",
+      "name": "Supplementaries",
+      "filename": "supplementaries-1.20-3.1.42-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "supplementaries-1.21.1-4.0.2-neoforge.jar",
+      "cdpr_modids": [
+        "supplementaries"
+      ]
+    },
+    {
+      "key": "tacz-js",
+      "name": "TaCZ JS",
+      "filename": "taczjs-forge-1.4.2+mc1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "taczjs-neoforge-1.5.0-mc1.21.1.jar",
+      "cdpr_modids": [
+        "taczjs"
+      ]
+    },
+    {
+      "key": "tacz",
+      "name": "[TaCZ] Timeless and Classics Zero Guns",
+      "filename": "tacz-1.20.1-1.1.8-hotfix.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tacz-neoforge-1.21.1-1.1.8-hotfix-r6.jar",
+      "cdpr_modids": [
+        "tacz"
+      ]
+    },
+    {
+      "key": "tacza",
+      "name": "[TaCZ:Accel] Timeless and Classics Zero Guns: Accelerated[Performance Optimisation]",
+      "filename": "taczaccel-1.2.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:taczaccelerated",
+      "cdpr_jar": "taczaccel-omni-1.3.2.jar",
+      "cdpr_modids": [
+        "taczaccelerated"
+      ]
+    },
+    {
+      "key": "taczaddon",
+      "name": "TaCZ addon",
+      "filename": "taczaddon.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "taczaddon-1.2.0-hotfix-neoforge-1.21.1.jar",
+      "cdpr_modids": [
+        "taczaddon"
+      ]
+    },
+    {
+      "key": "tectonic",
+      "name": "Tectonic",
+      "filename": "tectonic-3.0.17-forge-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tectonic-3.0.28-neoforge-21.1.jar",
+      "cdpr_modids": [
+        "tectonic"
+      ]
+    },
+    {
+      "key": "tenshilib",
+      "name": "TenshiLib (Forge/NeoForge)",
+      "filename": "tenshilib-1.20.1-1.7.6-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tenshilib-1.21.1-2.2.5-neoforge.jar",
+      "cdpr_modids": [
+        "tenshilib"
+      ]
+    },
+    {
+      "key": "terraingraph",
+      "name": "TerrainGraph",
+      "filename": "terraingraph-1.20.1-forge-0.1.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "terraingraph-1.21.1-neoforge-0.1.3.jar",
+      "cdpr_modids": [
+        "terraingraph"
+      ]
+    },
+    {
+      "key": "Terralith",
+      "name": "Terralith",
+      "filename": "Terralith_1.20.x_v2.5.4.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Terralith_1.21.x_v2.6.2.jar",
+      "cdpr_modids": [
+        "terralith"
+      ]
+    },
+    {
+      "key": "Tetra View",
+      "name": "Tetra View",
+      "filename": "Tetra View-6.9.0-1.0.2.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tetra_view-1.21-1.21.1-6.9.0-1.0.2.jar",
+      "cdpr_modids": [
+        "tetra_view"
+      ]
+    },
+    {
+      "key": "tetra-apothic-link",
+      "name": "Tetra Apothic Link",
+      "filename": "tetra_apothic_link-0.1.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:tetra",
+      "cdpr_jar": "tetra-1.21.1-7.0.0.jar",
+      "cdpr_modids": [
+        "tetra"
+      ]
+    },
+    {
+      "key": "tetra-insight",
+      "name": "Tetra Insight",
+      "filename": "tetra_insight-0.1.8.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tetra_insight-1.21-1.21.1-0.1.6.jar",
+      "cdpr_modids": [
+        "tetra_insight"
+      ]
+    },
+    {
+      "key": "tetra",
+      "name": "Tetra",
+      "filename": "tetra-1.20.1-6.17.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tetra-1.21.1-7.0.0.jar",
+      "cdpr_modids": [
+        "tetra"
+      ]
+    },
+    {
+      "key": "tetracelium",
+      "name": "tetracelium",
+      "filename": "tetracelium-1.20.1-1.3.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tetracelium-1.21-1.21.1-1.3.1.jar",
+      "cdpr_modids": [
+        "tetracelium"
+      ]
+    },
+    {
+      "key": "tetracompat",
+      "name": "Tetra Compat",
+      "filename": "tetracompat-1.0.1-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tetracompat-1.21-1.21.1-1.0.0.jar",
+      "cdpr_modids": [
+        "tetracompat"
+      ]
+    },
+    {
+      "key": "tetratic-combat-expanded",
+      "name": "Tetratic Combat Expanded",
+      "filename": "tetratic-combat-expanded-1.20-2.8.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar",
+      "cdpr_modids": [
+        "tetratic_combat_expanded"
+      ]
+    },
+    {
+      "key": "tetrawear",
+      "name": "tetrawear",
+      "filename": "tetrawear-1.20.1-1.0.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tetrawear-1.21-1.21.1-1.0.0.jar",
+      "cdpr_modids": [
+        "tetrawear"
+      ]
+    },
+    {
+      "key": "the_bumblezone",
+      "name": "The Bumblezone (NeoForge/Forge)",
+      "filename": "the_bumblezone-7.13.3+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "the_bumblezone-7.16.1+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "the_bumblezone"
+      ]
+    },
+    {
+      "key": "Tips",
+      "name": "Tips",
+      "filename": "Tips-Forge-1.20.1-12.1.9.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "tipsmod-neoforge-1.21.1-21.1.3.jar",
+      "cdpr_modids": [
+        "tipsmod"
+      ]
+    },
+    {
+      "key": "titanium",
+      "name": "Titanium",
+      "filename": "titanium-1.20.1-3.8.35.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "titanium-1.21-4.0.50.jar",
+      "cdpr_modids": [
+        "titanium"
+      ]
+    },
+    {
+      "key": "torchmaster",
+      "name": "Torchmaster",
+      "filename": "torchmaster-20.1.9.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "torchmaster-neoforge-1.21.1-21.1.12.jar",
+      "cdpr_modids": [
+        "torchmaster"
+      ]
+    },
+    {
+      "key": "totw_modded",
+      "name": "Towers of the Wild Modded",
+      "filename": "totw_modded-forge-1.20.1-1.0.6.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "totw_modded-neoforge-1.21-1.0.9.jar",
+      "cdpr_modids": [
+        "totw_modded"
+      ]
+    },
+    {
+      "key": "Towns-and-Towers",
+      "name": "Towns and Towers",
+      "filename": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "t_and_t-fabric-neoforge-1.13.11.jar",
+      "cdpr_modids": [
+        "t_and_t"
+      ]
+    },
+    {
+      "key": "traderefresh",
+      "name": "Trade Refresh",
+      "filename": "traderefresh-2.5.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "traderefresh-3.0.4.jar",
+      "cdpr_modids": [
+        "traderefresh"
+      ]
+    },
+    {
+      "key": "trailandtales_delight",
+      "name": "Trail&Tales Delight",
+      "filename": "trailandtales_delight-1.7-all.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "[1.3support]trailandtales_delight-2.40.jar",
+      "cdpr_modids": [
+        "trailandtales_delight"
+      ]
+    },
+    {
+      "key": "trashcans",
+      "name": "Trash Cans",
+      "filename": "trashcans-1.0.18b-forge-mc1.20.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "trashcans-1.1.0-neoforge-mc1.21.jar",
+      "cdpr_modids": [
+        "trashcans"
+      ]
+    },
+    {
+      "key": "trashslot",
+      "name": "TrashSlot",
+      "filename": "trashslot-forge-1.20.1-15.1.5.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "trashslot-neoforge-1.21.1-21.1.11.jar",
+      "cdpr_modids": [
+        "trashslot"
+      ]
+    },
+    {
+      "key": "TravelersTitles",
+      "name": "Traveler's Titles (Forge/NeoForge)",
+      "filename": "TravelersTitles-1.20-Forge-4.0.2.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+      "cdpr_modids": [
+        "travelerstitles"
+      ]
+    },
+    {
+      "key": "traveloptics",
+      "name": "T.O Magic 'n Extras - Iron's Spells Addon",
+      "filename": "traveloptics-6.3.0-1.20.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "traveloptics-1.21.1-7.2.0.jar",
+      "cdpr_modids": [
+        "traveloptics"
+      ]
+    },
+    {
+      "key": "vanillin",
+      "name": "Vanillin",
+      "filename": "vanillin-forge-1.20.1-1.1.3.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "vanillin-neoforge-1.21.1-1.1.3.jar",
+      "cdpr_modids": [
+        "vanillin"
+      ]
+    },
+    {
+      "key": "vintage_kubejs",
+      "name": "Vintage KubeJS",
+      "filename": "vintage_kubejs-1.20.1-1.0.0rc-2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "vintagedelight",
+      "name": "Vintage Delight",
+      "filename": "vintagedelight-0.1.6.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "vintagedelight-1.21.1-0.1.6.jar",
+      "cdpr_modids": [
+        "vintagedelight"
+      ]
+    },
+    {
+      "key": "vintageimprovements",
+      "name": "Vintage Improvenents - SSW Edition",
+      "filename": "vintageimprovements-1.20.1-0.3.7.8.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "vintageimprovements-1.21.1-0.0.0.7.jar",
+      "cdpr_modids": [
+        "vintageimprovements"
+      ]
+    },
+    {
+      "key": "visual_keybinder",
+      "name": "Raw's Visual keybinder",
+      "filename": "visual_keybinder-1.20.1 - 0.1.12.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "visual_keybinder-1.21.1-0.1.13-neoforge.jar",
+      "cdpr_modids": [
+        "visual_keybinder"
+      ]
+    },
+    {
+      "key": "vvaddon",
+      "name": "VVAddon",
+      "filename": "vvaddon-1.20.1-alpha3.0.1.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "vvaddon-1.21-3.0.1.jar",
+      "cdpr_modids": [
+        "vvaddon"
+      ]
+    },
+    {
+      "key": "watut",
+      "name": "What Are They Up To (Watut)",
+      "filename": "watut-forge-1.20.1-1.2.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "watut-neoforge-1.21.0-1.2.7.jar",
+      "cdpr_modids": [
+        "watut"
+      ]
+    },
+    {
+      "key": "waystones",
+      "name": "Waystones",
+      "filename": "waystones-forge-1.20.1-14.1.20.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "waystones-neoforge-1.21.1-21.1.30.jar",
+      "cdpr_modids": [
+        "waystones"
+      ]
+    },
+    {
+      "key": "xaerominimap",
+      "name": "Xaero's Minimap",
+      "filename": "xaerominimap-forge-1.20.1-26.4.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "xaerominimap-neoforge-1.21.1-26.5.0.jar",
+      "cdpr_modids": [
+        "xaerominimap"
+      ]
+    },
+    {
+      "key": "xaeroworldmap",
+      "name": "Xaero's World Map",
+      "filename": "xaeroworldmap-forge-1.20.1-1.44.2.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "xaeroworldmap-neoforge-1.21.1-1.46.0.jar",
+      "cdpr_modids": [
+        "xaeroworldmap"
+      ]
+    },
+    {
+      "key": "YeetusExperimentus",
+      "name": "Yeetus Experimentus",
+      "filename": "YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+      "side": "client",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "yeetusexperimentus-neoforge-87.0.0.jar",
+      "cdpr_modids": [
+        "yeetusexperimentus"
+      ]
+    },
+    {
+      "key": "yet_another_config_lib_v3",
+      "name": "YetAnotherConfigLib",
+      "filename": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "cdpr_modids": [
+        "yet_another_config_lib_v3"
+      ]
+    },
+    {
+      "key": "youkaishomecoming",
+      "name": "Gensokyo Delight ~ Youkai's Homecoming",
+      "filename": "youkaishomecoming-2.7.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "youkaishomecoming-4.2.1.jar",
+      "cdpr_modids": [
+        "youkaishomecoming"
+      ]
+    },
+    {
+      "key": "youkaishomecoming_curios",
+      "name": "YoukaisHomeComingCurios",
+      "filename": "youkaishomecoming_curios-0.03.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "prefix:youkaishomecoming",
+      "cdpr_jar": "youkaishomecoming-4.2.1.jar",
+      "cdpr_modids": [
+        "youkaishomecoming"
+      ]
+    },
+    {
+      "key": "YungsApi",
+      "name": "YUNG's API (Forge/NeoForge)",
+      "filename": "YungsApi-1.20-Forge-4.0.6.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "cdpr_modids": [
+        "yungsapi"
+      ]
+    },
+    {
+      "key": "YungsBetterMineshafts",
+      "name": "YUNG's Better Mineshafts (Forge/NeoForge)",
+      "filename": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "cdpr_modids": [
+        "bettermineshafts"
+      ]
+    },
+    {
+      "key": "YungsBetterWitchHuts",
+      "name": "YUNG's Better Witch Huts (Forge/NeoForge)",
+      "filename": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+      "cdpr_modids": [
+        "betterwitchhuts"
+      ]
+    },
+    {
+      "key": "YungsExtras",
+      "name": "YUNG's Extras (Forge/NeoForge)",
+      "filename": "YungsExtras-1.20-Forge-4.0.3.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "YungsExtras-1.21.1-NeoForge-5.1.1.jar",
+      "cdpr_modids": [
+        "yungsextras"
+      ]
+    },
+    {
+      "key": "Zeta",
+      "name": "Zeta",
+      "filename": "Zeta-1.0-31.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "Zeta-1.1-40.jar",
+      "cdpr_modids": [
+        "zeta"
+      ]
+    },
+    {
+      "key": "zfastnoise",
+      "name": "Fast Noise",
+      "filename": "zfastnoise-1.0.13+1.20+forge.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "zfastnoise-1.0.13+1.21.1+neoforge.jar",
+      "cdpr_modids": [
+        "zfastnoise"
+      ]
+    },
+    {
+      "key": "zRemove_SDL_Intro",
+      "name": "Remove Stardust Labs Intro Message",
+      "filename": "zRemove_SDL_Intro_v1.2.2.jar",
+      "side": "both",
+      "slug": "sk4iFZGy",
+      "status": "missing",
+      "vv_jar": ""
+    },
+    {
+      "key": "zstdnet",
+      "name": "ZSTDNET",
+      "filename": "zstdnet-1.20.1-forge-1.5.0.jar",
+      "side": "both",
+      "slug": "",
+      "status": "installed",
+      "how": "modid",
+      "cdpr_jar": "zstdnet-1.21.1-neoforge-1.5.0.jar",
+      "cdpr_modids": [
+        "zstdnet"
+      ]
+    }
+  ]
+}
