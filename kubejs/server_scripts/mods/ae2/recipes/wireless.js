@@ -12,20 +12,18 @@ if (global.hasAllMods(['ae2', 'create'])) {
 
     create
       .sequenced_assembly('ae2:wireless_terminal', 'ae2:terminal', [
-        create.deploying(incompleteWirelessTerminal, [
+        cd_deploy(incompleteWirelessTerminal, [
           incompleteWirelessTerminal,
           'ae2:dense_energy_cell',
         ]),
-        create.deploying(incompleteWirelessTerminal, [
+        cd_deploy(incompleteWirelessTerminal, [
           incompleteWirelessTerminal,
           'ae2:wireless_receiver',
         ]),
-        create
-          .deploying(incompleteWirelessTerminal, [
+        cd_deploy(incompleteWirelessTerminal, [
             incompleteWirelessTerminal,
             Ingredient.of('#ae2:quartz_wrench'),
-          ])
-          .keepHeldItem(),
+          ]),
       ])
       .loops(1)
       .transitionalItem(incompleteWirelessTerminal)
@@ -33,20 +31,18 @@ if (global.hasAllMods(['ae2', 'create'])) {
 
     create
       .sequenced_assembly('ae2:wireless_crafting_terminal', 'ae2:crafting_terminal', [
-        create.deploying(incompleteWirelessCraftingTerminal, [
+        cd_deploy(incompleteWirelessCraftingTerminal, [
           incompleteWirelessCraftingTerminal,
           'ae2:dense_energy_cell',
         ]),
-        create.deploying(incompleteWirelessCraftingTerminal, [
+        cd_deploy(incompleteWirelessCraftingTerminal, [
           incompleteWirelessCraftingTerminal,
           'ae2:wireless_receiver',
         ]),
-        create
-          .deploying(incompleteWirelessCraftingTerminal, [
+        cd_deploy(incompleteWirelessCraftingTerminal, [
             incompleteWirelessCraftingTerminal,
             Ingredient.of('#ae2:quartz_wrench'),
-          ])
-          .keepHeldItem(),
+          ]),
       ])
       .loops(1)
       .transitionalItem(incompleteWirelessCraftingTerminal)
@@ -54,11 +50,11 @@ if (global.hasAllMods(['ae2', 'create'])) {
 
     create
       .sequenced_assembly('ae2:wireless_crafting_terminal', 'ae2:wireless_terminal', [
-        create.deploying(incompleteWirelessCraftingTerminal, [
+        cd_deploy(incompleteWirelessCraftingTerminal, [
           incompleteWirelessCraftingTerminal,
           'minecraft:crafting_table',
         ]),
-        create.deploying(incompleteWirelessCraftingTerminal, [
+        cd_deploy(incompleteWirelessCraftingTerminal, [
           incompleteWirelessCraftingTerminal,
           'ae2:calculation_processor',
         ]),

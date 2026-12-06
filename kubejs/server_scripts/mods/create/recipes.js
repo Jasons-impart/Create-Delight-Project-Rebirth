@@ -298,8 +298,7 @@ if (global.hasMod('create')) {
       .stonecutting(Item.of('create:industrial_iron_block', 6), 'createmetallurgy:steel_ingot')
       .id(id('stonecutting/industrial_iron_block_from_steel_ingot'));
 
-    create
-      .deploying('2x create:precision_mechanism', ['create:brass_sheet', 'alexscavesup:telecore'])
+    cd_deploy('2x create:precision_mechanism', ['create:brass_sheet', 'alexscavesup:telecore'])
       .id(id('deploying/precision_mechanism_from_telecore'));
 
     shapedIfPresent(

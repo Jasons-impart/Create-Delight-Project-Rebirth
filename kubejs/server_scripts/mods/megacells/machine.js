@@ -26,12 +26,12 @@ if (global.hasAllMods(['ae2', 'create', 'megacells'])) {
 
     create
       .sequenced_assembly('2x megacells:mega_crafting_unit', 'ae2:crafting_unit', [
-        create.deploying(incompleteMegaCraftingUnit, [incompleteMegaCraftingUnit, ae2MeP2pTunnel]),
-        create.deploying(incompleteMegaCraftingUnit, [
+        cd_deploy(incompleteMegaCraftingUnit, [incompleteMegaCraftingUnit, ae2MeP2pTunnel]),
+        cd_deploy(incompleteMegaCraftingUnit, [
           incompleteMegaCraftingUnit,
           'megacells:accumulation_processor',
         ]),
-        create.deploying(incompleteMegaCraftingUnit, [
+        cd_deploy(incompleteMegaCraftingUnit, [
           incompleteMegaCraftingUnit,
           'createdelightcore:bleak_electron_tube',
         ]),
@@ -49,23 +49,23 @@ if (global.hasAllMods(['ae2', 'create', 'megacells'])) {
     create
       .sequenced_assembly('megacells:decompression_module', '#c:ingots/sky_steel', [
         create.pressing(incompleteDecompressionModule, incompleteDecompressionModule),
-        create.deploying(incompleteDecompressionModule, [
+        cd_deploy(incompleteDecompressionModule, [
           incompleteDecompressionModule,
           'megacells:compression_card',
         ]),
-        create.deploying(incompleteDecompressionModule, [
+        cd_deploy(incompleteDecompressionModule, [
           incompleteDecompressionModule,
           'ae2:logic_processor',
         ]),
-        create.deploying(incompleteDecompressionModule, [
+        cd_deploy(incompleteDecompressionModule, [
           incompleteDecompressionModule,
           'ae2:calculation_processor',
         ]),
-        create.deploying(incompleteDecompressionModule, [
+        cd_deploy(incompleteDecompressionModule, [
           incompleteDecompressionModule,
           'megacells:accumulation_processor',
         ]),
-        create.deploying(incompleteDecompressionModule, [
+        cd_deploy(incompleteDecompressionModule, [
           incompleteDecompressionModule,
           'ae2:engineering_processor',
         ]),
@@ -78,7 +78,7 @@ if (global.hasAllMods(['ae2', 'create', 'megacells'])) {
       .sequenced_assembly(
         'megacells:mega_energy_cell',
         'megacells:accumulation_processor',
-        create.deploying(incompleteMegaEnergyCell, [
+        cd_deploy(incompleteMegaEnergyCell, [
           incompleteMegaEnergyCell,
           'ae2:dense_energy_cell',
         ])
@@ -87,8 +87,7 @@ if (global.hasAllMods(['ae2', 'create', 'megacells'])) {
       .loops(4)
       .id(id('mega_energy_cell'));
 
-    create
-      .deploying(Item.of('megacells:cell_dock', 10), ['ae2:drive', skySteelIngot])
+    cd_deploy(Item.of('megacells:cell_dock', 10), ['ae2:drive', skySteelIngot])
       .id(id('cell_dock'));
   });
 }

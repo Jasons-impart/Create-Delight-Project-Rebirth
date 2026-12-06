@@ -439,12 +439,12 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
           removeIfPresent(recipeId);
 
           if (ingredients.length === 2) {
-            event.recipes.create.deploying(unbaked, ingredients).id(id(`deploying/${path}`));
+            cd_deploy(unbaked, ingredients).id(id(`deploying/${path}`));
           } else {
             event.recipes.create
               .sequenced_assembly(unbaked, ingredients[0], [
-                event.recipes.create.deploying(ingredients[0], [ingredients[0], ingredients[1]]),
-                event.recipes.create.deploying(ingredients[0], [ingredients[0], ingredients[2]]),
+                cd_deploy(ingredients[0], [ingredients[0], ingredients[1]]),
+                cd_deploy(ingredients[0], [ingredients[0], ingredients[2]]),
               ])
               .loops(1)
               .transitionalItem(ingredients[0])
@@ -512,7 +512,7 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
 
       event.recipes.create
         .sequenced_assembly('4x createdelightcore:puff_pastry', 'createdelightcore:oil_dough', [
-          event.recipes.create.deploying('createdelightcore:oil_dough_with_butter', [
+          cd_deploy('createdelightcore:oil_dough_with_butter', [
             'createdelightcore:oil_dough_with_butter',
             'createdelightcore:butter',
           ]),
@@ -520,7 +520,7 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
             'createdelightcore:oil_dough_with_butter',
             'createdelightcore:oil_dough_with_butter'
           ),
-          event.recipes.create.deploying('createdelightcore:oil_dough_with_butter', [
+          cd_deploy('createdelightcore:oil_dough_with_butter', [
             'createdelightcore:oil_dough_with_butter',
             'createdelightcore:butter',
           ]),
@@ -590,20 +590,17 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
           ['youkaishomecoming:otoro', '2x youkaishomecoming:otoro_nigiri'],
           ['alexscavesup:radgill', '2x createdelightcore:radgill_sushi'],
         ].forEach(([input, output]) => {
-          event.recipes.create
-            .deploying(output, ['createdelightcore:empty_riceball', input])
+          cd_deploy(output, ['createdelightcore:empty_riceball', input])
             .id(id(`deploying/sushi/${itemId(output).split(':')[1]}`));
         });
 
-        event.recipes.create
-          .deploying('2x culturaldelights:tropical_roll', [
+        cd_deploy('2x culturaldelights:tropical_roll', [
             'createdelightcore:empty_riceball',
             Ingredient.of('#c:tropical'),
           ])
           .id(id('deploying/sushi/tropical_roll'));
 
-        event.recipes.create
-          .deploying('2x collectorsreap:clam_roll', [
+        cd_deploy('2x collectorsreap:clam_roll', [
             'createdelightcore:empty_riceball',
             Ingredient.of('#c:foods/raw_clam'),
           ])
@@ -616,11 +613,11 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
         ].forEach(([input, output]) => {
           event.recipes.create
             .sequenced_assembly(output, 'createdelightcore:empty_riceball', [
-              event.recipes.create.deploying('createdelightcore:incomplete_gunkan', [
+              cd_deploy('createdelightcore:incomplete_gunkan', [
                 'createdelightcore:incomplete_gunkan',
                 input,
               ]),
-              event.recipes.create.deploying('createdelightcore:incomplete_gunkan', [
+              cd_deploy('createdelightcore:incomplete_gunkan', [
                 'createdelightcore:incomplete_gunkan',
                 'minecraft:dried_kelp',
               ]),
@@ -637,11 +634,11 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
         ].forEach(([input, output]) => {
           event.recipes.create
             .sequenced_assembly(output, 'createdelightcore:empty_riceball', [
-              event.recipes.create.deploying('createdelightcore:incomplete_nigiri', [
+              cd_deploy('createdelightcore:incomplete_nigiri', [
                 'createdelightcore:incomplete_nigiri',
                 input,
               ]),
-              event.recipes.create.deploying('createdelightcore:incomplete_nigiri', [
+              cd_deploy('createdelightcore:incomplete_nigiri', [
                 'createdelightcore:incomplete_nigiri',
                 'minecraft:dried_kelp',
               ]),
@@ -995,11 +992,11 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
 
         event.recipes.create
           .sequenced_assembly(filled, 'ratatouille:popsicle_mold', [
-            event.recipes.create.deploying('ratatouille:popsicle_mold', [
+            cd_deploy('ratatouille:popsicle_mold', [
               'ratatouille:popsicle_mold',
               ingredient,
             ]),
-            event.recipes.create.deploying('ratatouille:popsicle_mold', [
+            cd_deploy('ratatouille:popsicle_mold', [
               'ratatouille:popsicle_mold',
               'minecraft:stick',
             ]),
@@ -1129,9 +1126,9 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
               'butchercraft:cubed_beef',
               'butchercraft:cubed_beef',
               'createdelightcore:board_noodles',
-              Ingredient.of('#c:vegetables/carrot'),
-              Ingredient.of('#c:vegetables/cabbage'),
-              Ingredient.of('#c:vegetables/onion'),
+              Ingredient.of('minecraft:carrot'),
+              Ingredient.of('farmersdelight:cabbage'),
+              Ingredient.of('farmersdelight:onion'),
             ],
             'casualnessdelight:beef_noodles',
             1.0,

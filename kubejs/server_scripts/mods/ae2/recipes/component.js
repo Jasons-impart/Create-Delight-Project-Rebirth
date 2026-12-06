@@ -54,10 +54,10 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
       const transitionalItem = incompleteComponent(output);
       create
         .sequenced_assembly(output, input, [
-          create.deploying(transitionalItem, [transitionalItem, paste]),
-          create.deploying(transitionalItem, [transitionalItem, previousComponent]),
-          create.deploying(transitionalItem, [transitionalItem, processor]),
-          create.deploying(transitionalItem, [transitionalItem, glassPart]),
+          cd_deploy(transitionalItem, [transitionalItem, paste]),
+          cd_deploy(transitionalItem, [transitionalItem, previousComponent]),
+          cd_deploy(transitionalItem, [transitionalItem, processor]),
+          cd_deploy(transitionalItem, [transitionalItem, glassPart]),
           curvingStep(transitionalItem),
         ])
         .loops(1)
@@ -66,11 +66,11 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
       create
         .sequenced_assembly(output, input, [
-          create.deploying(transitionalItem, [transitionalItem, catalyst]),
-          create.deploying(transitionalItem, [transitionalItem, catalyst]),
-          create.deploying(transitionalItem, [transitionalItem, previousComponent]),
-          create.deploying(transitionalItem, [transitionalItem, processor]),
-          create.deploying(transitionalItem, [transitionalItem, glassPart]),
+          cd_deploy(transitionalItem, [transitionalItem, catalyst]),
+          cd_deploy(transitionalItem, [transitionalItem, catalyst]),
+          cd_deploy(transitionalItem, [transitionalItem, previousComponent]),
+          cd_deploy(transitionalItem, [transitionalItem, processor]),
+          cd_deploy(transitionalItem, [transitionalItem, glassPart]),
           curvingStep(transitionalItem),
         ])
         .loops(1)
@@ -80,9 +80,9 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
       create
         .sequenced_assembly(output, input, [
           vintageimprovements.vacuumizing(transitionalItem, [transitionalItem, catalyst]),
-          create.deploying(transitionalItem, [transitionalItem, previousComponent]),
-          create.deploying(transitionalItem, [transitionalItem, processor]),
-          create.deploying(transitionalItem, [transitionalItem, glassPart]),
+          cd_deploy(transitionalItem, [transitionalItem, previousComponent]),
+          cd_deploy(transitionalItem, [transitionalItem, processor]),
+          cd_deploy(transitionalItem, [transitionalItem, glassPart]),
           curvingStep(transitionalItem),
         ])
         .loops(1)

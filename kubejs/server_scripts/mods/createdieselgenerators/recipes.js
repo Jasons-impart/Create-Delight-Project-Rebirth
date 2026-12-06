@@ -110,13 +110,8 @@ if (
       [Fluid.of('createdieselgenerators:ethanol', 100), 'minecraft:fermented_spider_eye'],
       ['minecraft:spider_eye', 'minecraft:sugar', 'createdelightcore:dry_yeast', Fluid.water(100)]
     );
-    fermenting(
-      'coal_sulfur',
-      ['vintageimprovements:sulfur_chunk', CreateItem.of('vintageimprovements:sulfur_chunk', 0.25)],
-      Ingredient.of('#minecraft:coals'),
-      100,
-      'heated'
-    );
+    const coalSulfur = fermenting('coal_sulfur', ['vintageimprovements:sulfur_chunk', CreateItem.of('vintageimprovements:sulfur_chunk', 0.25)], Ingredient.of('#minecraft:coals'));
+      if (coalSulfur) coalSulfur.processingTime(100).heatRequirement('heated');
 
     kubejs
       .shaped('9x createdieselgenerators:distillation_controller', ['BBB', 'PCP', 'AIA'], {
@@ -133,19 +128,19 @@ if (
         'createdieselgenerators:diesel_engine',
         'minecraft:polished_blackstone_slab',
         [
-          create.deploying('createdelightcore:incomplete_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_diesel_engine', [
             'createdelightcore:incomplete_diesel_engine',
             Ingredient.of('#c:storage_blocks/bronze'),
           ]),
-          create.deploying('createdelightcore:incomplete_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_diesel_engine', [
             'createdelightcore:incomplete_diesel_engine',
             'createdieselgenerators:engine_piston',
           ]),
-          create.deploying('createdelightcore:incomplete_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_diesel_engine', [
             'createdelightcore:incomplete_diesel_engine',
             'createdieselgenerators:engine_piston',
           ]),
-          create.deploying('createdelightcore:incomplete_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_diesel_engine', [
             'createdelightcore:incomplete_diesel_engine',
             'create:shaft',
           ]),
@@ -160,7 +155,7 @@ if (
         'createdieselgenerators:large_diesel_engine',
         'createdieselgenerators:diesel_engine',
         [
-          create.deploying('createdelightcore:incomplete_large_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_large_diesel_engine', [
             'createdelightcore:incomplete_large_diesel_engine',
             Ingredient.of('#c:plates/bronze'),
           ]),
@@ -183,19 +178,19 @@ if (
             'createdelightcore:incomplete_huge_diesel_engine',
             'createdelightcore:incomplete_huge_diesel_engine'
           ),
-          create.deploying('createdelightcore:incomplete_huge_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_huge_diesel_engine', [
             'createdelightcore:incomplete_huge_diesel_engine',
             'create:steam_engine',
           ]),
-          create.deploying('createdelightcore:incomplete_huge_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_huge_diesel_engine', [
             'createdelightcore:incomplete_huge_diesel_engine',
             Ingredient.of('#c:plates/steel'),
           ]),
-          create.deploying('createdelightcore:incomplete_huge_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_huge_diesel_engine', [
             'createdelightcore:incomplete_huge_diesel_engine',
             'create:steam_engine',
           ]),
-          create.deploying('createdelightcore:incomplete_huge_diesel_engine', [
+          cd_deploy('createdelightcore:incomplete_huge_diesel_engine', [
             'createdelightcore:incomplete_huge_diesel_engine',
             Ingredient.of('#c:plates/steel'),
           ]),

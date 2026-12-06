@@ -9,11 +9,11 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('4x ae2:blank_pattern', '#c:plates/iron', [
-        create.deploying(incompleteBlankPattern, [
+        cd_deploy(incompleteBlankPattern, [
           incompleteBlankPattern,
           Ingredient.of('#createdelightcore:quartz_vibrant_glass'),
         ]),
-        create.deploying(incompleteBlankPattern, [
+        cd_deploy(incompleteBlankPattern, [
           incompleteBlankPattern,
           'ae2:certus_quartz_crystal',
         ]),
@@ -27,15 +27,15 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('4x ae2:blank_pattern', '#c:plates/iron', [
-        create.deploying(incompleteBlankPattern, [
+        cd_deploy(incompleteBlankPattern, [
           incompleteBlankPattern,
           Ingredient.of('#c:dusts/glowstone'),
         ]),
-        create.deploying(incompleteBlankPattern, [
+        cd_deploy(incompleteBlankPattern, [
           incompleteBlankPattern,
           Ingredient.of('#createdelightcore:quartz_glass'),
         ]),
-        create.deploying(incompleteBlankPattern, [
+        cd_deploy(incompleteBlankPattern, [
           incompleteBlankPattern,
           'ae2:certus_quartz_crystal',
         ]),
@@ -59,11 +59,11 @@ if (global.hasAllMods(['ae2', 'extendedae', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('extendedae:pattern_modifier', 'ae2:blank_pattern', [
-        create.deploying(incompletePatternModifier, [
+        cd_deploy(incompletePatternModifier, [
           incompletePatternModifier,
           'ae2:logic_processor',
         ]),
-        create.deploying(incompletePatternModifier, [
+        cd_deploy(incompletePatternModifier, [
           incompletePatternModifier,
           Ingredient.of('#c:dyes/green'),
         ]),

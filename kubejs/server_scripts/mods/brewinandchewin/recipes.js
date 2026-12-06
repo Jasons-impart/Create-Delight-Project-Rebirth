@@ -158,7 +158,7 @@ if (global.hasMod('brewinandchewin')) {
           'meals',
           [
             Ingredient.of('#c:creams'),
-            Ingredient.of('#c:vegetables/onion'),
+            Ingredient.of('farmersdelight:onion'),
             Ingredient.of('#c:vegetables'),
             Ingredient.of('#c:foods/bread'),
           ],

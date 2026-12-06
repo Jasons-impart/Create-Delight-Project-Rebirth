@@ -104,7 +104,7 @@ if (
 
     create
       .sequenced_assembly('4x createutilities:graviton_tube', voidSteel.sheet, [
-        create.deploying('createdelightcore:incomplete_graviton_tube', [
+        cd_deploy('createdelightcore:incomplete_graviton_tube', [
           'createdelightcore:incomplete_graviton_tube',
           'ae2:ender_dust',
         ]),
@@ -112,7 +112,7 @@ if (
           'createdelightcore:incomplete_graviton_tube',
           Fluid.of('createmetallurgy:molten_tin', 10),
         ]),
-        create.deploying('createdelightcore:incomplete_graviton_tube', [
+        cd_deploy('createdelightcore:incomplete_graviton_tube', [
           'createdelightcore:incomplete_graviton_tube',
           'createutilities:polished_amethyst',
         ]),
@@ -146,8 +146,7 @@ if (
       ])
       .id(id('item_application/ender_drawer'));
 
-    create
-      .deploying('createutilities:void_motor', [
+    cd_deploy('createutilities:void_motor', [
         'createutilities:void_casing',
         'createutilities:graviton_tube',
       ])

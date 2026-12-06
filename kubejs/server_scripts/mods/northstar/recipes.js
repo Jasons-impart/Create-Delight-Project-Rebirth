@@ -250,9 +250,9 @@ if (
       'alexscavesup:polymer_plate',
       'northstar:unfinished_circuit',
       (incomplete) => [
-        create.deploying(incomplete, [incomplete, 'northstar:polished_amethyst']),
-        create.deploying(incomplete, [incomplete, 'create:copper_sheet']),
-        create.deploying(incomplete, [incomplete, Ingredient.of('ae2:logic_processor')]),
+        cd_deploy(incomplete, [incomplete, 'northstar:polished_amethyst']),
+        cd_deploy(incomplete, [incomplete, 'create:copper_sheet']),
+        cd_deploy(incomplete, [incomplete, Ingredient.of('ae2:logic_processor')]),
         vintageimprovements.laser_cutting(incomplete, incomplete),
       ],
       1
@@ -263,9 +263,9 @@ if (
       'northstar:circuit',
       'northstar:unfinished_advanced_circuit',
       (incomplete) => [
-        create.deploying(incomplete, [incomplete, 'northstar:polished_lunar_sapphire']),
-        create.deploying(incomplete, [incomplete, 'northstar:martian_steel_sheet']),
-        create.deploying(incomplete, [
+        cd_deploy(incomplete, [incomplete, 'northstar:polished_lunar_sapphire']),
+        cd_deploy(incomplete, [incomplete, 'northstar:martian_steel_sheet']),
+        cd_deploy(incomplete, [
           incomplete,
           Ingredient.of('ae2omnicells:omni_link_processor'),
         ]),
@@ -279,9 +279,9 @@ if (
       'createdelightcore:steel_sheet',
       'northstar:unfinished_targeting_computer',
       (incomplete) => [
-        create.deploying(incomplete, [incomplete, 'northstar:polished_diamond']),
-        create.deploying(incomplete, [incomplete, 'northstar:circuit']),
-        create.deploying(incomplete, [incomplete, 'create_sa:heat_engine']),
+        cd_deploy(incomplete, [incomplete, 'northstar:polished_diamond']),
+        cd_deploy(incomplete, [incomplete, 'northstar:circuit']),
+        cd_deploy(incomplete, [incomplete, 'create_sa:heat_engine']),
         vintageimprovements.laser_cutting(incomplete, incomplete),
       ],
       1

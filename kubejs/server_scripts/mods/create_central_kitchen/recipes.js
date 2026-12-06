@@ -47,9 +47,9 @@ if (global.hasAllMods(['create_central_kitchen', 'create'])) {
       'create_central_kitchen:crafting/adzuki_bun_from_dough',
     ].forEach(removeIfPresent);
 
-    // 呃呃啊啊: create_central_kitchen:tomato_sauce fluid is missing for now.
+    // 呃呃啊啊: farmersdelight:tomato_sauce fluid is missing for now.
     // create
-    //   .mixing(Fluid.of('create_central_kitchen:tomato_sauce', 250), [
+    //   .mixing(Fluid.of('farmersdelight:tomato_sauce', 250), [
     //     Ingredient.of('#c:crops/tomato').withCount(2),
     //     'minecraft:sugar',
     //   ])
