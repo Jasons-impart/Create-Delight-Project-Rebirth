@@ -1,0 +1,18 @@
+{
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:barrier"
+                        }
+                    ],
+    "category":  "misc",
+    "neoforge:conditions":  [
+                                {
+                                    "type": "neoforge:false"
+                                }
+                            ],
+    "result":  {
+                   "id":  "minecraft:barrier",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shapeless"
+}
