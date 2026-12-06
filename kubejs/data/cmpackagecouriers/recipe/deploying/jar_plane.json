@@ -1,0 +1,13 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "minecraft:stone" },
+    { "item": "minecraft:stone" }
+  ],
+  "results": [
+    { "id": "minecraft:stone" }
+  ],
+  "neoforge:conditions": [
+    { "type": "neoforge:false" }
+  ]
+}

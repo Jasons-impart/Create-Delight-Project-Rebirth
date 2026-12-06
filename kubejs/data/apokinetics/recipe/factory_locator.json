@@ -1,0 +1,30 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ARA",
+    "SCS",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "create:brass_sheet"
+    },
+    "C": {
+      "item": "minecraft:compass"
+    },
+    "B": {
+      "item": "apokinetics:apokinetic_shard"
+    }
+  },
+  "result": {
+    "id": "apokinetics:factory_locator",
+    "count": 1
+  }
+}

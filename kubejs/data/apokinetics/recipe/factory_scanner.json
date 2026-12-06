@@ -1,0 +1,33 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ETE",
+    "PLP",
+    "BAB"
+  ],
+  "key": {
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "T": {
+      "item": "minecraft:spyglass"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "L": {
+      "item": "apokinetics:factory_locator"
+    },
+    "B": {
+      "item": "create:brass_sheet"
+    },
+    "A": {
+      "item": "apokinetics:apokinetic_shard"
+    }
+  },
+  "result": {
+    "id": "apokinetics:factory_scanner",
+    "count": 1
+  }
+}
