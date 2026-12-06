@@ -99,5 +99,20 @@
   "emi_group.createdelightcore.waystones": "Waystones",
   "emi_group.createdelightcore.covered_cables": "Covered Cables",
   "emi_group.createdelightcore.covered_dense_cables": "Covered Dense Cables",
-  "emi_group.createdelightcore.citadelup": "Citadel Up"
+  "emi_group.createdelightcore.citadelup": "Citadel Up",
+  "fluid.createdelightcore.inferior_livestock_genetic_culture": "Inferior Livestock Genetic Culture",
+  "fluid.createdelightcore.inferior_wildlife_genetic_culture": "Inferior Wildlife Genetic Culture",
+  "fluid.createdelightcore.normal_surface_hostile_genetic_culture": "Normal Surface Hostile Genetic Culture",
+  "fluid.createdelightcore.normal_undead_genetic_culture": "Normal Undead Genetic Culture",
+  "fluid.createdelightcore.normal_aquatic_genetic_culture": "Normal Aquatic Genetic Culture",
+  "fluid.createdelightcore.refined_nether_genetic_culture": "Refined Nether Genetic Culture",
+  "fluid.createdelightcore.refined_end_genetic_culture": "Refined End Genetic Culture",
+  "fluid.createdelightcore.refined_cave_genetic_culture": "Refined Cave Genetic Culture",
+  "fluid.createdelightcore.pure_rare_genetic_culture": "Pure Rare Creature Genetic Culture",
+  "fluid.createdelightcore.pure_anomaly_genetic_culture": "Pure Anomalous Genetic Culture",
+  "fluid.createdelightcore.pure_cataclysm_genetic_culture": "Pure Cataclysm Minion Genetic Culture",
+  "fluid.createdelightcore.flawless_rare_genetic_culture": "Flawless Rare Creature Genetic Culture",
+  "fluid.createdelightcore.flawless_anomaly_genetic_culture": "Flawless Anomalous Genetic Culture",
+  "fluid.createdelightcore.flawless_cataclysm_genetic_culture": "Flawless Cataclysm Minion Genetic Culture",
+  "fluid.createdelightcore.genetic_culture": "Genetic Culture"
 }
