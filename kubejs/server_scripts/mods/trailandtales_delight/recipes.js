@@ -22,8 +22,7 @@ if (
 
     remove_recipes_output(event, ['trailandtales_delight:ancient_coffee']);
 
-    create
-      .deploying('trailandtales_delight:cherry_cake', [
+    cd_deploy('trailandtales_delight:cherry_cake', [
         'minecraft:cake',
         'trailandtales_delight:cherry_petal',
       ])
@@ -64,11 +63,11 @@ if (
             'trailandtales_delight:lantern_fruit',
             Fluid.of('create_enchantment_industry:experience', 120),
           ]),
-          create.deploying('trailandtales_delight:lantern_fruit', [
+          cd_deploy('trailandtales_delight:lantern_fruit', [
             'trailandtales_delight:lantern_fruit',
             'minecraft:gold_block',
           ]),
-          create.deploying('trailandtales_delight:lantern_fruit', [
+          cd_deploy('trailandtales_delight:lantern_fruit', [
             'trailandtales_delight:lantern_fruit',
             'minecraft:gold_block',
           ]),

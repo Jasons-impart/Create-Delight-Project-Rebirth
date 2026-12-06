@@ -36,8 +36,7 @@ if (global.hasAllMods(['alexscavesup', 'create'])) {
       )
       .id(id('emptying/purple_soda_bottle'));
 
-    create
-      .deploying('alexscavesup:purple_soda_bottle_rocket', [
+    cd_deploy('alexscavesup:purple_soda_bottle_rocket', [
         'alexscavesup:purple_soda_bottle',
         Ingredient.of('#createdelightcore:mint_candy'),
       ])

@@ -68,12 +68,12 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('4x ae2:annihilation_core', 'createdelightcore:steel_sheet', [
-        create.deploying(incompleteAnnihilationCore, [incompleteAnnihilationCore, quartzGem]),
-        create.deploying(incompleteAnnihilationCore, [
+        cd_deploy(incompleteAnnihilationCore, [incompleteAnnihilationCore, quartzGem]),
+        cd_deploy(incompleteAnnihilationCore, [
           incompleteAnnihilationCore,
           'ae2:logic_processor',
         ]),
-        create.deploying(incompleteAnnihilationCore, [incompleteAnnihilationCore, fluixDust]),
+        cd_deploy(incompleteAnnihilationCore, [incompleteAnnihilationCore, fluixDust]),
       ])
       .transitionalItem(incompleteAnnihilationCore)
       .loops(1)
@@ -99,9 +99,9 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('4x ae2:formation_core', 'createdelightcore:steel_sheet', [
-        create.deploying(incompleteFormationCore, [incompleteFormationCore, certusQuartzGem]),
-        create.deploying(incompleteFormationCore, [incompleteFormationCore, 'ae2:logic_processor']),
-        create.deploying(incompleteFormationCore, [incompleteFormationCore, fluixDust]),
+        cd_deploy(incompleteFormationCore, [incompleteFormationCore, certusQuartzGem]),
+        cd_deploy(incompleteFormationCore, [incompleteFormationCore, 'ae2:logic_processor']),
+        cd_deploy(incompleteFormationCore, [incompleteFormationCore, fluixDust]),
       ])
       .transitionalItem(incompleteFormationCore)
       .loops(1)

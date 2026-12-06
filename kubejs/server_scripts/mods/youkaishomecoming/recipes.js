@@ -281,7 +281,7 @@ if (global.hasMod('youkaishomecoming')) {
             'ratatouille:cake_base',
             Fluid.of('butchercraft:blood_fluid'),
           ]),
-          create.deploying('ratatouille:cake_base', [
+          cd_deploy('ratatouille:cake_base', [
             'ratatouille:cake_base',
             'youkaishomecoming:flesh',
           ]),
@@ -476,16 +476,14 @@ if (global.hasMod('youkaishomecoming')) {
         ])
         .heated()
         .id(id('mixing/espresso_fluid'));
-      create
-        .deploying('youkaishomecoming:ristretto', [
+      cd_deploy('youkaishomecoming:ristretto', [
           'youkaishomecoming:espresso',
           'createcafe:coffee_grounds',
         ])
         .id(id('deploying/ristretto'));
     }
     if (global.hasMod('ratatouille')) {
-      create
-        .deploying('youkaishomecoming:mocha', [
+      cd_deploy('youkaishomecoming:mocha', [
           'youkaishomecoming:latte',
           'ratatouille:cocoa_powder',
         ])

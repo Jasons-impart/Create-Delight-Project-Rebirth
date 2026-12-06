@@ -53,7 +53,7 @@ if (
         .sequenced_assembly(
           initial,
           cfg.printed,
-          create.deploying(cfg.printed, [cfg.printed, redstoneDust])
+          cd_deploy(cfg.printed, [cfg.printed, redstoneDust])
         )
         .transitionalItem(cfg.printed)
         .loops(2)
@@ -63,7 +63,7 @@ if (
         .sequenced_assembly(
           initial,
           cfg.printed,
-          create.deploying(cfg.printed, [cfg.printed, 'createdelightcore:redstone_paste'])
+          cd_deploy(cfg.printed, [cfg.printed, 'createdelightcore:redstone_paste'])
         )
         .transitionalItem(cfg.printed)
         .loops(1)
@@ -77,8 +77,7 @@ if (
         .shapeless(inscribed, [initial, 'ae2:printed_silicon'])
         .id(id(`shapeless/${inscribed.split(':')[1]}`));
 
-      create
-        .deploying(inscribed, [initial, 'ae2:printed_silicon'])
+      cd_deploy(inscribed, [initial, 'ae2:printed_silicon'])
         .id(id(`deploying/${inscribed.split(':')[1]}`));
 
       vintageimprovements

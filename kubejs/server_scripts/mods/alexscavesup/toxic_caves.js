@@ -151,11 +151,11 @@ if (global.hasMod('alexscavesup') && global.hasMod('create')) {
     create
       .sequenced_assembly('3x alexscavesup:uranium_rod', 'alexscavesup:block_of_uranium', [
         create.pressing('alexscavesup:block_of_uranium', 'alexscavesup:block_of_uranium'),
-        create.deploying('alexscavesup:block_of_uranium', [
+        cd_deploy('alexscavesup:block_of_uranium', [
           'alexscavesup:block_of_uranium',
           'create:iron_sheet',
         ]),
-        create.deploying('alexscavesup:block_of_uranium', [
+        cd_deploy('alexscavesup:block_of_uranium', [
           'alexscavesup:block_of_uranium',
           'create:iron_sheet',
         ]),
@@ -200,11 +200,11 @@ if (global.hasAllMods(['alexscavesup', 'create', 'create_new_age', 'vintageimpro
           'create_new_age:incomplete_fuel',
           'create_new_age:incomplete_fuel'
         ),
-        create.deploying('create_new_age:incomplete_fuel', [
+        cd_deploy('create_new_age:incomplete_fuel', [
           'create_new_age:incomplete_fuel',
           'createdelightcore:carbon_plate',
         ]),
-        create.deploying('create_new_age:incomplete_fuel', [
+        cd_deploy('create_new_age:incomplete_fuel', [
           'create_new_age:incomplete_fuel',
           Ingredient.of('#createdelightcore:fission_fuel'),
         ]),
@@ -332,12 +332,12 @@ if (global.hasAllMods(['alexscavesup', 'create', 'bakeries'])) {
 
     create
       .sequenced_assembly('alexscavesup:spelunkie', 'bakeries:cut_cake_base', [
-        create.deploying('bakeries:cut_cake_base', [
+        cd_deploy('bakeries:cut_cake_base', [
           'bakeries:cut_cake_base',
           'alexscavesup:sulfur_dust',
         ]),
         create.pressing('bakeries:cut_cake_base', 'bakeries:cut_cake_base'),
-        create.deploying('bakeries:cut_cake_base', [
+        cd_deploy('bakeries:cut_cake_base', [
           'bakeries:cut_cake_base',
           Ingredient.of('#c:creams'),
         ]),
@@ -367,7 +367,7 @@ if (global.hasAllMods(['alexscavesup', 'create', 'bakeries', 'cosmopolitan'])) {
 
     create
       .sequenced_assembly('alexscavesup:spelunkie', 'bakeries:cut_cake_base', [
-        create.deploying('bakeries:cut_cake_base', [
+        cd_deploy('bakeries:cut_cake_base', [
           'bakeries:cut_cake_base',
           'alexscavesup:sulfur_dust',
         ]),
@@ -390,11 +390,11 @@ if (global.hasAllMods(['alexscavesup', 'create', 'luncheonmeatsdelight'])) {
 
     create
       .sequenced_assembly('alexscavesup:slam', 'luncheonmeatsdelight:luncheon_meat_can', [
-        create.deploying('luncheonmeatsdelight:luncheon_meat_can', [
+        cd_deploy('luncheonmeatsdelight:luncheon_meat_can', [
           'luncheonmeatsdelight:luncheon_meat_can',
           'alexscavesup:sulfur_dust',
         ]),
-        create.deploying('luncheonmeatsdelight:luncheon_meat_can', [
+        cd_deploy('luncheonmeatsdelight:luncheon_meat_can', [
           'luncheonmeatsdelight:luncheon_meat_can',
           'minecraft:bone_meal',
         ]),

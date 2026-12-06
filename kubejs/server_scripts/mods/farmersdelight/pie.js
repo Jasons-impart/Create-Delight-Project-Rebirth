@@ -64,8 +64,7 @@ if (global.hasAllMods(['farmersdelight', 'create', 'createdelightcore'])) {
         ])
         .id(id('crafting/sculk_catalyst_pie_crust'));
 
-      create
-        .deploying('silentsdelight:sculk_catalyst_pie', [
+      cd_deploy('silentsdelight:sculk_catalyst_pie', [
           'silentsdelight:sculk_catalyst_pie_crust',
           Ingredient.of('#createdelightcore:sculk_food_root'),
         ])
@@ -151,7 +150,7 @@ if (global.hasAllMods(['farmersdelight', 'create', 'createdelightcore'])) {
       [
         Ingredient.of('#c:eggs'),
         'minecraft:sugar',
-        Ingredient.of('#c:milk'),
+        Ingredient.of('#c:drinks/milk'),
         'fruitsdelight:fig',
         'farmersdelight:pie_crust',
         'fruitsdelight:fig',
@@ -165,7 +164,7 @@ if (global.hasAllMods(['farmersdelight', 'create', 'createdelightcore'])) {
       [
         Ingredient.of('#c:eggs'),
         'minecraft:sugar',
-        Ingredient.of('#c:milk'),
+        Ingredient.of('#c:drinks/milk'),
         'fruitsdelight:lemon_slice',
         'farmersdelight:pie_crust',
         'fruitsdelight:lemon_slice',

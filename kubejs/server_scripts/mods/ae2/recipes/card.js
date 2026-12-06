@@ -18,15 +18,15 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly(Item.of('ae2:basic_card', 8), 'ae2:calculation_processor', [
-        create.deploying(incompleteBasicCard, [
+        cd_deploy(incompleteBasicCard, [
           incompleteBasicCard,
           Ingredient.of('#c:ingots/gold'),
         ]),
-        create.deploying(incompleteBasicCard, [
+        cd_deploy(incompleteBasicCard, [
           incompleteBasicCard,
           Ingredient.of('#c:ingots/steel'),
         ]),
-        create.deploying(incompleteBasicCard, [
+        cd_deploy(incompleteBasicCard, [
           incompleteBasicCard,
           Ingredient.of('#c:dusts/redstone'),
         ]),
@@ -47,15 +47,15 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly(Item.of('ae2:advanced_card', 8), 'ae2:calculation_processor', [
-        create.deploying(incompleteAdvancedCard, [
+        cd_deploy(incompleteAdvancedCard, [
           incompleteAdvancedCard,
           Ingredient.of('#c:gems/diamond'),
         ]),
-        create.deploying(incompleteAdvancedCard, [
+        cd_deploy(incompleteAdvancedCard, [
           incompleteAdvancedCard,
           Ingredient.of('#c:ingots/steel'),
         ]),
-        create.deploying(incompleteAdvancedCard, [
+        cd_deploy(incompleteAdvancedCard, [
           incompleteAdvancedCard,
           Ingredient.of('#c:dusts/redstone'),
         ]),

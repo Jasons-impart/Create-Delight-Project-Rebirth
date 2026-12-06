@@ -54,15 +54,15 @@ if (global.hasAllMods(['createaddition', 'create', 'create_sa', 'vintageimprovem
         vintageimprovements.curving('createdelightcore:incompleted_modular_accumulator', [
           'createdelightcore:incompleted_modular_accumulator',
         ]),
-        create.deploying('createdelightcore:incompleted_modular_accumulator', [
+        cd_deploy('createdelightcore:incompleted_modular_accumulator', [
           'createdelightcore:incompleted_modular_accumulator',
           Ingredient.of('#c:wires/electric'),
         ]),
-        create.deploying('createdelightcore:incompleted_modular_accumulator', [
+        cd_deploy('createdelightcore:incompleted_modular_accumulator', [
           'createdelightcore:incompleted_modular_accumulator',
           'createaddition:capacitor',
         ]),
-        create.deploying('createdelightcore:incompleted_modular_accumulator', [
+        cd_deploy('createdelightcore:incompleted_modular_accumulator', [
           'createdelightcore:incompleted_modular_accumulator',
           'create:brass_sheet',
         ]),
@@ -73,15 +73,15 @@ if (global.hasAllMods(['createaddition', 'create', 'create_sa', 'vintageimprovem
 
     create
       .sequenced_assembly('createaddition:alternator', 'createaddition:copper_spool', [
-        create.deploying('createdelightcore:incomplete_alternator', [
+        cd_deploy('createdelightcore:incomplete_alternator', [
           'createdelightcore:incomplete_alternator',
           'create_sa:copper_magnet',
         ]),
-        create.deploying('createdelightcore:incomplete_alternator', [
+        cd_deploy('createdelightcore:incomplete_alternator', [
           'createdelightcore:incomplete_alternator',
           'createaddition:iron_rod',
         ]),
-        create.deploying('createdelightcore:incomplete_alternator', [
+        cd_deploy('createdelightcore:incomplete_alternator', [
           'createdelightcore:incomplete_alternator',
           'createaddition:copper_wire',
         ]),
@@ -92,15 +92,15 @@ if (global.hasAllMods(['createaddition', 'create', 'create_sa', 'vintageimprovem
 
     create
       .sequenced_assembly('createaddition:electric_motor', 'create_sa:copper_magnet', [
-        create.deploying('createdelightcore:incomplete_electric_motor', [
+        cd_deploy('createdelightcore:incomplete_electric_motor', [
           'createdelightcore:incomplete_electric_motor',
           'createaddition:copper_spool',
         ]),
-        create.deploying('createdelightcore:incomplete_electric_motor', [
+        cd_deploy('createdelightcore:incomplete_electric_motor', [
           'createdelightcore:incomplete_electric_motor',
           'createaddition:iron_rod',
         ]),
-        create.deploying('createdelightcore:incomplete_electric_motor', [
+        cd_deploy('createdelightcore:incomplete_electric_motor', [
           'createdelightcore:incomplete_electric_motor',
           'createaddition:copper_wire',
         ]),
@@ -128,7 +128,7 @@ if (global.hasAllMods(['createaddition', 'create', 'create_sa', 'vintageimprovem
     ].forEach((spool) => {
       create
         .sequenced_assembly(spool[0], 'createaddition:spool', [
-          create.deploying('createaddition:spool', ['createaddition:spool', spool[1]]),
+          cd_deploy('createaddition:spool', ['createaddition:spool', spool[1]]),
         ])
         .transitionalItem('createaddition:spool')
         .loops(2)

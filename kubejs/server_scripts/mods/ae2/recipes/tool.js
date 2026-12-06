@@ -10,15 +10,15 @@ if (global.hasAllMods(['ae2', 'create', 'createmetallurgy'])) {
 
     create
       .sequenced_assembly('ae2:entropy_manipulator', '#c:rods/iron', [
-        create.deploying(incompleteEntropyManipulator, [
+        cd_deploy(incompleteEntropyManipulator, [
           incompleteEntropyManipulator,
           'ae2:energy_cell',
         ]),
-        create.deploying(incompleteEntropyManipulator, [
+        cd_deploy(incompleteEntropyManipulator, [
           incompleteEntropyManipulator,
           'ae2:engineering_processor',
         ]),
-        create.deploying(incompleteEntropyManipulator, [
+        cd_deploy(incompleteEntropyManipulator, [
           incompleteEntropyManipulator,
           'ae2:fluix_crystal',
         ]),
@@ -30,7 +30,7 @@ if (global.hasAllMods(['ae2', 'create', 'createmetallurgy'])) {
 
     create
       .sequenced_assembly('ae2:charged_staff', '#c:rods/iron', [
-        create.deploying(incompleteChargedStaff, [
+        cd_deploy(incompleteChargedStaff, [
           incompleteChargedStaff,
           'ae2:charged_certus_quartz_crystal',
         ]),
