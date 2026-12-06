@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
-  "loader": "neoforge:separate_transforms",
+  "loader": "c:separate_transforms",
   "base": {
     "parent": "vintagedelight:item/hat/purple_chefs_hat_3d"
   },
