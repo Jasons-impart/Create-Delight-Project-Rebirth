@@ -1,0 +1,36 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "components": {
+        "minecraft:custom_data": {
+          "berrySyrupFlavor": "spicy"
+        }
+      },
+      "items": [
+        "cosmopolitan:berry_syrup_bottle"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "type": "fluid_stack",
+      "id": "cosmopolitan:berry_syrup_spicy",
+      "amount": 250
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ]
+}

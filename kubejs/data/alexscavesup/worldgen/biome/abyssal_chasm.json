@@ -1,0 +1,182 @@
+{
+  "carvers": {
+  },
+  "downfall": 0.5,
+  "effects": {
+    "ambient_sound": "alexscavesup:abyssal_chasm_ambience",
+    "additions_sound": {
+      "sound": "alexscavesup:abyssal_chasm_ambience_additions",
+      "tick_chance": 0.01
+    },
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "alexscavesup:abyssal_chasm_ambience_mood",
+      "tick_delay": 6000
+    },
+    "fog_color": 3884,
+    "music": {
+      "max_delay": 24000,
+      "min_delay": 12000,
+      "replace_current_music": false,
+      "sound": "alexscavesup:abyssal_chasm_music"
+    },
+    "sky_color": 8103167,
+    "water_color": 5451,
+    "water_fog_color": 3623
+  },
+  "has_precipitation": true,
+  "features": [
+    [],
+    [],
+    [
+      "alexscavesup:abyssal_boulder"
+    ],
+    [
+      "alexscavesup:black_vent",
+      "alexscavesup:whalefall"
+    ],
+    [
+      "alexscavesup:deep_one_ruins"
+    ],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_granite_upper",
+      "minecraft:ore_granite_lower",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_diorite_lower",
+      "minecraft:ore_andesite_upper",
+      "minecraft:ore_andesite_lower",
+      "minecraft:ore_tuff",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "minecraft:ore_copper",
+      "minecraft:underwater_magma",
+      "minecraft:disk_sand",
+      "minecraft:disk_clay",
+      "minecraft:disk_gravel"
+    ],
+    [],
+    [
+    ],
+    [
+      "alexscavesup:tube_worm",
+      "alexscavesup:mussel",
+      "alexscavesup:ping_pong_sponge",
+      "alexscavesup:dusk_anemone",
+      "alexscavesup:twilight_anemone",
+      "alexscavesup:midnight_anemone",
+      "minecraft:flower_default",
+      "minecraft:patch_grass_badlands",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_pumpkin"
+    ],
+    [
+      "minecraft:freeze_top_layer",
+      "alexscavesup:fill_in_bubbles_with_water"
+    ]
+  ],
+  "spawn_costs": {
+    "alexscavesup:gossamer_worm": { "charge": 0.25, "energy_budget": 1.0 },
+    "alexscavesup:hullbreaker": { "charge": 0.5, "energy_budget": 1.0 }
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "alexscavesup:deep_one_mage",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 2
+      },
+      {
+        "type": "alexscavesup:deep_one_knight",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 4
+      },
+      {
+        "type": "alexscavesup:deep_one",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 8
+      }
+    ],
+    "underground_water_creature": [
+      {
+        "type": "alexscavesup:gossamer_worm",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 100
+      },
+      {
+        "type": "alexscavesup:hullbreaker",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 20
+      }
+    ],
+    "water_ambient": [
+      {
+        "type": "alexscavesup:lanternfish",
+        "maxCount": 20,
+        "minCount": 15,
+        "weight": 100
+      }
+    ],
+    "water_creature": [
+      {
+        "type": "minecraft:squid",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 1
+      },
+      {
+        "type": "minecraft:dolphin",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 1
+      }
+    ],
+    "alexscavesup:deep_sea_creature": [
+      {
+        "type": "alexscavesup:tripodfish",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 40
+      },
+      {
+        "type": "alexscavesup:sea_pig",
+        "maxCount": 4,
+        "minCount": 3,
+        "weight": 50
+      },
+      {
+        "type": "alexscavesup:gossamer_worm",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 20
+      }
+    ]
+  },
+  "temperature": 0.5
+}

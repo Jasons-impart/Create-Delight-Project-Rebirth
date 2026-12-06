@@ -1,0 +1,17 @@
+{
+  "fluid": {
+    "amount": 125,
+    "fluid": "fruitsdelight:pineapple_jam"
+  },
+  "result": {
+    "id": "fruitsdelight:pineapple_jelly",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "fruitsdelight",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "someassemblyrequired:sandwich_spouting"
+}
