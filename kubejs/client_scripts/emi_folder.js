@@ -226,6 +226,7 @@ const CREATED_DELIGHT_BUCKETS = [
   'createdelightcore:malice_solution_bucket',
 ];
 
+if (Platform.isLoaded('emi')) {
 RecipeViewerEvents.fold((event) => {
   const options = { spread: 4, color: 'rainbow' };
   const fold = (key, filter) => event.fold(groupId(key), groupName(key), filter, options);
@@ -282,3 +283,4 @@ RecipeViewerEvents.fold((event) => {
   foldIds('createdelightcore_buckets', CREATED_DELIGHT_BUCKETS);
   COLOR_FOLD_SAMPLES.forEach((sample) => foldIds(colorFamilyKey(sample), colorFamilyIds(sample)));
 });
+}
