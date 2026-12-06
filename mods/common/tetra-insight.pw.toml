@@ -1,0 +1,9 @@
+name = "Tetra Insight"
+filename = "tetra_insight-1.21-1.21.1-0.1.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetra_insight-1.21-1.21.1-0.1.6.jar"
+hash-format = "sha256"
+hash = "c7449e15650c13e98f5a53fb24505d1025874db3483dd595f89908d539be6a8f"
+mode = "url"

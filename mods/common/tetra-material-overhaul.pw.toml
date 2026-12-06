@@ -1,0 +1,9 @@
+name = "Tetra Material Overhaul"
+filename = "tetra_material_overhaul-1.21-1.21.1-6.9.0-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetra_material_overhaul-1.21-1.21.1-6.9.0-1.0.1.jar"
+hash-format = "sha256"
+hash = "01d22d1bee5662b728573f28b7549887e272ca0cd4e688ea87988304104af4a1"
+mode = "url"
