@@ -1,4 +1,4 @@
-{
+﻿{
   "type": "create:sequenced_assembly",
   "ingredient": {
     "item": "minecraft:leather"
@@ -7,7 +7,6 @@
   "results": [
     {
       "chance": 100.0,
-      "count": 3,
       "id": "minecraft:book"
     }
   ],
@@ -24,9 +23,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_book"
-          }
+          "id": "create_sa:incomplete_book"
         }
       ]
     }

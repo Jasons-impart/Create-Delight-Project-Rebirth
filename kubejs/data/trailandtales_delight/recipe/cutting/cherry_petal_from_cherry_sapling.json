@@ -1,25 +1,25 @@
 {
-    "type":  "farmersdelight:cutting",
-    "ingredients":  [
-                        {
-                            "item":  "minecraft:cherry_sapling"
-                        }
-                    ],
-    "result":  [
-                   {
-                       "item":  {
-                                    "id":  "trailandtales_delight:cherry_petal",
-                                    "count":  4
-                                }
-                   },
-                   {
-                       "item":  {
-                                    "count":  1,
-                                    "id":  "minecraft:stick"
-                                }
-                   }
-               ],
-    "tool":  {
-                 "tag":  "c:tools/knife"
-             }
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:cherry_sapling"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": {
+        "id": "trailandtales_delight:cherry_petal"
+      }
+    },
+    {
+      "count": 1,
+      "item": {
+        "id": "minecraft:stick"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
 }

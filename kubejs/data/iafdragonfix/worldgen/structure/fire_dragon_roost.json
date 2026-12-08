@@ -1,0 +1,7 @@
+{
+  "type": "iceandfire:fire_dragon_roost",
+  "biomes": "#iafdragonfix:has_fire_dragon_roost",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}
