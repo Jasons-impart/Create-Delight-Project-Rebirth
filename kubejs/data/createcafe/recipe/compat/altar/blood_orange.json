@@ -7,10 +7,10 @@
   ],
   "type": "bloodmagic:altar",
   "input": {
-    "tag": "forge:fruits/orange"
+    "tag": "c:fruits/orange"
   },
   "output": {
-    "item": "createcafe:blood_orange"
+    "id": "createcafe:blood_orange"
   },
   "upgradeLevel": 0,
   "altarSyphon": 1000,

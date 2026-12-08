@@ -1,4 +1,4 @@
-{
+﻿{
   "type": "create:sequenced_assembly",
   "ingredient": {
     "tag": "c:plates/copper"
@@ -33,9 +33,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_hydraulic_engine"
-          }
+          "id": "create_sa:incomplete_hydraulic_engine"
         }
       ]
     },
@@ -48,9 +46,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_hydraulic_engine"
-          }
+          "id": "create_sa:incomplete_hydraulic_engine"
         }
       ]
     },
@@ -63,9 +59,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_hydraulic_engine"
-          }
+          "id": "create_sa:incomplete_hydraulic_engine"
         }
       ]
     }
