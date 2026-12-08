@@ -1,31 +1,167 @@
-{
-  "parent": "create:base/processing_with_time",
+﻿{
   "hidden": false,
   "keys": [
     {
+      "name": "results",
+      "role": "output",
       "type": {
-        "type": "int"
+        "type": "list",
+        "component": {
+          "type": "either",
+          "left": "fluid_stack",
+          "right": {
+            "type": "either",
+            "left": "create:processing_output",
+            "right": {
+              "type": "custom_object",
+              "keys": [
+                {
+                  "name": "item",
+                  "component": "item_stack"
+                },
+                {
+                  "name": "count",
+                  "component": "int",
+                  "optional": true
+                },
+                {
+                  "name": "chance",
+                  "component": "float",
+                  "optional": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": {
+          "type": "either",
+          "left": "create:sized_fluid_ingredient",
+          "right": {
+            "type": "either",
+            "left": "ingredient",
+            "right": {
+              "type": "either",
+              "left": {
+                "type": "custom_object",
+                "keys": [
+                  {
+                    "name": "type",
+                    "component": "string"
+                  },
+                  {
+                    "name": "fluid",
+                    "component": "string"
+                  },
+                  {
+                    "name": "amount",
+                    "component": "int"
+                  },
+                  {
+                    "name": "components",
+                    "component": "ignore",
+                    "optional": true
+                  }
+                ]
+              },
+              "right": {
+                "type": "custom_object",
+                "keys": [
+                  {
+                    "name": "type",
+                    "component": "string"
+                  },
+                  {
+                    "name": "fluid_tag",
+                    "component": "string"
+                  },
+                  {
+                    "name": "amount",
+                    "component": "int"
+                  },
+                  {
+                    "name": "components",
+                    "component": "ignore",
+                    "optional": true
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "spread": {
+          "type": "either",
+          "left": "ignore",
+          "right": "sized_ingredient"
+        }
+      }
+    },
+    {
+      "name": "processing_time",
+      "role": "input",
+      "type": "ticks",
+      "optional": 100
+    },
+    {
+      "name": "heat_requirement",
+      "role": "input",
+      "type": "create:heat_condition",
+      "optional": "none",
+      "excluded": true
+    },
+    {
+      "name": "secondary_fluid_input",
+      "type": {
+        "type": "either",
+        "left": {
+          "type": "int"
+        },
+        "right": "fluid_stack"
       },
-      "alternative_names": [
-        "secondary_fluid_output",
-        "secondaryFluidOutput"
-      ],
-      "name": "secondary_fluid_output",
       "optional": -1
     },
     {
+      "name": "secondary_fluid_output",
+      "type": {
+        "type": "either",
+        "left": {
+          "type": "int"
+        },
+        "right": "fluid_stack"
+      },
+      "optional": -1
+    },
+    {
+      "name": "energy",
       "type": {
         "type": "int"
       },
       "alternative_names": [
-        "secondary_fluid_input",
-        "secondaryFluidInput"
+        "max_charge_rate",
+        "maxChargeRate"
       ],
-      "name": "secondary_fluid_input",
-      "optional": -1
+      "optional": 0
     }
   ],
-  "merge": {
-    "keys": true
+  "unique": [
+    "results"
+  ],
+  "functions": {
+    "heated": {
+      "type": "set",
+      "key": "heat_requirement",
+      "value": "heated"
+    },
+    "superheated": {
+      "type": "set",
+      "key": "heat_requirement",
+      "value": "superheated"
+    }
   }
 }
