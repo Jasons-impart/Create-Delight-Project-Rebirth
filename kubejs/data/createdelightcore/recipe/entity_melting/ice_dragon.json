@@ -1,0 +1,14 @@
+﻿{
+  "type": "createmetallurgy:entity_melting",
+  "entity": {
+    "type": "iceandfire:ice_dragon",
+    "damage": 4
+  },
+  "minHeatRequirement": 9,
+  "results": [
+    {
+      "amount": 5000,
+      "id": "createdelightcore:ice_dragon_blood"
+    }
+  ]
+}
