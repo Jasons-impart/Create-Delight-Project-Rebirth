@@ -1,9 +1,9 @@
 name = "Create Delight Core"
-filename = "createdelightcore-2.0.0.7.jar"
+filename = "createdelightcore-2.0.0.7-fix.jar"
 side = "both"
 
 [download]
-url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/createdelightcore-2.0.0.7.jar"
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/createdelightcore-2.0.0.7-fix.jar"
 hash-format = "sha256"
-hash = "168e8ba5484be499adc812504c3ed31633ac5bd8667f601128e2a9a18f0003e3"
+hash = "e6bbbe5af667f37d14fe02520857eb7e4e83f895a988874794748a769a6289f4"
 mode = "url"
