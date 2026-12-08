@@ -296,11 +296,11 @@ if (
             'createmetallurgy:incomplete_industrial_crucible',
             'createmetallurgy:incomplete_industrial_crucible'
           ),
-          create.deploying('createmetallurgy:incomplete_industrial_crucible', [
+          cd_deploy('createmetallurgy:incomplete_industrial_crucible', [
             'createmetallurgy:incomplete_industrial_crucible',
             'createmetallurgy:refractory_mortar',
           ]),
-          create.deploying('createmetallurgy:incomplete_industrial_crucible', [
+          cd_deploy('createmetallurgy:incomplete_industrial_crucible', [
             'createmetallurgy:incomplete_industrial_crucible',
             Ingredient.of('#c:plates/obdurium'),
           ]),
