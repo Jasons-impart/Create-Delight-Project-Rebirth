@@ -10,7 +10,7 @@
     "item": "minecraft:sweet_berries"
   },
   "output": {
-    "item": "createcafe:mana_berries"
+    "id": "createcafe:mana_berries"
   },
   "mana": 40
 }

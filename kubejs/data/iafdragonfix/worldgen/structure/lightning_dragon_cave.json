@@ -1,0 +1,6 @@
+{
+  "type": "iceandfire:lightning_dragon_cave",
+  "biomes": "#iafdragonfix:has_lightning_dragon_cave",
+  "spawn_overrides": {},
+  "step": "underground_structures"
+}

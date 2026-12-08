@@ -1,4 +1,4 @@
-{
+﻿{
   "type": "create:sequenced_assembly",
   "ingredient": {
     "tag": "c:plates/brass"
@@ -31,9 +31,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_steam_engine"
-          }
+          "id": "create_sa:incomplete_steam_engine"
         }
       ]
     },
@@ -49,9 +47,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_steam_engine"
-          }
+          "id": "create_sa:incomplete_steam_engine"
         }
       ]
     },
@@ -67,9 +63,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_steam_engine"
-          }
+          "id": "create_sa:incomplete_steam_engine"
         }
       ]
     },
@@ -85,9 +79,7 @@
       ],
       "results": [
         {
-          "item": {
-            "id": "create_sa:incomplete_steam_engine"
-          }
+          "id": "create_sa:incomplete_steam_engine"
         }
       ]
     }
