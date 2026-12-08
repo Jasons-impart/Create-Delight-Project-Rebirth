@@ -1,0 +1,9 @@
+name = "Tetra View"
+filename = "tetra_view-1.21-1.21.1-6.9.0-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetra_view-1.21-1.21.1-6.9.0-1.0.2.jar"
+hash-format = "sha256"
+hash = "814090d69d96f902a6d5028506f0872dd26c13981de484fa00affee176922134"
+mode = "url"

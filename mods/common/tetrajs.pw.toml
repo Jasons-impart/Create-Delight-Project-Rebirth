@@ -1,0 +1,9 @@
+name = "TetraJS"
+filename = "tetrajs-1.21-1.21.1-2001-6.9.0-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetrajs-1.21-1.21.1-2001-6.9.0-1.0.2.jar"
+hash-format = "sha256"
+hash = "a1d282bcdf038cd42c1cf855a91d436b55d2211f83ba51fb7cf9ec2a8968d97b"
+mode = "url"
