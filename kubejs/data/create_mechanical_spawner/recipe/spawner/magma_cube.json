@@ -1,0 +1,1 @@
+{"type": "create_mechanical_spawner:spawner", "input": {"amount": 100, "fluid": "create_mechanical_spawner:spawn_fluid_magma_cube"}, "output": "minecraft:magma_cube", "processingTime": 2500}
