@@ -1,0 +1,82 @@
+[
+  {
+    "predicate": {
+      "items": []
+    },
+    "item": "tetra:modular_double",
+    "modules": {
+      "double/head_left": [
+        "double/basic_axe_left",
+        "basic_axe/steeleaf"
+      ],
+      "double/head_right": [
+        "double/butt_right",
+        "butt/steeleaf"
+      ],
+      "double/handle": [
+        "double/basic_handle",
+        "basic_handle/stick"
+      ]
+    }
+  },
+  {
+    "predicate": {
+      "items": []
+    },
+    "item": "tetra:modular_double",
+    "modules": {
+      "double/head_left": [
+        "double/hoe_left",
+        "hoe/steeleaf"
+      ],
+      "double/head_right": [
+        "double/butt_right",
+        "butt/steeleaf"
+      ],
+      "double/handle": [
+        "double/basic_handle",
+        "basic_handle/stick"
+      ]
+    }
+  },
+  {
+    "predicate": {
+      "items": []
+    },
+    "item": "tetra:modular_single",
+    "modules": {
+      "single/head": [
+        "single/basic_shovel",
+        "basic_shovel/steeleaf"
+      ],
+      "single/handle": [
+        "single/basic_handle",
+        "basic_handle/stick"
+      ]
+    }
+  },
+  {
+    "predicate": {
+      "items": []
+    },
+    "item": "tetra:modular_sword",
+    "modules": {
+      "sword/blade": [
+        "sword/basic_blade",
+        "basic_blade/steeleaf"
+      ],
+      "sword/hilt": [
+        "sword/basic_hilt",
+        "basic_hilt/stick"
+      ],
+      "sword/pommel": [
+        "sword/decorative_pommel",
+        "decorative_pommel/steeleaf"
+      ],
+      "sword/guard": [
+        "sword/makeshift_guard",
+        "makeshift_guard/steeleaf"
+      ]
+    }
+  }
+]

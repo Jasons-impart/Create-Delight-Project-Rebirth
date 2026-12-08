@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "mmt_glove/base_glove"
+  ],
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:disabled_mod_goety"
+  },
+  "outcomes": []
+}

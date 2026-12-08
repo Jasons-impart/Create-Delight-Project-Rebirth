@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "sword/blade"
+  ],
+  "conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}
