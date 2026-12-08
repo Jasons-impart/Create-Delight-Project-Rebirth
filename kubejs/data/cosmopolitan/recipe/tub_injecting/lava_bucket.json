@@ -1,0 +1,26 @@
+﻿{
+  "type": "cosmopolitan:tub_injecting",
+  "ingredient": {
+    "item": "minecraft:lava_bucket"
+  },
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:bucket"
+    },
+    {
+      "id": "minecraft:lava",
+      "amount": 1000
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:lava_bucket"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:bucket"
+    }
+  ]
+}
