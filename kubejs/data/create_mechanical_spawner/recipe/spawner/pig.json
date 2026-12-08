@@ -1,0 +1,1 @@
+{"type": "create_mechanical_spawner:spawner", "input": {"amount": 100, "fluid": "create_mechanical_spawner:spawn_fluid_pig"}, "output": "minecraft:pig", "processingTime": 1500}

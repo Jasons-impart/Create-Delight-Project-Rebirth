@@ -1,0 +1,1 @@
+{"type": "create_mechanical_spawner:spawner", "input": {"amount": 100, "fluid": "create_mechanical_spawner:spawn_fluid_panda"}, "output": "minecraft:panda", "processingTime": 4000}

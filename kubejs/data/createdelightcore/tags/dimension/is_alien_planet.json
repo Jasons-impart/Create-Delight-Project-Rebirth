@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "northstar:europa",
+    "northstar:europa_orbit",
+    "northstar:jupiter_orbit",
+    "createdelightcore:lunar_farside"
+  ]
+}

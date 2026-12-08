@@ -1,0 +1,21 @@
+{
+  "type": "vintageimprovements:laser_cutting",
+  "ingredients": [
+    {
+      "tag": "c:glass/cyan"
+    }
+  ],
+  "results": [
+    {
+      "count": 6,
+      "id": "minecraft:cyan_stained_glass_pane"
+    }
+  ],
+  "energy": 2000,
+  "max_charge_rate": 50,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "vintageimprovements:pressurizing",
+  "secondary_fluid_output": {
+    "id": "vintageimprovements:sulfur_dioxide",
+    "amount": 1000
+  },
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:gems/sulfur"
+    }
+  ],
+  "results": [],
+  "processing_time": 600,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}
