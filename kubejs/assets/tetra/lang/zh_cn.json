@@ -110,5 +110,6 @@
   "tetra.stats.createdelightcore:lightning_dragon_restraint.tooltip_short": "对电龙造成额外伤害。",
   "tetra.module.single/pale_steel_needle.item_name": "苍白蜂钢织针",
   "tetra.module.single/pale_steel_needle.name": "苍白蜂钢织针",
-  "tetra.variant.pale_steel_needle/pale_steel_needle": "苍白蜂钢织针"
+  "tetra.variant.pale_steel_needle/pale_steel_needle": "苍白蜂钢织针",
+  "item.tetra.pale_steel_needle": "苍钢针"
 }

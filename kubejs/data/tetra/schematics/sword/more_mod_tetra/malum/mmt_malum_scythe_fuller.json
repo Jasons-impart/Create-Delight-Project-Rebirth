@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "sword/fuller"
+  ],
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:disabled_mod_malum"
+  },
+  "outcomes": []
+}
