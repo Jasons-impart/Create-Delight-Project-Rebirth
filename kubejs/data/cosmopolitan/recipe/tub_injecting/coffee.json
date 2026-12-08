@@ -1,0 +1,30 @@
+﻿{
+  "type": "cosmopolitan:tub_injecting",
+  "ingredient": {
+    "item": "farmersrespite:coffee"
+  },
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "farmersrespite:coffee",
+      "amount": 250
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "farmersrespite:coffee"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersrespite"
+    }
+  ]
+}
