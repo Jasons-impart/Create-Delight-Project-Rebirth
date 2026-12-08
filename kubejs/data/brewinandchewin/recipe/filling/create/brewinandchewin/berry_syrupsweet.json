@@ -1,0 +1,33 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "cosmopolitan:berry_syrup"
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:berry_syrup_bottle",
+      "components": {
+        "minecraft:custom_data": {
+          "berrySyrupFlavor": "sweet"
+        }
+      }
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ]
+}
