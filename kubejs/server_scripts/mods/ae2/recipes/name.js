@@ -68,19 +68,10 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('2x ae2:pattern_provider', 'createdelightcore:iron_casing', [
-        create.deploying(incompletePatternProvider, [
-          incompletePatternProvider,
-          'create:factory_gauge',
-        ]),
-        create.deploying(incompletePatternProvider, [
-          incompletePatternProvider,
-          'ae2:annihilation_core',
-        ]),
-        create.deploying(incompletePatternProvider, [
-          incompletePatternProvider,
-          'ae2:formation_core',
-        ]),
-        create.deploying(incompletePatternProvider, [incompletePatternProvider, obduriumPlate]),
+        cd_deploy(incompletePatternProvider, [incompletePatternProvider, 'create:factory_gauge']),
+        cd_deploy(incompletePatternProvider, [incompletePatternProvider, 'ae2:annihilation_core']),
+        cd_deploy(incompletePatternProvider, [incompletePatternProvider, 'ae2:formation_core']),
+        cd_deploy(incompletePatternProvider, [incompletePatternProvider, obduriumPlate]),
       ])
       .loops(1)
       .transitionalItem(incompletePatternProvider)
@@ -88,16 +79,16 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('2x ae2:molecular_assembler', 'createdelightcore:iron_casing', [
-        create.deploying(incompleteMolecularAssembler, [incompleteMolecularAssembler, quartzGlass]),
-        create.deploying(incompleteMolecularAssembler, [
+        cd_deploy(incompleteMolecularAssembler, [incompleteMolecularAssembler, quartzGlass]),
+        cd_deploy(incompleteMolecularAssembler, [
           incompleteMolecularAssembler,
           'minecraft:crafting_table',
         ]),
-        create.deploying(incompleteMolecularAssembler, [
+        cd_deploy(incompleteMolecularAssembler, [
           incompleteMolecularAssembler,
           'ae2:annihilation_core',
         ]),
-        create.deploying(incompleteMolecularAssembler, [
+        cd_deploy(incompleteMolecularAssembler, [
           incompleteMolecularAssembler,
           'ae2:formation_core',
         ]),
@@ -114,9 +105,9 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('2x ae2:interface', 'createdelightcore:iron_casing', [
-        create.deploying(incompleteInterface, [incompleteInterface, glassBlock]),
-        create.deploying(incompleteInterface, [incompleteInterface, 'ae2:annihilation_core']),
-        create.deploying(incompleteInterface, [incompleteInterface, 'ae2:formation_core']),
+        cd_deploy(incompleteInterface, [incompleteInterface, glassBlock]),
+        cd_deploy(incompleteInterface, [incompleteInterface, 'ae2:annihilation_core']),
+        cd_deploy(incompleteInterface, [incompleteInterface, 'ae2:formation_core']),
       ])
       .loops(1)
       .transitionalItem(incompleteInterface)
@@ -130,12 +121,9 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('2x ae2:me_p2p_tunnel', '#c:ingots/iron', [
-        create.deploying(incompleteMeP2pTunnel, [
-          incompleteMeP2pTunnel,
-          'ae2:engineering_processor',
-        ]),
-        create.deploying(incompleteMeP2pTunnel, [incompleteMeP2pTunnel, 'ae2:singularity']),
-        create.deploying(incompleteMeP2pTunnel, [incompleteMeP2pTunnel, fluixGem]),
+        cd_deploy(incompleteMeP2pTunnel, [incompleteMeP2pTunnel, 'ae2:engineering_processor']),
+        cd_deploy(incompleteMeP2pTunnel, [incompleteMeP2pTunnel, 'ae2:singularity']),
+        cd_deploy(incompleteMeP2pTunnel, [incompleteMeP2pTunnel, fluixGem]),
       ])
       .transitionalItem(incompleteMeP2pTunnel)
       .loops(1)
@@ -166,11 +154,11 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('ae2:controller', 'createdelightcore:sky_steel_casing', [
-        create.deploying(incompleteController, [incompleteController, skySteelBlock]),
-        create.deploying(incompleteController, [incompleteController, fluixGem]),
-        create.deploying(incompleteController, [incompleteController, 'ae2:engineering_processor']),
-        create.deploying(incompleteController, [incompleteController, fluixGem]),
-        create.deploying(incompleteController, [incompleteController, skySteelBlock]),
+        cd_deploy(incompleteController, [incompleteController, skySteelBlock]),
+        cd_deploy(incompleteController, [incompleteController, fluixGem]),
+        cd_deploy(incompleteController, [incompleteController, 'ae2:engineering_processor']),
+        cd_deploy(incompleteController, [incompleteController, fluixGem]),
+        cd_deploy(incompleteController, [incompleteController, skySteelBlock]),
       ])
       .transitionalItem(incompleteController)
       .loops(1)
@@ -192,12 +180,9 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('2x ae2:crafting_unit', 'createdelightcore:iron_casing', [
-        create.deploying(incompleteCraftingUnit, [incompleteCraftingUnit, ae2MeP2pTunnel]),
-        create.deploying(incompleteCraftingUnit, [
-          incompleteCraftingUnit,
-          'ae2:calculation_processor',
-        ]),
-        create.deploying(incompleteCraftingUnit, [incompleteCraftingUnit, 'ae2:logic_processor']),
+        cd_deploy(incompleteCraftingUnit, [incompleteCraftingUnit, ae2MeP2pTunnel]),
+        cd_deploy(incompleteCraftingUnit, [incompleteCraftingUnit, 'ae2:calculation_processor']),
+        cd_deploy(incompleteCraftingUnit, [incompleteCraftingUnit, 'ae2:logic_processor']),
       ])
       .loops(1)
       .transitionalItem(incompleteCraftingUnit)
@@ -206,8 +191,8 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
     create
       .sequenced_assembly('ae2:drive', 'createdelightcore:iron_casing', [
         vintageimprovements.turning(incompleteDrive, incompleteDrive),
-        create.deploying(incompleteDrive, [incompleteDrive, ae2MeP2pTunnel]),
-        create.deploying(incompleteDrive, [incompleteDrive, 'ae2:engineering_processor']),
+        cd_deploy(incompleteDrive, [incompleteDrive, ae2MeP2pTunnel]),
+        cd_deploy(incompleteDrive, [incompleteDrive, 'ae2:engineering_processor']),
       ])
       .transitionalItem(incompleteDrive)
       .loops(1)
@@ -229,10 +214,10 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('ae2:energy_cell', '#c:quartz_glass', [
-        create.deploying(incompleteEnergyCell, [incompleteEnergyCell, fluixDust]),
-        create.deploying(incompleteEnergyCell, [incompleteEnergyCell, certusQuartzGem]),
-        create.deploying(incompleteEnergyCell, [incompleteEnergyCell, fluixDust]),
-        create.deploying(incompleteEnergyCell, [incompleteEnergyCell, certusQuartzGem]),
+        cd_deploy(incompleteEnergyCell, [incompleteEnergyCell, fluixDust]),
+        cd_deploy(incompleteEnergyCell, [incompleteEnergyCell, certusQuartzGem]),
+        cd_deploy(incompleteEnergyCell, [incompleteEnergyCell, fluixDust]),
+        cd_deploy(incompleteEnergyCell, [incompleteEnergyCell, certusQuartzGem]),
       ])
       .transitionalItem(incompleteEnergyCell)
       .loops(1)
@@ -242,7 +227,7 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
       .sequenced_assembly(
         'ae2:dense_energy_cell',
         'ae2:calculation_processor',
-        create.deploying(incompleteDenseEnergyCell, [incompleteDenseEnergyCell, 'ae2:energy_cell'])
+        cd_deploy(incompleteDenseEnergyCell, [incompleteDenseEnergyCell, 'ae2:energy_cell'])
       )
       .transitionalItem(incompleteDenseEnergyCell)
       .loops(4)
