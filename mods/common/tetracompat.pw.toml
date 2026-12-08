@@ -1,0 +1,9 @@
+name = "Tetra Compat"
+filename = "tetracompat-1.21-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetracompat-1.21-1.21.1-1.0.0.jar"
+hash-format = "sha256"
+hash = "9e4b6c13ac1d06c376d4e5e5ff970c68228d17f0432a17222b0774f3f5c7d786"
+mode = "url"

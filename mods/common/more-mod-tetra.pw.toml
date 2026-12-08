@@ -1,0 +1,9 @@
+name = "More Mod Tetra"
+filename = "more_mod_tetra-1.21-1.21.1-2.4.22.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/more_mod_tetra-1.21-1.21.1-2.4.22.jar"
+hash-format = "sha256"
+hash = "5282ff2c16ae329e7d947b4b4c095ab330836650dc51c9a895d41a62c2a84198"
+mode = "url"

@@ -1,0 +1,9 @@
+name = "TetraOverHoning"
+filename = "tetra_over_honing-1.21-1.21.1-6.9.0-1.0.1-fix.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetra_over_honing-1.21-1.21.1-6.9.0-1.0.1-fix.jar"
+hash-format = "sha256"
+hash = "b431f30f6fdbbc44eab7e18cd078f3f8b79a38eabbe5d3c6ee121fe50779e845"
+mode = "url"
