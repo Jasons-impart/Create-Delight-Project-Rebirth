@@ -5,9 +5,9 @@ if (global.hasAllMods(['functionalstorage', 'create'])) {
     const fsUpgrade = (input, result, a, b, c) => {
       create
         .sequenced_assembly(result, input, [
-          create.deploying(transitional, [transitional, a]),
-          create.deploying(transitional, [transitional, b]),
-          create.deploying(transitional, [transitional, c]),
+          cd_deploy(transitional, [transitional, a]),
+          cd_deploy(transitional, [transitional, b]),
+          cd_deploy(transitional, [transitional, c]),
         ])
         .loops(1)
         .transitionalItem(transitional)
@@ -16,9 +16,9 @@ if (global.hasAllMods(['functionalstorage', 'create'])) {
 
     create
       .sequenced_assembly('functionalstorage:copper_upgrade', '#functionalstorage:drawer', [
-        create.deploying(transitional, [transitional, 'minecraft:copper_ingot']),
-        create.deploying(transitional, [transitional, 'minecraft:copper_block']),
-        create.deploying(transitional, [transitional, 'minecraft:chest']),
+        cd_deploy(transitional, [transitional, 'minecraft:copper_ingot']),
+        cd_deploy(transitional, [transitional, 'minecraft:copper_block']),
+        cd_deploy(transitional, [transitional, 'minecraft:chest']),
       ])
       .loops(1)
       .transitionalItem(transitional)

@@ -247,7 +247,7 @@ if (global.hasAllMods(['alexscavesup', 'create', 'createmetallurgy', 'vintageimp
             'alexscavesup:block_of_scarlet_neodymium'
           )
           .mode(2),
-        create.deploying('alexscavesup:block_of_scarlet_neodymium', [
+        cd_deploy('alexscavesup:block_of_scarlet_neodymium', [
           'alexscavesup:block_of_scarlet_neodymium',
           'createmetallurgy:steel_ingot',
         ]),
@@ -258,11 +258,11 @@ if (global.hasAllMods(['alexscavesup', 'create', 'createmetallurgy', 'vintageimp
 
     create
       .sequenced_assembly('alexscavesup:notor_gizmo', 'createdelightcore:steel_sheet', [
-        create.deploying('createdelightcore:steel_sheet', [
+        cd_deploy('createdelightcore:steel_sheet', [
           'createdelightcore:steel_sheet',
           'alexscavesup:raw_azure_neodymium',
         ]),
-        create.deploying('createdelightcore:steel_sheet', [
+        cd_deploy('createdelightcore:steel_sheet', [
           'createdelightcore:steel_sheet',
           'alexscavesup:raw_scarlet_neodymium',
         ]),
@@ -280,15 +280,15 @@ if (global.hasAllMods(['alexscavesup', 'create', 'createmetallurgy', 'vintageimp
             'createdelightcore:incomplete_magnetic_mechanism',
             Fluid.of('createdelightcore:ferrouslime', 90),
           ]),
-          create.deploying('createdelightcore:incomplete_magnetic_mechanism', [
+          cd_deploy('createdelightcore:incomplete_magnetic_mechanism', [
             'createdelightcore:incomplete_magnetic_mechanism',
             'alexscavesup:scarlet_neodymium_ingot',
           ]),
-          create.deploying('createdelightcore:incomplete_magnetic_mechanism', [
+          cd_deploy('createdelightcore:incomplete_magnetic_mechanism', [
             'createdelightcore:incomplete_magnetic_mechanism',
             'alexscavesup:azure_neodymium_ingot',
           ]),
-          create.deploying('createdelightcore:incomplete_magnetic_mechanism', [
+          cd_deploy('createdelightcore:incomplete_magnetic_mechanism', [
             'createdelightcore:incomplete_magnetic_mechanism',
             'alexscavesup:tesla_bulb',
           ]),

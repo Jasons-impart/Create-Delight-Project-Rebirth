@@ -20,7 +20,7 @@ if (
     //       'minecraft:glass_bottle',
     //       Fluid.of('create_enchantment_industry:ink', 1000),
     //     ]),
-    //     create.deploying('minecraft:glass_bottle', ['minecraft:glass_bottle', '#minecraft:planks']),
+    //     cd_deploy('minecraft:glass_bottle', ['minecraft:glass_bottle', '#minecraft:planks']),
     //   ])
     //   .transitionalItem('minecraft:glass_bottle')
     //   .loops(1)
@@ -68,7 +68,7 @@ if (
           'supplementaries:bomb',
           Fluid.of('supplementaries:lumisene', 100),
         ]),
-        create.deploying('supplementaries:bomb', ['supplementaries:bomb', 'minecraft:string']),
+        cd_deploy('supplementaries:bomb', ['supplementaries:bomb', 'minecraft:string']),
       ])
       .transitionalItem('supplementaries:bomb')
       .loops(2)

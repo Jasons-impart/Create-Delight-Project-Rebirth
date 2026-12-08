@@ -1,0 +1,23 @@
+BlockEvents.rightClicked((e) => {
+  const { player, block } = e;
+  if (
+    player.mainHandItem.id == 'create_new_age:overcharged_diamond' &&
+    block.id == 'create_new_age:magnetite_block'
+  ) {
+    player.swing();
+  }
+  if (player.mainHandItem.id == 'alexscavesup:sulfur_dust' && block.id == 'alexscavesup:sulfur') {
+    player.swing();
+  }
+  if (player.mainHandItem.id == 'minecraft:bone' && block.id == 'create:limestone') {
+    player.swing();
+  }
+  if (
+    player.mainHandItem.id == 'alexscavesup:pure_darkness' &&
+    block.id == 'minecraft:packed_mud'
+  ) {
+    player.swing();
+  } else {
+    return 0;
+  }
+});

@@ -5,8 +5,8 @@ if (global.hasAllMods(['eclipticseasons', 'create', 'cmr', 'create_enchantment_i
 
       event.recipes.create
         .sequenced_assembly(`2x ${essence}`, essence, [
-          event.recipes.create.deploying(essence, [essence, 'create:blaze_burner']),
-          event.recipes.create.deploying(essence, [essence, 'cmr:snowman_cooler']),
+          cd_deploy(essence, [essence, 'create:blaze_burner']),
+          cd_deploy(essence, [essence, 'cmr:snowman_cooler']),
           event.recipes.create.filling(essence, [
             essence,
             Fluid.of('create_enchantment_industry:experience', 250),

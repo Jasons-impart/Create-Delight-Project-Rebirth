@@ -16,9 +16,7 @@ if (global.hasAllMods(['collectorsreap', 'farmersdelight', 'create', 'createdeli
     };
 
     const makeCake = (input, output) => {
-      create
-        .deploying(output, ['minecraft:cake', input])
-        .id(id(`deploying/${output.split(':')[1]}`));
+      cd_deploy(output, ['minecraft:cake', input]).id(id(`deploying/${output.split(':')[1]}`));
     };
 
     const cooking = (path, ingredients, output, container) => {
@@ -38,7 +36,7 @@ if (global.hasAllMods(['collectorsreap', 'farmersdelight', 'create', 'createdeli
         create
           .mixing(Fluid.of(fluid, 500), [
             Ingredient.of(extraFromLimeade),
-            Fluid.of('create_central_kitchen:limeade', 500),
+            Fluid.of('collectorsreap:limeade', 500),
           ])
           .id(id(`mixing/${name}_from_limeade`));
       }
@@ -84,7 +82,7 @@ if (global.hasAllMods(['collectorsreap', 'farmersdelight', 'create', 'createdeli
     );
     event.replaceInput(
       { id: 'collectorsreap:food/buttered_legs' },
-      Ingredient.of('#c:milk'),
+      Ingredient.of('#c:drinks/milk'),
       'createdelightcore:butter'
     );
     event.replaceInput({}, 'collectorsreap:cooked_tiger_prawn', Ingredient.of('#c:foods/shrimps'));
