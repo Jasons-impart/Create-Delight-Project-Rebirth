@@ -29,7 +29,7 @@ if (global.hasMod('culturaldelights')) {
 
     event.replaceInput(
       { id: 'culturalrecipes:cooking/eggplant_parmesan_block' },
-      Ingredient.of('#c:milk'),
+      Ingredient.of('#c:drinks/milk'),
       Ingredient.of('#c:cheese')
     );
 

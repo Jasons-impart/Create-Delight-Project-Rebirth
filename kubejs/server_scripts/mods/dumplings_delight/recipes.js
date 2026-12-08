@@ -139,7 +139,7 @@ if (global.hasAllMods(['dumplings_delight', 'farmersdelight'])) {
       '#c:foods/dough',
       'butchercraft:beef_stewmeat',
       'butchercraft:beef_stewmeat',
-      '#c:vegetables/tomato',
+      'farmersdelight:tomato',
       '#c:crops/greenonion',
     ]);
     cooking('calamari_boiled_dumpling', '2x dumplings_delight:calamari_boiled_dumpling', [
@@ -150,7 +150,7 @@ if (global.hasAllMods(['dumplings_delight', 'farmersdelight'])) {
     ]);
     cooking('tomato_egg_boiled_dumpling', '2x dumplings_delight:tomato_egg_boiled_dumpling', [
       '#c:foods/dough',
-      '#c:vegetables/tomato',
+      'farmersdelight:tomato',
       '#c:eggs',
       '#c:crops/greenonion',
     ]);
