@@ -51,11 +51,11 @@ if (global.hasAllMods(['ae2', 'extendedae', 'create'])) {
     create
       .sequenced_assembly('extendedae:crystal_fixer', '#c:storage_blocks/iron', [
         create.pressing(incompleteCrystalFixer, incompleteCrystalFixer),
-        create.deploying(incompleteCrystalFixer, [incompleteCrystalFixer, fluixGem]),
-        create.deploying(incompleteCrystalFixer, [incompleteCrystalFixer, ironRod]),
-        create.deploying(incompleteCrystalFixer, [incompleteCrystalFixer, ironRod]),
-        create.deploying(incompleteCrystalFixer, [incompleteCrystalFixer, certusQuartzGem]),
-        create.deploying(incompleteCrystalFixer, [incompleteCrystalFixer, certusQuartzGem]),
+        cd_deploy(incompleteCrystalFixer, [incompleteCrystalFixer, fluixGem]),
+        cd_deploy(incompleteCrystalFixer, [incompleteCrystalFixer, ironRod]),
+        cd_deploy(incompleteCrystalFixer, [incompleteCrystalFixer, ironRod]),
+        cd_deploy(incompleteCrystalFixer, [incompleteCrystalFixer, certusQuartzGem]),
+        cd_deploy(incompleteCrystalFixer, [incompleteCrystalFixer, certusQuartzGem]),
       ])
       .transitionalItem(incompleteCrystalFixer)
       .loops(1)
@@ -140,20 +140,18 @@ if (global.hasAllMods(['ae2', 'extendedae', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly('extendedae:wireless_ex_pat', 'extendedae:ex_pattern_access_part', [
-        create.deploying(incompleteWirelessExPatternAccessTerminal, [
+        cd_deploy(incompleteWirelessExPatternAccessTerminal, [
           incompleteWirelessExPatternAccessTerminal,
           'ae2:dense_energy_cell',
         ]),
-        create.deploying(incompleteWirelessExPatternAccessTerminal, [
+        cd_deploy(incompleteWirelessExPatternAccessTerminal, [
           incompleteWirelessExPatternAccessTerminal,
           'ae2:wireless_receiver',
         ]),
-        create
-          .deploying(incompleteWirelessExPatternAccessTerminal, [
-            incompleteWirelessExPatternAccessTerminal,
-            Ingredient.of('#ae2:quartz_wrench'),
-          ])
-          .keepHeldItem(),
+        cd_deploy(incompleteWirelessExPatternAccessTerminal, [
+          incompleteWirelessExPatternAccessTerminal,
+          Ingredient.of('#ae2:quartz_wrench'),
+        ]),
       ])
       .loops(1)
       .transitionalItem(incompleteWirelessExPatternAccessTerminal)

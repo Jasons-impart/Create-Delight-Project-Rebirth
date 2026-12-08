@@ -197,12 +197,10 @@ ServerEvents.recipes((event) => {
     event.recipes.createaddition
       .rolling('createdelightcore:rolled_polymer_sheet', 'alexscavesup:polymer_plate')
       .id(id('rolling/polymer_sheet'));
-    create
-      .deploying('createdelightcore:blood_collection_device', [
-        'createdelightcore:rolled_polymer_sheet',
-        'createdelightcore:needle',
-      ])
-      .id(id('blood_collection_device'));
+    cd_deploy('createdelightcore:blood_collection_device', [
+      'createdelightcore:rolled_polymer_sheet',
+      'createdelightcore:needle',
+    ]).id(id('blood_collection_device'));
   });
   withMods(['explorerscompass', 'createmetallurgy'], () => {
     event.replaceInput(

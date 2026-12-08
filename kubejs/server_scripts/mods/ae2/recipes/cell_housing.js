@@ -24,7 +24,7 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
       create
         .sequenced_assembly(cfg.initial, cfg.blank, [
-          create.deploying(cfg.blank, [cfg.blank, redstoneDust]),
+          cd_deploy(cfg.blank, [cfg.blank, redstoneDust]),
         ])
         .loops(2)
         .transitionalItem(cfg.blank)
@@ -44,15 +44,15 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
       create
         .sequenced_assembly(cfg.unformed, cfg.initial, [
-          create.deploying(cfg.initial, [cfg.initial, quartzGlass]),
+          cd_deploy(cfg.initial, [cfg.initial, quartzGlass]),
         ])
         .loops(2)
         .transitionalItem(cfg.initial)
         .id(id(`sequenced_assembly/${cfg.unformed.split(':')[1]}_from_glass`));
 
-      create
-        .deploying(cfg.unformed, [cfg.initial, quartzGlassParts])
-        .id(id(`deploying/${cfg.unformed.split(':')[1]}_from_parts`));
+      cd_deploy(cfg.unformed, [cfg.initial, quartzGlassParts]).id(
+        id(`deploying/${cfg.unformed.split(':')[1]}_from_parts`)
+      );
 
       vintageimprovements
         .curving(cfg.result, cfg.unformed)
@@ -115,8 +115,8 @@ if (global.hasAllMods(['ae2', 'megacells', 'create', 'vintageimprovements'])) {
 
       create
         .sequenced_assembly(cfg.initial, cfg.blank, [
-          create.deploying(cfg.blank, [cfg.blank, redstoneDust]),
-          create.deploying(cfg.blank, [cfg.blank, skyDust]),
+          cd_deploy(cfg.blank, [cfg.blank, redstoneDust]),
+          cd_deploy(cfg.blank, [cfg.blank, skyDust]),
         ])
         .loops(2)
         .transitionalItem(cfg.blank)
@@ -136,15 +136,15 @@ if (global.hasAllMods(['ae2', 'megacells', 'create', 'vintageimprovements'])) {
 
       create
         .sequenced_assembly(cfg.unformed, cfg.initial, [
-          create.deploying(cfg.initial, [cfg.initial, quartzVibrantGlass]),
+          cd_deploy(cfg.initial, [cfg.initial, quartzVibrantGlass]),
         ])
         .loops(2)
         .transitionalItem(cfg.initial)
         .id(id(`sequenced_assembly/${cfg.unformed.split(':')[1]}_from_glass`));
 
-      create
-        .deploying(cfg.unformed, [cfg.initial, quartzVibrantGlassParts])
-        .id(id(`deploying/${cfg.unformed.split(':')[1]}_from_parts`));
+      cd_deploy(cfg.unformed, [cfg.initial, quartzVibrantGlassParts]).id(
+        id(`deploying/${cfg.unformed.split(':')[1]}_from_parts`)
+      );
 
       vintageimprovements
         .curving(cfg.result, cfg.unformed)
@@ -200,7 +200,7 @@ if (
         .sequenced_assembly(
           cfg.initial,
           cfg.blank,
-          cfg.sequence.map((step) => create.deploying(cfg.blank, [cfg.blank, step]))
+          cfg.sequence.map((step) => cd_deploy(cfg.blank, [cfg.blank, step]))
         )
         .loops(cfg.sequenceLoops)
         .transitionalItem(cfg.blank)
@@ -216,8 +216,8 @@ if (
 
       create
         .sequenced_assembly(cfg.unformed, cfg.initial, [
-          create.deploying(cfg.initial, [cfg.initial, quartzVibrantGlass]),
-          create.deploying(cfg.initial, [cfg.initial, quartzGlass]),
+          cd_deploy(cfg.initial, [cfg.initial, quartzVibrantGlass]),
+          cd_deploy(cfg.initial, [cfg.initial, quartzGlass]),
         ])
         .loops(1)
         .transitionalItem(cfg.initial)

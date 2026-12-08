@@ -67,7 +67,7 @@ if (
     const incompleteRecipeCard = 'vintageimprovements:incomplete_recipe_card';
     create
       .sequenced_assembly('vintageimprovements:recipe_card', 'create:brass_sheet', [
-        create.deploying(incompleteRecipeCard, [incompleteRecipeCard, 'minecraft:redstone']),
+        cd_deploy(incompleteRecipeCard, [incompleteRecipeCard, 'minecraft:redstone']),
         create.pressing(incompleteRecipeCard, incompleteRecipeCard),
         createmetallurgy.grinding(incompleteRecipeCard, incompleteRecipeCard),
       ])

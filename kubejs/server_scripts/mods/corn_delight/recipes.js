@@ -65,7 +65,7 @@ if (global.hasMod('corn_delight')) {
     );
     event.replaceInput(
       { id: 'culturalrecipes:cooking/creamed_corn' },
-      Ingredient.of('#c:milk'),
+      Ingredient.of('#c:drinks/milk'),
       Ingredient.of('#c:creams')
     );
     event.replaceInput(
