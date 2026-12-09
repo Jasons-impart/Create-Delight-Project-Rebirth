@@ -18,7 +18,7 @@
 | 生命质品质收割 | 控制器与注入器已有实现，继续核对 Quality Food 桥接版本、物品注册、校准器、物品标签和配方，再测试真实收割与注入。 |
 | Vinery | 自有发酵桶仍需在 Core 实现方块、库存、配方处理和自动化。现有葡萄采收与装瓶配方是独立功能。 |
 | Tetra、vvaddon | 拟在 Core 复刻行为。五个物品、词条、幻影箭、FE 与能量条、charge/forestall/life_drain 及刀树解锁仍需设计和实现。材料获取、命名空间、katana/murasama 图纸来源待定。火龙钢自动附魔另需自定义 crafting outcome。 |
-| 土卫二生态 | 悚怖自然生成限 `northstar:mars`，塞壬/海蛇限 `createdelightcore:enceladus_dimension`。Gateway、刷怪蛋和召唤放行。群系投放在 `kubejs/data/iceandfire/tags/worldgen/biome`（海蛇/塞壬岛 → `alexscavesup:abyssal_chasm`，陵墓 tag/巫妖 → 火星群系与 `alexscavesup:primordial_caves`）和 IDAS `dread_citadel_biomes`（同一套）。IDAS 默认关闭原版 IAF 结构，火星悚怖建筑 locate `idas:iceandfire/dread_citadel`。维度与 spawn type 否决在 Core `IceAndFireDimensionSpawnGuard`。 |
+| 土卫二生态 | 悚怖自然生成限 `northstar:mars`，塞壬/海蛇限 `createdelightcore:enceladus_dimension`。Gateway、刷怪蛋和召唤放行。群系投放在 `kubejs/data/iceandfire/tags/worldgen/biome`（海蛇/塞壬岛 → `alexscavesup:abyssal_chasm`，陵墓 tag/巫妖 → 火星群系与 `alexscavesup:primordial_caves`）和 IDAS `dread_citadel_biomes`（同一套）。IDAS 默认关闭原版 IAF 结构，火星悚怖建筑 locate `idas:iceandfire/dread_citadel`。城堡从 `idas_rare` 拆出独立 structure set，`spacing` 10 / `separation` 5。维度与 spawn type 否决在 Core `IceAndFireDimensionSpawnGuard`。 |
 | 交易与材料 | 9 月核对尚缺 22 条 LC 交易（5 种子、13 流体、4 矿物），另有 2 条 Core 村民回收缺 canola 和 cream。已有等效物的茄子、葱、白菜、茶种子等已替换。继续跟进艾草、灰棉籽、CEI ink 和罐头满饱食时的放置冲突。 |
 | 食物多样性 | Sol Carrot 用官方版；旧 Sol Apple Pie 由 Lime Pie 接替。13 项缺依赖食品覆盖仍挂起，需验收 GUI、真实进食、饭盒、联网和旧存档。 |
 | 客户端与可选联动 | 跟进交易地图与提示、JEI、视觉渲染、缺加载器的 CIT 钱币、TACZ 默认枪械获取。Ponder、Tetracelium/Tetratic 缺依赖分支继续挂起。 |
