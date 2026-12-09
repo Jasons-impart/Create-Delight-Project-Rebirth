@@ -24,6 +24,10 @@
     {
       "id": "northstar:martian_peaks",
       "required": false
+    },
+    {
+      "id": "alexscavesup:primordial_caves",
+      "required": false
     }
   ]
 }
