@@ -46,6 +46,10 @@ global.fluidExists = function (id) {
   return global.registryIdExists(BuiltInRegistries.FLUID, id);
 };
 
+global.effectExists = function (id) {
+  return global.registryIdExists(BuiltInRegistries.MOB_EFFECT, id);
+};
+
 global.getFluidIdsInIngredient = function (fluidIngredient) {
   const result = FluidWrapper.ingredientOfString(
     RegistryAccessContainer.current.nbt(),
