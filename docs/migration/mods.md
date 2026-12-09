@@ -83,7 +83,7 @@
 | `createmetallurgy` | 已纳入 | 已接入。当前配方使用 raw_tungsten、crushed_raw_tungsten、dirty_tungsten_dust、tungsten_dust；旧交易的四个 wolframite 系列 ID 需核对映射。 | [createmetallurgy-1.0.3-1.21.1.jar](../../mods/common/create-metallurgy.pw.toml) |
 | `customportalapi` | 已纳入 | 已采用 Custom Portal API Reforged。 | [cpapireforged-neo-1.21.1-1.2.2.jar](../../mods/common/custom-portal-api-reforged.pw.toml) |
 | `dumplings_delight` | 已纳入 | 已采用 Rewrapped，多项旧种子与回收交易已迁到对应食材。 | [DumplingsDelightRewrapped-1.21.1-1.4.1.jar](../../mods/common/dumplings-delight-rewrapped.pw.toml) |
-| `iceandfire` | 已纳入 | 已选 Community Edition；配方、采血已有专项验证。土卫二/火星群系投放在 `kubejs/data/iceandfire/tags/worldgen/biome` 与 IDAS `dread_citadel_biomes` / `sirens_cove_biomes`；维度与 spawn type 否决在 Core `IceAndFireDimensionSpawnGuard`，待下一份 Core 制品进包。 | [IceAndFireCE-2.0-beta.16-1.21.1-neoforge.jar](../../mods/common/iceandfire-ce.pw.toml) |
+| `iceandfire` | 已纳入 | 已选 Community Edition；配方、采血及星球群系投放已迁入 `kubejs/data/iceandfire/`（含 `tags/worldgen/biome` 与 `neoforge/biome_modifier`：火/冰/电龙、三色百合、龙骨、独眼巨人洞、蛇发女妖神庙、九头蛇洞、翼蛇、鸡蛇、死亡蠕虫、怪鸟、禁游荡独眼巨人，及海蛇/塞壬岛/陵墓 + IDAS `dread_citadel_biomes`/`sirens_cove_biomes`）；维度与 spawn type 否决在 Core `IceAndFireDimensionSpawnGuard`。注：`IceAndFireCE-2.0-beta.16` 尚无恐蚁（Myrmex）内容，两份蚁群配置暂挂起。 | [IceAndFireCE-2.0-beta.16-1.21.1-neoforge.jar](../../mods/common/iceandfire-ce.pw.toml) |
 | `icterine` | 已纳入 | 旧方案指向 Cerulean，目标包已纳入 Cerulean。 | [cerulean-neoforge-1.0.0-1.21.1.jar](../../mods/common/cerulean.pw.toml) |
 | `mutil` | 已纳入 | 使用社区版本，作为 Tetra 的配套依赖维护。 | [mutil-1.21.1-6.3.1.jar](../../mods/common/mutil.pw.toml) |
 | `polyeng` | 已纳入 | 已随 Polymorphic Energistics 引入，实际 mod ID 为 polyeng。 | [polyeng-0.4.1.jar](../../mods/common/polymorphic-energistics.pw.toml) |

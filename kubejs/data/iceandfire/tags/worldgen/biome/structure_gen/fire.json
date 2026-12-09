@@ -1,0 +1,21 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "#northstar:mars_biomes",
+      "required": false
+    },
+    {
+      "id": "#northstar:mercury_biomes",
+      "required": false
+    },
+    {
+      "id": "alexscavesup:primordial_caves",
+      "required": false
+    },
+    {
+      "id": "alexscavesup:magnetic_caves",
+      "required": false
+    }
+  ]
+}
