@@ -1,4 +1,6 @@
 if (global.hasMod('iceandfire')) {
+  // Sea serpent, siren island, and mausoleum biome placement:
+  // kubejs/data/iceandfire/tags/worldgen/biome/
   ServerEvents.tags('item', (event) => {
     event.add(
       'curios:head',

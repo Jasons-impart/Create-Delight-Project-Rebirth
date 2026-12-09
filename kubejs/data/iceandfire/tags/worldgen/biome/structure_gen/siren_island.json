@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "alexscavesup:abyssal_chasm",
+      "required": false
+    }
+  ]
+}
