@@ -1,10 +1,11 @@
 if (global.hasMod('iceandfire')) {
   // Planet biome placement (dragons, lilies, skeletons, cyclops cave, gorgon temple, hydra cave,
   // amphithere, cockatrice, deathworm, stymphalian bird, wandering cyclops [disabled], sea serpent,
-  // siren island, mausoleum) and IDAS dread citadel / siren's cove overrides:
+  // siren island, mausoleum) and IDAS labyrinth / dread citadel / siren's cove overrides:
   // kubejs/data/iceandfire/tags/worldgen/biome/
   // kubejs/data/iceandfire/neoforge/biome_modifier/
   // kubejs/data/idas/tags/worldgen/biome/has_structure/
+  // kubejs/data/idas/worldgen/structure/labyrinth.json -> #idas:has_structure/labyrinth_biomes (#northstar:moon_biomes)
   ServerEvents.tags('item', (event) => {
     event.add(
       'curios:head',
