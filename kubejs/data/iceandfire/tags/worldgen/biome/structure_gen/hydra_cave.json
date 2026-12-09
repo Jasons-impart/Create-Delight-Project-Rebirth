@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "northstar:venusian_plains",
+      "required": false
+    },
+    {
+      "id": "alexscavesup:toxic_caves",
+      "required": false
+    }
+  ]
+}
