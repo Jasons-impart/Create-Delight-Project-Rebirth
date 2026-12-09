@@ -33,7 +33,7 @@ npm install
 
 1. 在带 `needs-claim` 的 issue 下评论 `/claim`，自动化会设置负责人和 `claimed` 标签。[认领工作流](../.github/workflows/issue-claim.yml)
 2. 修改前选定验证入口。模组或加载器变更查 [模组维护](development/pack.md)，脚本查 [KubeJS 指南](development/kubejs.md)，旧包内容查 [迁移流程](migration/README.md)。
-3. 按变更范围检查启动、`/reload`、客户端显示或实际游玩。记录采用的版本及尚待实测的部分。检查 `git diff` 和 `git status --short --untracked-files=all`，把需要共享的配置和资源一同纳入变更。
+3. 按变更范围优先在隔离无头服务端（`CDPR_TEST_SERVER_DIR`，见 [headless-server-test](../.agents/skills/headless-server-test/SKILL.md)）完成服务端可覆盖的全部启动、`/reload`、命令与实区块验证，仅将无头环境无法覆盖的客户端渲染、界面观感或纯客户端模组项留给人工实机测试。记录采用的版本及尚待实测的部分。检查 `git diff` 和 `git status --short --untracked-files=all`，把需要共享的配置和资源一同纳入变更。
 4. 提交标题说明类型、范围和结果，例如 `fix(kubejs): 修正茶饮灌装配方`。工具或导出代码变更运行 `npm run test:devtool`。打 tag 前另走 [发布流程](release/README.md)。
 
 ## Hotai 补丁
