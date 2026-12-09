@@ -70,4 +70,6 @@ Pass criteria:
 
 ## Scope Boundary
 
+Default to verifying everything testable server-side (boot, `/reload`, Mixin/Java behavior, configs, datapacks, worldgen, biomes, structures, `forceload` chunk entities, loot, tags, KubeJS `startup_scripts`/`server_scripts`) autonomously via this skill, and only ask the user to manually test items headless verification cannot cover.
+
 Headless dedicated server verification does **not** cover client-side rendering, Curios/GUI overlays, shaderpacks, resourcepacks, JEI client displays, or `mods/client/` behavior. Report remaining client visual checks separately when handing off.
