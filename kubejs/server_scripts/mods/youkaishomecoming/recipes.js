@@ -27,10 +27,7 @@ if (global.hasMod('youkaishomecoming')) {
         .custom({
           type: 'create:emptying',
           ingredients: [{ item: itemId }],
-          results: [
-            { item: { id: 'minecraft:glass_bottle' } },
-            { amount: 250, id: fluidId },
-          ],
+          results: [{ item: { id: 'minecraft:glass_bottle' } }, { amount: 250, id: fluidId }],
         })
         .id(id(`emptying/${emptyingPath}`));
     };
@@ -281,10 +278,7 @@ if (global.hasMod('youkaishomecoming')) {
             'ratatouille:cake_base',
             Fluid.of('butchercraft:blood_fluid'),
           ]),
-          create.deploying('ratatouille:cake_base', [
-            'ratatouille:cake_base',
-            'youkaishomecoming:flesh',
-          ]),
+          cd_deploy('ratatouille:cake_base', ['ratatouille:cake_base', 'youkaishomecoming:flesh']),
         ])
         .loops(1)
         .transitionalItem('ratatouille:cake_base')
@@ -429,12 +423,7 @@ if (global.hasMod('youkaishomecoming')) {
       'genmai_tea',
       'green_water',
     ].forEach((tea) => {
-      fillAndEmptyBottle(
-        `youkaishomecoming:${tea}`,
-        `createdelightcore:${tea}`,
-        tea,
-        tea
-      );
+      fillAndEmptyBottle(`youkaishomecoming:${tea}`, `createdelightcore:${tea}`, tea, tea);
     });
 
     [
@@ -476,20 +465,16 @@ if (global.hasMod('youkaishomecoming')) {
         ])
         .heated()
         .id(id('mixing/espresso_fluid'));
-      create
-        .deploying('youkaishomecoming:ristretto', [
-          'youkaishomecoming:espresso',
-          'createcafe:coffee_grounds',
-        ])
-        .id(id('deploying/ristretto'));
+      cd_deploy('youkaishomecoming:ristretto', [
+        'youkaishomecoming:espresso',
+        'createcafe:coffee_grounds',
+      ]).id(id('deploying/ristretto'));
     }
     if (global.hasMod('ratatouille')) {
-      create
-        .deploying('youkaishomecoming:mocha', [
-          'youkaishomecoming:latte',
-          'ratatouille:cocoa_powder',
-        ])
-        .id(id('deploying/mocha'));
+      cd_deploy('youkaishomecoming:mocha', [
+        'youkaishomecoming:latte',
+        'ratatouille:cocoa_powder',
+      ]).id(id('deploying/mocha'));
     }
   });
 }

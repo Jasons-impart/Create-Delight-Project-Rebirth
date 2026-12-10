@@ -8,7 +8,7 @@ if (global.hasMod('youkaishomecoming')) {
     const addCommonAndForge = (path, ids) => {
       const existing = existingItems(ids);
       event.add(`c:${path}`, existing);
-      event.add(`forge:${path}`, existing);
+      event.add(`c:${path}`, existing);
     };
 
     event.removeAllTagsFrom(
