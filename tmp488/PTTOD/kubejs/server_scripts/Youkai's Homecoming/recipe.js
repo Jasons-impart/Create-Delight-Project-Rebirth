@@ -1,116 +1,14 @@
 ServerEvents.recipes(e => {
-    const { create, farmersdelight, kubejs } = e.recipes
-    create.compacting('supplementaries:ash', 'create:limestone')
-        .heated()
-        .id("createdelight:compacting/ash")
+    const { create } = e.recipes
+    // 仅保留水壶/摩卡壶禁用、Cosmopolitan 奶油咖啡注液、未注册 lemon_black_tea 瓶装与 Farmers Respite 煮茶分支；
+    // 其余在包配方与标签清理已迁入 main (#179)
     remove_recipes_output(e, [
-        'youkaishomecoming:tofu',
-        'youkaishomecoming:tea_leaf_bag',
-        'youkaishomecoming:green_coffee_bean',
-        'youkaishomecoming:coffee_beans',
-        'youkaishomecoming:ice_cube',
         "youkaishomecoming:kettle",
-    ])
-    remove_recipes_id(e, [
-        'youkaishomecoming:redbean_bag',
-        'youkaishomecoming:coffee_bean_bag',
-        'youkaishomecoming:oily_bean_curd_from_tofu_campfire',
-        'youkaishomecoming:oily_bean_curd_from_tofu_smelting',
-        'youkaishomecoming:oily_bean_curd_from_tofu_smoking',
-        'youkaishomecoming:pods_cutting',
-        'youkaishomecoming:red_velvet_cake',
-        "youkaishomecoming:emptying/blood_bottle_emptying",
-        'youkaishomecoming:mandrake_root_cutting',
-        'youkaishomecoming:raw_lamprey_cutting',
-        "youkaishomecoming:red_velvet_cake_slice",
-        "youkaishomecoming:clay_saucer_from_clay_ball_stonecutting",
-        "youkaishomecoming:redbean_from_redbean_bag",
-        "youkaishomecoming:tea_leaves_from_tea_leaf_bag",
-        "youkaishomecoming:copper_tank_from_copper_block_stonecutting",
-        "youkaishomecoming:copper_faucet_from_copper_ingot_stonecutting",
-        "youkaishomecoming:cucumber_crate",
-        "youkaishomecoming:cucumber_seeds_from_cucumber_crate",
-        "youkaishomecoming:cucumber_from_cucumber_crate",
-        "youkaishomecoming:cucumber_seeds",
-        "youkaishomecoming:green_tea_bag",
-        "youkaishomecoming:green_tea_leaves_from_green_tea_bag",
-        'youkaishomecoming:oolong_tea_bag',
-        "youkaishomecoming:oolong_tea_leaves_from_oolong_tea_bag",
-        "youkaishomecoming:black_tea_bag",
-        "youkaishomecoming:black_tea_leaves_from_black_tea_bag",
-        "youkaishomecoming:mayonnaise_bottle",
-        "youkaishomecoming:butter",
-        "youkaishomecoming:green_tea_leaves_from_tea_leaves_drying",
-        "vinery:red_grape",
-        "vinery:white_grape",
-        "vinery:white_grape_bag",
-        "vinery:red_grape_bag",
-        "youkaishomecoming:black_grape_crate",
-        "youkaishomecoming:black_grape_from_black_grape_crate",
-        "youkaishomecoming:coffee_powder",
-        "youkaishomecoming:straw_from_wheat_drying",
-        "youkaishomecoming:doughnut",
-        "youkaishomecoming:sake_bottle_from_glass_stonecutting",
-        "youkaishomecoming:white_grape_juice",
-        "youkaishomecoming:black_grape_juice",
-        "youkaishomecoming:red_grape_juice",
-        "youkaishomecoming:pork_rice_ball"
     ])
     remove_recipes_type(e, [
         "youkaishomecoming:moka_pot",
         "youkaishomecoming:kettle"
     ]);
-
-    //饭团
-    kubejs.shapeless(
-        '2x youkaishomecoming:onigili',
-        [
-            "minecraft:dried_kelp",
-            "2x createdelight:empty_riceball",
-            "#forge:vegetables",
-        ]
-    ).id("createdelight:onigili")
-    farmersdelight.cooking(
-        [
-            "createdelight:empty_riceball",
-            "createdelight:empty_riceball",
-            '#forge:meat/processed/raw/pork',
-        ], '2x youkaishomecoming:pork_rice_ball',
-        1.0, 200
-    ).id("createdelight:pork_rice_ball")
-    //豆浆
-    create.compacting(
-        Fluid.of("createdelight:soya_milk", 250),
-        [
-            Fluid.water(100),
-            'youkaishomecoming:soybean'
-        ]
-    ).heated().id("createdelight:compacting/soya_milk")
-    create.pressing("youkaishomecoming:clay_saucer", "minecraft:clay_ball")
-        .id("createdelight:pressing/clay_saucer")
-
-    threshing(e, 'youkaishomecoming:pods', ['youkaishomecoming:soybean', Item.of('youkaishomecoming:soybean').withChance(0.5)], 200)
-    farmersdelight.cooking(
-        [
-            'youkaishomecoming:soybean',
-            'youkaishomecoming:soybean',
-            '#forge:salt'],
-        'youkaishomecoming:tofu',
-        1.0, 200)
-        .id('createdelight:tofu')
-    create.mixing('youkaishomecoming:tofu', 
-        [
-            Fluid.of("createdelight:soya_milk", 250),
-            Fluid.of("bakeries:salt_water", 10)
-        ]
-    ).id('createdelight:compacting/tofu')
-    cutting_2(e, "youkaishomecoming:mandrake_root", [["youkaishomecoming:stripped_mandrake_root", 1]])
-    cutting_2(e, "youkaishomecoming:raw_lamprey", [["youkaishomecoming:raw_lamprey_fillet", 1]])
-    cutting_2(e, "youkaishomecoming:red_velvet_cake", [["youkaishomecoming:red_velvet_cake_slice", 7]])
-
-    create.milling("youkaishomecoming:matcha", "#forge:tea_leaves/green")
-        .id("createdelight:milling/matcha")
-
 
     //咖啡调配
 
