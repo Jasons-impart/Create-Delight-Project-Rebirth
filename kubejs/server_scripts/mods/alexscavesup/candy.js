@@ -36,12 +36,10 @@ if (global.hasAllMods(['alexscavesup', 'create'])) {
       )
       .id(id('emptying/purple_soda_bottle'));
 
-    create
-      .deploying('alexscavesup:purple_soda_bottle_rocket', [
-        'alexscavesup:purple_soda_bottle',
-        Ingredient.of('#createdelightcore:mint_candy'),
-      ])
-      .id(id('deploying/purple_soda_bottle_rocket'));
+    cd_deploy('alexscavesup:purple_soda_bottle_rocket', [
+      'alexscavesup:purple_soda_bottle',
+      Ingredient.of('#createdelightcore:mint_candy'),
+    ]).id(id('deploying/purple_soda_bottle_rocket'));
 
     kubejs.shapeless('alexscavesup:block_of_frosting', '4x minecraft:sugar').id(id('frosting'));
     kubejs.shapeless('4x minecraft:sugar', 'alexscavesup:block_of_frosting').id(id('sugar'));
