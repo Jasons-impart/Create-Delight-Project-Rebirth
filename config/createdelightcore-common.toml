@@ -23,7 +23,7 @@
 	#KubeJS ServerEvents.recipes event.remove({id: ...}) missing recipe handling. OFF keeps KubeJS behavior, WARN logs only, STRICT fails the reload.
 	#Only exact ID filters are checked. Broad filters such as mod/input/output/type/regex/predicate are not affected.
 	#Allowed Values: OFF, WARN, STRICT
-	recipeRemoveMissingIdMode = "STRICT"
+	recipeRemoveMissingIdMode = "WARN"
 	#是否修正 KubeJS Create 在 create:sequenced_assembly.sequence 内生成的 create:filling 流体 ingredient 格式。只改最终 recipe JSON，不改脚本 API。
 	#Fix KubeJS Create fluid ingredient JSON generated for create:filling steps inside create:sequenced_assembly.sequence. Only final recipe JSON is normalized; script APIs are unchanged.
 	enableKubeJsCreateSequencedFluidFix = true
