@@ -660,6 +660,38 @@ if (global.hasAllMods(['ratatouille', 'create', 'vintageimprovements', 'createde
           loops: 1,
         })
         .id(id('sequenced_assembly/ripen_matter_fold'));
+
+      // 咖啡蛋糕（原 _cdr_delta.js 独有，合并至此）
+      if (global.hasMod('farmersrespite') && global.hasMod('createcafe')) {
+        create
+          .sequenced_assembly('farmersrespite:coffee_cake', 'ratatouille:cake_base', [
+            create.filling('ratatouille:cake_base', [
+              'ratatouille:cake_base',
+              Fluid.of('createdelightcore:espresso_fluid', 1000),
+            ]),
+            cd_deploy('ratatouille:cake_base', [
+              'ratatouille:cake_base',
+              'createcafe:roasted_coffee_beans',
+            ]),
+          ])
+          .transitionalItem('ratatouille:cake_base')
+          .loops(1)
+          .id(id('sequenced_assembly/coffee_cake'));
+      }
+
+      // 烈焰蛋糕面糊（原 _cdr_delta.js 独有，合并至此）
+      create
+        .mixing(Fluid.of('createdelightcore:blaze_cake_batter', 1000), [
+          Fluid.of('createdelightcore:cake_batter', 1000),
+          '2x create:cinder_flour',
+        ])
+        .id(id('mixing/blaze_cake_batter'));
+
+      create
+        .compacting('4x create:blaze_cake_base', [
+          Fluid.of('createdelightcore:blaze_cake_batter', 1000),
+        ])
+        .id(id('compacting/blaze_cake_base'));
     }
   });
 }
