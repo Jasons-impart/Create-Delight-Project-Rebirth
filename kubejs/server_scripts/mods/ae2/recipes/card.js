@@ -18,18 +18,9 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly(Item.of('ae2:basic_card', 8), 'ae2:calculation_processor', [
-        create.deploying(incompleteBasicCard, [
-          incompleteBasicCard,
-          Ingredient.of('#c:ingots/gold'),
-        ]),
-        create.deploying(incompleteBasicCard, [
-          incompleteBasicCard,
-          Ingredient.of('#c:ingots/steel'),
-        ]),
-        create.deploying(incompleteBasicCard, [
-          incompleteBasicCard,
-          Ingredient.of('#c:dusts/redstone'),
-        ]),
+        cd_deploy(incompleteBasicCard, [incompleteBasicCard, Ingredient.of('#c:ingots/gold')]),
+        cd_deploy(incompleteBasicCard, [incompleteBasicCard, Ingredient.of('#c:ingots/steel')]),
+        cd_deploy(incompleteBasicCard, [incompleteBasicCard, Ingredient.of('#c:dusts/redstone')]),
         vintageimprovements.laser_cutting(incompleteBasicCard, incompleteBasicCard),
       ])
       .transitionalItem(incompleteBasicCard)
@@ -47,15 +38,15 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
 
     create
       .sequenced_assembly(Item.of('ae2:advanced_card', 8), 'ae2:calculation_processor', [
-        create.deploying(incompleteAdvancedCard, [
+        cd_deploy(incompleteAdvancedCard, [
           incompleteAdvancedCard,
           Ingredient.of('#c:gems/diamond'),
         ]),
-        create.deploying(incompleteAdvancedCard, [
+        cd_deploy(incompleteAdvancedCard, [
           incompleteAdvancedCard,
           Ingredient.of('#c:ingots/steel'),
         ]),
-        create.deploying(incompleteAdvancedCard, [
+        cd_deploy(incompleteAdvancedCard, [
           incompleteAdvancedCard,
           Ingredient.of('#c:dusts/redstone'),
         ]),
