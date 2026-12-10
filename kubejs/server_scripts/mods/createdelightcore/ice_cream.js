@@ -3,9 +3,9 @@ if (global.hasAllMods(['createdelightcore', 'create', 'bakeries'])) {
     const { create, kubejs } = event.recipes;
     const id = (path) => `createdelightcore:ice_cream/${path}`;
     const hasCosmopolitanCream = global.hasMod('cosmopolitan');
-    const creamInput = hasCosmopolitanCream
-      ? Fluid.of('cosmopolitan:cream', 500)
-      : '2x bakeries:foamed_cream';
+    const creamInputs = hasCosmopolitanCream
+      ? [Fluid.of('cosmopolitan:cream', 500)]
+      : [Ingredient.of('#c:creams'), Ingredient.of('#c:creams')];
 
     /**
      * Ported from 1.20.1 Custom/food/icecream.js; milkshake big_centrifugation separation
@@ -22,11 +22,10 @@ if (global.hasAllMods(['createdelightcore', 'create', 'bakeries'])) {
       event.remove({ output: Fluid.of(iceCreamFluid), type: 'create:mixing' });
 
       create
-        .mixing(Fluid.of(iceCreamFluid, 750), [
-          ingredient,
-          creamInput,
-          Fluid.of('createdelightcore:base_syrup', 250),
-        ])
+        .mixing(
+          Fluid.of(iceCreamFluid, 750),
+          [ingredient].concat(creamInputs, [Fluid.of('createdelightcore:base_syrup', 250)])
+        )
         .heatRequirement('cooled')
         .id(id(`mixing/${flavor}_ice_cream`));
 
