@@ -1,0 +1,6 @@
+{
+  "fluid": "createdelightcore:cryo_fuel",
+  "burnTime": 30,
+  "freezing": true,
+  "amountConsumedPerTick": 1
+}

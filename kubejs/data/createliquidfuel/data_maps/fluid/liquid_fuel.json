@@ -1,0 +1,135 @@
+{
+  "replace": false,
+  "values": {
+    "createdelightcore:cryo_fuel": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdelightcore"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 30,
+        "superHeat": true,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdelightcore:ethylene_fluid": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdelightcore"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 30,
+        "superHeat": false,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdelightcore:fuel_mixtures": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdelightcore"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 60,
+        "superHeat": true,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdelightcore:lubricating_oil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdelightcore"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 10,
+        "superHeat": false,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdieselgenerators:biodiesel": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdieselgenerators"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 20,
+        "superHeat": true,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdieselgenerators:crude_oil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdieselgenerators"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 10,
+        "superHeat": false,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdieselgenerators:diesel": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdieselgenerators"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 40,
+        "superHeat": true,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdieselgenerators:ethanol": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdieselgenerators"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 40,
+        "superHeat": false,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdieselgenerators:gasoline": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdieselgenerators"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 40,
+        "superHeat": true,
+        "amountConsumedPerTick": 1
+      }
+    },
+    "createdieselgenerators:plant_oil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "createdieselgenerators"
+        }
+      ],
+      "neoforge:value": {
+        "burnTime": 5,
+        "superHeat": false,
+        "amountConsumedPerTick": 1
+      }
+    }
+  }
+}
