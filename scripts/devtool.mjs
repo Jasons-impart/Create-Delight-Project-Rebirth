@@ -689,6 +689,14 @@ async function setupTools() {
 }
 
 function updateCoreBeforeSync() {
+  const descriptor = path.join(repoRoot, 'mods', 'common', 'create-delight-core.pw.toml');
+  if (fs.existsSync(descriptor)) {
+    const text = fs.readFileSync(descriptor, 'utf8');
+    if (/^mode\s*=\s*"url"/m.test(text)) {
+      writeInfo('create-delight-core 使用 CDPR-External-Mods 固定 Release 资产，跳过自动更新');
+      return;
+    }
+  }
   writeInfo('同步前自动更新 create-delight-core');
   try {
     invokeBkmpwPackCommand('update', ['create-delight-core']);
