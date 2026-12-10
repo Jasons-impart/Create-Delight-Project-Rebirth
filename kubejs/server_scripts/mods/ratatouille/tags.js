@@ -15,7 +15,11 @@ if (global.hasMod('ratatouille')) {
       existingItems(['butchercraft:cooked_sausage', 'mynethersdelight:roasted_sausage'])
     );
 
+    event.remove('c:foods/dough', 'create:dough');
+    event.remove('c:foods/dough/wheat', 'create:dough');
+
     const chocolateBars = existingItems([
+      'create:bar_of_chocolate',
       'create_confectionery:bar_of_black_chocolate',
       'create_confectionery:bar_of_white_chocolate',
       'create_confectionery:bar_of_ruby_chocolate',

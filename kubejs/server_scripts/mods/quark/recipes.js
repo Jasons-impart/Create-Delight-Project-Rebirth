@@ -16,6 +16,7 @@ if (global.hasMod('quark')) {
       'quark:building/crafting/chests/mixed_chest',
       'quark:building/crafting/chests/mixed_chest_wood',
       'quark:building/crafting/iron_ladder',
+      'quark:tweaks/crafting/utility/bent/paper',
     ]);
 
     event.remove({

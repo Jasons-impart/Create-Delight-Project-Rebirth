@@ -15,5 +15,7 @@ if (global.hasMod('collectorsreap')) {
       'c:foods/raw_clam',
       existingItems(['collectorsreap:clam_meat', 'crabbersdelight:raw_clam_meat'])
     );
+    event.add('c:fruits/lime', existingItems(['collectorsreap:lime']));
+    event.add('c:fruits/pomegranate', existingItems(['collectorsreap:pomegranate_slice']));
   });
 }

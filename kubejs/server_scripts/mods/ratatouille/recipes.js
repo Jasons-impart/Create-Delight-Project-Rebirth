@@ -109,6 +109,9 @@ if (global.hasAllMods(['ratatouille', 'create', 'vintageimprovements', 'createde
         'create_confectionery:crushed_cocoa_recipe',
         'create_confectionery:cocoa_powder_and_butter_recipe',
         'create:mixing/normal_chocolate',
+        'create:mixing/chocolate',
+        'create:compacting/chocolate',
+        'ratatouille:mixing/chocolate',
         'ratatouille:freezing/chocolate_mold_filled',
       ].forEach(removeIfPresent);
 
@@ -408,6 +411,11 @@ if (global.hasAllMods(['ratatouille', 'create', 'vintageimprovements', 'createde
       'ratatouille:mixing/cake_batter',
       'ratatouille:filling/cake_mold_filled',
       'create:compacting/blaze_cake',
+      'create:crafting/curiosities/cake',
+      'minecraft:cake',
+      'farmersdelight:cake_from_slices',
+      'farmersdelight:cake_from_milk_bottle',
+      'neapolitan:cake',
       'luncheonmeatsdelight:integration/create/mixing/flesh_mud',
       'luncheonmeatsdelight:integration/create/mixing/flesh_mud_2',
     ].forEach(removeIfPresent);

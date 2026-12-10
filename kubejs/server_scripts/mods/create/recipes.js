@@ -40,6 +40,19 @@ if (global.hasMod('create')) {
       'createutilities:sandpaper_polishing/polished_amethyst',
     ].forEach(removeIfPresent);
 
+    remove_recipes_output(event, [
+      'create:pulp',
+      'create:spout',
+      'create:portable_fluid_interface',
+      'create:portable_storage_interface',
+      'create:mechanical_arm',
+      'create:steam_engine',
+      'create:steam_whistle',
+      'create:weighted_ejector',
+    ]);
+    event.remove({ id: /^create:crushing\/raw_[A-Za-z0-9]+$/ });
+    event.remove({ id: /^create:splashing\/crushed_raw.*/ });
+
     if (global.hasMod('vintageimprovements')) {
       create
         .milling('createdelightcore:carbon_dust', 'createmetallurgy:graphite')
@@ -297,6 +310,9 @@ if (global.hasMod('create')) {
     event
       .stonecutting(Item.of('create:industrial_iron_block', 6), 'createmetallurgy:steel_ingot')
       .id(id('stonecutting/industrial_iron_block_from_steel_ingot'));
+    event
+      .stonecutting(Item.of('create:weathered_iron_block', 6), 'createmetallurgy:steel_ingot')
+      .id(id('stonecutting/weathered_iron_block_from_steel_ingot'));
 
     create
       .deploying('2x create:precision_mechanism', ['create:brass_sheet', 'alexscavesup:telecore'])

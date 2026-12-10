@@ -6,6 +6,7 @@ if (global.hasAllMods(['farmersdelight', 'create'])) {
       'farmersdelight:wheat_dough_from_water',
       'create:emptying/compat/neapolitan/milk_bottle',
       'create:filling/compat/farmersdelight/milk_bottle',
+      'create:filling/compat/neapolitan/milk_bottle',
     ]);
     remove_recipes_type(event, ['farmersdelight:dough']);
 
