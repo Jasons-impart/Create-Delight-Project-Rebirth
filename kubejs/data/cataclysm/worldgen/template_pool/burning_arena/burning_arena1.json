@@ -1,0 +1,78 @@
+{
+  "name": "cataclysm:burning_arena/burning_arena1",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "cataclysm:burning_arena1",
+        "processors": "cataclysm:burning_arena_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "cataclysm:burning_arena2",
+        "processors": "cataclysm:burning_arena_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "cataclysm:burning_arena3",
+        "processors": "cataclysm:burning_arena_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "cataclysm:burning_arena4",
+        "processors": "cataclysm:burning_arena_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "cataclysm:burning_arena5",
+        "processors": "cataclysm:burning_arena_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "cataclysm:burning_arena6",
+        "processors": "cataclysm:burning_arena_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "cataclysm:burning_arena7",
+        "processors": "cataclysm:burning_arena_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "cataclysm:burning_arena8",
+        "processors": "cataclysm:burning_arena_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}
