@@ -8,7 +8,7 @@
                   ],
     "neoforge:conditions":  [
                                 {
-                                    "type":  "neoforge:mod_loaded",
+                                    "type": "neoforge:mod_loaded",
                                     "modid":  "jeed"
                                 }
                             ]
