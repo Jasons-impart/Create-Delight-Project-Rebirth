@@ -1,0 +1,28 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "cosmopolitan:root_beer"
+    }
+  ],
+  "results": [
+    {
+      "id": "brewinandchewin:tankard"
+    },
+    {
+      "type": "fluid_stack",
+      "id": "cosmopolitan:root_beer",
+      "amount": 250
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ]
+}
