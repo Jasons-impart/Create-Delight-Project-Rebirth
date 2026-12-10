@@ -1,0 +1,20 @@
+{
+  "type": "vintageimprovements:pressurizing",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "secondary_fluid_output": {
+    "id": "vintageimprovements:sulfur_dioxide",
+    "amount": 1000
+  },
+  "ingredients": [
+    {
+      "tag": "c:dusts/sulfur"
+    }
+  ],
+  "results": [],
+  "processing_time": 400,
+  "heat_requirement": "heated"
+}
