@@ -361,25 +361,22 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
 
     create
       .sequenced_assembly('bakeries:pineapple_bun_dough', 'bakeries:round_bread_dough', [
-        create.deploying('bakeries:round_bread_dough', [
+        cd_deploy('bakeries:round_bread_dough', [
           'bakeries:round_bread_dough',
           'createdelightcore:butter',
         ]),
-        create.deploying('bakeries:round_bread_dough', [
-          'bakeries:round_bread_dough',
-          'minecraft:sugar',
-        ]),
+        cd_deploy('bakeries:round_bread_dough', ['bakeries:round_bread_dough', 'minecraft:sugar']),
       ])
       .loops(1)
       .transitionalItem('bakeries:round_bread_dough')
       .id(id('sequenced_assembly/pineapple_bun_dough'));
     create
       .sequenced_assembly('bakeries:brown_sugar_roll_dough', 'bakeries:round_bread_dough', [
-        create.deploying('bakeries:round_bread_dough', [
+        cd_deploy('bakeries:round_bread_dough', [
           'bakeries:round_bread_dough',
           'createdelightcore:butter',
         ]),
-        create.deploying('bakeries:round_bread_dough', [
+        cd_deploy('bakeries:round_bread_dough', [
           'bakeries:round_bread_dough',
           'bakeries:brown_sugar_cube',
         ]),
@@ -402,12 +399,9 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
         .id(id('crafting/mould_cheese_cocoa_toast_dough'));
       create
         .sequenced_assembly('bakeries:mould_cheese_cocoa_toast_dough', 'bakeries:mould', [
-          create.deploying('bakeries:mould', ['bakeries:mould', 'bakeries:round_bread_dough']),
-          create.deploying('bakeries:mould', [
-            'bakeries:mould',
-            'trailandtales_delight:cheese_slice',
-          ]),
-          create.deploying('bakeries:mould', ['bakeries:mould', 'ratatouille:cocoa_powder']),
+          cd_deploy('bakeries:mould', ['bakeries:mould', 'bakeries:round_bread_dough']),
+          cd_deploy('bakeries:mould', ['bakeries:mould', 'trailandtales_delight:cheese_slice']),
+          cd_deploy('bakeries:mould', ['bakeries:mould', 'ratatouille:cocoa_powder']),
         ])
         .loops(3)
         .transitionalItem('bakeries:mould')
@@ -417,11 +411,11 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
           'bakeries:mould_cheese_cocoa_toast_dough',
           'bakeries:mould_toast_dough',
           [
-            create.deploying('bakeries:mould_toast_dough', [
+            cd_deploy('bakeries:mould_toast_dough', [
               'bakeries:mould_toast_dough',
               'trailandtales_delight:cheese_slice',
             ]),
-            create.deploying('bakeries:mould_toast_dough', [
+            cd_deploy('bakeries:mould_toast_dough', [
               'bakeries:mould_toast_dough',
               'ratatouille:cocoa_powder',
             ]),
@@ -440,29 +434,25 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       //     ['bakeries:round_bread_dough', 'minecraft:sweet_berries']
       //   )
       //   .id(id('deploying/berry_bread_dough'));
-      create
-        .deploying(
-          [Item.of('bakeries:salt_croissant_dough')],
-          ['bakeries:croissant_dough', 'vintagedelight:salt_dust']
-        )
-        .id(id('deploying/salt_croissant_dough'));
+      cd_deploy(
+        [Item.of('bakeries:salt_croissant_dough')],
+        ['bakeries:croissant_dough', 'vintagedelight:salt_dust']
+      ).id(id('deploying/salt_croissant_dough'));
     }
-    create
-      .deploying(
-        [Item.of('bakeries:meat_floss_bread_roll')],
-        ['bakeries:sliced_toast', 'bakeries:meat_floss']
-      )
-      .id(id('deploying/meat_floss_bread_roll'));
+    cd_deploy(
+      [Item.of('bakeries:meat_floss_bread_roll')],
+      ['bakeries:sliced_toast', 'bakeries:meat_floss']
+    ).id(id('deploying/meat_floss_bread_roll'));
 
     if (global.hasMod('someassemblyrequired')) {
       create
         .sequenced_assembly('2x bakeries:baguette_with_filling', 'bakeries:baguette', [
           create.cutting('bakeries:baguette', 'bakeries:baguette'),
-          create.deploying('bakeries:baguette', [
+          cd_deploy('bakeries:baguette', [
             'bakeries:baguette',
-            Ingredient.of('#c:vegetables/tomato'),
+            Ingredient.of('farmersdelight:tomato'),
           ]),
-          create.deploying('bakeries:baguette', [
+          cd_deploy('bakeries:baguette', [
             'bakeries:baguette',
             Ingredient.of('#c:foods/cooked_pork'),
           ]),
@@ -474,14 +464,11 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       create
         .sequenced_assembly('2x bakeries:tomato_cheese_croissant_sandwich', 'bakeries:croissant', [
           create.cutting('bakeries:croissant', 'bakeries:croissant'),
-          create.deploying('bakeries:croissant', [
+          cd_deploy('bakeries:croissant', [
             'bakeries:croissant',
-            Ingredient.of('#c:vegetables/tomato'),
+            Ingredient.of('farmersdelight:tomato'),
           ]),
-          create.deploying('bakeries:croissant', [
-            'bakeries:croissant',
-            Ingredient.of('#c:cheese'),
-          ]),
+          cd_deploy('bakeries:croissant', ['bakeries:croissant', Ingredient.of('#c:cheese')]),
         ])
         .loops(1)
         .transitionalItem('bakeries:croissant')
@@ -524,8 +511,8 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       // 呃呃啊啊: frycooks_delight:canola_oil is missing for now.
       // kubejs
       //   .shaped('bakeries:focaccia_dough', ['ABC', ' D '], {
-      //     A: Ingredient.of('#c:vegetables/onion'),
-      //     B: Ingredient.of('#c:vegetables/tomato'),
+      //     A: Ingredient.of('farmersdelight:onion'),
+      //     B: Ingredient.of('farmersdelight:tomato'),
       //     C: 'frycooks_delight:canola_oil',
       //     D: 'ratatouille:salty_dough',
       //   })
@@ -533,8 +520,8 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       create
         .mixing('bakeries:focaccia_dough', [
           Fluid.of('createdieselgenerators:plant_oil', 250),
-          Ingredient.of('#c:vegetables/onion'),
-          Ingredient.of('#c:vegetables/tomato'),
+          Ingredient.of('farmersdelight:onion'),
+          Ingredient.of('farmersdelight:tomato'),
           'ratatouille:salty_dough',
         ])
         .id(id('mixing/focaccia_dough'));
@@ -588,7 +575,7 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
           'bakeries:mould',
           Fluid.of('createdelightcore:cake_batter', 500),
         ]),
-        create.deploying('bakeries:mould', ['bakeries:mould', Ingredient.of('#c:animal_oil')]),
+        cd_deploy('bakeries:mould', ['bakeries:mould', Ingredient.of('#c:animal_oil')]),
       ])
       .loops(1)
       .transitionalItem('bakeries:mould')
@@ -599,7 +586,7 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
           'bakeries:mould_two',
           Fluid.of('createdelightcore:cake_batter', 500),
         ]),
-        create.deploying('bakeries:mould_two', ['bakeries:mould_two', Ingredient.of('#c:cheese')]),
+        cd_deploy('bakeries:mould_two', ['bakeries:mould_two', Ingredient.of('#c:cheese')]),
       ])
       .loops(1)
       .transitionalItem('bakeries:mould_two')
@@ -613,7 +600,7 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
               'bakeries:cut_cake_base',
               Fluid.of('cosmopolitan:cream', 250),
             ]),
-            create.deploying('bakeries:cut_cake_base', [
+            cd_deploy('bakeries:cut_cake_base', [
               'bakeries:cut_cake_base',
               'bakeries:cut_cake_base',
             ]),
@@ -621,7 +608,7 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
               'bakeries:cut_cake_base',
               Fluid.of('cosmopolitan:cream', 250),
             ]),
-            create.deploying('bakeries:cut_cake_base', [
+            cd_deploy('bakeries:cut_cake_base', [
               'bakeries:cut_cake_base',
               'minecraft:sweet_berries',
             ]),
@@ -632,19 +619,16 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       }
       create
         .sequenced_assembly('bakeries:cream_cake', 'bakeries:cut_cake_base', [
-          create.deploying('bakeries:cut_cake_base', [
+          cd_deploy('bakeries:cut_cake_base', [
             'bakeries:cut_cake_base',
             Ingredient.of('#c:creams'),
           ]),
-          create.deploying('bakeries:cut_cake_base', [
-            'bakeries:cut_cake_base',
-            'bakeries:cut_cake_base',
-          ]),
-          create.deploying('bakeries:cut_cake_base', [
+          cd_deploy('bakeries:cut_cake_base', ['bakeries:cut_cake_base', 'bakeries:cut_cake_base']),
+          cd_deploy('bakeries:cut_cake_base', [
             'bakeries:cut_cake_base',
             Ingredient.of('#c:creams'),
           ]),
-          create.deploying('bakeries:cut_cake_base', [
+          cd_deploy('bakeries:cut_cake_base', [
             'bakeries:cut_cake_base',
             'minecraft:sweet_berries',
           ]),
@@ -654,19 +638,19 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
         .id(id('sequenced_assembly/cream_cake_from_item_cream'));
       create
         .sequenced_assembly('bakeries:tiramisu', 'bakeries:soak_coffee_cut_cake_base', [
-          create.deploying('bakeries:soak_coffee_cut_cake_base', [
+          cd_deploy('bakeries:soak_coffee_cut_cake_base', [
             'bakeries:soak_coffee_cut_cake_base',
             'bakeries:cheese_cream',
           ]),
-          create.deploying('bakeries:soak_coffee_cut_cake_base', [
+          cd_deploy('bakeries:soak_coffee_cut_cake_base', [
             'bakeries:soak_coffee_cut_cake_base',
             'bakeries:soak_coffee_cut_cake_base',
           ]),
-          create.deploying('bakeries:soak_coffee_cut_cake_base', [
+          cd_deploy('bakeries:soak_coffee_cut_cake_base', [
             'bakeries:soak_coffee_cut_cake_base',
             'bakeries:cheese_cream',
           ]),
-          create.deploying('bakeries:soak_coffee_cut_cake_base', [
+          cd_deploy('bakeries:soak_coffee_cut_cake_base', [
             'bakeries:soak_coffee_cut_cake_base',
             'ratatouille:cocoa_powder',
           ]),
