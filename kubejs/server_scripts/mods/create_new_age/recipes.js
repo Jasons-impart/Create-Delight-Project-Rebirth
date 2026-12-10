@@ -43,6 +43,7 @@ if (
       'create_new_age:advanced_motor',
       'create_new_age:reinforced_motor',
     ]);
+    remove_recipes_id(event, ['create_new_age:cutting/copper_wire']);
 
     event.forEachRecipe({ type: 'createaddition:charging', mod: 'createaddition' }, (recipe) => {
       const energy = recipe.json.get('energy').asDouble;

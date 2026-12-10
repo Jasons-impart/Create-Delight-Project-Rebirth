@@ -20,3 +20,13 @@ if (global.hasMod('iceandfire')) {
     );
   });
 }
+
+if (global.hasMod('ends_delight')) {
+  ServerEvents.tags('item', (event) => {
+    ['ends_delight:chorus_fruit_grain', 'minecraft:chorus_fruit']
+      .filter((id) => global.itemExists(id))
+      .forEach((item) => {
+        event.add('c:chorus_fruits', item);
+      });
+  });
+}
