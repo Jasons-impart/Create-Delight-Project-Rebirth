@@ -1,0 +1,9 @@
+name = "FluxOfTetra"
+filename = "fluxoftetra-1.21-1.21.1-6.9.0-1.0.3-fix.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/fluxoftetra-1.21-1.21.1-6.9.0-1.0.3-fix.jar"
+hash-format = "sha256"
+hash = "f33183e77d19efe38fd7a33849b0b8748ed46e8b748efe9557d38da29d03e5d2"
+mode = "url"

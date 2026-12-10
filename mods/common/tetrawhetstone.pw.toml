@@ -1,0 +1,9 @@
+name = "Tetrawhetstone"
+filename = "tetrawhetstone-1.21-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetrawhetstone-1.21-1.21.1-1.1.0.jar"
+hash-format = "sha256"
+hash = "178a165836c2a0e8c04a44a4443b6c6543e4bcefe73df6adccb84f889b53a55f"
+mode = "url"
