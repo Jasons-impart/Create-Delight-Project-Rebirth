@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "crabbersdelight:coconut"
+    },
+    {
+      "item": "crabbersdelight:coconut"
+    }
+  ],
+  "results": [
+    {
+      "amount": 500,
+      "id": "hearthandharvest:coconut_milk"
+    }
+  ]
+}
