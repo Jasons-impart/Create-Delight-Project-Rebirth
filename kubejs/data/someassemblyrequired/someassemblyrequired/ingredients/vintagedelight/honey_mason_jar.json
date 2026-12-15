@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vintagedelight"
+    }
+  ],
+  "display_item": {
+    "components": {
+      "someassemblyrequired:spread_color": "#FC8F16"
+    },
+    "count": 1,
+    "id": "someassemblyrequired:spread"
+  },
+  "full_name": {
+    "translate": "someassemblyrequired.ingredient.honey_bottle"
+  },
+  "item": "vintagedelight:honey_mason_jar",
+  "sound": "someassemblyrequired:block.sandwich.add_item.moist"
+}

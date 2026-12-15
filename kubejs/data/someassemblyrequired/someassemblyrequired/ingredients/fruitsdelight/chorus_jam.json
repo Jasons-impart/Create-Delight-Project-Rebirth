@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "fruitsdelight"
+    }
+  ],
+  "display_item": {
+    "components": {
+      "someassemblyrequired:spread_color": "#C59ECB"
+    },
+    "count": 1,
+    "id": "someassemblyrequired:spread"
+  },
+  "item": "fruitsdelight:chorus_jam",
+  "sound": "someassemblyrequired:block.sandwich.add_item.moist"
+}

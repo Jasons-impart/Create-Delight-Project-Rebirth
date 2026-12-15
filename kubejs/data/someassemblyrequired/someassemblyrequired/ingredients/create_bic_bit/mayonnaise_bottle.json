@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_bic_bit"
+    }
+  ],
+  "display_item": {
+    "components": {
+      "someassemblyrequired:spread_color": "#E1E7A8"
+    },
+    "count": 1,
+    "id": "someassemblyrequired:spread"
+  },
+  "food": {
+    "nutrition": 1,
+    "saturation": 0.4,
+    "using_converts_to": {
+      "id": "minecraft:glass_bottle"
+    }
+  },
+  "full_name": {
+    "translate": "someassemblyrequired.ingredient.mayonnaise"
+  },
+  "item": "create_bic_bit:mayonnaise_bottle",
+  "sound": "someassemblyrequired:block.sandwich.add_item.moist"
+}

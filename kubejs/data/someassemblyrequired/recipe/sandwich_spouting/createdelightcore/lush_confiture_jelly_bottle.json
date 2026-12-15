@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createdelightcore"
+    }
+  ],
+  "type": "someassemblyrequired:sandwich_spouting",
+  "fluid": {
+    "amount": 125,
+    "fluid": "createdelightcore:lush_confiture_jelly"
+  },
+  "result": {
+    "id": "createdelightcore:lush_confiture_jelly_bottle"
+  }
+}
