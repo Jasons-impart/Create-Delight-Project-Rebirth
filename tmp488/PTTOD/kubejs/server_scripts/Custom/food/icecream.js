@@ -80,6 +80,3 @@ ServerEvents.recipes(e => {
         "seasonals:beetroot_ice_cream", "seasonals:beetroot_milkshake", "seasonals:beetroot_ice_cream_block")
 
 })
-ItemEvents.rightClicked("createdelight:incomplete_neapolitan_ice_cream", e => {
-    e.player.sendData("kubejs_player_playsound", {soundEvent: "neapolitan:item.ice_cream.eat"})
-})
