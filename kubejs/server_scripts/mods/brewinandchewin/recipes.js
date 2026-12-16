@@ -29,7 +29,7 @@ if (global.hasMod('brewinandchewin')) {
           baseFluid
         )
         .experience(1.0)
-        .fermentingtime(fermentingTime || 4800)
+        .fermentingTime(fermentingTime || 4800)
         .temperature(temperature || 3)
         .unit('millibuckets')
         .id(id(`fermenting/${path}`));

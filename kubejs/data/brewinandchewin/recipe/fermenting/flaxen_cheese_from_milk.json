@@ -1,0 +1,30 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#c:milk"
+    },
+    "unit": "millibuckets"
+  },
+  "category": "meals",
+  "experience": 1.0,
+  "fermenting_time": 2400,
+  "ingredients": [
+    {
+      "item": "createdelightcore:dry_yeast"
+    },
+    {
+      "item": "vintagedelight:vinegar_bottle"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "create_bic_bit:curdled_milk"
+  },
+  "temperature": 4,
+  "unit": "millibuckets"
+}
