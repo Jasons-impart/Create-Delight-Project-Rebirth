@@ -81,15 +81,15 @@ if (
         'create_new_age:reinforced_energiser',
         'create_new_age:advanced_energiser',
         [
-          create.deploying('create_new_age:advanced_energiser', [
+          cd_deploy('create_new_age:advanced_energiser', [
             'create_new_age:advanced_energiser',
             'create_new_age:overcharged_diamond',
           ]),
-          create.deploying('create_new_age:advanced_energiser', [
+          cd_deploy('create_new_age:advanced_energiser', [
             'create_new_age:advanced_energiser',
             'createdelightcore:bleak_electron_tube',
           ]),
-          create.deploying('create_new_age:advanced_energiser', [
+          cd_deploy('create_new_age:advanced_energiser', [
             'create_new_age:advanced_energiser',
             'alexscavesup:tesla_bulb',
           ]),
@@ -124,11 +124,11 @@ if (
 
     create
       .sequenced_assembly('create_new_age:layered_magnet', 'create_new_age:redstone_magnet', [
-        create.deploying('createdelightcore:incomplete_layered_magnet', [
+        cd_deploy('createdelightcore:incomplete_layered_magnet', [
           'createdelightcore:incomplete_layered_magnet',
           'create_new_age:overcharged_golden_sheet',
         ]),
-        create.deploying('createdelightcore:incomplete_layered_magnet', [
+        cd_deploy('createdelightcore:incomplete_layered_magnet', [
           'createdelightcore:incomplete_layered_magnet',
           'create_new_age:overcharged_iron_sheet',
         ]),
@@ -170,11 +170,11 @@ if (
 
     create
       .sequenced_assembly('create_new_age:carbon_brushes', 'create:shaft', [
-        create.deploying('createdelightcore:incomplete_carbon_brushes', [
+        cd_deploy('createdelightcore:incomplete_carbon_brushes', [
           'createdelightcore:incomplete_carbon_brushes',
           'createaddition:copper_spool',
         ]),
-        create.deploying('createdelightcore:incomplete_carbon_brushes', [
+        cd_deploy('createdelightcore:incomplete_carbon_brushes', [
           'createdelightcore:incomplete_carbon_brushes',
           'createdelightcore:carbon_plate',
         ]),
@@ -218,11 +218,11 @@ if (
 
     create
       .sequenced_assembly('2x create_new_age:basic_motor', 'createaddition:electric_motor', [
-        create.deploying('createdelightcore:incomplete_basic_motor', [
+        cd_deploy('createdelightcore:incomplete_basic_motor', [
           'createdelightcore:incomplete_basic_motor',
           'createaddition:copper_spool',
         ]),
-        create.deploying('createdelightcore:incomplete_basic_motor', [
+        cd_deploy('createdelightcore:incomplete_basic_motor', [
           'createdelightcore:incomplete_basic_motor',
           'create_sa:heat_engine',
         ]),
@@ -237,11 +237,11 @@ if (
 
     create
       .sequenced_assembly('2x create_new_age:advanced_motor', 'create_new_age:basic_motor', [
-        create.deploying('createdelightcore:incomplete_advanced_motor', [
+        cd_deploy('createdelightcore:incomplete_advanced_motor', [
           'createdelightcore:incomplete_advanced_motor',
           Ingredient.of('#createaddition:high_current_spools'),
         ]),
-        create.deploying('createdelightcore:incomplete_advanced_motor', [
+        cd_deploy('createdelightcore:incomplete_advanced_motor', [
           'createdelightcore:incomplete_advanced_motor',
           'create_sa:steam_engine',
         ]),
@@ -260,11 +260,11 @@ if (
     ].forEach((fluid) => {
       create
         .sequenced_assembly('2x create_new_age:reinforced_motor', 'create_new_age:advanced_motor', [
-          create.deploying('createdelightcore:incomplete_reinforced_motor', [
+          cd_deploy('createdelightcore:incomplete_reinforced_motor', [
             'createdelightcore:incomplete_reinforced_motor',
             Ingredient.of('#createaddition:high_current_spools'),
           ]),
-          create.deploying('createdelightcore:incomplete_reinforced_motor', [
+          cd_deploy('createdelightcore:incomplete_reinforced_motor', [
             'createdelightcore:incomplete_reinforced_motor',
             'createdelightcore:magnetic_mechanism',
           ]),
@@ -298,11 +298,11 @@ if (global.hasAllMods(['create_new_age', 'create', 'create_enchantment_industry'
           'create_new_age:incomplete_enchanted_golden_apple',
           Fluid.of('create_enchantment_industry:experience', 120),
         ]),
-        create.deploying('create_new_age:incomplete_enchanted_golden_apple', [
+        cd_deploy('create_new_age:incomplete_enchanted_golden_apple', [
           'create_new_age:incomplete_enchanted_golden_apple',
           'minecraft:gold_block',
         ]),
-        create.deploying('create_new_age:incomplete_enchanted_golden_apple', [
+        cd_deploy('create_new_age:incomplete_enchanted_golden_apple', [
           'create_new_age:incomplete_enchanted_golden_apple',
           'minecraft:gold_block',
         ]),
@@ -339,11 +339,11 @@ if (
 
     create
       .sequenced_assembly('create_new_age:reactor_casing', 'northstar:titanium_sheetmetal', [
-        create.deploying('create_new_age:incomplete_reactor_casing', [
+        cd_deploy('create_new_age:incomplete_reactor_casing', [
           'create_new_age:incomplete_reactor_casing',
           'createmetallurgy:graphite',
         ]),
-        create.deploying('create_new_age:incomplete_reactor_casing', [
+        cd_deploy('create_new_age:incomplete_reactor_casing', [
           'create_new_age:incomplete_reactor_casing',
           'alexscavesup:polymer_plate',
         ]),
