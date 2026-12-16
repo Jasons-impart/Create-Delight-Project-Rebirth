@@ -1,0 +1,15 @@
+{
+  "type": "vintageimprovements:leaves_vibrating",
+  "ingredients": [
+    {
+      "tag": "minecraft:leaves"
+    }
+  ],
+  "results": [],
+  "processing_time": 300,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}
