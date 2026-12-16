@@ -1,0 +1,31 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#brewinandchewin:beer"
+    },
+    "unit": "millibuckets"
+  },
+  "experience": 1.0,
+  "fermenting_time": 2400,
+  "ingredients": [
+    {
+      "tag": "c:crops/beetroot"
+    },
+    {
+      "tag": "c:crops/potato"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "brewinandchewin:jerky"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "brewinandchewin:strongroot_ale"
+  },
+  "unit": "millibuckets"
+}

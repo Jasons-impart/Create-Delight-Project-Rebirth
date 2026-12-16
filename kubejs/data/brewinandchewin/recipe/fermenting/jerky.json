@@ -1,0 +1,22 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "category": "meals",
+  "experience": 1.0,
+  "fermenting_time": 4800,
+  "ingredients": [
+    {
+      "tag": "brewinandchewin:foods/jerky_meat"
+    },
+    {
+      "tag": "brewinandchewin:foods/jerky_meat"
+    },
+    {
+      "tag": "brewinandchewin:foods/jerky_meat"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "brewinandchewin:jerky"
+  },
+  "temperature": 4
+}

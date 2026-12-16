@@ -1,0 +1,23 @@
+{
+  "type": "dungeonsdelight:monster_cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "dungeonsdelight:gritty_flesh"
+    },
+    {
+      "item": "dungeonsdelight:gritty_flesh"
+    },
+    {
+      "tag": "createdelightcore:silverfish_meat"
+    },
+    {
+      "tag": "c:crops/cabbage"
+    }
+  ],
+  "recipe_book_tab": "monster_drinks",
+  "result": {
+    "count": 1,
+    "id": "dungeonsdelight:bloody_mary"
+  }
+}

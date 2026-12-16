@@ -86,7 +86,7 @@ if (global.hasAllMods(['vinery', 'create', 'createdelightcore'])) {
           fluidBase(baseFluid, 1000)
         )
         .experience(1.0)
-        .fermentingtime(4800)
+        .fermentingTime(4800)
         .temperature(3)
         .unit('millibuckets')
         .id(id(`fermenting/${wine}`));

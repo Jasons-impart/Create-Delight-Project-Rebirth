@@ -74,10 +74,10 @@
       "optional": 1.0
     },
     {
-      "name": "fermentingtime",
+      "name": "fermenting_time",
       "role": "other",
       "type": "int",
-      "optional": 4800
+      "optional": 9600
     },
     {
       "name": "temperature",
