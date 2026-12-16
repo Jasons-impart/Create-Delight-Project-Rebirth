@@ -226,59 +226,61 @@ const CREATED_DELIGHT_BUCKETS = [
   'createdelightcore:malice_solution_bucket',
 ];
 
-RecipeViewerEvents.fold((event) => {
-  const options = { spread: 4, color: 'rainbow' };
-  const fold = (key, filter) => event.fold(groupId(key), groupName(key), filter, options);
-  const foldIds = (key, paths) => event.foldId(groupId(key), groupName(key), ids(paths), options);
+if (Platform.isLoaded('emi')) {
+  RecipeViewerEvents.fold((event) => {
+    const options = { spread: 4, color: 'rainbow' };
+    const fold = (key, filter) => event.fold(groupId(key), groupName(key), filter, options);
+    const foldIds = (key, paths) => event.foldId(groupId(key), groupName(key), ids(paths), options);
 
-  fold('test', '#alexscavesup:rock_candies');
-  fold('glass_cables', '#ae2:glass_cable');
-  fold('potions_drinkable', 'minecraft:potion');
-  fold('potions_splash', 'minecraft:splash_potion');
-  fold('potions_lingering', 'minecraft:lingering_potion');
-  fold('suspicious_stews', 'minecraft:suspicious_stew');
-  fold('goat_horns', 'minecraft:goat_horn');
-  fold('paintings', 'minecraft:painting');
-  fold('chests', '#c:chests');
-  fold('hollow_logs', '#quark:hollow_logs');
-  fold('bamboo_spikes', '#supplementaries:bamboo_spikes');
-  fold('smart_cables', '#ae2:smart_cable');
-  fold('smart_dense_cables', '#ae2:smart_dense_cable');
-  fold('covered_cables', '#ae2:covered_cable');
-  fold('covered_dense_cables', '#ae2:covered_dense_cable');
-  fold('accessories_hats', '#accessories:hat');
+    fold('test', '#alexscavesup:rock_candies');
+    fold('glass_cables', '#ae2:glass_cable');
+    fold('potions_drinkable', 'minecraft:potion');
+    fold('potions_splash', 'minecraft:splash_potion');
+    fold('potions_lingering', 'minecraft:lingering_potion');
+    fold('suspicious_stews', 'minecraft:suspicious_stew');
+    fold('goat_horns', 'minecraft:goat_horn');
+    fold('paintings', 'minecraft:painting');
+    fold('chests', '#c:chests');
+    fold('hollow_logs', '#quark:hollow_logs');
+    fold('bamboo_spikes', '#supplementaries:bamboo_spikes');
+    fold('smart_cables', '#ae2:smart_cable');
+    fold('smart_dense_cables', '#ae2:smart_dense_cable');
+    fold('covered_cables', '#ae2:covered_cable');
+    fold('covered_dense_cables', '#ae2:covered_dense_cable');
+    fold('accessories_hats', '#accessories:hat');
 
-  foldIds('enchanted_books', ['enchanted_book']);
-  foldIds('seed_pouches', 'quark:seed_pouch');
-  event.foldSpawnEggs(groupId('spawn_eggs'), groupName('spawn_eggs'), options);
-  event.foldMod(groupId('citadelup'), groupName('citadelup'), '@citadelup', options);
-  event.foldMod(
-    groupId('kaleidoscope_doll'),
-    groupName('kaleidoscope_doll'),
-    '@kaleidoscope_doll',
-    options
-  );
-  fold('arrows', '#minecraft:arrows');
-  fold('canvas_signs', '#farmersdelight:canvas_signs');
-  fold('cannon_boats', '#supplementaries:cannon_boats');
-  fold('card_display', '#lightmanscurrency:traders/card_display');
-  fold('trader_display_cases', '#lightmanscurrency:traders/display_case');
-  fold('trader_shelves', '#lightmanscurrency:traders/shelf');
-  fold('trader_shelves_2x2', '#lightmanscurrency:traders/shelf_2x2');
-  fold('trader_bookshelves', '#lightmanscurrency:traders/special/bookshelf');
-  fold('cave_paintings', { blockTag: '#alexscavesup:cave_paintings' });
-  fold('hanging_canvas_signs', '#farmersdelight:hanging_canvas_signs');
-  fold('jelly_bean', 'alexscavesup:jelly_bean');
-  fold('jam', '#fruitsdelight:jam');
-  fold('jam_bread', 'fruitsdelight:jam_bread');
-  foldIds('music_cd', 'netmusic:music_cd');
-  fold('music_discs', '#c:music_discs');
-  fold('portstones', { blockTag: '#waystones:portstones' });
-  fold('sharestones', { blockTag: '#waystones:sharestones' });
-  fold('waystones', { blockTag: '#waystones:waystones' });
-  foldIds('freezers', colorSuffixIds('lightmanscurrency:freezer'));
-  foldIds('vending_machines', colorSuffixIds('lightmanscurrency:vending_machine'));
-  foldIds('large_vending_machines', colorSuffixIds('lightmanscurrency:vending_machine_large'));
-  foldIds('createdelightcore_buckets', CREATED_DELIGHT_BUCKETS);
-  COLOR_FOLD_SAMPLES.forEach((sample) => foldIds(colorFamilyKey(sample), colorFamilyIds(sample)));
-});
+    foldIds('enchanted_books', ['enchanted_book']);
+    foldIds('seed_pouches', 'quark:seed_pouch');
+    event.foldSpawnEggs(groupId('spawn_eggs'), groupName('spawn_eggs'), options);
+    event.foldMod(groupId('citadelup'), groupName('citadelup'), '@citadelup', options);
+    event.foldMod(
+      groupId('kaleidoscope_doll'),
+      groupName('kaleidoscope_doll'),
+      '@kaleidoscope_doll',
+      options
+    );
+    fold('arrows', '#minecraft:arrows');
+    fold('canvas_signs', '#farmersdelight:canvas_signs');
+    fold('cannon_boats', '#supplementaries:cannon_boats');
+    fold('card_display', '#lightmanscurrency:traders/card_display');
+    fold('trader_display_cases', '#lightmanscurrency:traders/display_case');
+    fold('trader_shelves', '#lightmanscurrency:traders/shelf');
+    fold('trader_shelves_2x2', '#lightmanscurrency:traders/shelf_2x2');
+    fold('trader_bookshelves', '#lightmanscurrency:traders/special/bookshelf');
+    fold('cave_paintings', { blockTag: '#alexscavesup:cave_paintings' });
+    fold('hanging_canvas_signs', '#farmersdelight:hanging_canvas_signs');
+    fold('jelly_bean', 'alexscavesup:jelly_bean');
+    fold('jam', '#fruitsdelight:jam');
+    fold('jam_bread', 'fruitsdelight:jam_bread');
+    foldIds('music_cd', 'netmusic:music_cd');
+    fold('music_discs', '#c:music_discs');
+    fold('portstones', { blockTag: '#waystones:portstones' });
+    fold('sharestones', { blockTag: '#waystones:sharestones' });
+    fold('waystones', { blockTag: '#waystones:waystones' });
+    foldIds('freezers', colorSuffixIds('lightmanscurrency:freezer'));
+    foldIds('vending_machines', colorSuffixIds('lightmanscurrency:vending_machine'));
+    foldIds('large_vending_machines', colorSuffixIds('lightmanscurrency:vending_machine_large'));
+    foldIds('createdelightcore_buckets', CREATED_DELIGHT_BUCKETS);
+    COLOR_FOLD_SAMPLES.forEach((sample) => foldIds(colorFamilyKey(sample), colorFamilyIds(sample)));
+  });
+}

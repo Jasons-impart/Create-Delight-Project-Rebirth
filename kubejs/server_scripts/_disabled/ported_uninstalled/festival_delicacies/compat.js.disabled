@@ -1,0 +1,47 @@
+ServerEvents.recipes((e) => {
+  remove_recipes_id(e, ['festival_delicacies:fd_cooking/meat_zongzi_fd_cooking']);
+  e.recipes.farmersdelight
+    .cooking('meals', [
+        '#c:crops/rice',
+        'festival_delicacies:preserved_meat',
+        'festival_delicacies:bamboo_leaves',
+        'festival_delicacies:bamboo_leaves',
+      ],
+      '2x festival_delicacies:meat_zongzi',
+      1.0,
+      200
+    )
+    .id('festival_delicacies:fd_cooking/meat_zongzi_fd_cooking');
+
+  cutting(e, 'dumplings_delight:chinese_cabbage', [
+    '2x dumplings_delight:chinese_cabbage_leaf',
+    CreateItem.of('dumplings_delight:chinese_cabbage_leaf', 0.3),
+  ]);
+  e.recipes.farmersdelight
+    .cooking('meals', ['neapolitan:roasted_adzuki_beans', 'neapolitan:roasted_adzuki_beans'],
+      'festival_delicacies:red_bean_paste',
+      1.0,
+      200,
+      'minecraft:bowl'
+    )
+    .id('createdelightcore:red_bean_paste');
+  e.recipes.create
+    .mixing('festival_delicacies:red_bean_paste', [
+      '2x neapolitan:roasted_adzuki_beans',
+      'minecraft:bowl',
+    ])
+    .heated()
+    .id('createdelightcore:mixing/red_bean_paste');
+  threshing(e, 'festival_delicacies:mugwort', [
+    'createdelightcore:artemisia_argyi_seed',
+    CreateItem.of('createdelightcore:artemisia_argyi_seed', 0.5),
+    'createaddition:biomass',
+  ]);
+  e.recipes.farmersdelight
+    .cooking('meals', ['festival_delicacies:mugwort', 'festival_delicacies:red_bean_paste', 'farmersdelight:rice'],
+      'festival_delicacies:qingtuan',
+      1.0,
+      200
+    )
+    .id('createdelightcore:farmersdelight/qingtuan');
+});

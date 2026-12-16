@@ -1,0 +1,33 @@
+/**
+ * @param { Internal.RecipesEventJS } e
+ * @param { InputItem_[] } inputs
+ * @param { OutputItem_ } output
+ * @param { number } exp
+ * @param { number } time
+ */
+function dumpling(e, inputs, output, exp, time) {
+  exp = exp || 1.0;
+  time = time || 200;
+  e.recipes.festival_delicacies
+    .stove(['create:dough', '#c:vegetables/onion'].concat(inputs), output, exp, time, 'default')
+    .id(`createdelightcore:stove/${output.split(':')[1]}`);
+  e.recipes.farmersdelight
+    .cooking('meals', ['create:dough', '#c:vegetables/onion'].concat(inputs), output, exp, time)
+    .id(`createdelightcore:cooking/${output.split(':')[1]}`);
+}
+
+/**
+ * @param { Internal.RecipesEventJS } e
+ * @param { InputItem_[] } inputs
+ * @param { OutputItem_ } output
+ * @param { number } exp
+ * @param { number } time
+ */
+function wonton(e, inputs, output, exp, time) {
+  e.recipes.festival_delicacies
+    .stove(inputs, output, exp, time, 'default', 'minecraft:bowl')
+    .id(`createdelightcore:stove/${output.split(':')[1]}`);
+  e.recipes.farmersdelight
+    .cooking(inputs, output, exp, time, 'minecraft:bowl')
+    .id(`createdelightcore:cooking/${output.split(':')[1]}`);
+}

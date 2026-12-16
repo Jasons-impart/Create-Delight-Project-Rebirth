@@ -1,0 +1,106 @@
+ServerEvents.recipes((e) => {
+  remove_recipes_id(e, [
+    'cavesdelight:cutting/tectonic_pie',
+    'cavesdelight:cutting/radgill',
+    'cavesdelight:cutting/radgill_using_deployer',
+    'alexscavesup:slam',
+    'cavesdelight:musubi',
+    'luncheonmeatsdelight:fry_luncheon_meat',
+    'luncheonmeatsdelight:fry_luncheon_meat_smoking',
+    'luncheonmeatsdelight:fry_luncheon_meat_campfire',
+    'cavesdelight:nutrient_bar',
+    'cataclysm:stonecutting/azure_seastone_brick_stair_from_stonecutting',
+    'cavesdelight:dino_nugget_platter',
+  ]);
+  remove_recipes_input(e, [
+    'cavesdelight:pinenut_pie',
+    'cavesdelight:tectonic_cheesecake',
+    'farmersrespite:filling/water_cup',
+  ]);
+  remove_recipes_output(e, ['cavesdelight:fiddlehead_tea']);
+  e.replaceInput(
+    { id: 'luncheonmeatsdelight:cooking/fried_egg_luncheon_meat' },
+    'luncheonmeatsdelight:luncheon_meat',
+    'cavesdelight:cooked_slam_slice'
+  );
+  e.replaceInput(
+    { id: 'cavesdelight:slam_breakfast' },
+    '#cavesdelight:slam',
+    'cavesdelight:cooked_slam_slice'
+  );
+  e.replaceInput(
+    { id: 'cavesdelight:slam_burger' },
+    '#cavesdelight:slam',
+    'cavesdelight:cooked_slam_slice'
+  );
+  cutting(e, 'cavesdelight:tectonic_cheesecake', '4x cavesdelight:slice_of_tectonic_cheesecake');
+  e.recipes.create
+    .compacting('cavesdelight:nutrient_bar', [
+      'bakeries:flour',
+      Fluid.of('createdelightcore:soya_milk', 50),
+      'alexscavesup:sulfur_dust',
+    ])
+    .heated()
+    .id('createdelightcore:mixing/nutrient_bar');
+  cutting(e, 'cavesdelight:pinenut_pie', '4x cavesdelight:slice_of_pinenut_pie');
+  cutting(e, 'alexscavesup:radgill', ['2x cavesdelight:radgill_slice', 'crabbersdelight:fish_bones']);
+  brewingAndPouring(
+    e,
+    'farmersrespite:green_tea',
+    ['alexscavesup:fiddlehead', 'alexscavesup:fiddlehead'],
+    'createdelightcore:fiddlehead_tea',
+    'cavesdelight:fiddlehead_tea'
+  );
+  e.recipes.create
+    .mixing(Fluid.of('createdelightcore:fiddlehead_tea', 500), [
+      Fluid.of('farmersrespite:green_tea', 500),
+      'alexscavesup:fiddlehead',
+    ])
+    .id('createdelightcore:mixing/fiddlehead_tea');
+  e.recipes.create
+    .filling('cavesdelight:fiddlehead_tea', [
+      Fluid.of('createdelightcore:fiddlehead_tea', 250),
+      'minecraft:glass_bottle',
+    ])
+    .id('createdelightcore:filling/fiddlehead_tea');
+  e.recipes.create
+    .emptying(
+      [Fluid.of('createdelightcore:fiddlehead_tea', 250), 'minecraft:glass_bottle'],
+      'cavesdelight:fiddlehead_tea'
+    )
+    .id('createdelightcore:emptying/fiddlehead_tea');
+  e.recipes.create
+    .filling('minecraft:copper_ingot', [
+      'minersdelight:copper_cup',
+      Fluid.of('minecraft:lava', 1000),
+    ])
+    .id('createdelightcore:filling/copper_ingot_from_copper_cup');
+  e.recipes.create
+    .emptying(
+      [Fluid.of('createdelightcore:green_soylent', 500), 'create:cardboard'],
+      'alexscavesup:green_soylent'
+    )
+    .id('createdelightcore:emptying/green_soylent');
+  e.recipes.create
+    .filling('cavesdelight:bottle_of_green_soylent', [
+      Fluid.of('createdelightcore:green_soylent', 250),
+      'minecraft:glass_bottle',
+    ])
+    .id('createdelightcore:filling/bottle_of_green_soylent');
+  e.recipes.create
+    .mixing(Fluid.of('createdelightcore:radpop_fluid', 500), [
+      Fluid.of('createdelightcore:green_soylent', 250),
+      Fluid.of('alexscavesup:acid', 250),
+      '2x minecraft:sugar',
+    ])
+    .id('createdelightcore:mixing/radpop_fluid');
+  e.recipes.create
+    .filling('cavesdelight:radpop', [
+      Fluid.of('createdelightcore:radpop_fluid', 250),
+      'minecraft:glass_bottle',
+    ])
+    .id('createdelightcore:filling/radpop');
+});
+ServerEvents.tags('item', (e) => {
+  e.remove('cavesdelight:slam', ['alexscavesup:slam']);
+});
