@@ -1,3 +1,5 @@
+// #99 Tetra modular hammer presets (`tetra:default`) + custom_scroll.
+// `createdelight:pale_steel_needle` / `createdelight:tetra_modul` migrated in #310.
 StartupEvents.modifyCreativeTab("tetra:default", e => {
   e.add([
     Item.of('tetra:modular_double', '{Damage:0,HideFlags:1,"double/basic_hammer_left_material":"basic_hammer/netherite","double/basic_hammer_right_material":"basic_hammer/netherite","double/basic_handle_material":"basic_handle/forged_beam","double/binding":"double/socket","double/handle":"double/basic_handle","double/head_left":"double/basic_hammer_left","double/head_right":"double/basic_hammer_right","double/socket_material":"double_socket/socket_nether_star",id:"ed5b188b-6aa1-4344-851e-f00f53fdb81f"}'),
@@ -7,11 +9,5 @@ StartupEvents.modifyCreativeTab("tetra:default", e => {
   ])
   e.add([
     custom_scroll([1, 1, 4, 5], 1, "bow/stave/remembrance_stave", 1, ["tetra:bow/stave/remembrance_stave"], "c10000")
-  ])
-})
-//添加tetra部件
-StartupEvents.modifyCreativeTab("createdelight:tetra_modul", e => {
-  e.add([
-    'createdelight:pale_steel_needle',
   ])
 })
