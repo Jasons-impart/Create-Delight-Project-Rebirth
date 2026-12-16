@@ -166,3 +166,38 @@ if (global.hasAllMods(['createdelightcore', 'create', 'bakeries'])) {
     ].forEach(makeIceCream);
   });
 }
+
+/**
+ * Ported from 1.20.1 Custom/food/icecream.js. Play Neapolitan eat SFX on the
+ * server when right-clicking the incomplete ice cream; skip if the sound is absent.
+ */
+(() => {
+  if (!global.hasAllMods(['createdelightcore', 'neapolitan'])) {
+    return;
+  }
+
+  const SoundRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries');
+  const SoundResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation');
+  const PlayersSoundSource = Java.loadClass('net.minecraft.sounds.SoundSource');
+  const eatSoundId = SoundResourceLocation.parse('neapolitan:item.ice_cream.eat');
+
+  ItemEvents.rightClicked('createdelightcore:incomplete_neapolitan_ice_cream', (event) => {
+    if (!SoundRegistries.SOUND_EVENT.containsKey(eatSoundId)) {
+      return;
+    }
+
+    const soundEvent = SoundRegistries.SOUND_EVENT.getOptional(eatSoundId);
+    if (!soundEvent.isPresent()) {
+      return;
+    }
+
+    event.level.playSound(
+      null,
+      event.player.blockPosition(),
+      soundEvent.get(),
+      PlayersSoundSource.PLAYERS,
+      1.0,
+      1.0
+    );
+  });
+})();
