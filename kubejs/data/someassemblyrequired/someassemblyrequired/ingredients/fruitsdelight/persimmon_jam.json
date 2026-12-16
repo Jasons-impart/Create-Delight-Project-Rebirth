@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "fruitsdelight"
+    }
+  ],
+  "display_item": {
+    "components": {
+      "someassemblyrequired:spread_color": "#DE4A14"
+    },
+    "count": 1,
+    "id": "someassemblyrequired:spread"
+  },
+  "item": "fruitsdelight:persimmon_jam",
+  "sound": "someassemblyrequired:block.sandwich.add_item.moist"
+}

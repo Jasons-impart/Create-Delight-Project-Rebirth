@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "fruitsdelight"
+    }
+  ],
+  "display_item": {
+    "components": {
+      "someassemblyrequired:spread_color": "#F4C3E4"
+    },
+    "count": 1,
+    "id": "someassemblyrequired:spread"
+  },
+  "item": "fruitsdelight:lychee_jam",
+  "sound": "someassemblyrequired:block.sandwich.add_item.moist"
+}
