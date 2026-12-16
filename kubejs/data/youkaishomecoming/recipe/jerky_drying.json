@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "youkaishomecoming:drying_rack",
+  "cookingtime": 9600,
+  "ingredient": {
+    "tag": "c:foods/raw_meat"
+  },
+  "result": {
+    "count": 1,
+    "id": "brewinandchewin:jerky"
+  }
+}
