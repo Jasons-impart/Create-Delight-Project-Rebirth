@@ -2,5 +2,7 @@
   "block.bakeries.cup_cake": "玛芬",
   "item.bakeries.paper_cup_cake_paste": "未烤制的玛芬",
   "effect.bakeries.soft.description": "提升护甲值和击退抗性并反弹攻击者",
-  "item.bakeries.cup_cake": "玛芬"
+  "item.bakeries.cup_cake": "玛芬",
+  "config.jade.plugin_bakeries.baysalt_frame": "晒盐框",
+  "config.jade.plugin_bakeries.oven": "烤炉"
 }

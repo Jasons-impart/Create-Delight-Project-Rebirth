@@ -99,5 +99,10 @@
   "emi_group.createdelightcore.waystones": "Waystones",
   "emi_group.createdelightcore.covered_cables": "Covered Cables",
   "emi_group.createdelightcore.covered_dense_cables": "Covered Dense Cables",
-  "emi_group.createdelightcore.citadelup": "Citadel Up"
+  "emi_group.createdelightcore.citadelup": "Citadel Up",
+  "item.createdelightcore.iron_coin": "§7Iron Coin",
+  "item.createdelightcore.copper_coin": "§eCopper Coin",
+  "item.createdelightcore.gold_coin": "§6Gold Coin",
+  "item.createdelightcore.emerald_coin": "§2Emerald Coin",
+  "item.createdelightcore.netherite_coin": "§5Netherite Coin"
 }

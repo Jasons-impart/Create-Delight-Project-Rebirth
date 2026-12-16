@@ -1,0 +1,13 @@
+{
+  "commands.curios.drop.success": "已将%2$s的%1$s槽位中物品丢出",
+  "commands.curios.dropAll.success": "已将%s的所有槽位中物品丢出",
+  "commands.curios.replace.success": "已将%3$s放入%2$s的槽位%1$s",
+  "curios.modifiers.slots.plus.0": "+%s %s槽位",
+  "curios.modifiers.slots.plus.1": "+%s%% %s槽位",
+  "curios.modifiers.slots.plus.2": "+%s%% %s槽位",
+  "curios.modifiers.slots.take.0": "-%s %s槽位",
+  "curios.modifiers.slots.take.1": "-%s%% %s槽位",
+  "curios.modifiers.slots.take.2": "-%s%% %s槽位",
+  "gui.curios.page": "页码 %d / %d",
+  "gui.curios.toggle.cosmetics": "切换时装"
+}

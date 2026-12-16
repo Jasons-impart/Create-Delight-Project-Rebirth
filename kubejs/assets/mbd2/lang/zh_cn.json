@@ -1,0 +1,18 @@
+{
+  "config.block_pattern.predicate.disableRenderFormed": "禁用成型渲染",
+  "config.block_pattern.predicate.disableRenderFormed.tooltip": "多方块结构成型时是否禁用方块渲染。",
+  "config.definition.trait.item_slot.auto_io.input": "自动拾取",
+  "config.definition.trait.item_slot.auto_io.input.tooltip": "自动从世界中拾取物品。",
+  "config.definition.trait.item_slot.auto_io.interval": "间隔",
+  "config.definition.trait.item_slot.auto_io.interval.tooltip": "每次自动输入/输出操作之间的间隔时间（以 tick 为单位）。",
+  "config.definition.trait.item_slot.auto_io.output": "自动掉落",
+  "config.definition.trait.item_slot.auto_io.output.tooltip": "自动将物品掉落到世界中。",
+  "config.definition.trait.item_slot.auto_io.range": "范围",
+  "config.definition.trait.item_slot.auto_io.range.tooltip": "拾取/掉落的范围，将根据机器朝向进行旋转。",
+  "config.definition.trait.item_slot.auto_io.speed": "最大速度",
+  "config.definition.trait.item_slot.auto_io.speed.tooltip": "每次操作可以处理的物品数量。",
+  "config.definition.trait.mek_heat_container.min_heat_display": "最低热量显示",
+  "config.definition.trait.mek_heat_container.min_heat_display.tooltip.0": "热量条的最低热量值。",
+  "config.definition.trait.mek_heat_container.min_heat_display.tooltip.1": "这并不是容器的实际最低热量，而是UI显示的最低热量值。",
+  "config.recipe.condition.day_light.is_day": "是否为白天"
+}
