@@ -128,6 +128,13 @@ if (global.hasMod('youkaishomecoming')) {
         '2x youkaishomecoming:raw_lamprey_fillet',
       ])
       .id(id('cutting/raw_lamprey'));
+    if (global.hasMod('vintagedelight')) {
+      farmersdelight
+        .cutting('vintagedelight:cucumber_noodles', Ingredient.of('#c:tools/knife'), [
+          '2x youkaishomecoming:cucumber_slice',
+        ])
+        .id(id('cutting/cucumber_noodles'));
+    }
 
     create
       .crushing(
@@ -346,6 +353,29 @@ if (global.hasMod('youkaishomecoming')) {
     }
 
     if (global.hasMod('butchercraft')) {
+      remove_recipes_id(event, ['youkaishomecoming:simple_fermentation/scarlet_mist']);
+      event
+        .custom({
+          type: 'youkaishomecoming:simple_fermentation',
+          ingredients: [
+            { item: 'minecraft:rose_bush' },
+            { item: 'minecraft:rose_bush' },
+            { item: 'minecraft:poppy' },
+            { item: 'danmaku_api:red_circle_danmaku' },
+            { item: 'danmaku_api:red_circle_danmaku' },
+          ],
+          inputFluid: {
+            amount: 1000,
+            id: 'butchercraft:blood_fluid',
+          },
+          outputFluid: {
+            amount: 1000,
+            id: 'youkaishomecoming:scarlet_mist',
+          },
+          results: [],
+          time: 3600,
+        })
+        .id(id('simple_fermentation/scarlet_mist'));
       create
         .mixing(Fluid.of('createdelightcore:scarlet_tea', 1000), [
           Fluid.of('butchercraft:blood_fluid', 1000),
