@@ -170,7 +170,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "createaddition:large_connector",
+          "name": "createaddition:superconducting_connector",
           "weight": 2,
           "functions": [
             {
@@ -374,7 +374,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "createaddition:large_connector",
+          "name": "createaddition:superconducting_connector",
           "weight": 2,
           "functions": [
             {
