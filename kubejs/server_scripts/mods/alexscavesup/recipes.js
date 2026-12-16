@@ -26,7 +26,7 @@ if (global.hasMod('alexscavesup')) {
     }
 
     if (global.hasMod('cavedelight')) {
-      remove_recipes_id(event, ['cavedelight:trilocaris_roll']);
+      remove_recipes_id(event, ['cavesdelight:trilocaris_roll']);
     }
 
     if (global.hasAllMods(['create_oppenheimered', 'neapolitan'])) {
