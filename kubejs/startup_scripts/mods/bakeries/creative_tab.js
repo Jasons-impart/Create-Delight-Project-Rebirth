@@ -1,0 +1,96 @@
+// priority: 800
+// 由 CDR 创造标签移植
+try {
+  StartupEvents.modifyCreativeTab('bakeries:bakeries_tab', (e) => {
+    const add = (arr) =>
+      global.cdTabAdd(
+        e,
+        arr.filter((i) => global.itemStackExists(i))
+      );
+    global.cdTabRemove(e, [
+      'bakeries:blender',
+      'bakeries:cheese_cube',
+      'bakeries:cocoa_powder',
+      'bakeries:whole_wheat_flour_bag',
+      'bakeries:whole_wheat_flour',
+      'bakeries:salt_scraper_rake',
+      'bakeries:tomato',
+      'bakeries:bottle_butter',
+      'bakeries:bottle_cream',
+      'bakeries:fermentation_tank',
+      'bakeries:yeast_tank',
+      'bakeries:cheese_tank',
+      'bakeries:olive',
+      'bakeries:black_white_concrete',
+      'bakeries:butter_cube',
+      'bakeries:flour_sieve',
+      'bakeries:oven',
+      'bakeries:moka_pot',
+      'bakeries:moka_pot_fill',
+      'bakeries:iced_american',
+      'bakeries:iced_latte',
+      'bakeries:brown_sugar_latte',
+      'bakeries:cream_bingle_coffee',
+      'bakeries:drink_cup',
+      'bakeries:olive_oil',
+      'bakeries:raw_coffee_bean',
+      'bakeries:coffee_bean',
+      'bakeries:ground_coffee',
+      'bakeries:butter_flour_sand',
+      'bakeries:whole_egg',
+      'bakeries:raw_protein',
+      'bakeries:raw_egg_yolk',
+      'bakeries:fresh_cheese_cube',
+      'bakeries:cake_base',
+      'bakeries:carrot_cake',
+      'bakeries:matcha_latte',
+      'bakeries:coffee_table',
+      'bakeries:sofa',
+      'bakeries:sofa_light_gray',
+      'bakeries:sofa_red',
+      'bakeries:red_velvet_cake',
+      //  'bakeries:red_velvet_cake_base',
+      'bakeries:bearnaise',
+      'bakeries:raw_custom_pizza',
+      'bakeries:pizza_flatbread',
+      'bakeries:raw_pizza',
+      'bakeries:matcha_parfait',
+      'bakeries:bake_sliced_toast',
+    ]);
+    add(['bakeries:mould_toast', 'bakeries:mould_cheese_cocoa_toast', 'bakeries:mould_pound_cake']);
+  });
+  StartupEvents.modifyCreativeTab('bakeries:bakery_semi_manufactured_product_tab', (e) => {
+    const add = (arr) =>
+      global.cdTabAdd(
+        e,
+        arr.filter((i) => global.itemStackExists(i))
+      );
+    global.cdTabRemove(e, [
+      'bakeries:salted_dough',
+      'bakeries:cocoa_dough',
+      'bakeries:pastry',
+      'bakeries:cake_paste_bucket',
+      'bakeries:egg_yolk_paste_bucket',
+      'bakeries:foamed_protein_bucket',
+      'bakeries:mould_cake_paste',
+      'bakeries:mould_carrot_cake_paste',
+      'bakeries:crispy_dough',
+      'bakeries:mould_red_velvet_cake_paste',
+    ]);
+  });
+  StartupEvents.modifyCreativeTab('bakeries:bakery_compat_tab', (e) => {
+    const add = (arr) =>
+      global.cdTabAdd(
+        e,
+        arr.filter((i) => global.itemStackExists(i))
+      );
+    global.cdTabRemove(e, [
+      'bakeries:yuntui_mooncake',
+      'bakeries:raw_yuntui_mooncake',
+      'bakeries:tray_yuntui_mooncake',
+      Item.of('bakeries:orange_american'),
+    ]);
+  });
+} catch (err) {
+  console.warn('[创造标签跳过] ' + err);
+}
