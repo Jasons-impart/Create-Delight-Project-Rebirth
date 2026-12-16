@@ -1,0 +1,12 @@
+{
+  "catalogue.gui.authors": "作者：%s",
+  "catalogue.gui.config": "配置",
+  "catalogue.gui.contributors": "贡献者：%s",
+  "catalogue.gui.credits": "致谢：%s",
+  "catalogue.gui.licenses": "许可协议：%s",
+  "catalogue.gui.mod_list": "模组",
+  "catalogue.gui.open_mods_folder": "打开模组文件夹",
+  "catalogue.gui.search": "搜索",
+  "catalogue.gui.update_available": "更新：%s",
+  "catalogue.gui.version": "版本：%s"
+}
