@@ -85,12 +85,10 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
       .turning(Item.of('ae2:cable_anchor', 64), Ingredient.of('#c:ingots/iron'))
       .id(id('turning/cable_anchor'));
 
-    create
-      .deploying(Item.of('ae2:fluix_upgrade_smithing_template', 2), [
-        'minecraft:paper',
-        'ae2:fluix_crystal',
-      ])
-      .id(id('deploying/fluix_upgrade_smithing_template'));
+    cd_deploy(Item.of('ae2:fluix_upgrade_smithing_template', 2), [
+      'minecraft:paper',
+      'ae2:fluix_crystal',
+    ]).id(id('deploying/fluix_upgrade_smithing_template'));
 
     create
       .mixing('2x createdelightcore:sky_copper_ingot', [

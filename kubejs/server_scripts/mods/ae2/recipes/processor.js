@@ -81,7 +81,7 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
         .sequenced_assembly(
           initial,
           processor.printed,
-          create.deploying(processor.printed, [processor.printed, processor.dust])
+          cd_deploy(processor.printed, [processor.printed, processor.dust])
         )
         .transitionalItem(processor.printed)
         .loops(2)
@@ -101,7 +101,7 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
           .sequenced_assembly(
             initial,
             processor.printed,
-            create.deploying(processor.printed, [processor.printed, processor.paste])
+            cd_deploy(processor.printed, [processor.printed, processor.paste])
           )
           .transitionalItem(processor.printed)
           .loops(1)
@@ -112,9 +112,9 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
         .shapeless(inscribed, [initial, 'ae2:printed_silicon'])
         .id(id(`shapeless/${inscribed.split(':')[1]}`));
 
-      create
-        .deploying(inscribed, [initial, 'ae2:printed_silicon'])
-        .id(id(`deploying/${inscribed.split(':')[1]}`));
+      cd_deploy(inscribed, [initial, 'ae2:printed_silicon']).id(
+        id(`deploying/${inscribed.split(':')[1]}`)
+      );
 
       vintageimprovements
         .curving(Item.of(processor.result, 2), inscribed)
@@ -260,7 +260,7 @@ if (global.hasAllMods(['ae2', 'megacells', 'create', 'vintageimprovements'])) {
       .sequenced_assembly(
         initial,
         'megacells:printed_accumulation_processor',
-        create.deploying('megacells:printed_accumulation_processor', [
+        cd_deploy('megacells:printed_accumulation_processor', [
           'megacells:printed_accumulation_processor',
           fluixDust,
         ])
@@ -277,9 +277,9 @@ if (global.hasAllMods(['ae2', 'megacells', 'create', 'vintageimprovements'])) {
       .shapeless(inscribed, [initial, 'ae2:printed_silicon'])
       .id(id('shapeless/accumulation_processor_inscribed'));
 
-    create
-      .deploying(inscribed, [initial, 'ae2:printed_silicon'])
-      .id(id('deploying/accumulation_processor_inscribed'));
+    cd_deploy(inscribed, [initial, 'ae2:printed_silicon']).id(
+      id('deploying/accumulation_processor_inscribed')
+    );
 
     vintageimprovements
       .curving(Item.of('megacells:accumulation_processor', 2), inscribed)
