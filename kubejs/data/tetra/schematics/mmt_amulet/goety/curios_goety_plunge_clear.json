@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "mmt_amulet/fill"
+  ],
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:disabled_mod_goety"
+  },
+  "outcomes": []
+}

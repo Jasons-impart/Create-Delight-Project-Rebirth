@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "mmt_ring/base_ring"
+  ],
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:disabled_mod_uninstalled"
+  },
+  "outcomes": []
+}

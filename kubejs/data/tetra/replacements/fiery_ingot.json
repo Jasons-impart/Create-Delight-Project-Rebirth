@@ -1,0 +1,30 @@
+[
+  {
+    "predicate": {
+      "items": []
+    },
+    "item": "tetra:modular_sword",
+    "modules": {
+      "sword/blade": [
+        "sword/basic_blade",
+        "basic_blade/fiery_ingot"
+      ],
+      "sword/hilt": [
+        "sword/basic_hilt",
+        "basic_hilt/blaze_rod"
+      ],
+      "sword/pommel": [
+        "sword/decorative_pommel",
+        "decorative_pommel/fiery_ingot"
+      ],
+      "sword/guard": [
+        "sword/makeshift_guard",
+        "makeshift_guard/fiery_ingot"
+      ]
+    },
+    "improvements": {
+      "sword/blade:igniting": 0,
+      "sword/hilt:quenched": 1
+    }
+  }
+]

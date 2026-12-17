@@ -1,0 +1,48 @@
+[
+  {
+    "predicate": {
+      "items": []
+    },
+    "item": "tetra:modular_sword",
+    "modules": {
+      "sword/blade": [
+        "sword/basic_blade",
+        "basic_blade/knightmetal"
+      ],
+      "sword/hilt": [
+        "sword/basic_hilt",
+        "basic_hilt/stick"
+      ],
+      "sword/pommel": [
+        "sword/decorative_pommel",
+        "decorative_pommel/knightmetal"
+      ],
+      "sword/guard": [
+        "sword/makeshift_guard",
+        "makeshift_guard/knightmetal"
+      ]
+    },
+    "improvements": {
+      "sword/blade:knightmetal_punishing": 0
+    }
+  },
+  {
+    "predicate": {
+      "items": []
+    },
+    "item": "tetra:modular_shield",
+    "modules": {
+      "shield/plate": [
+        "shield/tower",
+        "tower/knightmetal"
+      ],
+      "shield/grip": [
+        "shield/basic_grip",
+        "basic_grip/iron"
+      ]
+    },
+    "improvements": {
+      "shield/plate:shield/trim/iron": 0
+    }
+  }
+]

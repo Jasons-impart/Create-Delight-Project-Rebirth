@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "mmt_bracelet/base_bracelet"
+  ],
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:disabled_mod_uninstalled"
+  },
+  "outcomes": []
+}
