@@ -1,0 +1,599 @@
+[
+  {
+    "version": 2
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "create_bic_bit:frying_oil"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "create_bic_bit:ketchup"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createaddition:bioethanol"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createaddition:seed_oil"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:aloe_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:apricot_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:banana_syrup"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:barberry_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:blackberry_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:caramel_syrup"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:citron_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:coconut_syrup"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:coconut_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:coffee"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:dragonfruit_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:filling"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:gooseberry_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:grapefruit_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:guava_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:jackfruit_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:lavender_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:mana_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:mandarin_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:melted_sugar"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:mint_syrup"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:papaya_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:passionfruit_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:plum_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:pomelo_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:raspberry_syrup"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:raspberry_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:redlove_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:starfruit_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:strawberry_syrup"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:tamarind_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:vanilla_syrup"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createcafe:yucca_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createdelightcore:lush_confiture_jello"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createdelightcore:lush_confiture_jelly"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createmetallurgy:molten_aluminum"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createmetallurgy:molten_constantan"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createmetallurgy:molten_invar"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createmetallurgy:molten_lead"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createmetallurgy:molten_lithium"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createmetallurgy:molten_necromium"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createmetallurgy:molten_nickel"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "createmetallurgy:molten_osmium"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "northstar:brine"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "northstar:chocolate_ice_cream"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "northstar:hydrocarbon"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "northstar:strawberry_ice_cream"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "northstar:vanilla_ice_cream"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "ratatouille:bio_gas"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "ratatouille:cake_batter"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "ratatouille:compost_tea"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "ratatouille:egg_yolk"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "ratatouille:mince_meat"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
+        "id": "the_bumblezone:honey_fluid_still"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "item_stack",
+      "ingredient": {
+        "id": "ae2:facade"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "item_stack",
+      "ingredient": {
+        "id": "createdeco:netherite_nugget"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "item_stack",
+      "ingredient": {
+        "id": "createdelightcore:glacio_ore_cluster"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "item_stack",
+      "ingredient": {
+        "id": "createdelightcore:mars_gemstone_cluster"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "item_stack",
+      "ingredient": {
+        "id": "displaydelight:df_matcha_milkshake"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "item_stack",
+      "ingredient": {
+        "id": "displaydelight:df_salmonberry_milkshake"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "item_stack",
+      "ingredient": {
+        "id": "displaydelight:pd_pineapple_milk_shake"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "item_stack",
+      "ingredient": {
+        "id": "northstar:brine_bucket"
+      }
+    }
+  }
+]
