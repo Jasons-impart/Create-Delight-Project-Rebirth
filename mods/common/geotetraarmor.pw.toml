@@ -1,0 +1,9 @@
+name = "GeoTetraArmor"
+filename = "geotetraarmor-1.21-1.21.1-6.9.0-1.0.4-fix.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/geotetraarmor-1.21-1.21.1-6.9.0-1.0.4-fix.jar"
+hash-format = "sha256"
+hash = "58c255e4c912350be77f6b2408a731260b5cefee02681bde3429b21826121dac"
+mode = "url"

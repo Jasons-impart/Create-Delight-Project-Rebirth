@@ -1,0 +1,9 @@
+name = "Tetra Attribute Rebalancing"
+filename = "tetra_attribute_rebalancing-1.21-1.21.1-6.9.0-1.0.0-PrecisionFix.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetra_attribute_rebalancing-1.21-1.21.1-6.9.0-1.0.0-PrecisionFix.jar"
+hash-format = "sha256"
+hash = "ba2df0e178c8d8b43bf782d434ba53d71a32eda9f45ebbc48f476f1f8b5affeb"
+mode = "url"

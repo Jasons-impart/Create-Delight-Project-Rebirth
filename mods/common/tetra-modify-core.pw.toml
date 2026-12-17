@@ -1,0 +1,9 @@
+name = "TetraModify Core"
+filename = "tetra_modify_core-1.21-1.21.1-6.9.0-1.0.10.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetra_modify_core-1.21-1.21.1-6.9.0-1.0.10.jar"
+hash-format = "sha256"
+hash = "5d5cbe1993444e6b457c6c837e586de1dcdb6394366ea9c064d49d6befd43c8b"
+mode = "url"

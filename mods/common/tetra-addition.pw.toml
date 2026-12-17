@@ -1,0 +1,9 @@
+name = "TetraAddition"
+filename = "tetra_addition-1.21-1.21.1-6.9.0-1.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetra_addition-1.21-1.21.1-6.9.0-1.1.jar"
+hash-format = "sha256"
+hash = "271b99cdb6d3a1fd8604000462e420e6861e024e4361aa9b587d5db98b79ee52"
+mode = "url"

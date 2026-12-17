@@ -1,8 +1,9 @@
 name = "Tetra"
-filename = "tetra-1.21.1-6.13.0.jar"
+filename = "tetra-1.21.1-7.0.0.jar"
 side = "both"
 
 [download]
-url = "https://logistics.aisaveworld.tech/d/share/maven/tetra-1.21.1-6.13.0.jar"
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetra-1.21.1-7.0.0.jar"
 hash-format = "sha256"
-hash = "a8962495c55c91e821b6bdf62b04f19d02700c47053289faeb9393b8d4823c46"
+hash = "b983dde2c023d5953a3f139223e68d3ee605bc8725dc8d9aac7e096a498ef481"
+mode = "url"

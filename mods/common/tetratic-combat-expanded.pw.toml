@@ -1,0 +1,9 @@
+name = "Tetratic Combat Expanded"
+filename = "tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar"
+hash-format = "sha256"
+hash = "28e3bee535708d883ad6cd5a95f3b8b920c0b59a68f6a7b14e1a585b83f5cf7d"
+mode = "url"

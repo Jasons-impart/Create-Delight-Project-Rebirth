@@ -1,0 +1,9 @@
+name = "Traveloptics"
+filename = "traveloptics-1.21.1-7.2.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/traveloptics-1.21.1-7.2.0.jar"
+hash-format = "sha256"
+hash = "10b99f208c71c48adb0638a61ed6f850def52dd21ea29453a8f506d0df0ae51d"
+mode = "url"

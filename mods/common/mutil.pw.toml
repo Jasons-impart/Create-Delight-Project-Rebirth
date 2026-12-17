@@ -1,8 +1,9 @@
 name = "Mutil"
-filename = "mutil-1.21.1-6.3.1.jar"
+filename = "mutil-1.21.1-7.0.0.jar"
 side = "both"
 
 [download]
-url = "https://logistics.aisaveworld.tech/d/share/maven/mutil-1.21.1-6.3.1.jar"
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/mutil-1.21.1-7.0.0.jar"
 hash-format = "sha256"
-hash = "4c7eef0f81308ff077fff300d8866c11deac01e062c3bebb214b2e8278f2deb7"
+hash = "843c00dda313f9180ddf4347bff6669822ca12bdb75d00cc8fff98b633e9f388"
+mode = "url"
