@@ -1,0 +1,148 @@
+[goggles]
+	enhancedInfo = true
+	hideStaticKineticInfo = false
+	onlyOnWithGoggles = true
+	betterStoreInfo = true
+	betterFactoryGauge = true
+	enableKineticEffect = true
+	disableInScreenGoggles = true
+	canRenderOnValueBox = false
+	enableFadeOut = true
+	preciseNumber = true
+	maxFractionDigits = 2
+
+[goggles.gameMode]
+	enableGoggles = true
+	enableInSurvival = false
+	enableInCreative = true
+	enableInSpectator = true
+	enableInAdventure = false
+
+[tooltip]
+	extraItemTooltip = true
+	container = true
+	fluidContainer = true
+	clipboard = true
+	map = true
+	toolbox = true
+	enderChest = true
+	goggles = true
+	backtank = true
+	divingBoots = true
+	wrench = true
+	linkedController = true
+	listFilter = true
+	attributeFilter = true
+	packageItem = true
+	packageEntity = true
+	placard = true
+	itemEntity = true
+	deployer = true
+	depot = true
+	tableCloth = true
+	redstoneRequester = true
+	crushingController = true
+	millstone = true
+
+[overlay]
+	renderItemOverlay = true
+	overlayPos = { x = 0, y = 0 }
+	tooltipFlagType = "Default"
+	tooltipTheme = "Default"
+	useCustomColor = false
+	backgroundColor = 0
+	borderTopColor = 0
+	borderBottomColor = 0
+
+[overlay.draftingView]
+	draftingViewEnabled = false
+	paletteOffset = 0.25
+	pixelate = true
+	pixelScale = 4.0
+	lineColor = 3026994
+	lineShadowColor = 6908261
+
+[outliner]
+	renderAnalogBox = true
+	betterLine = true
+	delayRenderDuration = 60
+	outColor = 14532966
+	inColor = 8375776
+	rainbowDebug = false
+
+[aeronautics]
+	alwaysShowMass = true
+	alwaysShowFriction = false
+	liftLimitOfHandleRange = false
+	customHandleMoveSublevelKey = false
+	alwaysAllowRidingRope = false
+	enablePhysicsStaff = false
+
+[aeronautics.forceOverlay]
+	enableForceOverlay = true
+	hudPanelEnabled = true
+	forceOverlayPos = { x = 0, y = 0 }
+	useWorldLabels = true
+	worldLabelScale = 1.0
+	clusterAngleRadians = 0.1
+	smoothingFactor = 0.5
+	gravityArrowFraction = 0.5
+	arrowSaturation = 3.0
+	minArrowLength = 0.1
+	targetingChunks = 4
+	heartbeatIntervalTicks = 10
+	minOverlayPixelSize = 0.0
+	showCenterOfMass = true
+	showGravity = true
+	showDrag = true
+	showLevitation = true
+	showBalloonLift = true
+	showPropulsion = true
+	showLift = true
+	showMagneticForce = true
+
+[misc]
+	quickRequestActions = true
+	removeRequestLimit = true
+	removeMechanicalArmLimit = false
+	removePackagePortDownLimit = false
+	infEditBoxLength = false
+	removeCardboardOverlay = true
+	removeNetheriteFirstPerson = false
+	preventSelectionDiscard = true
+	preventAutoCloseFilter = false
+	allowDivingBoot = true
+	recursiveSchematicScan = true
+	fixSchematicName = true
+	autoReplenishStock = true
+	removeTrainDamage = false
+	enableNegativeInfThrottle = false
+	forcedBackend = false
+	nbtFix = false
+	soundPoolLimit = 255
+
+[misc.chainConveyor]
+	alwaysAllowRidingChain = false
+	preventFalling = false
+	enhancedConnection = true
+	cardBoardedYourself = false
+
+[misc.wrench]
+	betterEncasedCogwheel = true
+	betterEncasedPipe = true
+	betterChassis = true
+	alwaysShowScrollValue = true
+	leftClickFastDismantle = true
+	removeCooldown = true
+	alwaysAllowRotating = true
+	enchancedRotationMenu = false
+
+[misc.createStackCount]
+	enableCreateStyleStackCount = false
+	countOutlineColor = -13092808
+
+[misc.jei]
+	allowLargeCrafting = true
+	optimizeRecipeProcessing = true
+	redstoneRequesterJEIRequest = true
+	showScrapContent = true

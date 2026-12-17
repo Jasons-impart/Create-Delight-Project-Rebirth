@@ -54,6 +54,9 @@
 	#是否阻止 minecraft 和 quark 的怪物生成在 createdelightcore 的 Alex's Caves 洞穴维度中。只拦截新生成实体，不清理存档已有实体。
 	#Prevent minecraft and quark monsters from spawning in createdelightcore's Alex's Caves dimensions. Only new entities are blocked; entities loaded from disk are preserved.
 	enableAlexsCavesDimensionMonsterSpawnGuard = true
+	#是否在服务端启动时从主世界 BiomeSource.possibleBiomes 扩展列表中过滤掉已在 config/alexscavesup_biome_generation/*.json 中 disabled_completely=true 的 Alex's Caves 生物群系。可避免主世界 /locate 与结构判定误把已禁用的洞穴群系当成主世界可生成群系而全图卡死扫描，不影响外星与独立洞穴维度。
+	#Filter Alex's Caves biomes marked disabled_completely=true in config/alexscavesup_biome_generation/*.json out of Overworld BiomeSource.possibleBiomes expansion on server start. Prevents Overworld /locate and structure checks from stalling on disabled cave biomes without affecting planets or standalone cave dimensions.
+	filterDisabledAlexsCavesOverworldBiomes = true
 
 [particles]
 	#是否显示幻灵肥料方块的客户端菌丝粒子。只影响视觉效果。
@@ -66,7 +69,7 @@
 [dropReport]
 	#是否禁用掉落物报告。报告会低频统计已加载维度中的掉落物，并在区块内数量超过阈值时通知在线玩家。
 	#Disable the dropped item report. The report periodically scans loaded levels and notifies online players when a chunk exceeds the threshold.
-	disableDropReport = false
+	disableDropReport = true
 	#掉落物报告的区块阈值。统计值超过此数量时报告该区块。
 	#Chunk threshold for the dropped item report. Chunks above this count are reported.
 	# Default: 100
@@ -113,3 +116,8 @@
 	# Default: 16
 	# Range: 0 ~ 256
 	surfaceCaveOptimizationDepth = 16
+
+[iceandfire]
+	#是否限制 Ice and Fire 悚怖只在 northstar:mars 自然/结构/刷怪笼生成，塞壬和海蛇只在 createdelightcore:enceladus_dimension 生成。刷怪蛋、指令、召唤和 Gateway 不拦截。
+	#Restrict Ice and Fire dread natural/structure/spawner spawns to northstar:mars, and siren/sea serpent spawns to createdelightcore:enceladus_dimension. Spawn eggs, commands, summons, and Gateways are not blocked.
+	enableIceAndFireDimensionSpawnGuard = true

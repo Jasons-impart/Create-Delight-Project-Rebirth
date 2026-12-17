@@ -54,11 +54,11 @@
 		#Days per year
 		# Default: 24
 		# Range: 1 ~ 100
-		daysPerYear = 24
+		daysPerYear = 96
 		#Years per effect level
 		# Default: 6
 		# Range: 1 ~ 100
-		yearsPerEffectLevel = 6
+		yearsPerEffectLevel = 8
 		#Maximum duration in seconds
 		# Default: 15000
 		# Range: 1 ~ 100000
