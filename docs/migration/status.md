@@ -19,13 +19,13 @@
 | Vinery | 自有发酵桶仍需在 Core 实现方块、库存、配方处理和自动化。现有葡萄采收与装瓶配方是独立功能。 |
 | Tetra、vvaddon | 拟在 Core 复刻行为。五个物品、词条、幻影箭、FE 与能量条、charge/forestall/life_drain 及刀树解锁仍需设计和实现。材料获取、命名空间、katana/murasama 图纸来源待定。火龙钢自动附魔另需自定义 crafting outcome。 |
 | 冰火与土卫二星球生态 | 悚怖自然生成限 `northstar:mars`，塞壬/海蛇限 `createdelightcore:enceladus_dimension`。Gateway、刷怪蛋和召唤放行。群系投放在 `kubejs/data/iceandfire/`（海蛇/塞壬岛 → `alexscavesup:abyssal_chasm`；陵墓/巫妖与 IDAS `dread_citadel_biomes` → 火星群系 + `primordial_caves`；`sirens_cove_biomes` → `abyssal_chasm`；火龙/火百合/火龙骨 → 火星+水星+`primordial_caves`/`magnetic_caves`；冰龙洞/巢 → 火星高地/山峰+`primordial_caves`，冰龙骨/霜百合经 `neoforge/biome_modifier` 单拆 `martian_peaks`/`highlands`/`dunes`；电龙/电百合/电龙骨 → 金星+`toxic_caves`；九头蛇 → 金星平原+`toxic_caves`；翼蛇/死亡蠕虫 → 金星；怪鸟 → 水星；独眼巨人洞/蛇发女妖（含 IDAS 替代迷宫 `idas:labyrinth` 经 `labyrinth_biomes`）/鸡蛇 → 月球 `#northstar:moon_biomes`；游荡独眼巨人清空禁用）。`IceAndFireCE-2.0-beta.16` 尚无 Myrmex。维度与 spawn type 否决在 Core `IceAndFireDimensionSpawnGuard`；火星/土卫二/金星结构生成期走 Core `AlexsCavesDimensionOverrides` 群系覆写。 |
-| 交易与材料 | 9 月核对尚缺 22 条 LC 交易（5 种子、13 流体、4 矿物），另有 2 条 Core 村民回收缺 canola 和 cream。已有等效物的茄子、葱、白菜、茶种子等已替换。继续跟进艾草、灰棉籽、CEI ink 和罐头满饱食时的放置冲突。 |
+| 交易与材料 | 已恢复 4 条钨 LC 交易（`createmetallurgy:*_tungsten*`）与 1 条西瓜汁流体交易（`ratatouille:melon_juice_fluid`）。仍缺 17 条缺失模组/未注册 LC 交易（5 种子、12 流体）以及 2 条 Core 村民回收（canola、cream）。已有等效物的茄子、葱、白菜、茶种子等已替换。继续跟进艾草、灰棉籽、CEI ink 和罐头满饱食时的放置冲突。 |
 | 食物多样性 | Sol Carrot 用官方版；旧 Sol Apple Pie 由 Lime Pie 接替。13 项缺依赖食品覆盖仍挂起，需验收 GUI、真实进食、饭盒、联网和旧存档。 |
 | 客户端与可选联动 | 跟进交易地图与提示、JEI、视觉渲染、缺加载器的 CIT 钱币、TACZ 默认枪械获取。Ponder、Tetracelium/Tetratic 缺依赖分支继续挂起。 |
 
 ## 模组替代与范围决定
 
-- Farmer’s Respite、Cosmopolitan 已有 1.21.1 NeoForge 移植候选。仍需测试茶饮、奶油和旧交易的 ID。Create Metallurgy 已接入，新版[钨材料配方](../../kubejs/server_scripts/mods/createmetallurgy/recipes.js)使用 `tungsten` 系列 ID；9 月挂起的是四条旧 `wolframite` 商品交易。
+- Farmer’s Respite、Cosmopolitan 已有 1.21.1 NeoForge 移植候选。仍需测试茶饮、奶油和旧交易的 ID。Create Metallurgy 已接入，新版[钨材料配方](../../kubejs/server_scripts/mods/createmetallurgy/recipes.js)使用 `tungsten` 系列 ID；9 月挂起的是四条旧 `wolframite` 商品交易（现已按 tungsten 系列 ID 恢复）。
 - Alex 系列目前的 `alexsmobsup`、`alexscavesup`、`citadelup` 命名空间影响 Core 和配方。对候选新版要同时验证 ID、依赖和客户端表现。Youkai 非官方移植中的 Curios 功能需按实际交互确认。
 - Dreadsteel 保留同 ID 占位；完整装备属性、技能和染色已退出范围。Ad Astra、Art of Forging 和旧 CobbleForDays 五条造石机交易已退出。kinetic_pixel 整体放弃，灰棉籽单独处理。vintage_kubejs、sqlite_jdbc 和旧任务专用依赖无需补齐。
 - 核对 Core 的具体实现及构建记录时，查 `${CDPR_CORE_REPO}/docs/status.md`。已有旧源清理和批次验收见[迁移归档](../archive/migration-2026-09-to-10.md)。

@@ -34,11 +34,11 @@
 #Wallet Settings
 [wallet]
 	#A list of wallets that are capable of exchanging coins.
-	exchangeAbility=["lightmanscurrency:wallet_iron"]
+	exchangeAbility=["lightmanscurrency:wallet_iron","lightmanscurrency:wallet_gold","lightmanscurrency:wallet_emerald","lightmanscurrency:wallet_diamond","lightmanscurrency:wallet_netherite","lightmanscurrency:wallet_nether_star","lightmanscurrency:wallet_ender_dragon"]
 	#A list of wallets that are capable of automatically collecting coins while equipped.
-	pickupAbility=["lightmanscurrency:wallet_gold"]
+	pickupAbility=["lightmanscurrency:wallet_gold","lightmanscurrency:wallet_emerald","lightmanscurrency:wallet_diamond","lightmanscurrency:wallet_netherite","lightmanscurrency:wallet_nether_star","lightmanscurrency:wallet_ender_dragon"]
 	#A list of wallets that are capable of allowing transfers to/from your bank account.
-	bankAbility=["lightmanscurrency:wallet_netherite"]
+	bankAbility=["lightmanscurrency:wallet_netherite","lightmanscurrency:wallet_nether_star","lightmanscurrency:wallet_ender_dragon"]
 	#Whether wallets can have additional slots added by using an upgrade item on them from their inventory
 	#By default diamonds are the only valid upgrade item, but this can be changed by a datapack
 	#Default: true
