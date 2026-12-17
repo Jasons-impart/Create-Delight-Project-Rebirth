@@ -10,6 +10,11 @@
 | 编写配方、配置 schema、验证脚本 | [KubeJS 指南](development/kubejs.md) |
 | 从旧版移植、查询剩余事项 | [迁移流程](migration/README.md) · [当前状态](migration/status.md) |
 | 查一个旧模组是否缺失、有哪些候选、项目决定怎么处理 | [逐模组迁移与缺失清单](migration/mods.md) |
+| 评估 0488 之后 CDR 又新增了什么、怎么分批搬 | [CDR main 增量移植评估](migration/cdr-main-delta-assessment.md) |
+| 接手 CDR→CDPR 移植、查剩余动作 | [交接记录](migration/cdr-handoff.md) |
+| 查缺失的模组依赖与候补清单 | [缺失依赖](migration/missing-dependencies.md) · [缺失模组清单](migration/missing-mod-list.md) |
+| 查移植阶段遗留的问题与待验项 | [移植状态与问题](migration/port-status-and-issues.md) |
+| 追溯一轮过程记录 | [KubeJS 报错清理](migration/kubejs-error-cleanup.md) · [日志清理](migration/log-cleanup.md) · [运行时修复](migration/runtime-fixes.md) · [脚本分批](migration/script-port-batch.md) |
 | 比较 0488 和旧包上游 | [上游对照](migration/upstream.md) |
 | 打包、打 tag、发布补丁 | [发布指南](release/README.md) |
 | 追溯某次验证、版本锁定或旧源清理 | [历史记录](archive/README.md) |
