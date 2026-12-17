@@ -110,11 +110,11 @@ ServerEvents.recipes((event) => {
 
   create
     .sequenced_assembly('createdelightcore:copper_coil', 'createdelightcore:steel_casing', [
-      create.deploying('createdelightcore:steel_casing', [
+      cd_deploy('createdelightcore:steel_casing', [
         'createdelightcore:steel_casing',
         'createaddition:copper_wire',
       ]),
-      create.deploying('createdelightcore:steel_casing', [
+      cd_deploy('createdelightcore:steel_casing', [
         'createdelightcore:steel_casing',
         'create:copper_sheet',
       ]),
@@ -132,7 +132,7 @@ ServerEvents.recipes((event) => {
 
   create
     .sequenced_assembly('createdelightcore:dragon_steel_fan', 'createdelightcore:forge_steel_fan', [
-      create.deploying('createdelightcore:forge_steel_fan', [
+      cd_deploy('createdelightcore:forge_steel_fan', [
         'createdelightcore:forge_steel_fan',
         'ae2:sky_dust',
       ]),
@@ -183,10 +183,7 @@ ServerEvents.recipes((event) => {
 
   create
     .sequenced_assembly('createdelightcore:forge_steel_fan', 'createdelightcore:steel_fan', [
-      create.deploying('createdelightcore:steel_fan', [
-        'createdelightcore:steel_fan',
-        'ae2:sky_dust',
-      ]),
+      cd_deploy('createdelightcore:steel_fan', ['createdelightcore:steel_fan', 'ae2:sky_dust']),
       create.filling('createdelightcore:steel_fan', [
         'createdelightcore:steel_fan',
         Fluid.of('createdelightcore:molten_forged_steel', 90),

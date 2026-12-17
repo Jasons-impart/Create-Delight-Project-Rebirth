@@ -19,9 +19,9 @@ if (global.hasMod('minersdelight')) {
         .shapeless('minersdelight:vegan_hamburger', [
           'someassemblyrequired:burger_bun',
           'minersdelight:vegan_patty',
-          '#c:vegetables/cabbage',
-          '#c:vegetables/tomato',
-          '#c:vegetables/onion',
+          'farmersdelight:cabbage',
+          'farmersdelight:tomato',
+          'farmersdelight:onion',
         ])
         .id('createdelightcore:minersdelight/vegan_hamburger');
     }

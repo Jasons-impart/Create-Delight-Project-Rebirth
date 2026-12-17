@@ -146,7 +146,7 @@ if (global.hasAllMods(['mynethersdelight', 'create', 'farmersdelight'])) {
         'meals',
         [
           'mynethersdelight:ghasmati',
-          Ingredient.of('#c:milk'),
+          Ingredient.of('#c:drinks/milk'),
           Ingredient.of('#c:eggs'),
           'minecraft:blaze_powder',
         ],
@@ -234,7 +234,6 @@ if (global.hasAllMods(['mynethersdelight', 'create', 'farmersdelight'])) {
               amount: 250,
               components: {
                 'minecraft:potion_contents': { potion: 'minecraft:healing' },
-                'create:potion_fluid_bottle_type': 'regular',
               },
             },
           ],
@@ -287,11 +286,11 @@ if (
           'mynethersdelight:boiled_egg',
           Fluid.of('create_enchantment_industry:experience', 120),
         ]),
-        create.deploying('mynethersdelight:boiled_egg', [
+        cd_deploy('mynethersdelight:boiled_egg', [
           'mynethersdelight:boiled_egg',
           'minecraft:gold_block',
         ]),
-        create.deploying('mynethersdelight:boiled_egg', [
+        cd_deploy('mynethersdelight:boiled_egg', [
           'mynethersdelight:boiled_egg',
           'minecraft:gold_block',
         ]),
@@ -311,8 +310,8 @@ if (
           'minecraft:carrot',
           Fluid.of('create_enchantment_industry:experience', 8),
         ]),
-        create.deploying('minecraft:carrot', ['minecraft:carrot', 'minecraft:gold_ingot']),
-        create.deploying('minecraft:carrot', ['minecraft:carrot', 'minecraft:gold_ingot']),
+        cd_deploy('minecraft:carrot', ['minecraft:carrot', 'minecraft:gold_ingot']),
+        cd_deploy('minecraft:carrot', ['minecraft:carrot', 'minecraft:gold_ingot']),
         create_new_age.energising('minecraft:carrot', 'minecraft:carrot', 100000),
       ])
       .transitionalItem('minecraft:carrot')
