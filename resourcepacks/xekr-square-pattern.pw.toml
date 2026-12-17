@@ -1,0 +1,14 @@
+name = "Squareful"
+filename = "Squarefulv26.4.1.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10129/992/Squarefulv26.4.1.zip"
+hash-format = "sha1"
+hash = "8a955dd75ceb2647676249bd14590aabab0a0ff2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10129992
+project-id = 338808

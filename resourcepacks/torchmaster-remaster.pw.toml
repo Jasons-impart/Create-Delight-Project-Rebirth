@@ -1,0 +1,14 @@
+name = "Torchmaster Remaster"
+filename = "Torchmaster Remaster.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4893/379/Torchmaster%20Remaster.zip"
+hash-format = "sha1"
+hash = "27b1682e4c81adaab68bf71cad40bb340091775a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4893379
+project-id = 941795
