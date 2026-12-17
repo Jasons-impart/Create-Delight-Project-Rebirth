@@ -1,0 +1,43 @@
+﻿{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 750,
+      "fluid": "cosmopolitan:cherry_ice_cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "seeddelight:cherry_ice_cream"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "seeddelight:cherry_ice_cream"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:fruits/cherry"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "seeddelight"
+    }
+  ]
+}

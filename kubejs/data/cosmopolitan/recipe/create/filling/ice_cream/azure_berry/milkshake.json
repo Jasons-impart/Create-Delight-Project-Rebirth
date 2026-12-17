@@ -1,0 +1,40 @@
+﻿{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "tag": "c:milk/milk_bottle"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "cosmopolitan:azure_berry_ice_cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "exquisito:zure_berry_milkshake"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "create_neapolitan_recipe_tweaks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "exquisito"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "enlightened_end:azure_berries"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enlightened_end"
+    }
+  ]
+}

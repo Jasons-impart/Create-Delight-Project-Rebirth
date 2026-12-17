@@ -1,0 +1,22 @@
+﻿{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1,
+  "ingredients": [
+    {
+      "item": "minecraft:big_dripleaf"
+    },
+    {
+      "tag": "farmersdelight:cabbage_roll_ingredients"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "id": "cosmopolitan:dripleaf_roll"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

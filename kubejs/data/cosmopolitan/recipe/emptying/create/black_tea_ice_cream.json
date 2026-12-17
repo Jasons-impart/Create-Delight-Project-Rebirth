@@ -1,0 +1,43 @@
+﻿{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "respiteful:black_tea_ice_cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:bowl"
+    },
+    {
+      "id": "cosmopolitan:black_tea_ice_cream",
+      "amount": 750
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "respiteful:black_tea_ice_cream"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "farmersrespite:black_tea_leaves"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "respiteful"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersrespite"
+    }
+  ]
+}

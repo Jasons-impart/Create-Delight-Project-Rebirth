@@ -1,0 +1,51 @@
+﻿{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "farmersrespite:yellow_tea_leaves"
+    },
+    {
+      "tag": "c:ice_cubes"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 750,
+      "fluid": "minecraft:milk"
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:yellow_tea_ice_cream",
+      "amount": 750
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "respiteful:yellow_tea_ice_cream"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "farmersrespite:yellow_tea_leaves"
+    },
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersrespite"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "respiteful"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+﻿{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "cosmopolitan:biome_gulimes"
+    }
+  ],
+  "tool": {
+    "tag": "c:shears"
+  },
+  "result": {
+    "id": "cosmopolitan:gulime"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

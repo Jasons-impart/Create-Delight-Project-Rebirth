@@ -1,0 +1,1 @@
+{"type": "cosmopolitan:tub_interacting", "baseCount": 1, "ingredient": [{"tag": "exquisito:midnight_ingredients"}, {"fluid": {"amount": 1, "name": "cosmopolitan:cream"}}], "requiresCooling": true, "result": {"amount": 1, "fluid": "cosmopolitan:midnight_ice_cream"}, "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "exquisito"}]}

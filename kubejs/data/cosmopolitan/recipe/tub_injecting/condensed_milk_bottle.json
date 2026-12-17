@@ -1,0 +1,26 @@
+﻿{
+  "type": "cosmopolitan:tub_injecting",
+  "ingredient": {
+    "item": "cosmopolitan:condensed_milk_bottle"
+  },
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "cosmopolitan:condensed_milk",
+      "amount": 250
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cosmopolitan:condensed_milk_bottle"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:glass_bottle"
+    }
+  ]
+}
