@@ -36,5 +36,37 @@ if (global.hasMod('butchercraft')) {
       'butchercraft:chicken_carcass',
       '#butchercraft:rabbit_carcass/carcass',
     ]);
+
+    event.add('butchercraft:bunny_ears', [
+      'butchercraft:black_bunny_ears',
+      'butchercraft:brown_bunny_ears',
+      'butchercraft:gold_bunny_ears',
+      'butchercraft:salt_bunny_ears',
+      'butchercraft:splotched_bunny_ears',
+      'butchercraft:white_bunny_ears',
+    ]);
+
+    event.add('butchercraft:bunny_tails', [
+      'butchercraft:black_bunny_tail',
+      'butchercraft:brown_bunny_tail',
+      'butchercraft:gold_bunny_tail',
+      'butchercraft:salt_bunny_tail',
+      'butchercraft:splotched_bunny_tail',
+      'butchercraft:white_bunny_tail',
+    ]);
+
+    event.add('butchercraft:taxidermy', [
+      'butchercraft:taxidermy_black_rabbit_item_block',
+      'butchercraft:taxidermy_brown_rabbit_item_block',
+      'butchercraft:taxidermy_chicken_item_block',
+      'butchercraft:taxidermy_cow_item_block',
+      'butchercraft:taxidermy_goat_item_block',
+      'butchercraft:taxidermy_gold_rabbit_item_block',
+      'butchercraft:taxidermy_pig_item_block',
+      'butchercraft:taxidermy_salt_rabbit_item_block',
+      'butchercraft:taxidermy_sheep_item_block',
+      'butchercraft:taxidermy_splotched_rabbit_item_block',
+      'butchercraft:taxidermy_white_rabbit_item_block',
+    ]);
   });
 }
