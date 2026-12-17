@@ -1,0 +1,32 @@
+{
+  "parent": "lightmanscurrency:currency/root",
+  "criteria": {
+    "coin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#lightmanscurrency:coins"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.lightmanscurrency.myfirstpenny.description"
+    },
+    "icon": {
+      "id": "createdelightcore:iron_coin"
+    },
+    "title": {
+      "translate": "advancements.lightmanscurrency.myfirstpenny.title"
+    }
+  },
+  "requirements": [
+    [
+      "coin"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
