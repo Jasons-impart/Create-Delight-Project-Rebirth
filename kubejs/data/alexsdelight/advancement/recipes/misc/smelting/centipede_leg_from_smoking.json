@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_centipede_leg": {
+      "conditions": {
+        "items": [
+          {
+            "items": "alexsmobsup:centipede_leg"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "alexsdelight:smelting/centipede_leg_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_centipede_leg"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "alexsdelight:smelting/centipede_leg_from_smoking"
+    ]
+  }
+}

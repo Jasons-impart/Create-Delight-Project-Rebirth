@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "alexsmobsup:moose_ribs"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "alexsdelight:loose_moose_rib"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

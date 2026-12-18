@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_acacia_blossom": {
+      "conditions": {
+        "items": [
+          {
+            "items": "alexsmobsup:acacia_blossom"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "alexsdelight:cooking/acacia_blossom_soup"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_acacia_blossom"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "alexsdelight:cooking/acacia_blossom_soup"
+    ]
+  }
+}
