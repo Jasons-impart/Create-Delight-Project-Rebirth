@@ -1,0 +1,14 @@
+name = "BSL Shaders"
+filename = "BSL_v10.1.9.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10138/298/BSL_v10.1.9.zip"
+hash-format = "sha1"
+hash = "ca1e7c1ca62e131dec5fc2955f103066be92e92d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10138298
+project-id = 322506

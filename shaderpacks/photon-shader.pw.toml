@@ -1,0 +1,14 @@
+name = "Photon Shader"
+filename = "photon_v1.4.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9255/112/photon_v1.4.zip"
+hash-format = "sha1"
+hash = "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9255112
+project-id = 1312687
