@@ -79,41 +79,94 @@ if (global.hasMod('northstar')) {
     event.add('northstar:doesnt_require_oxygen', '#createdelightcore:can_survive_northstar');
 
     event.add('createdelightcore:can_survive_northstar', [
+      // Existing generic and non-living entries
       'iceandfire:mob_skull',
-      'iceandfire:cyclops',
-      'minecraft:sheep',
-      'minecraft:chicken',
-      'iceandfire:gorgon',
-      'iceandfire:deathworm',
-      'iceandfire:cockatrice',
-      'iceandfire:myrmex_egg',
-      'iceandfire:myrmex_queen',
-      'iceandfire:myrmex_royal',
-      'iceandfire:myrmex_sentinel',
-      'iceandfire:myrmex_soldier',
-      'iceandfire:myrmex_swarmer',
-      'iceandfire:myrmex_worker',
       'iceandfire:dragon_egg',
       'iceandfire:dragon_skull',
+      'minecraft:sheep',
+      'minecraft:chicken',
+      'alexsmobsup:cosmic_cod',
+
+      // Mars - Ice and Fire (existing dragons + Dreadland mobs)
       'iceandfire:fire_dragon',
       'iceandfire:ice_dragon',
-      'iceandfire:lightning_dragon',
-      'iceandfire:stymphalian_bird',
+      'iceandfire:dread_beast',
+      'iceandfire:dread_ghoul',
+      'iceandfire:dread_horse',
+      'iceandfire:dread_knight',
+      'iceandfire:dread_lich',
+      'iceandfire:dread_scuttler',
+      'iceandfire:dread_thrall',
+
+      // Mars - Alex's Caves Primordial Caves
+      'alexscavesup:atlatitan',
+      'alexscavesup:grottoceratops',
+      'alexscavesup:luxtructosaurus',
+      'alexscavesup:relicheirus',
+      'alexscavesup:subterranodon',
+      'alexscavesup:tremorsaurus',
+      'alexscavesup:tremorzilla',
+      'alexscavesup:trilocaris',
+      'alexscavesup:vallumraptor',
+
+      // Enceladus - Ice and Fire
+      'iceandfire:siren',
+      'iceandfire:sea_serpent',
+
+      // Enceladus - Alex's Caves Abyssal Chasm
+      'alexscavesup:deep_one',
+      'alexscavesup:deep_one_knight',
+      'alexscavesup:deep_one_mage',
+      'alexscavesup:gossamer_worm',
+      'alexscavesup:hullbreaker',
+      'alexscavesup:lanternfish',
+      'alexscavesup:mine_guardian',
+      'alexscavesup:sea_pig',
+      'alexscavesup:tripodfish',
+
+      // Pluto - Alex's Caves Forlorn Hollows
+      'alexscavesup:corrodent',
+      'alexscavesup:forsaken',
+      'alexscavesup:gloomoth',
+      'alexscavesup:underzealot',
+      'alexscavesup:vesper',
+      'alexscavesup:watcher',
+
+      // Ceres - Alex's Caves Candy Cavity
+      'alexscavesup:candicorn',
+      'alexscavesup:caniac',
+      'alexscavesup:caramel_cube',
+      'alexscavesup:gingerbread_man',
+      'alexscavesup:gumbeeper',
+      'alexscavesup:gum_worm',
+      'alexscavesup:gummy_bear',
+      'alexscavesup:licowitch',
+      'alexscavesup:sweetish_fish',
+
+      // Moon - Ice and Fire (existing)
+      'iceandfire:cockatrice',
+      'iceandfire:cyclops',
+      'iceandfire:gorgon',
+
+      // Venus - Ice and Fire and Alex's Caves Toxic Caves (existing)
       'iceandfire:amphithere',
+      'iceandfire:deathworm',
       'iceandfire:hydra',
-      'alexsmobsup:cosmic_cod',
-      'alexscavesup:teletor',
-      'alexscavesup:magnetron',
+      'iceandfire:lightning_dragon',
+      'alexscavesup:brainiac',
+      'alexscavesup:gammaroach',
+      'alexscavesup:nucleeper',
+      'alexscavesup:radgill',
+      'alexscavesup:raycat',
+
+      // Mercury - Ice and Fire (existing) and Alex's Caves Magnetic Caves (existing)
+      'iceandfire:stymphalian_bird',
       'alexscavesup:boundroid',
       'alexscavesup:boundroid_winch',
       'alexscavesup:ferrouslime',
+      'alexscavesup:magnetron',
       'alexscavesup:notor',
-      'alexscavesup:nucleeper',
-      'alexscavesup:radgill',
-      'alexscavesup:brainiac',
-      'alexscavesup:raycat',
-      'alexscavesup:gammaroach',
-      'alexscavesup:tremorzilla',
+      'alexscavesup:teletor',
     ]);
   });
 }
