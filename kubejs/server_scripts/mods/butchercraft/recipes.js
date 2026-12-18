@@ -272,5 +272,201 @@ if (global.hasAllMods(['butchercraft', 'create'])) {
         'ratatouille:wheat_kernels',
       ])
       .id(id('mixing/blood_sausage_mix'));
+
+    // Carcass zip pack/unpack recipes, ported from the legacy Butchercraft script.
+    // salt_rabbit uses rabbit_salt_head_item and matches the other rabbit carcasses
+    // (minecraft:rabbit + butchercraft:heart); its skin loot also has salt_bunny_tail,
+    // which the legacy rabbit lists omit.
+    const rabbitZipDrops = (headItem) => [
+      'butchercraft:liver',
+      'butchercraft:tripe',
+      '2x butchercraft:lung',
+      'butchercraft:stomach',
+      '2x butchercraft:kidney',
+      '5x butchercraft:sinew',
+      '2x butchercraft:fat',
+      '2x butchercraft:blood_fluid_bottle',
+      headItem,
+      'minecraft:rabbit_hide',
+      'minecraft:rabbit_foot',
+      'minecraft:rabbit',
+      'butchercraft:heart',
+    ];
+
+    const carcassZips = [
+      [
+        'cow',
+        [
+          '2x butchercraft:kidney',
+          'butchercraft:liver',
+          '4x butchercraft:stomach',
+          '2x butchercraft:lung',
+          '8x butchercraft:tripe',
+          '6x butchercraft:beef_ribs',
+          '21x butchercraft:beef_roast',
+          '9x butchercraft:cubed_beef',
+          '64x minecraft:beef',
+          '3x butchercraft:oxtail',
+          '9x minecraft:bone',
+          '24x butchercraft:beef_stewmeat',
+          '37x butchercraft:beef_scraps',
+          'butchercraft:cow_head_item',
+          '8x butchercraft:sinew',
+          '8x butchercraft:fat',
+          '15x butchercraft:leather_scrap',
+          'butchercraft:cow_hide',
+          'butchercraft:blood_fluid_bucket',
+          'butchercraft:blood_fluid_bucket',
+          'butchercraft:heart',
+        ],
+      ],
+      [
+        'sheep',
+        [
+          'butchercraft:sheep_hide',
+          'butchercraft:blood_fluid_bucket',
+          'butchercraft:blood_fluid_bucket',
+          'butchercraft:stomach',
+          '2x butchercraft:lung',
+          '4x butchercraft:tripe',
+          '2x butchercraft:lamb_ribs',
+          '7x butchercraft:lamb_roast',
+          '2x butchercraft:cubed_lamb',
+          '10x minecraft:mutton',
+          'butchercraft:liver',
+          '2x butchercraft:kidney',
+          'butchercraft:heart',
+          '13x minecraft:bone',
+          '6x butchercraft:lamb_stewmeat',
+          '9x butchercraft:lamb_scraps',
+          'butchercraft:sheep_head_item',
+          '9x butchercraft:sinew',
+          '4x butchercraft:fat',
+          '8x butchercraft:leather_scrap',
+        ],
+      ],
+      [
+        'pig',
+        [
+          '14x minecraft:porkchop',
+          '4x butchercraft:cubed_pork',
+          '10x butchercraft:pork_roast',
+          '6x butchercraft:pork_ribs',
+          '8x butchercraft:tripe',
+          '2x butchercraft:lung',
+          'butchercraft:stomach',
+          'butchercraft:liver',
+          'butchercraft:blood_fluid_bucket',
+          '2x butchercraft:kidney',
+          'butchercraft:heart',
+          '2x farmersdelight:ham',
+          '16x minecraft:bone',
+          '10x butchercraft:pork_stewmeat',
+          '12x butchercraft:pork_scraps',
+          'butchercraft:pig_head_item',
+          '26x butchercraft:sinew',
+          '5x butchercraft:fat',
+          '4x butchercraft:leather_scrap',
+          'butchercraft:pig_hide',
+          'butchercraft:blood_fluid_bucket',
+        ],
+      ],
+      [
+        'chicken',
+        [
+          '2x butchercraft:lung',
+          'butchercraft:tripe',
+          'butchercraft:liver',
+          'butchercraft:heart',
+          'minecraft:chicken',
+          'butchercraft:stomach',
+          '2x butchercraft:kidney',
+          '19x minecraft:feather',
+          '5x butchercraft:fat',
+          '4x butchercraft:sinew',
+          '2x butchercraft:blood_fluid_bottle',
+          'butchercraft:chicken_head_item',
+        ],
+      ],
+      [
+        'goat',
+        [
+          '4x butchercraft:tripe',
+          '2x butchercraft:lung',
+          'butchercraft:stomach',
+          '2x butchercraft:kidney',
+          '5x butchercraft:leather_scrap',
+          '16x butchercraft:sinew',
+          '12x butchercraft:fat',
+          'butchercraft:blood_fluid_bucket',
+          'butchercraft:blood_fluid_bucket',
+          '13x minecraft:bone',
+          'butchercraft:goat_head_item',
+          'butchercraft:goat_hide',
+          '2x butchercraft:cubed_goat',
+          '10x butchercraft:goat_chop',
+          'butchercraft:heart',
+          '7x butchercraft:goat_roast',
+          '6x butchercraft:goat_stewmeat',
+          '9x butchercraft:goat_scraps',
+          '2x butchercraft:goat_ribs',
+          'butchercraft:liver',
+        ],
+      ],
+      ['black_rabbit', rabbitZipDrops('butchercraft:rabbit_black_head_item')],
+      ['brown_rabbit', rabbitZipDrops('butchercraft:rabbit_brown_head_item')],
+      ['splotched_rabbit', rabbitZipDrops('butchercraft:rabbit_splotched_head_item')],
+      ['gold_rabbit', rabbitZipDrops('butchercraft:rabbit_gold_head_item')],
+      ['white_rabbit', rabbitZipDrops('butchercraft:rabbit_white_head_item')],
+      ['salt_rabbit', rabbitZipDrops('butchercraft:rabbit_salt_head_item')],
+    ];
+
+    carcassZips.forEach(([animal, drops]) => {
+      create
+        .item_application(drops, [
+          `createdelightcore:${animal}_zip`,
+          Ingredient.of('#c:tools/knife'),
+        ])
+        .id(id(`item_application/${animal}_zip_unpack`));
+    });
+
+    ['cow', 'sheep', 'goat', 'pig'].forEach((animal) => {
+      const carcass = `butchercraft:${animal}_carcass`;
+      create
+        .sequenced_assembly(`createdelightcore:${animal}_zip`, carcass, [
+          create.deploying(carcass, [carcass, 'minecraft:bucket']),
+          create.deploying(carcass, [carcass, 'minecraft:bucket']),
+          create.deploying(carcass, [carcass, 'butchercraft:skinning_knife']).keepHeldItem(),
+          create.deploying(carcass, [carcass, 'butchercraft:bone_saw']).keepHeldItem(),
+          create.deploying(carcass, [carcass, 'butchercraft:gut_knife']).keepHeldItem(),
+          create.deploying(carcass, [carcass, 'butchercraft:butcher_knife']).keepHeldItem(),
+        ])
+        .transitionalItem(carcass)
+        .loops(1)
+        .id(id(`sequenced_assembly/${animal}_zip`));
+    });
+
+    [
+      'chicken',
+      'white_rabbit',
+      'black_rabbit',
+      'brown_rabbit',
+      'splotched_rabbit',
+      'gold_rabbit',
+      'salt_rabbit',
+    ].forEach((animal) => {
+      const carcass = `butchercraft:${animal}_carcass`;
+      create
+        .sequenced_assembly(`createdelightcore:${animal}_zip`, carcass, [
+          create.deploying(carcass, [carcass, 'minecraft:glass_bottle']),
+          create.deploying(carcass, [carcass, 'minecraft:glass_bottle']),
+          create.deploying(carcass, [carcass, 'butchercraft:gut_knife']).keepHeldItem(),
+          create.deploying(carcass, [carcass, 'minecraft:shears']).keepHeldItem(),
+          create.deploying(carcass, [carcass, 'butchercraft:skinning_knife']).keepHeldItem(),
+        ])
+        .transitionalItem(carcass)
+        .loops(1)
+        .id(id(`sequenced_assembly/${animal}_zip`));
+    });
   });
 }
