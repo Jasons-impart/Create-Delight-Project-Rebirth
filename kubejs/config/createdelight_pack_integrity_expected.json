@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-11T07:04:36Z",
+  "generatedAt": "2026-12-21T15:19:39Z",
   "generatedBy": "devtool generate-integrity-manifest",
   "expectedModIds": {
     "common": [
@@ -1620,7 +1620,7 @@
     {
       "side": "common",
       "metadata": "mods/common/create-delight-core.pw.toml",
-      "filename": "createdelightcore-2.0.0.7+1.21.1.jar",
+      "filename": "createdelightcore-2.0.0.8-1.21.1.jar",
       "modIds": [
         "createdelightcore"
       ]
