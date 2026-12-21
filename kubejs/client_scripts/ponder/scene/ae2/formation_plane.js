@@ -1,7 +1,7 @@
 (() => {
-  const PonderUtil = global.PonderUtil;
+  const PonderUtil = CDPR_PONDER.PonderUtil;
   const { CreateSceneBuilder, BlockStateProperties, Direction, ACParticleRegistry } =
-    global.PonderClasses;
+    CDPR_PONDER.PonderClasses;
 
   Ponder.registry((e) => {
     e.create('ae2:formation_plane').scene(
