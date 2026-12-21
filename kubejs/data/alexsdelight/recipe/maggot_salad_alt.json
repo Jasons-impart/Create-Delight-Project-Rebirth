@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexsmobsup:maggot"
+    },
+    {
+      "item": "farmersdelight:mixed_salad"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "alexsdelight:maggot_salad"
+  }
+}

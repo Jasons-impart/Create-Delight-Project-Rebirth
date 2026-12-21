@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gongylidia": {
+      "conditions": {
+        "items": [
+          {
+            "items": "alexsmobsup:gongylidia"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "alexsdelight:gongylidia_bruschetta"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_gongylidia"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "alexsdelight:gongylidia_bruschetta"
+    ]
+  }
+}
