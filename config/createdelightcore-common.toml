@@ -118,6 +118,6 @@
 	surfaceCaveOptimizationDepth = 16
 
 [iceandfire]
-	#是否限制 Ice and Fire 悚怖只在 northstar:mars 自然/结构/刷怪笼生成，塞壬和海蛇只在 createdelightcore:enceladus_dimension 生成。刷怪蛋、指令、召唤和 Gateway 不拦截。
-	#Restrict Ice and Fire dread natural/structure/spawner spawns to northstar:mars, and siren/sea serpent spawns to createdelightcore:enceladus_dimension. Spawn eggs, commands, summons, and Gateways are not blocked.
+	#是否限制 Ice and Fire 悚怖只在 northstar:mars 自然/结构/刷怪笼生成，塞壬和海蛇只在 createdelightcore:enceladus_dimension 生成。永寒门（createdelightcore:the_gate_of_eternal_cold）的 Gate Pearl 只能在 northstar:mars 使用，火星上的 Gateway 波次正常运行。刷怪蛋、指令和召唤不拦截。
+	#Restrict Ice and Fire dread natural/structure/spawner spawns to northstar:mars, and siren/sea serpent spawns to createdelightcore:enceladus_dimension. The Gate Pearl for the Gate of Eternal Cold (createdelightcore:the_gate_of_eternal_cold) can only be used on northstar:mars; Gateway waves started on Mars run normally. Spawn eggs, commands, and summons are not blocked.
 	enableIceAndFireDimensionSpawnGuard = true
