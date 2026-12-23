@@ -1,5 +1,5 @@
 // priority: 100
-(() => {
+const CDPR_PONDER = (() => {
   const ParticleTypes = Java.loadClass('net.minecraft.core.particles.ParticleTypes');
   const ItemParticleOption = Java.loadClass('net.minecraft.core.particles.ItemParticleOption');
   const CreateSceneBuilder = Java.loadClass(
@@ -209,11 +209,13 @@
     scene.world.modifyBlockEntityNBT(position, (nbt) => nbt.putInt('ProcessingTicks', 20));
   };
 
-  global.PonderUtil = PonderUtil;
-  global.PonderClasses = {
-    CreateSceneBuilder,
-    BlockStateProperties,
-    Direction,
-    ACParticleRegistry,
+  return {
+    PonderUtil,
+    PonderClasses: {
+      CreateSceneBuilder,
+      BlockStateProperties,
+      Direction,
+      ACParticleRegistry,
+    },
   };
 })();

@@ -1,7 +1,7 @@
 (() => {
-  const PonderUtil = global.PonderUtil;
+  const PonderUtil = CDPR_PONDER.PonderUtil;
   const { CreateSceneBuilder, BlockStateProperties, Direction, ACParticleRegistry } =
-    global.PonderClasses;
+    CDPR_PONDER.PonderClasses;
 
   Ponder.registry((e) => {
     e.create(['createdelightcore:alloy_electric_furnace', 'createdelightcore:copper_coil'])
