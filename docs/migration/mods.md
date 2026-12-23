@@ -24,42 +24,42 @@
 | `world_preview` | 未接入，有候选 | 有 World Preview NeoForged 移植；世界预览功能待决定是否引入。 | [World Preview NeoForged](https://modrinth.com/mod/world-preview-neoforged-unofficial/version/AQCgiv4K) |
 | `zstdnet` | 未接入，有候选 | 有目标版本；如需接入，先测试客户端与服务端网络握手。 | [zstdnet-1.21.1-neoforge-1.5.0.jar](https://www.curseforge.com/minecraft/mc-mods/zstdnet/files/9044611) |
 
-## 未接入或只完成部分替代（20 项）
+## 未接入或只完成部分替代（15 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
 | `advancements_tracker` | 未接入 | 旧成就追踪 UI 暂无已定替代；是否保留该需求待定。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/advancements-tracker) |
 | `alex_cave_addon` | 未接入 | 本包已用 Alex’s Caves Up；旧附属须验证新命名空间与 API。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/alex-cave-addon) |
 | `botarium` | 未接入 | 当前完整性清单未列入。作为库按实际调用方决定是否需要。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/botarium) |
-| `cave_delight` | 未接入 | 洞穴料理暂无已定替代；同类料理项目需逐项比较食材及配方。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/cave-delight) |
 | `create_oppenheimered` | 未接入 | 当前脚本只在检测到旧模组时修改其配方。旧记录建议用 KubeJS 自行实现所需部分，具体保留哪些配方待定。 | [可选配方分支](../../kubejs/server_scripts/mods/alexscavesup/recipes.js) · [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/create-oppenheimered) |
 | `display` | 身份待核 | 旧清单指向 `display-1.0.2-forge-1.20.1.jar`；当前有 Display Delight（`displaydelight`），两者身份或功能等效性待核。 | 旧清单；未确认匹配发布文件 |
-| `endergetic` | 未接入 | 末地生态仍缺原依赖；相关旧内容挂起，待定移植或替代。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/endergetic) |
 | `festival_delicacies` | 部分已替代 | 白菜、茄子、茴香、韭菜种子交易已改用 Dumplings Delight；其余节日料理暂无整体替代决定。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/festival-delicacies) |
-| `frycooks_delight` | 未接入 | canola 种子和农产品回收交易按缺项跳过。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/frycooks-delight) |
 | `just_enough_couriers` | 未接入 | 快递包裹的 JEI 联动暂缺，旧清单仅提出后续升级。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/just-enough-couriers) |
 | `lucent` | 未接入 | 动态光源后端仍待选型；需与饰品及渲染组合验证。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lucent) |
 | `moestweaks` | 未接入 | 原调查列为可先排除；有具体微调需求时再评估。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/moestweaks) |
 | `nethervinery` | 未接入 | Vinery 本体已在包内；下界两种葡萄种子交易仍挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lets-do-nethervinery) |
-| `oceanic_delight` | 未接入 | sea_grape 的种子交易挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/oceanic-delight) |
-| `seasonals` | 未接入 | 季节性食物及依赖它们的联动待定。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/seasonals) |
 | `taczaddon` | 未接入 | TACZ 本体已接入；旧附属独立缺失，核对背包与枪包联动后决定处理方式。 | 旧清单；未确认匹配发布文件 |
 | `tetracelium` | 未接入 | Tetra 本体已接入；材料联动按缺前置挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetracelium) |
 | `tetracompat` | 未接入 | 单独跟进此兼容附属，恢复前逐项核对旧词条和材料。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetra-compat) |
 | `tetratic_combat_expanded` | 未接入 | 缺依赖的战斗联动分支挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetratic-combat-expanded) |
 | `vvaddon` | 拟由 Core 复刻 | 拟由 Core 等效复刻；五种物品、词条、FE 能量条、材料获取和刀树解锁尚待实现或定案。 | 旧清单；未确认匹配发布文件 |
 
-## 已决定不加入、退出、重写或仅保留占位（9 项）
+## 已决定不加入、退出、重写或仅保留占位（14 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
 | `ad_astra` | 退出范围 | 已决定移除，依赖旧材料的失效交易退出迁移队列。 | [范围决定](status.md) |
 | `art_of_forging` | 退出范围 | 原联动、卷轴和对应枪械配方已决定退出范围。 | [范围决定](status.md) |
+| `cave_delight` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/cave-delight) |
 | `dreadsteel` | 同 ID 占位 | Core 提供同 ID 占位；维护者已决定占位即最终形态，完整装备属性、技能和染色退出范围。 | [范围决定](status.md) |
+| `endergetic` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/endergetic) |
+| `frycooks_delight` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/frycooks-delight) |
 | `ftbquestlocalizer` | 旧任务重写 | 旧任务体系重写；新版任务依设计选择本地化工具。 | [范围决定](status.md) |
 | `kinetic_pixel` | 退出范围 | 整体丢弃，graycottonseed 种子单独自实现，仍挂起。 | [范围决定](status.md) |
+| `oceanic_delight` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/oceanic-delight) |
 | `oneenoughitem` | 已决定不加入 | 保留手动操作。 | 2026-11-25 维护者决定；[上游目标版本](https://www.curseforge.com/minecraft/mc-mods/one-enough-item/files/9405255) |
 | `questsadditions` | 旧任务重写 | 旧任务体系重写；任务扩展由新设计选择。 | [范围决定](status.md) |
+| `seasonals` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/seasonals) |
 | `sqlite_jdbc` | 退出范围 | 已决定移除旧 JDBC 依赖。 | [范围决定](status.md) |
 | `vintage_kubejs` | 退出范围 | 已决定丢弃旧集成。 | [范围决定](status.md) |
 
