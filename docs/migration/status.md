@@ -14,8 +14,8 @@
 
 | 事项 | 下一步 |
 | --- | --- |
-| Core 流体行为 | 9 月记录已有三种 slime 反弹、核废液辐射与腐蚀的六项隔离 GameTest。核对发布制品，验收真实实例和客户端。 |
-| 生命质品质收割 | 控制器与注入器已有实现，继续核对 Quality Food 桥接版本、物品注册、校准器、物品标签和配方，再测试真实收割与注入。 |
+| Core 流体行为 | Core 1.21.1 已提 [PR #222](https://github.com/Jasons-impart/Create-Delight-Core/pull/222)（`feat/fluid-behaviors`，补齐三种 slime 反弹与核废液辐射/物品腐蚀实现、`12` 项离线单元测试与 `6` 项 `@GameTest`）及 [PR #223](https://github.com/Jasons-impart/Create-Delight-Core/pull/223)（`fix/northstar-moon-sand`，移植 Northstar 月壤陨石坑防塌陷 Mixin，对应 CDPR `#71`）。合并包已通过无头服务端启动与 `/reload` 验证；待合入 Core 并发布新制品后，在真实客户端验收反弹、核废液与月球陨石坑生成。 |
+| 生命质品质收割 | 控制器与注入器已有实现，继续核对 Quality Food 桥接版本、物品注册、校准器、物品标签和配方，再测试真实收割与注入。另 [Core #139](https://github.com/Jasons-impart/Create-Delight-Core/issues/139) 已核实为 `1.20.1`-only（当前 1.21.1 包内 `quality_food-1.21.1-2.3.6-cdpr.2.jar` 不受 2.4.3 沃土保底循环影响），平迁阶段保持 Quality Food 版本与配置不变。 |
 | Vinery | 自有发酵桶仍需在 Core 实现方块、库存、配方处理和自动化。现有葡萄采收与装瓶配方是独立功能。 |
 | Tetra、vvaddon | 拟在 Core 复刻行为。五个物品、词条、幻影箭、FE 与能量条、charge/forestall/life_drain 及刀树解锁仍需设计和实现。材料获取、命名空间、katana/murasama 图纸来源待定。火龙钢自动附魔另需自定义 crafting outcome。 |
 | 冰火与土卫二星球生态 | 悚怖自然生成限 `northstar:mars`，塞壬/海蛇限 `createdelightcore:enceladus_dimension`。刷怪蛋和召唤放行；永寒门（`createdelightcore:the_gate_of_eternal_cold`）的 Gate Pearl 只能在 `northstar:mars` 使用，火星上的 Gateway 波次正常运行，其它 Gateway 不受影响。群系投放在 `kubejs/data/iceandfire/`（海蛇/塞壬岛 → `alexscavesup:abyssal_chasm`；陵墓/巫妖与 IDAS `dread_citadel_biomes` → 火星群系 + `primordial_caves`；`sirens_cove_biomes` → `abyssal_chasm`；火龙/火百合/火龙骨 → 火星+水星+`primordial_caves`/`magnetic_caves`；冰龙洞/巢 → 火星高地/山峰+`primordial_caves`，冰龙骨/霜百合经 `neoforge/biome_modifier` 单拆 `martian_peaks`/`highlands`/`dunes`；电龙/电百合/电龙骨 → 金星+`toxic_caves`；九头蛇 → 金星平原+`toxic_caves`；翼蛇/死亡蠕虫 → 金星；怪鸟 → 水星；独眼巨人洞/蛇发女妖（含 IDAS 替代迷宫 `idas:labyrinth` 经 `labyrinth_biomes`）/鸡蛇 → 月球 `#northstar:moon_biomes`；游荡独眼巨人清空禁用）。`IceAndFireCE-2.0-beta.16` 尚无 Myrmex。维度与 spawn type 否决在 Core `IceAndFireDimensionSpawnGuard`；火星/土卫二/金星结构生成期走 Core `AlexsCavesDimensionOverrides` 群系覆写。 |
