@@ -78,7 +78,7 @@
 | `create_better_storages` | 已纳入 | 包内采用 Create: Bigger Storage NeoFork。已有存档、库存和旧方块 ID 需单独核对。 | [biggerstorage1.21.1-neoforge-1.0.0.jar](../../mods/common/create-bigger-storage-neofork.pw.toml) |
 | `create_utilities_j` | 已纳入 | 已接入，移出缺失队列。 | [Create-Utilities-J-1.21.1-0.3.4+1.21.1.jar](../../mods/common/create-utilities-j.pw.toml) |
 | `createbiggerstoragetocreate6` | 旧补丁待核 | 已有 NeoFork 存储本体；旧 Create 6 适配补丁是否仍有独立功能待核。 | [biggerstorage1.21.1-neoforge-1.0.0.jar](../../mods/common/create-bigger-storage-neofork.pw.toml) |
-| `createdelightcore` | 已纳入 | 已纳入公开 Core；跨仓库联动按实际发布制品验收。 | [createdelightcore-2.0.0.7+1.21.1.jar](../../mods/common/create-delight-core.pw.toml) |
+| `createdelightcore` | 已纳入 | 已纳入公开 Core；[PR #222](https://github.com/Jasons-impart/Create-Delight-Core/pull/222)（流体行为）与 [PR #223](https://github.com/Jasons-impart/Create-Delight-Core/pull/223)（Northstar 月壤 `#71`）待合入发布新制品后更新描述符并验收。 | [createdelightcore-2.0.0.8-1.21.1.jar](../../mods/common/create-delight-core.pw.toml) |
 | `createfluidstuffs` | 已纳入 | 采用 NeoForge 移植版。 | [createfluidstuffs-neoforge-1.2.1.jar](../../mods/common/create-fluid-stuffs-neoforge.pw.toml) |
 | `createmetallurgy` | 已纳入 | 已接入。当前配方使用 raw_tungsten、crushed_raw_tungsten、dirty_tungsten_dust、tungsten_dust；旧交易的四个 wolframite 系列 ID 需核对映射。 | [createmetallurgy-1.0.3-1.21.1.jar](../../mods/common/create-metallurgy.pw.toml) |
 | `customportalapi` | 已纳入 | 已采用 Custom Portal API Reforged。 | [cpapireforged-neo-1.21.1-1.2.2.jar](../../mods/common/custom-portal-api-reforged.pw.toml) |
