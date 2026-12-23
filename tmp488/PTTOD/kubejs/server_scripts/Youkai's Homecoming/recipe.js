@@ -2,6 +2,7 @@ ServerEvents.recipes(e => {
     const { create } = e.recipes
     // 仅保留水壶/摩卡壶禁用、Cosmopolitan 奶油咖啡注液、未注册 lemon_black_tea 瓶装与 Farmers Respite 煮茶分支；
     // 其余在包配方与标签清理已迁入 main (#179)
+
     remove_recipes_output(e, [
         "youkaishomecoming:kettle",
     ])
@@ -65,16 +66,6 @@ ServerEvents.recipes(e => {
     brewing(e, "minecraft:water", ["youkaishomecoming:white_tea_leaves", "youkaishomecoming:white_tea_leaves"], "createdelight:white_tea", "youkaishomecoming:white_tea")
     brewing_2(e, "minecraft:water", ['#forge:cream', "createcafe:coffee_grounds"], "createdelight:macchiato_fluid", "youkaishomecoming:macchiato")
 
-    // pouring(e, "youkaishomecoming:espresso", "createdelight:espresso_fluid")
-    // pouring(e, "youkaishomecoming:americano", "createdelight:americano_fluid")
-    // pouring(e, "youkaishomecoming:ristretto", "createdelight:ristretto_fluid")
-    // brewing_2(e, "minecraft:water", ["#forge:milk/milk_bottle", "createcafe:coffee_grounds"], "createdelight:latte_fluid", "youkaishomecoming:latte")
-    // pouring(e, "youkaishomecoming:latte", "createdelight:latte_fluid")
-    // pouring(e, "youkaishomecoming:affogato", "createdelight:affogato_fluid")
-    // pouring(e, "youkaishomecoming:con_panna", "createdelight:con_panna_fluid")
-    // pouring(e, "youkaishomecoming:mocha", "createdelight:mocha_fluid")
-    // pouring(e, "youkaishomecoming:cappuccino", "createdelight:cappuccino_fluid")
-    // pouring(e, "youkaishomecoming:macchiato", "createdelight:macchiato_fluid")
     create.mixing(
         Fluid.of("createdelight:lemon_black_tea", 1000),
         [
@@ -83,30 +74,6 @@ ServerEvents.recipes(e => {
             "minecraft:sugar"
         ]
     ).id("createdelight:mixing/lemon_black_tea")
-    // e.custom({
-    //     type: "create:mixing",
-    //     heatRequirement: "heated",
-    //     ingredients: [
-    //         {
-    //             item: "ratatouille:cocoa_powder"
-    //         },
-    //         {
-    //             amount: 250,
-    //             fluidTag: "forge:milk"
-    //         },
-    //         {
-    //             amount: 1000,
-    //             fluid: "farmersrespite:black_tea",
-    //             nbt: {}
-    //         }
-    //     ],
-    //     results: [
-    //         {
-    //             amount: 1000,
-    //             fluid: "createdelight:tea_mocha"
-    //         }
-    //     ]
-    // }).id("createdelight:mixing/tea_mocha")
     create.mixing(
         Fluid.of("createdelight:saidi_tea", 1000),
         [
