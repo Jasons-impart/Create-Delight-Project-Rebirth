@@ -1,6 +1,6 @@
 ServerEvents.recipes(e => {
     const { create, kubejs } = e.recipes
-    // 仅保留因 Bakeries 1.0.4 缺少对应物品或 frycooks_delight 未接入而暂挂的 5 个分支与胡萝卜蛋糕参考块；
+    // 仅保留因 Bakeries 1.0.4 缺少对应物品或 frycooks_delight 未接入而暂挂的 5 个分支；
     // 其余在包配方与标签清理已迁入 main (#177, mods/bakeries/{recipes,tags}.js)
 
     e.replaceInput({id: "bakeries:compat/raw_yuntui_mooncake"}, "bakeries:crispy_dough", "createdelight:oil_dough")
@@ -55,20 +55,6 @@ ServerEvents.recipes(e => {
         },
         "result": "bakeries:scone_dough"
     }).id("createdelight:dough_crafting_table/scone_dough")
-
-    // {
-    //     let iner = "bakeries:mould_two"
-    //     create.sequenced_assembly("bakeries:mould_carrot_cake_paste", "bakeries:mould_two", [
-    //         create.filling(iner, [iner, Fluid.of("createdelight:cake_batter", 500)]),
-    //         create.deploying(iner, [iner, "bakeries:brown_sugar_cube"]),
-    //         create.deploying(iner, [iner, "minecraft:carrots"])
-    //     ])
-    //     .loops(1)
-    //     .transitionalItem(iner)
-    //     .id("createdelight:sequence_assembly/mould_carrot_cake_paste")
-    // }
-
-    // baking(e, "bakeries:mould_carrot_cake_paste", "bakeries:mould_carrot_cake", 1, "food", 100)
 
     // 云腿月饼烘焙
     baking(e, "bakeries:raw_yuntui_mooncake", "bakeries:yuntui_mooncake", 1, "food", 100)

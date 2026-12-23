@@ -36,13 +36,11 @@ SushiTable.addBulk = function(id, path, ingredient, parts) {
 
 // const {HOSOMAKI_INGREDIENT, FUTOMAKI_INGREDIENT, CAL_INGREDIENT} = $TableItemManager
 // let rolls = [HOSOMAKI_INGREDIENT, FUTOMAKI_INGREDIENT, CAL_INGREDIENT]
-// SushiTable.addBulk("squid_tentacles", "ingredient/squid_tentacles", "#oceanic_delight:squid_tentacles", rolls);
 
 //$FoodModelHelper用例
 // let model = $FoodModelHelper.hosomaki("sculk_sensor_tendril_roll") //取物品id的path
 // $FoodModelHelper.map("silentsdelight:sculk_sensor_tendril_roll", model)
 ServerEvents.recipes(e => {
-  const{youkaishomecoming} = e.recipes
   SushiTable.addBulk("mayonnaise", "sauce/mayonnaise", "create_bic_bit:mayonnaise_bottle", sauces)
   SushiTable.addMappingFromIngredient(CAL_COVER, "roe", "#forge:roe")
   SushiTable.addMappingFromIngredient(GUNKAN_TOP, "roe", "#forge:roe")
@@ -50,47 +48,13 @@ ServerEvents.recipes(e => {
   SushiTable.addMappingFromIngredient(SUSHI_TOP, "cooked_pufferfish", "crabbersdelight:cooked_pufferfish_slice")
   SushiTable.addMappingFromIngredient(GUNKAN_TOP, "uni", "collectorsreap:uni")
   SushiTable.addMappingFromIngredient(SUSHI_TOP, "tropical", "#forge:tropical")
-  youkaishomecoming.cuisine_ordered(
-    "2x oceanic_delight:shrimp_roll",
-    "youkaishomecoming:sushi",
-    [
-      "#forge:shrimps",
-      "minecraft:dried_kelp"
-    ]
-  ).id("createdelight:shrimp_roll")
   SushiTable.addMappingFromIngredient(SUSHI_TOP, "shrimp", "#forge:shrimps")
-  youkaishomecoming.cuisine_ordered(
-    "2x culturaldelights:calamari_roll",
-    "youkaishomecoming:sushi",
-    [
-      '#oceanic_delight:squid_tentacles',
-      "minecraft:dried_kelp"
-    ]
-  ).id("createdelight:calamari_roll")
   SushiTable.addMappingFromIngredient(SUSHI_TOP, "squid", '#oceanic_delight:squid_tentacles')
   SushiTable.addMappingFromIngredient(SUSHI_TOP, "clam", "#forge:raw_clam")
-  youkaishomecoming.cuisine_ordered(
-    '2x cavedelight:trilocaris_roll',
-    "youkaishomecoming:sushi",
-    [
-      'cavedelight:raw_trilocaris_slice'
-    ]
-  ).id("createdelight:trilocaris_roll")
   SushiTable.addMappingFromIngredient(SUSHI_TOP, "trilocaris", 'cavedelight:raw_trilocaris_slice')
   SushiTable.addMappingFromIngredient(SUSHI_TOP, "radgill", "alexscaves:radgill")
   SushiTable.addBulk("tendril", "ingredient/tendril", "silentsdelight:sculk_sensor_tendril", rools)
   $FoodModelHelper.map("silentsdelight:sculk_sensor_tendril_roll", $FoodModelHelper.hosomaki("sculk_sensor_tendril_roll"))
-  youkaishomecoming.cuisine_mixed(
-    'oceanic_delight:sea_pickle_roll',
-    "youkaishomecoming:futomaki",
-    'youkaishomecoming:soy_sauce_bottle',
-    [
-      '#oceanic_delight:squid_tentacles',
-      '#oceanic_delight:squid_tentacles',
-      "#forge:sea_pickles",
-      "#forge:sea_pickles"
-    ]
-  ).id("createdelight:sea_pickle_roll")
   SushiTable.addBulk("sea_pickle", "ingredient/sea_pickle", "#forge:sea_pickles", rools)
   SushiTable.addBulk("squid", "ingredient/squid", "#oceanic_delight:squid_tentacles", rools)
   $FoodModelHelper.map("oceanic_delight:sea_pickle_roll", $FoodModelHelper.futomaki("sea_pickle_roll"))
