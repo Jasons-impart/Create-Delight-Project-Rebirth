@@ -37,6 +37,10 @@
 | `CDPR_CORE_REPO` | Create-Delight-Core 源码仓库 |
 | `CDPR_BACKUP_DIR` | 本机迁移备份与校验清单所在目录 |
 | `CDPR_TEST_SERVER_DIR` | 本次实际使用的隔离服务端根目录 |
+| `CDPR_CLIENT_INSTANCE_DIR` | 客户端实例根目录（含 `<version>.json`、`mods/` 与 `natives-*/`），供离线客户端冒烟验证复用 |
+| `CDPR_TEST_CLIENT_DIR` | 隔离的离线客户端 KubeJS 冒烟测试 `--gameDir` |
+
+`CDPR_MC_ROOT`（含 `libraries/` 与 `assets/` 的 Minecraft 根目录）与 `CDPR_JAVA21_BIN`（JDK 21 的 `java` 路径）为可选变量；未设置时脚本分别从客户端实例位置推断并探测 Java 21。
 
 **Bash** 下可把本地文档写成下面的格式，说明行以 `#` 开头，赋值行缩进四个空格。填写自己的路径后，在源码根目录运行 `source docs/local/paths.md` 即可载入。以后使用 `"${CDPR_LEGACY_REPO}"` 等变量。
 
