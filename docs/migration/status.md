@@ -14,7 +14,7 @@
 
 | 事项 | 下一步 |
 | --- | --- |
-| Core 流体行为 | Core 1.21.1 已提 [PR #222](https://github.com/Jasons-impart/Create-Delight-Core/pull/222)（`feat/fluid-behaviors`，补齐三种 slime 反弹与核废液辐射/物品腐蚀实现、`12` 项离线单元测试与 `6` 项 `@GameTest`）及 [PR #223](https://github.com/Jasons-impart/Create-Delight-Core/pull/223)（`fix/northstar-moon-sand`，移植 Northstar 月壤陨石坑防塌陷 Mixin，对应 CDPR `#71`）。合并包已通过无头服务端启动与 `/reload` 验证；待合入 Core 并发布新制品后，在真实客户端验收反弹、核废液与月球陨石坑生成。 |
+| Core 流体行为 | `Core #222`（三种 slime 反弹与核废液辐射/物品腐蚀）、`Core #223`（Northstar 月壤陨石坑防塌陷 Mixin，`CDPR #71`）及 `Core #225`（Collectors Reap `FruitBushBlockMixin` 孤立上半果丛右键防护，`CDPR #30`）已合入 `Create Delight Core` 并随 **`v2.0.0.9+1.21.1`** 正式发布，整合包描述符已更新至 `2.0.0.9+1.21.1`；待在真实客户端验收反弹、核废液、月球陨石坑生成及孤立果丛交互。 |
 | 生命质品质收割 | 控制器与注入器已有实现，继续核对 Quality Food 桥接版本、物品注册、校准器、物品标签和配方，再测试真实收割与注入。另 [Core #139](https://github.com/Jasons-impart/Create-Delight-Core/issues/139) 已核实为 `1.20.1`-only（当前 1.21.1 包内 `quality_food-1.21.1-2.3.6-cdpr.2.jar` 不受 2.4.3 沃土保底循环影响），平迁阶段保持 Quality Food 版本与配置不变。 |
 | Vinery | 自有发酵桶仍需在 Core 实现方块、库存、配方处理和自动化。现有葡萄采收与装瓶配方是独立功能。 |
 | Tetra、vvaddon | 拟在 Core 复刻行为。五个物品、词条、幻影箭、FE 与能量条、charge/forestall/life_drain 及刀树解锁仍需设计和实现。材料获取、命名空间、katana/murasama 图纸来源待定。火龙钢自动附魔另需自定义 crafting outcome。 |
