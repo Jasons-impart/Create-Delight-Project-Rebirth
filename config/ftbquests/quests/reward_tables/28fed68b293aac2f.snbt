@@ -1,0 +1,44 @@
+{
+	id: "28FED68B293AAC2F"
+	loot_crate: {
+		color: 0
+		drops: { boss: 0, monster: 0, passive: 0 }
+		string_id: "_"
+	}
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{
+			id: "251693FED46E3574"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "2C028A0AF08C8265"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "1B47EA5F999BA3EB"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "5748B88416525D28"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+	]
+}

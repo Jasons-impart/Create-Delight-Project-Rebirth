@@ -1,0 +1,43 @@
+{
+	icon: { id: "quark:clear_shard" }
+	id: "774AE38829B4A6D6"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			id: "3D545DE748F5A23F"
+			item: { count: 1, id: "minecraft:dirt" }
+		}
+		{
+			id: "1A174B48C271FFCF"
+			item: { count: 1, id: "minecraft:mangrove_roots" }
+		}
+		{
+			id: "09B74E5A40307A74"
+			item: { count: 1, id: "minecraft:dead_tube_coral_block" }
+		}
+		{
+			id: "49231519961B9A1D"
+			item: { count: 1, id: "minecraft:cut_red_sandstone_slab" }
+		}
+		{
+			id: "0E0AF8E233C898D3"
+			item: { count: 1, id: "minecraft:cobweb" }
+		}
+		{
+			id: "30A152EC24E883A4"
+			count: 8
+			item: { count: 1, id: "minecraft:iron_nugget" }
+		}
+		{
+			id: "1386DBF591CEA5DE"
+			count: 8
+			item: { count: 1, id: "quark:clear_shard" }
+		}
+		{
+			id: "1AF7884857D769BF"
+			count: 4
+			item: { count: 1, id: "vinery:coarse_dirt_slab" }
+		}
+	]
+}

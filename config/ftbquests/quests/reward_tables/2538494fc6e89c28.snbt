@@ -1,0 +1,107 @@
+{
+	id: "2538494FC6E89C28"
+	loot_crate: {
+		color: 43690
+		drops: { boss: 0, monster: 0, passive: 0 }
+		string_id: "_"
+	}
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{
+			id: "64411C14CC37A4AB"
+			item: {
+				components: { "gateways:gateway": "gateways:emerald_grove" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "1CC2E8E84D25F1DC"
+			item: {
+				components: { "gateways:gateway": "gateways:overworldian_nights" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "50C221B3F3E2B91D"
+			item: {
+				components: { "gateways:gateway": "gateways:endless/blaze" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "7FF6B63DE9C32CFB"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:ice_dragon" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "23EBEBBD255472E1"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:lightning_dragon" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "5B2177A84EA29E70"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:fire_dragon_eyes" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "238C53B91894C982"
+			item: {
+				components: { "gateways:gateway": "gateways:hellish_fortress" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "1F46815418FEC202"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "01A48627A07F8321"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "756ED1897C128983"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "3930D4DF47D04ECB"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+	]
+}

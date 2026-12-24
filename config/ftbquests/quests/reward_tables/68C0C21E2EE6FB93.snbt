@@ -1,0 +1,256 @@
+{
+	icon: {
+		components: {
+			"minecraft:potion_contents": { potion: "minecraft:healing" }
+		}
+		id: "minecraft:potion"
+	}
+	id: "68C0C21E2EE6FB93"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			id: "3026BAA862174B47"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:night_vision" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "73F2FACBD2A39E0E"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:awkward" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "4C3525002EA473B7"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:thick" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "2351769AE19D411B"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:mundane" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "4DA4C9C8A83B687E"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:water" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "4B2D08B3CA7953E8"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:long_strength" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "30D6FEECCF073F94"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:regeneration" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "4214B5E58563BAFB"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:healing" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "12228CE9BD2D7E63"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:water_breathing" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "2B5121C4AEC42138"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:slowness" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "3CB4C71A6D3257FB"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:swiftness" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "4C2821CD061C9FCE"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:fire_resistance" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "71F7338577A45EDA"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:leaping" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "7FA39B5AB1A36354"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:invisibility" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "02691A7FB130F78E"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "alexsmobsup:bug_pheromones" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "02983C5E2881C77C"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "alexsmobsup:poison_resistance" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "72AA1A886A324574"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "alexsmobsup:lava_vision" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "77D30AC1BE33BF3F"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "alexsmobsup:knockback_resistance" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "13DCD60ABA32C9DF"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:luck" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "6A255392C6BD4916"
+			item: {
+				components: {
+					"minecraft:potion_contents": { potion: "minecraft:slow_falling" }
+				}
+				count: 1
+				id: "minecraft:potion"
+			}
+		}
+		{
+			id: "036B173521C982B6"
+			item: {
+				components: { "ftbquests:missing_item": "ulterlands:inferno_potions" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "50E1FFB08DC42FCC"
+			command: "/effect give @p blindness 10 255"
+			silent: true
+			type: "command"
+			weight: 5.0f
+		}
+		{
+			id: "2D70C8586D311CF8"
+			command: "/effect give @p minecraft:hunger 10 255"
+			silent: true
+			type: "command"
+			weight: 3.0f
+		}
+		{
+			id: "07E970486DDC01F5"
+			command: "/effect give @p nausea 10 255"
+			silent: true
+			type: "command"
+			weight: 3.0f
+		}
+		{
+			id: "7A8904A955577F0E"
+			command: "/effect give @p poison 10 255"
+			silent: true
+			type: "command"
+			weight: 3.0f
+		}
+		{
+			id: "25F6C03516C8039A"
+			command: "/effect give @p wither 10 255"
+			silent: true
+			type: "command"
+			weight: 3.0f
+		}
+	]
+}

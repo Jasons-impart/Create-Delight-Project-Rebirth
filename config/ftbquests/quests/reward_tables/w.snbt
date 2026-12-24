@@ -1,0 +1,92 @@
+{
+	icon: { id: "minecraft:emerald" }
+	id: "4A37CEEEFC07F8A1"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			id: "34C70904870AFADE"
+			item: { count: 1, id: "minecraft:glistering_melon_slice" }
+			random_bonus: 3
+			weight: 0.01f
+		}
+		{
+			id: "0265E316949F9849"
+			count: 6
+			item: { count: 1, id: "minecraft:iron_ingot" }
+			weight: 15.0f
+		}
+		{
+			id: "7F037535F5766748"
+			item: { count: 1, id: "minecraft:diamond" }
+			weight: 2.0f
+		}
+		{
+			id: "2A958F2032254135"
+			item: { count: 1, id: "createcafe:cassava_seeds" }
+			weight: 5.0f
+		}
+		{
+			id: "29B4C80E6DEC9622"
+			item: { count: 1, id: "farmersdelight:cabbage_seeds" }
+		}
+		{
+			id: "48DD9079149566C7"
+			item: { count: 1, id: "farmersdelight:tomato_seeds" }
+			weight: 5.0f
+		}
+		{
+			id: "3311EEBF048A5440"
+			count: 3
+			item: { count: 1, id: "minecraft:sea_lantern" }
+			weight: 5.0f
+		}
+		{
+			id: "52444C7C14A36F5F"
+			count: 5
+			item: { count: 1, id: "minecraft:gold_ingot" }
+			weight: 3.0f
+		}
+		{
+			id: "1C89A3124A936719"
+			item: { count: 1, id: "minecraft:ancient_debris" }
+			weight: 0.1f
+		}
+		{
+			id: "7395E3AC2445A2B7"
+			count: 32
+			item: { count: 1, id: "create:raw_zinc" }
+			weight: 10.0f
+		}
+		{
+			id: "1D3D50894221A9DD"
+			count: 16
+			item: { count: 1, id: "minecraft:raw_copper" }
+			weight: 2.0f
+		}
+		{
+			id: "0229609E25754581"
+			count: 3
+			item: { count: 1, id: "quark:blaze_lantern" }
+			weight: 5.0f
+		}
+		{
+			id: "7915C5185CDDD320"
+			count: 8
+			item: { count: 1, id: "minecraft:lapis_lazuli" }
+			weight: 10.0f
+		}
+		{
+			id: "27DE5B28A82E3490"
+			count: 32
+			item: { count: 1, id: "minecraft:coal" }
+			weight: 10.0f
+		}
+		{
+			id: "49641092952C7087"
+			count: 10
+			item: { count: 1, id: "minecraft:emerald" }
+			weight: 3.0f
+		}
+	]
+}

@@ -1,0 +1,68 @@
+{
+	icon: { id: "farmersdelight:iron_knife" }
+	id: "467863873CF4CF6D"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{
+			id: "374B453694EF7D25"
+			item: { count: 1, id: "farmersdelight:iron_knife" }
+			weight: 100.0f
+		}
+		{
+			id: "55D895BB5F916D48"
+			item: { count: 1, id: "farmersdelight:flint_knife" }
+			weight: 20.0f
+		}
+		{
+			id: "7281164B2508E74E"
+			item: { count: 1, id: "farmersdelight:golden_knife" }
+			weight: 5.0f
+		}
+		{
+			id: "4AA4CF3BF1653663"
+			item: { count: 1, id: "ends_delight:end_stone_knife" }
+			weight: 3.0f
+		}
+		{
+			id: "34E7FBBD1B5E4A1D"
+			item: { count: 1, id: "ends_delight:purpur_knife" }
+			weight: 3.0f
+		}
+		{
+			id: "6682BD3DF43F72D1"
+			item: { count: 1, id: "trailandtales_delight:cherry_iron_knife" }
+			weight: 100.0f
+		}
+		{
+			id: "67290081959B0EC1"
+			item: { count: 1, id: "dungeonsdelight:iron_cleaver" }
+			weight: 100.0f
+		}
+		{
+			id: "3A11A7FC455D2647"
+			item: { count: 1, id: "dungeonsdelight:flint_cleaver" }
+			weight: 20.0f
+		}
+		{
+			id: "2C7C53A9F9A9ED9D"
+			item: { count: 1, id: "dungeonsdelight:golden_cleaver" }
+			weight: 5.0f
+		}
+		{
+			id: "2450D805994C4D90"
+			item: { count: 1, id: "dungeonsdelight:stained_knife" }
+			weight: 3.0f
+		}
+		{
+			id: "25601B259D2401E8"
+			item: { count: 1, id: "trailandtales_delight:sniffer_eggshell_knife" }
+			weight: 3.0f
+		}
+		{
+			id: "0FAB266BF8C570B9"
+			item: { count: 1, id: "trailandtales_delight:sniffer_eggshell_knife" }
+			weight: 0.01f
+		}
+	]
+}

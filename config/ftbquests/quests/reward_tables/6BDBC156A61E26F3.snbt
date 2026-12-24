@@ -1,0 +1,161 @@
+{
+	id: "6BDBC156A61E26F3"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			id: "5F75D7365F568F47"
+			count: 10
+			item: { count: 1, id: "farmersdelight:dog_food" }
+		}
+		{
+			id: "03A589FF96297E84"
+			count: 2
+			item: { count: 1, id: "corn_delight:corn_soup" }
+		}
+		{
+			id: "1353C367F077B164"
+			count: 2
+			item: { count: 1, id: "corn_delight:nachos_bowl" }
+		}
+		{
+			id: "352DA741C29C506E"
+			count: 5
+			item: { count: 1, id: "corn_delight:taco" }
+		}
+		{
+			id: "469843A2B08EB488"
+			count: 5
+			item: { count: 1, id: "corn_delight:cornbread_stuffing" }
+		}
+		{
+			id: "1C43E60BD8D15584"
+			count: 2
+			item: { count: 1, id: "ends_delight:ender_congee" }
+		}
+		{
+			id: "4F1EB061C9E20303"
+			count: 2
+			item: { count: 1, id: "ends_delight:dragon_breath_and_chorus_soup" }
+		}
+		{
+			id: "46F73D782DCE28AC"
+			count: 5
+			item: { count: 1, id: "farmersdelight:stuffed_potato" }
+			weight: 50.0f
+		}
+		{
+			id: "5A84992483F332AE"
+			count: 5
+			item: { count: 1, id: "farmersdelight:dumplings" }
+			weight: 50.0f
+		}
+		{
+			id: "7379BC723C5CA683"
+			count: 5
+			item: { count: 1, id: "farmersdelight:mutton_wrap" }
+		}
+		{
+			id: "126DB6BB716DD6A0"
+			count: 5
+			item: { count: 1, id: "farmersdelight:bacon_sandwich" }
+		}
+		{
+			id: "36D924A776BE3DB0"
+			count: 5
+			item: { count: 1, id: "farmersdelight:hamburger" }
+		}
+		{
+			id: "268E5A5D05E68B3E"
+			count: 5
+			item: { count: 1, id: "farmersdelight:chicken_sandwich" }
+		}
+		{
+			id: "0AFBA85F7E0F1466"
+			count: 2
+			item: { count: 1, id: "farmersdelight:barbecue_stick" }
+		}
+		{
+			id: "060FEA7E30F3A45A"
+			count: 2
+			item: { count: 1, id: "farmersdelight:smoked_ham" }
+		}
+		{
+			id: "77053B94EAF915C9"
+			item: { count: 1, id: "farmersdelight:mushroom_rice" }
+		}
+		{
+			id: "6DFD2F1C6C07FD4E"
+			item: { count: 1, id: "farmersdelight:roasted_mutton_chops" }
+		}
+		{
+			id: "405E721E4E99D419"
+			item: { count: 1, id: "farmersdelight:pasta_with_mutton_chop" }
+		}
+		{
+			id: "2E2BE528C322750C"
+			item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }
+		}
+		{
+			id: "2D882E55651E322E"
+			item: { count: 1, id: "farmersdelight:bacon_and_eggs" }
+		}
+		{
+			id: "23E63114E22E9767"
+			count: 5
+			item: { count: 1, id: "farmersdelight:kelp_roll" }
+		}
+		{
+			id: "1AB4317B5DFBC2D1"
+			count: 5
+			item: { count: 1, id: "farmersdelight:cod_roll" }
+		}
+		{
+			id: "76269BA317D52292"
+			count: 5
+			item: { count: 1, id: "farmersdelight:salmon_roll" }
+		}
+		{
+			id: "2F3D118DAD6A30AB"
+			count: 5
+			item: { count: 1, id: "farmersdelight:cabbage_rolls" }
+			weight: 50.0f
+		}
+		{
+			id: "4A27E35AECA6AC87"
+			item: { count: 1, id: "farmersdelight:shepherds_pie" }
+		}
+		{
+			id: "48476A8F2DBE4677"
+			item: { count: 1, id: "farmersdelight:honey_glazed_ham" }
+		}
+		{
+			id: "2229B9610926FA1F"
+			item: { count: 1, id: "farmersdelight:stuffed_pumpkin" }
+		}
+		{
+			id: "6D822693CC2A6FAC"
+			item: { count: 1, id: "farmersdelight:roast_chicken" }
+		}
+		{
+			id: "6F7BC4A6FE37DC80"
+			item: { count: 1, id: "farmersdelight:grilled_salmon" }
+		}
+		{
+			id: "1657EBCD1BCC4AE2"
+			item: { count: 1, id: "farmersdelight:squid_ink_pasta" }
+		}
+		{
+			id: "7A84F6B32595EAEB"
+			item: { count: 1, id: "farmersdelight:ratatouille" }
+		}
+		{
+			id: "056197D5FC516C0A"
+			item: { count: 1, id: "farmersdelight:steak_and_potatoes" }
+		}
+		{
+			id: "3F5A0A51BDCD9F64"
+			item: { count: 1, id: "farmersdelight:vegetable_noodles" }
+		}
+	]
+}

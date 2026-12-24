@@ -1,0 +1,99 @@
+{
+	icon: { id: "minecraft:wheat_seeds" }
+	id: "341A06B78D03A5E6"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{
+			id: "3C4952776117B8B4"
+			item: { count: 1, id: "minecraft:wheat_seeds" }
+			weight: 5.0f
+		}
+		{
+			id: "59B53FF36B138BBB"
+			item: { count: 1, id: "minecraft:pumpkin_seeds" }
+		}
+		{
+			id: "79A4AC11FA01B24E"
+			item: { count: 1, id: "minecraft:melon_seeds" }
+		}
+		{
+			id: "0747A1F96FE5B054"
+			item: { count: 1, id: "minecraft:beetroot_seeds" }
+		}
+		{
+			id: "689AB65124BD768E"
+			item: { count: 1, id: "fruitsdelight:durian_sapling" }
+		}
+		{
+			id: "7AC9B5C540EC6592"
+			item: { count: 1, id: "fruitsdelight:lemon_seeds" }
+		}
+		{
+			id: "09CF349DA19F1D6C"
+			item: { count: 1, id: "createcafe:cassava_seeds" }
+		}
+		{
+			id: "369A2050CACF0220"
+			item: { count: 1, id: "farmersdelight:cabbage_seeds" }
+			weight: 5.0f
+		}
+		{
+			id: "1882C64A8982098B"
+			item: { count: 1, id: "farmersdelight:tomato_seeds" }
+			weight: 5.0f
+		}
+		{
+			id: "0CFA6E0CE362FF23"
+			item: { count: 1, id: "vintagedelight:cucumber_seeds" }
+		}
+		{
+			id: "11D5DF63079D9D77"
+			item: { count: 1, id: "culturaldelights:eggplant_seeds" }
+		}
+		{
+			id: "6A17963EF131E7CD"
+			item: { count: 1, id: "culturaldelights:eggplant_seeds" }
+		}
+		{
+			id: "4087105FDB5AC188"
+			item: {
+				components: { "ftbquests:missing_item": "festival_delicacies:chinese_cabbage_seeds" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "1C2A52CD25E4B260"
+			item: {
+				components: { "ftbquests:missing_item": "festival_delicacies:eggplant_seeds" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "7E842B4BBFFCE65D"
+			item: {
+				components: { "ftbquests:missing_item": "festival_delicacies:garlic_chive_seeds" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "4DD265CD32853667"
+			item: {
+				components: { "ftbquests:missing_item": "festival_delicacies:fennel_seeds" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "05BB722FE88DADF9"
+			item: { count: 1, id: "quark:seed_pouch" }
+		}
+		{
+			id: "52968111FAB5D2F8"
+			item: { count: 1, id: "supplementaries:flax_seeds" }
+		}
+	]
+}

@@ -12,29 +12,21 @@
 	fallback_locale: "en_us"
 	grid_scale: 0.5d
 	hide_excluded_quests: false
-	lock_message: ""
-	loot_crate_no_drop: {
-		boss: 0
-		monster: 600
-		passive: 4000
+	icon: {
+		components: { "ftbquests:icon": "createdelightcore:textures/gui/packicon64.png" }
+		count: 1
+		id: "ftbquests:custom_icon"
 	}
-	pause_game: false
+	lock_message: ""
+	loot_crate_no_drop: { boss: 0, monster: 600, passive: 4000 }
+	pause_game: true
 	presets: {
-		goal: {
-			shape: "hexagon"
-			size: 2.0d
-		}
-		info: {
-			shape: "gear"
-			size: 1.0d
-		}
-		normal: {
-			shape: "square"
-			size: 1.0d
-		}
+		goal: { shape: "hexagon", size: 2.0d }
+		info: { shape: "gear", size: 1.0d }
+		normal: { shape: "square", size: 1.0d }
 	}
 	progression_mode: "linear"
-	show_lock_icons: false
+	show_lock_icons: true
 	verify_on_load: false
 	version: 13
 }

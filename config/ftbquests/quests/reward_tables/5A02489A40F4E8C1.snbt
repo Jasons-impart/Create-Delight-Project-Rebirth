@@ -1,0 +1,40 @@
+{
+	icon: { id: "createcafe:vanilla_milk_tea" }
+	id: "5A02489A40F4E8C1"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			id: "7FEF339F2BF35024"
+			item: { count: 1, id: "createcafe:oreo_milk_tea" }
+		}
+		{
+			id: "72E87DF3C618AB16"
+			item: { count: 1, id: "createcafe:banana_milk_tea" }
+		}
+		{
+			id: "169006AC61B9E5A3"
+			item: { count: 1, id: "createcafe:vanilla_milk_tea" }
+		}
+		{
+			id: "4DC5D29AE1A68A5F"
+			item: { count: 1, id: "createcafe:watermelon_milk_tea" }
+		}
+		{
+			id: "2AF58FDE08737DB4"
+			item: { count: 1, id: "createcafe:sweetberry_milk_tea" }
+		}
+		{
+			id: "320B79D3F4714230"
+			item: { count: 1, id: "createcafe:pumpkin_milk_tea" }
+		}
+		{
+			id: "3B8AA9E59097AA4B"
+			item: { count: 1, id: "createcafe:apple_milk_tea" }
+		}
+		{
+			id: "7E602795D36E24B9"
+			item: { count: 1, id: "createcafe:strawberry_milk_tea" }
+		}
+	]
+}

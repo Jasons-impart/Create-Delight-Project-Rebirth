@@ -1,0 +1,34 @@
+{
+	id: "66579587DC87FAA2"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{
+			id: "583BD17ABC2CFB7D"
+			count: 3
+			item: {
+				components: { "ftbquests:missing_item": "farmersrespite:green_tea_leaves" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "236A49CF579C9719"
+			count: 3
+			item: {
+				components: { "ftbquests:missing_item": "farmersrespite:yellow_tea_leaves" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "0F8BFE70C4982951"
+			count: 3
+			item: {
+				components: { "ftbquests:missing_item": "farmersrespite:black_tea_leaves" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+	]
+}

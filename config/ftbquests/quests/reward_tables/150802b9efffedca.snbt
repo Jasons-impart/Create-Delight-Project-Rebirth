@@ -1,0 +1,73 @@
+{
+	icon: { id: "iceandfire:dragonsteel_ice_ingot" }
+	id: "150802B9EFFFEDCA"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{
+			id: "14203D53CE6BF2DF"
+			count: 2
+			item: { count: 1, id: "dreadsteel:dreadsteel_ingot" }
+		}
+		{
+			id: "3C7882F6E3797720"
+			count: 2
+			item: {
+				components: { "ftbquests:missing_item": "art_of_forging:endsteel_ingot" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "3FD8F9D8009F2224"
+			count: 4
+			item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+		}
+		{
+			id: "14CAEF5F425DE23A"
+			count: 4
+			item: { count: 1, id: "iceandfire:dragonsteel_lightning_ingot" }
+		}
+		{
+			id: "01C8706800D76E43"
+			count: 4
+			item: { count: 1, id: "iceandfire:dragonsteel_ice_ingot" }
+		}
+		{
+			id: "1E640AFE20707E53"
+			count: 8
+			item: { count: 1, id: "minecraft:netherite_ingot" }
+		}
+		{
+			id: "2F5F336E73EF8CD7"
+			item: {
+				components: { "ftbquests:missing_item": "art_of_forging:dragon_soul" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "6C6094057D0C45A6"
+			count: 4
+			item: {
+				components: { "ftbquests:missing_item": "art_of_forging:fragment_of_eden" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "6D3975E54FF96243"
+			item: {
+				components: { "ftbquests:missing_item": "art_of_forging:sigil_of_eden" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 0.2f
+		}
+		{
+			id: "34E0C75960C7F883"
+			item: { count: 1, id: "alexscavesup:pure_darkness" }
+			weight: 0.2f
+		}
+	]
+}

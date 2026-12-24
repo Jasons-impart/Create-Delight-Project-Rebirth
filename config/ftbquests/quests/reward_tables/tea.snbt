@@ -1,0 +1,35 @@
+{
+	id: "07353B900F4DA13F"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			id: "05B7894EBCDB81E6"
+			item: {
+				components: { "ftbquests:missing_item": "farmersrespite:green_tea" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "7B76354240A39D94"
+			item: {
+				components: { "ftbquests:missing_item": "farmersrespite:yellow_tea" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "72DDCD0F3A28B1CC"
+			item: {
+				components: { "ftbquests:missing_item": "farmersrespite:black_tea" }
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "5B059044E62FBA72"
+			item: { count: 1, id: "youkaishomecoming:white_tea" }
+		}
+	]
+}

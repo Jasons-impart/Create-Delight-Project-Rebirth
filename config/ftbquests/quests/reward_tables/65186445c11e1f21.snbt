@@ -1,0 +1,43 @@
+{
+	id: "65186445C11E1F21"
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{
+			id: "23F0B733098F0A4E"
+			item: { count: 1, id: "youkaishomecoming:kiku" }
+		}
+		{
+			id: "57775DCBFAC73A86"
+			item: { count: 1, id: "youkaishomecoming:hakutsuru" }
+		}
+		{
+			id: "45C98AEE9AD488D9"
+			item: { count: 1, id: "youkaishomecoming:kappa_village" }
+		}
+		{
+			id: "74A39DFBF9D740FF"
+			item: { count: 1, id: "youkaishomecoming:suigei" }
+		}
+		{
+			id: "22FA461842FB5061"
+			item: { count: 1, id: "youkaishomecoming:daiginjo" }
+		}
+		{
+			id: "50FD89CA046096EF"
+			item: { count: 1, id: "youkaishomecoming:dassai" }
+		}
+		{
+			id: "78749BC3BBCAAAAC"
+			item: { count: 1, id: "youkaishomecoming:tengu_tango" }
+		}
+		{
+			id: "24DDC18D6AFE87E5"
+			item: { count: 1, id: "youkaishomecoming:full_moons_eve" }
+		}
+		{
+			id: "3149EB8D8C3A7999"
+			item: { count: 1, id: "youkaishomecoming:sparrow_sake" }
+		}
+	]
+}
