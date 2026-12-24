@@ -13,9 +13,7 @@ if (global.hasAllMods(['neapolitan', 'create', 'farmersdelight', 'createdelightc
     };
 
     const makeCake = (input, output) => {
-      create
-        .deploying(output, ['minecraft:cake', input])
-        .id(id(`deploying/${output.split(':')[1]}`));
+      cd_deploy(output, ['minecraft:cake', input]).id(id(`deploying/${output.split(':')[1]}`));
     };
 
     const cutting = (input, outputs) => {
@@ -137,16 +135,9 @@ if (global.hasAllMods(['neapolitan', 'create', 'farmersdelight', 'createdelightc
       )
       .id(id('cooking/adzuki_curry'));
 
-    create
-      .deploying(
-        [
-          'neapolitan:banana_bundle',
-          CreateItem.of('neapolitan:banana', 0.05),
-          CreateItem.of('neapolitan:banana_bunch', 0.02),
-        ],
-        ['neapolitan:banana_bundle', 'neapolitan:chimpanzee_head']
-      )
-      .keepHeldItem()
-      .id(id('deploying/banana'));
+    cd_deploy(
+      ['neapolitan:banana_bundle', CreateItem.of('neapolitan:banana', 0.05)],
+      ['neapolitan:banana_bundle', 'neapolitan:chimpanzee_head']
+    ).id(id('deploying/banana'));
   });
 }

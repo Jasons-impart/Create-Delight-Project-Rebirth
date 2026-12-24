@@ -36,7 +36,7 @@ if (global.hasAllMods(['create_sa', 'create', 'createmetallurgy', 'createdelight
           'create_sa:incomplete_hydraulic_engine',
           Fluid.of('createmetallurgy:molten_copper', 450),
         ]),
-        event.recipes.create.deploying('create_sa:incomplete_hydraulic_engine', [
+        cd_deploy('create_sa:incomplete_hydraulic_engine', [
           'create_sa:incomplete_hydraulic_engine',
           'create:fluid_pipe',
         ]),
@@ -51,15 +51,15 @@ if (global.hasAllMods(['create_sa', 'create', 'createmetallurgy', 'createdelight
 
     event.recipes.create
       .sequenced_assembly('create_sa:hydraulic_engine', 'create:copper_sheet', [
-        event.recipes.create.deploying('create_sa:incomplete_hydraulic_engine', [
+        cd_deploy('create_sa:incomplete_hydraulic_engine', [
           'create_sa:incomplete_hydraulic_engine',
           'create:cogwheel',
         ]),
-        event.recipes.create.deploying('create_sa:incomplete_hydraulic_engine', [
+        cd_deploy('create_sa:incomplete_hydraulic_engine', [
           'create_sa:incomplete_hydraulic_engine',
           'create:large_cogwheel',
         ]),
-        event.recipes.create.deploying('create_sa:incomplete_hydraulic_engine', [
+        cd_deploy('create_sa:incomplete_hydraulic_engine', [
           'create_sa:incomplete_hydraulic_engine',
           Ingredient.of('#c:springs/below_500'),
         ]),
@@ -78,11 +78,11 @@ if (global.hasAllMods(['create_sa', 'create', 'createmetallurgy', 'createdelight
           'create_sa:incomplete_heat_engine',
           Fluid.of('createdelightcore:molten_andesite', 450),
         ]),
-        event.recipes.create.deploying('create_sa:incomplete_heat_engine', [
+        cd_deploy('create_sa:incomplete_heat_engine', [
           'create_sa:incomplete_heat_engine',
           Ingredient.of('#c:springs/between_500_2_1000'),
         ]),
-        event.recipes.create.deploying('create_sa:incomplete_heat_engine', [
+        cd_deploy('create_sa:incomplete_heat_engine', [
           'create_sa:incomplete_heat_engine',
           Ingredient.of('#c:nuggets/tungsten'),
         ]),
@@ -97,11 +97,11 @@ if (global.hasAllMods(['create_sa', 'create', 'createmetallurgy', 'createdelight
           'create_sa:incomplete_steam_engine',
           Fluid.of('createmetallurgy:molten_brass', 450),
         ]),
-        event.recipes.create.deploying('create_sa:incomplete_steam_engine', [
+        cd_deploy('create_sa:incomplete_steam_engine', [
           'create_sa:incomplete_steam_engine',
           'create:electron_tube',
         ]),
-        event.recipes.create.deploying('create_sa:incomplete_steam_engine', [
+        cd_deploy('create_sa:incomplete_steam_engine', [
           'create_sa:incomplete_steam_engine',
           'create:propeller',
         ]),

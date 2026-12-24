@@ -18,7 +18,6 @@ if (global.hasAllMods(['ratatouille', 'create', 'youkaishomecoming'])) {
                 amount: 100,
                 components: {
                   'minecraft:potion_contents': { potion: 'youkaishomecoming:aphrodisiac' },
-                  'create:potion_fluid_bottle_type': 'regular',
                 },
               },
             ],

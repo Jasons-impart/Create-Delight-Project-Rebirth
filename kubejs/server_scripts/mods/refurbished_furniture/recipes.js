@@ -101,44 +101,44 @@ if (global.hasMod('refurbished_furniture')) {
       'someassemblyrequired:burger_bun',
       'alexsdelight:bison_patty',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
-      '#c:vegetables/beetroot',
+      'farmersdelight:tomato',
+      'minecraft:beetroot',
     ]);
     cuttingBoardCombining('culturaldelights:eggplant_burger', [
       'someassemblyrequired:burger_bun',
       '#culturaldelights:smoked_regular_eggplants',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
+      'farmersdelight:tomato',
     ]);
     cuttingBoardCombining('farmersdelight:hamburger', [
       'someassemblyrequired:burger_bun',
       'farmersdelight:beef_patty',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
-      '#c:vegetables/onion',
+      'farmersdelight:tomato',
+      'farmersdelight:onion',
     ]);
     cuttingBoardCombining('silentsdelight:heartburger', [
       'someassemblyrequired:burger_bun',
       'silentsdelight:warden_heart_patty',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
-      '#c:vegetables/onion',
+      'farmersdelight:tomato',
+      'farmersdelight:onion',
     ]);
     cuttingBoardCombining('vintagedelight:cheese_burger', [
       'someassemblyrequired:burger_bun',
       'trailandtales_delight:cheese_slice',
       'farmersdelight:beef_patty',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
-      '#c:vegetables/onion',
+      'farmersdelight:tomato',
+      'farmersdelight:onion',
     ]);
     cuttingBoardCombining('vintagedelight:deluxe_burger', [
       'someassemblyrequired:burger_bun',
       '#c:foods/cooked_bacon',
       'farmersdelight:beef_patty',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
-      '#c:vegetables/onion',
+      'farmersdelight:tomato',
+      'farmersdelight:onion',
       'trailandtales_delight:cheese_slice',
       '#c:foods/cooked_eggs',
     ]);
@@ -146,16 +146,16 @@ if (global.hasMod('refurbished_furniture')) {
       'someassemblyrequired:burger_bun',
       'collectorsreap:baked_portobello_cap',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
-      '#c:vegetables/onion',
+      'farmersdelight:tomato',
+      'farmersdelight:onion',
     ]);
     cuttingBoardCombining('collectorsreap:land_and_sea_burger', [
       'someassemblyrequired:burger_bun',
       'collectorsreap:chieftain_claw',
       'farmersdelight:beef_patty',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
-      '#c:vegetables/onion',
+      'farmersdelight:tomato',
+      'farmersdelight:onion',
     ]);
 
     cuttingBoardCombining('alexsmobsup:kangaroo_burger', [
@@ -163,7 +163,7 @@ if (global.hasMod('refurbished_furniture')) {
       '#alexsdelight:cooked_kangaroo',
       '#alexsdelight:cooked_kangaroo',
       '#c:salad_ingredients',
-      '#c:vegetables/carrot',
+      'minecraft:carrot',
     ]);
     cuttingBoardCombining('alexsdelight:bunfungus_sandwich', [
       'minecraft:bread',
@@ -175,7 +175,7 @@ if (global.hasMod('refurbished_furniture')) {
       'minecraft:bread',
       '#c:foods/cooked_mutton',
       '#c:foods/cooked_eggs',
-      '#c:vegetables/beetroot',
+      'minecraft:beetroot',
     ]);
     cuttingBoardCombining('farmersdelight:egg_sandwich', [
       'minecraft:bread',
@@ -186,28 +186,28 @@ if (global.hasMod('refurbished_furniture')) {
       'minecraft:bread',
       '#c:foods/cooked_chicken',
       '#c:salad_ingredients',
-      '#c:vegetables/carrot',
+      'minecraft:carrot',
     ]);
     cuttingBoardCombining('farmersdelight:bacon_sandwich', [
       'minecraft:bread',
       '#c:foods/cooked_bacon',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
+      'farmersdelight:tomato',
     ]);
     cuttingBoardCombining('collectorsreap:prawn_po_boy', [
       'minecraft:bread',
       'collectorsreap:cooked_tiger_prawn',
       '#c:foods/cooked_eggs',
       '#c:salad_ingredients',
-      '#c:vegetables/tomato',
-      '#c:vegetables/onion',
+      'farmersdelight:tomato',
+      'farmersdelight:onion',
     ]);
     cuttingBoardCombining('minersdelight:vegan_hamburger', [
       'minecraft:bread',
       'minersdelight:vegan_patty',
-      '#c:vegetables/cabbage',
-      '#c:vegetables/tomato',
-      '#c:vegetables/onion',
+      'farmersdelight:cabbage',
+      'farmersdelight:tomato',
+      'farmersdelight:onion',
     ]);
     cuttingBoardCombining('minersdelight:squid_sandwich', [
       'minecraft:bread',

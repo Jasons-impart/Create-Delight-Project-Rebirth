@@ -8,26 +8,11 @@ if (global.hasAllMods(['ae2', 'ae2wtlib', 'create'])) {
 
     create
       .sequenced_assembly('ae2wtlib:quantum_bridge_card', 'ae2:advanced_card', [
-        create.deploying(incompleteQuantumBridgeCard, [
-          incompleteQuantumBridgeCard,
-          'ae2:quantum_ring',
-        ]),
-        create.deploying(incompleteQuantumBridgeCard, [
-          incompleteQuantumBridgeCard,
-          'ae2:quantum_ring',
-        ]),
-        create.deploying(incompleteQuantumBridgeCard, [
-          incompleteQuantumBridgeCard,
-          'ae2:quantum_ring',
-        ]),
-        create.deploying(incompleteQuantumBridgeCard, [
-          incompleteQuantumBridgeCard,
-          'ae2:quantum_ring',
-        ]),
-        create.deploying(incompleteQuantumBridgeCard, [
-          incompleteQuantumBridgeCard,
-          'ae2:quantum_link',
-        ]),
+        cd_deploy(incompleteQuantumBridgeCard, [incompleteQuantumBridgeCard, 'ae2:quantum_ring']),
+        cd_deploy(incompleteQuantumBridgeCard, [incompleteQuantumBridgeCard, 'ae2:quantum_ring']),
+        cd_deploy(incompleteQuantumBridgeCard, [incompleteQuantumBridgeCard, 'ae2:quantum_ring']),
+        cd_deploy(incompleteQuantumBridgeCard, [incompleteQuantumBridgeCard, 'ae2:quantum_ring']),
+        cd_deploy(incompleteQuantumBridgeCard, [incompleteQuantumBridgeCard, 'ae2:quantum_link']),
       ])
       .transitionalItem(incompleteQuantumBridgeCard)
       .loops(1)
@@ -52,20 +37,18 @@ if (global.hasAllMods(['ae2', 'ae2wtlib', 'create'])) {
         'ae2wtlib:wireless_pattern_access_terminal',
         'ae2:pattern_access_terminal',
         [
-          create.deploying(incompleteWirelessPatternAccessTerminal, [
+          cd_deploy(incompleteWirelessPatternAccessTerminal, [
             incompleteWirelessPatternAccessTerminal,
             'ae2:dense_energy_cell',
           ]),
-          create.deploying(incompleteWirelessPatternAccessTerminal, [
+          cd_deploy(incompleteWirelessPatternAccessTerminal, [
             incompleteWirelessPatternAccessTerminal,
             'ae2:wireless_receiver',
           ]),
-          create
-            .deploying(incompleteWirelessPatternAccessTerminal, [
-              incompleteWirelessPatternAccessTerminal,
-              Ingredient.of('#ae2:quartz_wrench'),
-            ])
-            .keepHeldItem(),
+          cd_deploy(incompleteWirelessPatternAccessTerminal, [
+            incompleteWirelessPatternAccessTerminal,
+            Ingredient.of('#ae2:quartz_wrench'),
+          ]),
         ]
       )
       .loops(1)
@@ -77,20 +60,18 @@ if (global.hasAllMods(['ae2', 'ae2wtlib', 'create'])) {
         'ae2wtlib:wireless_pattern_encoding_terminal',
         'ae2:pattern_encoding_terminal',
         [
-          create.deploying(incompleteWirelessPatternEncodingTerminal, [
+          cd_deploy(incompleteWirelessPatternEncodingTerminal, [
             incompleteWirelessPatternEncodingTerminal,
             'ae2:dense_energy_cell',
           ]),
-          create.deploying(incompleteWirelessPatternEncodingTerminal, [
+          cd_deploy(incompleteWirelessPatternEncodingTerminal, [
             incompleteWirelessPatternEncodingTerminal,
             'ae2:wireless_receiver',
           ]),
-          create
-            .deploying(incompleteWirelessPatternEncodingTerminal, [
-              incompleteWirelessPatternEncodingTerminal,
-              Ingredient.of('#ae2:quartz_wrench'),
-            ])
-            .keepHeldItem(),
+          cd_deploy(incompleteWirelessPatternEncodingTerminal, [
+            incompleteWirelessPatternEncodingTerminal,
+            Ingredient.of('#ae2:quartz_wrench'),
+          ]),
         ]
       )
       .loops(1)
