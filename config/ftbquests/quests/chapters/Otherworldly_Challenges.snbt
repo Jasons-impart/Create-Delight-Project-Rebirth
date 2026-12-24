@@ -1,0 +1,2171 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "Otherworldly_Challenges"
+	group: "0E7AEC0D0D9C1B1C"
+	icon: { id: "minecraft:wither_skeleton_skull" }
+	id: "2F14272613261E70"
+	images: [
+		{
+			id: "548A588185DA9DA1"
+			height: 3.0d
+			image: "enhancedbossbars:textures/gui/boss_bars/wither_storm.png"
+			rotation: 0.0d
+			width: 15.0d
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			id: "34AC993440A78F04"
+			height: 4.0d
+			image: "iceandfire:item/dragon_skull_fire"
+			rotation: 0.0d
+			width: 4.0d
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			id: "32CCCCB4CFEF4946"
+			height: 4.0d
+			image: "iceandfire:item/dragon_skull_ice"
+			rotation: 0.0d
+			width: 4.0d
+			x: 2.0d
+			y: -9.0d
+		}
+		{
+			id: "3F1C730415F7027F"
+			height: 4.0d
+			image: "iceandfire:item/dragon_skull_lightning"
+			rotation: 0.0d
+			width: 4.0d
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			id: "4FE576CCAD68E9EC"
+			height: 4.0d
+			image: "casualnessdelight:item/bowl_of_sweet_rice"
+			rotation: 0.0d
+			width: 4.0d
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			id: "34CA8082EB4D6636"
+			height: 4.0d
+			image: "alexscavesup:item/caramel"
+			rotation: 0.0d
+			width: 4.0d
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			id: "0356772ED3C9343D"
+			height: 2.0d
+			image: "alexscavesup:item/darkened_apple"
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			id: "49F2620CE4DDA502"
+			height: 2.0d
+			image: "alexscavesup:textures/mob_effect/darkness_incarnate.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			id: "42D0A490AFA11380"
+			height: 3.0d
+			image: "alexscavesup:item/pure_darkness"
+			rotation: 0.0d
+			width: 3.0d
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			id: "2395A3A83DF3D174"
+			height: 3.0d
+			image: "alexscavesup:item/cloak_of_darkness"
+			rotation: 0.0d
+			width: 3.0d
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			id: "4056D954091D3B95"
+			height: 4.0d
+			image: "minecraft:item/campfire"
+			order: 3
+			rotation: 0.0d
+			width: 4.0d
+			x: 16.0d
+			y: -9.5d
+		}
+		{
+			id: "201C7A6D6F307EAF"
+			height: 3.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: 0.0d
+			width: 3.0d
+			x: 16.0d
+			y: -10.0d
+		}
+		{
+			id: "35A1DD3CFFA8A682"
+			height: 1.0d
+			image: "gateways:item/gate_pearl_med"
+			order: 2
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.0d
+			y: -7.5d
+		}
+		{
+			id: "1726637114D80361"
+			height: 2.0d
+			image: "minecraft:block/bookshelf"
+			rotation: 0.0d
+			width: 2.0d
+			x: 14.0d
+			y: -7.5d
+		}
+		{
+			id: "799EBE0BF06BBEBF"
+			height: 1.0d
+			image: "alexscavesup:item/cave_book"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.0d
+			y: -7.5d
+		}
+		{
+			id: "18B6C3B71C7CD149"
+			height: 2.0d
+			image: "minecraft:block/respawn_anchor_top"
+			rotation: 0.0d
+			width: 2.0d
+			x: 18.0d
+			y: -7.5d
+		}
+		{
+			id: "72C6F0AA40E80F6F"
+			height: 6.0d
+			image: "minecraft:textures/painting/wither.png"
+			order: -1
+			rotation: 0.0d
+			width: 6.0d
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			id: "2955896AF3121B50"
+			height: 3.0d
+			image: "alexscavesup:textures/misc/advancement/icon/magnetic_caves.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "59AD836ACE94ECAD"
+			height: 3.0d
+			image: "alexscavesup:item/tesla_bulb"
+			rotation: 0.0d
+			width: 3.0d
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			id: "2DD502B6989424C3"
+			height: 3.0d
+			image: "createaddition:block/tesla_coil/lightning_new"
+			rotation: 0.0d
+			width: 3.0d
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			id: "4B6A8BBA02FE268F"
+			height: 2.0d
+			image: "alexscavesup:item/uranium"
+			rotation: 0.0d
+			width: 2.0d
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			id: "4A4EE0250BCCC341"
+			height: 3.0d
+			image: "createdeco:block/palettes/decals/decal_radioactive"
+			order: -1
+			rotation: 0.0d
+			width: 3.0d
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			id: "45B5DA9AFD299FB8"
+			height: 2.0d
+			image: "alexscavesup:item/fissile_core"
+			rotation: 0.0d
+			width: 2.0d
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			id: "3D7C7C664D29B34D"
+			height: 3.0d
+			image: "minecraft:textures/painting/wasteland.png"
+			order: -1
+			rotation: 0.0d
+			width: 3.0d
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			id: "62C11EAC77C8ECD6"
+			height: 2.0d
+			image: "fruitsdelight:block/persimmon_leaves"
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "1333EF7CC7D8933C"
+			height: 3.0d
+			image: "vinery:block/apple_leaves_0"
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "0712D0F2ABB1DD19"
+			height: 3.0d
+			image: "vinery:item/apple_tree_sapling"
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "5D0C30015949F16D"
+			height: 2.0d
+			image: "alexscavesup:item/tectonic_shard"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 7.0d
+			y: 9.5d
+		}
+		{
+			id: "6F3F43252D37185B"
+			height: 3.0d
+			image: "alexscavesup:item/extinction_spear"
+			rotation: 0.0d
+			width: 3.0d
+			x: 8.5d
+			y: 8.0d
+		}
+		{
+			id: "551D6948D551E272"
+			height: 3.0d
+			image: "alexscavesup:block/amber_monolith_center"
+			order: -1
+			rotation: 0.0d
+			width: 3.0d
+			x: 8.0d
+			y: 8.5d
+		}
+		{
+			id: "7B0278912BB9C8EC"
+			height: 4.0d
+			image: "iceandfire:textures/particles/sea_serpent_bubble.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			id: "7894F786E78A8443"
+			height: 3.0d
+			image: "alexscavesup:item/magic_conch"
+			rotation: 0.0d
+			width: 3.0d
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			id: "0D77A2B2F2F43291"
+			height: 3.0d
+			image: "alexscavesup:item/immortal_embryo"
+			rotation: 0.0d
+			width: 3.0d
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			id: "5CEA752A23934F81"
+			height: 4.0d
+			image: "minecraft:block/seagrass"
+			order: -1
+			rotation: 0.0d
+			width: 4.0d
+			x: 2.0d
+			y: -6.5d
+		}
+		{
+			id: "4D0C14CDEF784F56"
+			height: 3.0d
+			image: "tetra:item/module/modles/pale_steel_needle/pale_steel_needle"
+			rotation: -180.0d
+			width: 3.0d
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			id: "6A1CD1D073697FDC"
+			height: 4.0d
+			image: "tetra:item/module/single/head/pale_steel_needle/pale_steel_needle"
+			rotation: 0.0d
+			width: 4.0d
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			id: "4D5783CADC0A1D43"
+			height: 3.0d
+			image: "tetra:item/module/modles/pale_steel_needle/pale_steel_needle"
+			rotation: 0.0d
+			width: 3.0d
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			id: "33645AADB1223CFC"
+			height: 3.0d
+			image: "alexsmobsup:item/void_worm_eye"
+			order: -1
+			rotation: 0.0d
+			width: 3.0d
+			x: 13.0d
+			y: 3.0d
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"75605D2B058F2DA5"
+			]
+			icon: {
+				components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }
+				id: "gateways:gate_pearl"
+			}
+			id: "752E66805BBFEC51"
+			rewards: [
+				{
+					count: 4
+					id: "408F4D8E4A3DC3F9"
+					item: { count: 1, id: "dreadsteel:dreadsteel_ingot" }
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2B8B4009B2FD138D"
+					item: { count: 1, id: "createdelightcore:dread_heart" }
+					type: "item"
+				}
+				{
+					id: "40E213BB9803E42F"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: false
+					id: "0F69834EF0A45187"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.0d
+			y: -14.0d
+		}
+		{
+			dependencies: [
+				"58C8AFFF5BDFF59C"
+			]
+			icon: {
+				components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }
+				id: "gateways:gate_pearl"
+			}
+			id: "6DC960C9CBFEEAE9"
+			rewards: [
+				{
+					id: "12D539EA04083668"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					count: 2
+					id: "42B1448B3D9C1EE3"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0327A14ABFADFEA1"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:devils_soul_gem" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "581683A2875961F6"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:sigil_of_eden" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "3F4407F7AB5982B9"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:fang_charm" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1DD719232C694C72"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+				{
+					id: "698D4B35B0E483C1"
+					icon: { id: "minecraft:wither_rose" }
+					type: "kill"
+					entity: "minecraft:wither_skeleton"
+					value: 12L
+				}
+			]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"4C520BFAB5B97C59"
+			]
+			icon: { id: "explorerscompass:explorerscompass" }
+			id: "5981A5D70F26A7A5"
+			rewards: [
+				{
+					id: "681A11C211D0C1CC"
+					item: { count: 1, id: "netmusic:music_cd" }
+					type: "item"
+				}
+				{
+					id: "7EBC1154256E00EC"
+					item: { count: 1, id: "netmusic:music_player" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3F18A006BA8B66E1"
+					icon: { id: "create:cuckoo_clock" }
+					type: "checkmark"
+				}
+				{
+					count: 12L
+					id: "7ED3FF454FD4E7C0"
+					item: { count: 12, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"421576F1BE1DF7D9"
+			]
+			icon: { id: "northstar:mars_sand" }
+			id: "75605D2B058F2DA5"
+			rewards: [
+				{
+					id: "3AE7DC7A6DB39307"
+					item: { count: 1, id: "youkaishomecoming:big_popsicle" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					dimension: "northstar:mars"
+					icon: { id: "northstar:mars_sand" }
+					id: "513C79094CBC7FB5"
+					type: "dimension"
+				}
+			]
+			x: 2.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"03950A91DF592F72"
+			]
+			id: "421576F1BE1DF7D9"
+			rewards: [
+				{
+					count: 8
+					id: "0AAF39E39B0C9FC7"
+					item: { count: 1, id: "iceandfire:ice_dragon_blood" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "2EAC482611B3A8B5"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:ice_dragon" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.0d
+			y: -8.5d
+		}
+		{
+			dependencies: [
+				"03950A91DF592F72"
+			]
+			id: "46108940883CF8E5"
+			rewards: [
+				{
+					count: 8
+					id: "3CD9E7D0CDBBC7AD"
+					item: { count: 1, id: "iceandfire:lightning_dragon_blood" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "60FB93D4DAC247C3"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:lightning_dragon" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"03950A91DF592F72"
+			]
+			id: "6F25C6A7F38F43E0"
+			rewards: [
+				{
+					count: 8
+					id: "499C6E9470C465A0"
+					item: { count: 1, id: "iceandfire:fire_dragon_blood" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "16977036C1FF4EF0"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:fire_dragon_eyes" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5981A5D70F26A7A5"
+			]
+			icon: { id: "iceandfire:dragon_skull_fire" }
+			id: "03950A91DF592F72"
+			rewards: [
+				{
+					id: "1CDFEF8302134AA6"
+					item: { count: 1, id: "iceandfire:dragonarmor_diamond_head" }
+					type: "item"
+				}
+				{
+					id: "7A067E5F7329F660"
+					item: { count: 1, id: "iceandfire:dragonarmor_diamond_neck" }
+					type: "item"
+				}
+				{
+					id: "2FD7B311C5EE0A21"
+					item: { count: 1, id: "iceandfire:dragonarmor_diamond_body" }
+					type: "item"
+				}
+				{
+					id: "2E014F0E9A357DCE"
+					item: { count: 1, id: "iceandfire:dragonarmor_diamond_tail" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "51A17304C5A4DE7E"
+					item: {
+						components: { "ftbfiltersystem:filter": "item_tag(iceandfire:dragon_skulls)" }
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{ entity: "iceandfire:fire_dragon", id: "3D9FB8E1509639D3", type: "kill", value: 1L }
+				{ entity: "iceandfire:ice_dragon", id: "6F625D59A3A810C3", type: "kill", value: 1L }
+				{ entity: "iceandfire:lightning_dragon", id: "4D5200445210DF7C", type: "kill", value: 1L }
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"752E66805BBFEC51"
+				"6DC960C9CBFEEAE9"
+				"604734C6B3F31B97"
+				"6F25C6A7F38F43E0"
+				"46108940883CF8E5"
+				"40C3CA64ACD3B189"
+				"5CA16011218562F8"
+				"771EC4A267899414"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: { id: "alexsmobsup:void_worm_eye" }
+			id: "1DD9F7C0F4BD2170"
+			rewards: [
+				{
+					count: 4
+					id: "0F688A7D388C7A40"
+					item: { count: 1, id: "createdelightcore:netherite_coin" }
+					type: "item"
+				}
+				{
+					id: "5A1722FF3606A8B5"
+					item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
+					type: "item"
+				}
+				{
+					id: "302890C7D4921C28"
+					item: { count: 1, id: "waystones:waystone" }
+					type: "item"
+				}
+				{
+					id: "1B6EEBC4A00F5F96"
+					item: { count: 1, id: "supplementaries:flute" }
+					type: "item"
+				}
+				{
+					count: 4
+					id: "31A1DAD1423A6D1E"
+					item: {
+						components: { "ftbquests:missing_item": "cosmopolitan:autumn_tea" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "48C2D6C9D9E9A2A5"
+					item: { count: 1, id: "brewinandchewin:beer" }
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 4.0d
+			tasks: [
+				{ id: "595C26D74E826250", type: "checkmark" }
+			]
+			x: 2.0d
+			y: -18.0d
+		}
+		{
+			dependencies: [
+				"5981A5D70F26A7A5"
+			]
+			icon: { id: "alexscavesup:cave_codex" }
+			id: "1DAA7B2A273EF5C1"
+			rewards: [
+				{
+					id: "4C478C584B27E071"
+					item: { count: 1, id: "alexscavesup:sundae" }
+					type: "item"
+				}
+				{
+					id: "3D8F16BCD5E3A23E"
+					item: { count: 1, id: "alexscavesup:biome_treat" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					biome: "alexscavesup:candy_cavity"
+					icon: { id: "alexscavesup:cave_codex" }
+					id: "2380BF20AE8DF17E"
+					type: "biome"
+				}
+				{
+					count: 5L
+					id: "41B7966934ED9368"
+					item: { count: 5, id: "alexscavesup:radiant_essence" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1DAA7B2A273EF5C1"
+			]
+			id: "604734C6B3F31B97"
+			rewards: [
+				{
+					count: 4
+					id: "7D886BF3A3A345EA"
+					item: { count: 1, id: "alexscavesup:sundae" }
+					random_bonus: 8
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3DD3748BE34B3AFB"
+					item: { count: 1, id: "alexscavesup:biome_treat" }
+					type: "item"
+				}
+				{
+					id: "343AB0FADD97BDB9"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7336BD406157D807"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5981A5D70F26A7A5"
+			]
+			icon: { id: "alexscavesup:cave_codex" }
+			id: "45A66CCB979164B1"
+			rewards: [
+				{
+					count: 4
+					id: "118C8842E5DEB92A"
+					item: { count: 1, id: "alexscavesup:darkened_apple" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					biome: "alexscavesup:forlorn_hollows"
+					icon: { id: "alexscavesup:cave_codex" }
+					id: "5161BDBACBFA856B"
+					type: "biome"
+				}
+				{
+					id: "1FBD33E822222078"
+					item: { count: 1, id: "createdelightcore:devil_eye" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6D4E19B4873616F2"
+					item: { count: 1, id: "alexscavesup:pure_darkness" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"45A66CCB979164B1"
+			]
+			id: "58C8AFFF5BDFF59C"
+			rewards: [
+				{
+					count: 4
+					id: "3D105D857FEFFFD6"
+					item: { count: 1, id: "alexscavesup:pure_darkness" }
+					type: "item"
+				}
+				{
+					id: "35751A48F09B995C"
+					item: { count: 1, id: "createdelightcore:devil_eye" }
+					type: "item"
+				}
+				{
+					id: "577E00FE739536F5"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "721154A9BC3E556C"
+					item: { count: 1, id: "fruitsdelight:blueberry_custard" }
+					type: "item"
+				}
+				{
+					count: 2
+					id: "29DA18B41746EC41"
+					item: { count: 1, id: "alexscavesup:darkened_apple" }
+					random_bonus: 3
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "60CDE55C025C902B"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"5981A5D70F26A7A5"
+			]
+			hide_dependency_lines: true
+			icon: { id: "iceandfire:dragon_flute" }
+			id: "4245E55901A10324"
+			rewards: [
+				{
+					id: "43BE1F5B913C206D"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [
+				{ id: "5B2314DCA6DF60DD", type: "checkmark" }
+			]
+			x: 16.0d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"1DD9F7C0F4BD2170"
+			]
+			id: "050AB9237E1A220F"
+			rewards: [
+				{ exclude_from_claim_all: true, id: "38B21ED9E8F1D862", table_id: 4333690453817390891L, type: "random" }
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "517B20A85A578CFE"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: -7.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"050AB9237E1A220F"
+				"1DD9F7C0F4BD2170"
+			]
+			id: "1B98A52DE4C3C6C3"
+			rewards: [
+				{ exclude_from_claim_all: true, id: "36C4580D211BA472", table_id: 2681974185087507496L, type: "random" }
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "15B0A412BCE89168"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"1B98A52DE4C3C6C3"
+				"1DD9F7C0F4BD2170"
+			]
+			id: "05A7FB61F7778E1A"
+			rewards: [
+				{ exclude_from_claim_all: true, id: "67E99604C5AA2463", table_id: 2954034298782133295L, type: "random" }
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "447A36CEE7F41E36"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: -4.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+			]
+			id: "32D4B900101497D2"
+			rewards: [
+				{
+					count: 2
+					id: "657D7F913CE6AD4B"
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					random_bonus: 2
+					type: "item"
+				}
+				{ exclude_from_claim_all: true, id: "7553BF614CAA063B", table_id: 1777851550221538351L, type: "choice" }
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					count: 12L
+					id: "2BF3D51E231C2C56"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: -7.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"752E66805BBFEC51"
+			]
+			icon: { id: "iceandfire:dread_knight_sword" }
+			id: "3B31581A3A3C548D"
+			rewards: [
+				{
+					count: 4
+					id: "20AAF852D67AECF2"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "65507523F59AA7A3"
+					item: { count: 1, id: "iceandfire:dread_knight_sword" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "6B39BF31E5C04FBE"
+					item: { count: 1, id: "iceandfire:dread_queen_sword" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "2A5BFBA6ED60840E"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "263A2C90B92F70F6"
+					item: { count: 1, id: "iceandfire:dread_sword" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "5F82B2711C359739"
+					item: { count: 1, id: "iceandfire:banner_pattern_dread" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "390F97CDEB338633"
+					item: { count: 1, id: "iceandfire:banner_pattern_weezer" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4B6C967DF851BBD9"
+					item: { count: 1, id: "iceandfire:banner_pattern_ice" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -7.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"604734C6B3F31B97"
+			]
+			icon: { id: "alexscavesup:sugar_staff" }
+			id: "1E127C39C88ABD39"
+			rewards: [
+				{
+					count: 2
+					id: "2469E127F10A2C7E"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "46ED3C7D63B70493"
+					item: { count: 1, id: "alexscavesup:sack_of_sating" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "064038D10E1DE668"
+					item: { count: 1, id: "alexscavesup:frostmint_spear" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "25A5975A6339F7B6"
+					item: { count: 1, id: "alexscavesup:shot_gum" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "39698AD196FB994B"
+					item: { count: 1, id: "alexscavesup:sugar_staff" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -4.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"6DC960C9CBFEEAE9"
+			]
+			icon: { id: "minecraft:nether_star" }
+			id: "2FE60E36A39610AF"
+			rewards: [
+				{
+					count: 4
+					id: "22E5DE7FC17B4954"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "6D90B28B0E1E2BF9"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:fang_charm" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "17F349317166C2A1"
+					item: { count: 1, id: "alexsmobsup:soul_heart" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0FA3ADFAA1610A1A"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:sigil_of_eden" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "613AF56A73DBE820"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:devils_soul_gem" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "7415A5EE950F6C1F"
+					item: { count: 1, id: "brewinandchewin:withering_dross" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "55CD7FAB4DEE88AB"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"58C8AFFF5BDFF59C"
+			]
+			icon: { id: "alexscavesup:desolate_dagger" }
+			id: "65FA9F30F478E1D4"
+			rewards: [
+				{
+					count: 2
+					id: "301033381D381217"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "151C650FADCA2D22"
+					item: { count: 1, id: "alexscavesup:hood_of_darkness" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "752F82596F8868E7"
+					item: { count: 1, id: "alexscavesup:cloak_of_darkness" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "3FAF364AAD2ADC67"
+					item: { count: 1, id: "alexscavesup:desolate_dagger" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "30C581E85E7C9631"
+					item: { count: 1, id: "alexscavesup:dreadbow" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+			]
+			id: "26DEC8F4AA322B38"
+			rewards: [
+				{
+					id: "4FDCE0CB801D273E"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "63BE2BCD99D49C3C"
+					item: { count: 1, id: "minecraft:spawner" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -7.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"6F25C6A7F38F43E0"
+				"46108940883CF8E5"
+				"421576F1BE1DF7D9"
+			]
+			icon: { id: "iceandfire:dragonscales_red" }
+			id: "4969DC03C46C70C0"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "5FF61FAD54B89ABA"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "3C4DBAB8C630E448"
+					item: {
+						components: { "ftbfiltersystem:filter": "item_tag(iceandfire:scales/dragon)" }
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "4456D6F30A8A5AF0"
+					item: {
+						components: { "ftbfiltersystem:filter": "item_tag(iceandfire:dragon_bloods)" }
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"5981A5D70F26A7A5"
+			]
+			icon: { id: "alexscavesup:cave_codex" }
+			id: "5E6A8FA25EB811DB"
+			rewards: [
+				{
+					count: 4
+					id: "2B525C3F815EA374"
+					item: { count: 1, id: "vinery:magnetic_wine" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					biome: "alexscavesup:magnetic_caves"
+					icon: { id: "alexscavesup:cave_codex" }
+					id: "2DA4E5DF82D7D1CD"
+					type: "biome"
+				}
+				{
+					count: 4L
+					id: "085E243DAAF5E0E0"
+					item: { count: 4, id: "alexscavesup:scarlet_neodymium_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "78A0AFD08A0791ED"
+					item: { count: 4, id: "alexscavesup:azure_neodymium_ingot" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5E6A8FA25EB811DB"
+			]
+			icon: {
+				components: { "gateways:gateway": "createdelightcore:magnetic_storm_field" }
+				id: "gateways:gate_pearl"
+			}
+			id: "40C3CA64ACD3B189"
+			rewards: [
+				{
+					count: 6
+					id: "5A8B0E12F30E17C7"
+					item: { count: 1, id: "alexscavesup:block_of_scarlet_neodymium" }
+					random_bonus: 6
+					type: "item"
+				}
+				{
+					count: 6
+					id: "23F9C023514AF1B0"
+					item: { count: 1, id: "alexscavesup:block_of_azure_neodymium" }
+					random_bonus: 6
+					type: "item"
+				}
+				{
+					id: "070C91E6586B2133"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:magnetic_storm_field" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: false
+					id: "21EACBFF38A847EE"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:magnetic_storm_field" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"40C3CA64ACD3B189"
+			]
+			icon: { id: "alexscavesup:notor_gizmo" }
+			id: "077FD8737EF5ABE0"
+			rewards: [
+				{
+					count: 2
+					id: "7A0F5284DE1797A8"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "74B9DDC9FD3102A0"
+					item: { count: 4, id: "alexscavesup:telecore" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "73848E0E1A766D3D"
+					item: { count: 4, id: "alexscavesup:heart_of_iron" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "18B2E149A57B79BC"
+					item: { count: 1, id: "alexscavesup:holocoder" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "75DAB22D9978D981"
+					item: { count: 1, id: "alexscavesup:resistor_shield" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "078F013F2EE2A00D"
+					item: { count: 1, id: "alexscavesup:galena_gauntlet" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"5981A5D70F26A7A5"
+			]
+			icon: { id: "alexscavesup:cave_codex" }
+			id: "1FB6A60AE6645FA6"
+			rewards: [
+				{
+					id: "234867201E8D27CC"
+					item: { count: 1, id: "alexscavesup:green_soylent" }
+					type: "item"
+				}
+				{
+					id: "397231B0C6EB765E"
+					item: { count: 1, id: "alexscavesup:slam" }
+					type: "item"
+				}
+				{
+					id: "1FAD01A2EDF06968"
+					item: { count: 1, id: "alexscavesup:spelunkie" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					biome: "alexscavesup:toxic_caves"
+					icon: { id: "alexscavesup:cave_codex" }
+					id: "00AA9F7F0ACB9C4A"
+					type: "biome"
+				}
+				{
+					count: 2L
+					id: "6C84EB5BDF2109A7"
+					item: { count: 2, id: "alexscavesup:fissile_core" }
+					type: "item"
+				}
+				{
+					id: "0DEF21AB1C0A68EC"
+					item: { count: 1, id: "alexscavesup:nuclear_bomb" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1FB6A60AE6645FA6"
+			]
+			id: "5CA16011218562F8"
+			rewards: [
+				{
+					count: 2
+					id: "132250D8A3401126"
+					item: { count: 1, id: "alexscavesup:block_of_uranium" }
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "7CEC7B262C1B6E9C"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:a_place_of_melting" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "2B4CA1E564926664"
+					item: { count: 1, id: "alexscavesup:hazmat_mask" }
+					type: "item"
+				}
+				{
+					id: "0659D035ED427C24"
+					item: { count: 1, id: "alexscavesup:hazmat_chestplate" }
+					type: "item"
+				}
+				{
+					id: "788C5A8B4DD66079"
+					item: { count: 1, id: "alexscavesup:hazmat_leggings" }
+					type: "item"
+				}
+				{
+					id: "368B5E88B4566401"
+					item: { count: 1, id: "alexscavesup:hazmat_boots" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7A6448D7184201F1"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:a_place_of_melting" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"5CA16011218562F8"
+			]
+			icon: { id: "alexscavesup:nuclear_bomb" }
+			id: "5876369997D4C0FD"
+			rewards: [
+				{
+					count: 2
+					id: "75C12421C25F46E5"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "17BCE5EAFEEB7B67"
+					item: { count: 1, id: "alexscavesup:nuclear_bomb" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "69B438660920BCB2"
+					item: { count: 1, id: "alexscavesup:tremorzilla_egg" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "79AEC64522FC1637"
+					item: { count: 1, id: "alexscavesup:raygun" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "236E30913793136D"
+					item: { count: 1, id: "alexscavesup:music_disc_fusion" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"06B035939A77A146"
+			]
+			icon: { id: "alexscavesup:cave_codex" }
+			id: "17D22A4364052C8A"
+			rewards: [
+				{
+					count: 2
+					id: "5E54590DD74CD00C"
+					item: {
+						components: { "ftbquests:missing_item": "cavedelight:boiled_dino_egg" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6E1F4610F19E44E0"
+					item: { count: 1, id: "alexscavesup:cooked_trilocaris_tail" }
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 4
+					id: "23D46346F8ACF2C7"
+					item: { count: 1, id: "alexscavesup:pine_nuts" }
+					random_bonus: 8
+					type: "item"
+				}
+				{
+					count: 2
+					id: "66487197BBD7E043"
+					item: { count: 1, id: "alexscavesup:dinosaur_nugget" }
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 2
+					id: "48A75023AFB0A436"
+					item: { count: 1, id: "alexscavesup:serene_salad" }
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1F801463DA277E1C"
+					item: {
+						components: { "ftbquests:missing_item": "cavedelight:cooked_curious_insect" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 2
+					id: "16C472C62972115D"
+					item: {
+						components: { "ftbquests:missing_item": "cavedelight:cooked_trilocaris_slice" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					biome: "alexscavesup:primordial_caves"
+					icon: { id: "alexscavesup:cave_codex" }
+					id: "2A5CE9AFDE3E8441"
+					type: "biome"
+				}
+				{
+					count: 4L
+					id: "0A5B8B94DBD9B66A"
+					item: { count: 4, id: "alexscavesup:amber_curiosity" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2D6F675384E4F9B5"
+					item: { count: 4, id: "alexscavesup:tectonic_shard" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5E6A8FA25EB811DB"
+				"1FB6A60AE6645FA6"
+				"1DAA7B2A273EF5C1"
+				"45A66CCB979164B1"
+			]
+			id: "06B035939A77A146"
+			rewards: [
+				{ id: "7E64ACA6D340A660", type: "xp_levels", xp_levels: 12 }
+			]
+			shape: "rsquare"
+			tasks: [
+				{ id: "1BCDD7C04724047E", type: "checkmark" }
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"17D22A4364052C8A"
+			]
+			icon: {
+				components: { "gateways:gateway": "createdelightcore:the_ancient_end" }
+				id: "gateways:gate_pearl"
+			}
+			id: "26026BB720BEE529"
+			rewards: [
+				{
+					id: "45E0A2454AD4F062"
+					item: {
+						components: { "ftbquests:missing_item": "cavedelight:roasted_grottoceratops" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					count: 4
+					id: "04D79017F048C141"
+					item: { count: 1, id: "alexscavesup:amber" }
+					random_bonus: 8
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4A8D5FFCBF726C96"
+					item: { count: 1, id: "alexscavesup:ambersol" }
+					random_bonus: 8
+					type: "item"
+				}
+				{
+					count: 4
+					id: "01C0F2791FD3B7BC"
+					item: { count: 1, id: "alexscavesup:amber_monolith" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "79452B5D33977452"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:the_ancient_end" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 8.0d
+			y: 8.5d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"26026BB720BEE529"
+			]
+			icon: { id: "alexscavesup:extinction_spear" }
+			id: "25F1D62F49948829"
+			rewards: [
+				{
+					count: 2
+					id: "60C6878ABD512B81"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "25A304741C8BFE03"
+					item: { count: 1, id: "alexscavesup:extinction_spear" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7821A42CB76008FA"
+					item: { count: 1, id: "alexscavesup:limestone_spear" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "1F5E45860CDA4D0B"
+					item: { count: 1, id: "alexscavesup:primordial_pants" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "6692EBC033C19D81"
+					item: { count: 1, id: "alexscavesup:primordial_tunic" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "359B20307FFBA5D5"
+					item: { count: 1, id: "alexscavesup:primordial_helmet" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4DCD39636DAE0A6B"
+					item: { count: 1, id: "alexscavesup:relicheirus_egg" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "666890C00697F119"
+					item: { count: 1, id: "alexscavesup:atlatitan_egg" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4DC94799BDF6D90E"
+					item: { count: 1, id: "alexscavesup:tremorsaurus_egg" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "3FCE9706C64767EC"
+					item: { count: 1, id: "alexscavesup:grottoceratops_egg" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0E0942E9489604BB"
+					item: { count: 1, id: "alexscavesup:vallumraptor_egg" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "658A51F0EEF6C23B"
+					item: { count: 1, id: "alexscavesup:subterranodon_egg" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5981A5D70F26A7A5"
+			]
+			icon: { id: "alexscavesup:cave_codex" }
+			id: "44FE97D55D97EB03"
+			rewards: [
+				{
+					id: "48746D470C09848D"
+					item: { count: 1, id: "collectorsreap:sea_wrap" }
+					random_bonus: 1
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					biome: "alexscavesup:abyssal_chasm"
+					icon: { id: "alexscavesup:cave_codex" }
+					id: "24ACB36C44E61249"
+					type: "biome"
+				}
+				{
+					id: "42D7F8C29A26AA19"
+					item: { count: 1, id: "alexscavesup:immortal_embryo" }
+					type: "item"
+				}
+				{
+					id: "718D42B8AECF772F"
+					item: { count: 1, id: "alexscavesup:magic_conch" }
+					type: "item"
+				}
+				{
+					id: "036DDEEF6B999A97"
+					item: { count: 1, id: "alexscavesup:ortholance" }
+					type: "item"
+				}
+				{
+					id: "4DEB74D113CDE327"
+					item: { count: 1, id: "alexscavesup:sea_staff" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"44FE97D55D97EB03"
+			]
+			id: "771EC4A267899414"
+			rewards: [
+				{
+					count: 2
+					id: "0C6D2FF2D3C0E0B5"
+					item: { count: 1, id: "youkaishomecoming:rainbow_roll" }
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					count: 2
+					id: "68DE038038463156"
+					item: {
+						components: { "ftbquests:missing_item": "oceanic_delight:paella_plate" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					count: 2
+					id: "450D2592C9AC3605"
+					item: {
+						components: { "ftbquests:missing_item": "oceanic_delight:ancient_fish_eggs" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "1D2BEC1228E9AED6"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:the_legacy_of_the_abyss" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "435DA7E238B5E388"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:the_legacy_of_the_abyss" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"4245E55901A10324"
+				"771EC4A267899414"
+			]
+			icon: { id: "alexscavesup:magic_conch" }
+			id: "149A332CEBB63F49"
+			rewards: [
+				{
+					id: "524F904DF97AC4E3"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					consume_items: true
+					id: "5EA70192466F2E58"
+					item: { count: 1, id: "alexscavesup:ink_bomb" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "2AE96234D1E4026C"
+					item: { count: 1, id: "alexscavesup:glow_ink_bomb" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "6643DB1A980D0465"
+					item: { count: 1, id: "alexscavesup:magic_conch" }
+					only_from_crafting: false
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "76DB463543E92D26"
+					item: { count: 1, id: "alexscavesup:sea_staff" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "49EF0F4B12AD2987"
+					item: { count: 1, id: "alexscavesup:ortholance" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "60E3AE30AF16AAD0"
+					item: { count: 1, id: "minecraft:trident" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0B3E268D273247FB"
+					item: { count: 1, id: "minecraft:conduit" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "61B8C5253EE85DAE"
+					item: { count: 1, id: "alexscavesup:submarine" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"604734C6B3F31B97"
+			]
+			id: "0E2D578692E751C0"
+			rewards: [
+				{
+					id: "0999C4C13B2C5AB6"
+					item: {
+						components: { "ftbquests:missing_item": "tetra:pale_steel_needle" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "71FA486FF6AE8060"
+					item: { count: 1, id: "dungeonsdelight:monster_cake" }
+					type: "item"
+				}
+				{
+					id: "02E41FEBCAE27FAB"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:dream_no_more" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "0F7F13945EFAF2D5"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:dream_no_more" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"4245E55901A10324"
+				"0E2D578692E751C0"
+			]
+			icon: {
+				components: { "ftbquests:missing_item": "tetra:pale_steel_needle" }
+				id: "ftbquests:missing_item"
+			}
+			id: "20439C425BDC1CB3"
+			rewards: [
+				{
+					count: 6
+					id: "5B2B30BABE4B5CE5"
+					item: { count: 1, id: "createdelightcore:otherworld_note" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "66C1CDB3BC7294EA"
+					item: { count: 1, id: "alexsmobsup:centipede_leggings" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0C4B1A98A30FEB3E"
+					item: { count: 1, id: "iceandfire:deathworm_gauntlet_yellow" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "3D11A86A14DC6C49"
+					item: { count: 1, id: "alexsmobsup:hemolymph_blaster" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "05CA54052737A37A"
+					item: {
+						components: { "ftbquests:missing_item": "tetra:pale_steel_needle" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "1E3C5DB10983375A"
+					item: { count: 1, id: "iceandfire:deathworm_egg_giant" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 0.5d
+		}
+	]
+}

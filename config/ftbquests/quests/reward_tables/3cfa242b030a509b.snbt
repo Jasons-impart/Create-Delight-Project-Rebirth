@@ -1,0 +1,18 @@
+{
+	id: "3CFA242B030A509B"
+	loot_size: 1
+	order_index: 30
+	rewards: [
+		{ id: "6FE34BE0651F588B", command: "/summon youkaishomecoming:yukari ~ ~ ~", type: "command" }
+		{ id: "0DAC160905A84D56", command: "/summon youkaishomecoming:kochiya_sanae ~ ~ ~", type: "command" }
+		{ id: "0EE7B621A3430091", command: "/summon youkaishomecoming:kirisame_marisa ~ ~ ~", type: "command" }
+		{ id: "2A46A59994AB07F8", command: "/summon youkaishomecoming:komeiji_koishi ~ ~ ~", type: "command" }
+		{ id: "10B5763565992E5B", command: "/summon youkaishomecoming:remilia_scarlet ~ ~ ~", type: "command" }
+		{ id: "00FB535EC9ADB84C", command: "/summon youkaishomecoming:mystia_lorelei ~ ~ ~", type: "command" }
+		{ id: "0B0E3D8C0D69098A", command: "/summon youkaishomecoming:sunny_milk ~ ~ ~", type: "command" }
+		{ id: "716851A5626FA270", command: "/summon youkaishomecoming:clownpiece ~ ~ ~", type: "command" }
+		{ id: "3F42D37181032EB0", command: "/summon youkaishomecoming:eternity_larva ~ ~ ~", type: "command" }
+		{ id: "723454396AF01DDE", command: "/summon youkaishomecoming:luna_child ~ ~ ~", type: "command" }
+		{ id: "43E118CB837A9AB3", command: "/summon youkaishomecoming:star_sapphire ~ ~ ~", type: "command" }
+	]
+}

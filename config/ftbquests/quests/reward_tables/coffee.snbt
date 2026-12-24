@@ -1,0 +1,73 @@
+{
+	id: "743B0B748B7CE8EC"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{
+			id: "190EB9D991E1C267"
+			item: { count: 1, id: "createcafe:iced_coffee" }
+			weight: 10.0f
+		}
+		{
+			id: "6602FDDC4A21C3F0"
+			item: { count: 1, id: "createcafe:iced_coffee_milk" }
+		}
+		{
+			id: "2E97443A9AFEAD1D"
+			item: { count: 1, id: "createcafe:strawberry_iced_coffee" }
+		}
+		{
+			id: "4088E7420424CF0E"
+			item: { count: 1, id: "createcafe:vanilla_iced_coffee" }
+		}
+		{
+			id: "04CCF26900C9B15E"
+			item: { count: 1, id: "createcafe:mint_iced_coffee" }
+		}
+		{
+			id: "2B2CC180AC6CAAC1"
+			item: { count: 1, id: "createcafe:caramel_iced_coffee" }
+		}
+		{
+			id: "4430CD324CE1454C"
+			item: { count: 1, id: "createcafe:banana_iced_coffee" }
+		}
+		{
+			id: "70CF4DF6B9E0BA72"
+			item: { count: 1, id: "youkaishomecoming:espresso" }
+			weight: 10.0f
+		}
+		{
+			id: "78951B96505C1810"
+			item: { count: 1, id: "youkaishomecoming:americano" }
+		}
+		{
+			id: "379E3F5355551A06"
+			item: { count: 1, id: "youkaishomecoming:ristretto" }
+		}
+		{
+			id: "7D74F86946E53DB1"
+			item: { count: 1, id: "youkaishomecoming:latte" }
+		}
+		{
+			id: "5B9299FFFFA79F9C"
+			item: { count: 1, id: "youkaishomecoming:affogato" }
+		}
+		{
+			id: "58E21699C637A60E"
+			item: { count: 1, id: "youkaishomecoming:con_panna" }
+		}
+		{
+			id: "646EDFC3D54CBFB4"
+			item: { count: 1, id: "youkaishomecoming:cappuccino" }
+		}
+		{
+			id: "410B7D9B96F06F2D"
+			item: { count: 1, id: "youkaishomecoming:macchiato" }
+		}
+		{
+			id: "6AE4152CEF4CF63C"
+			item: { count: 1, id: "youkaishomecoming:mocha" }
+		}
+	]
+}

@@ -1,0 +1,1781 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "Acknowledgement"
+	group: ""
+	icon: { id: "minecraft:player_head" }
+	id: "594FBA0D053A2225"
+	images: [
+		{
+			id: "301E0768EE9D6B12"
+			height: 5.0d
+			image: "refurbished_furniture:item/television_remote"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			id: "10DBBC6CF0D3AEE2"
+			height: 5.0d
+			image: "minecraft:item/music_disc_otherside"
+			rotation: 0.0d
+			width: 5.0d
+			x: -6.5d
+			y: 9.0d
+		}
+		{
+			id: "58234A54B3B1E90E"
+			height: 2.8d
+			image: "createdelightcore:textures/gui/windy_create.png"
+			order: 2
+			rotation: 0.0d
+			width: 5.5d
+			x: 16.7d
+			y: 3.0d
+		}
+		{
+			id: "1B133347B83DE70A"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "33FBD26CFD47DB32"
+			height: 1.5d
+			image: "create:block/andesite_casing"
+			order: 1
+			rotation: 0.0d
+			width: 1.5d
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			id: "2E1F78F23D5F5522"
+			height: 2.5d
+			image: "create:block/andesite_casing"
+			order: 3
+			rotation: 0.0d
+			width: 2.5d
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			id: "69FD39351E9FEFE3"
+			height: 2.5d
+			image: "create:block/andesite_casing"
+			order: 3
+			rotation: 0.0d
+			width: 2.5d
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			id: "7D8C5E10D0175578"
+			height: 2.0d
+			image: "dramaticdoors:block/short_ms_iron_bar_door"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			id: "6C647C9CE3AA7C61"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			id: "4BB2AC320D4B28BD"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			id: "07D9219D5D69AF8B"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			id: "00665C2A5C5BF8D3"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: -1
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "2BF761DF868268A1"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "5ECF257E6FC0BB00"
+			height: 2.0d
+			image: "dramaticdoors:block/short_ms_iron_bar_door"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			id: "1D6B57E1659EBD90"
+			height: 2.0d
+			image: "dramaticdoors:block/short_ms_iron_bar_door"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			id: "26B3C000B667D57B"
+			height: 2.0d
+			image: "dramaticdoors:block/short_ms_iron_bar_door"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			id: "28810514CB69F763"
+			height: 2.0d
+			image: "youkaishomecoming:item/crops/udumbara_flower"
+			order: 3
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "1C78F46FCBEEF117"
+			height: 1.0d
+			image: "createdelightcore:textures/gui/ceneralcimera117.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "1C4C272EDEBDAAAC"
+			height: 1.8d
+			image: "createdelightcore:textures/gui/ceneralcimera117_s_video.png"
+			order: 6
+			rotation: 0.0d
+			width: 3.4d
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			id: "6B84BE7E37026875"
+			height: 1.5d
+			image: "create:item/brass_hand"
+			order: 7
+			rotation: 0.0d
+			width: 1.5d
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			id: "426AD7E35CF3CB21"
+			height: 1.5d
+			image: "create:item/brass_hand"
+			order: 2
+			rotation: 0.0d
+			width: 1.5d
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			id: "7F1EF169D5D5EBA9"
+			height: 1.5d
+			image: "vintageimprovements:block/andesite_frame"
+			order: 4
+			rotation: 0.0d
+			width: 1.5d
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "0AC66271572D5616"
+			height: 1.5d
+			image: "supplementaries:item/candle_holders/base"
+			order: 9
+			rotation: 0.0d
+			width: 1.5d
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "0F645F04A2929EA5"
+			height: 1.5d
+			image: "supplementaries:item/candle_holders/base"
+			order: 9
+			rotation: 0.0d
+			width: 1.5d
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			id: "32805E8E4C573629"
+			height: 1.5d
+			image: "supplementaries:item/candle_holders/base"
+			order: 7
+			rotation: 0.0d
+			width: 1.5d
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			id: "781E7F363D643545"
+			height: 2.0d
+			image: "displaydelight:item/food_plate"
+			order: 9
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "425B435A94D202CD"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			id: "08C07BDF17628B2B"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "517E3394316C83CD"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "48325C9D4DC3F6FA"
+			height: 2.0d
+			image: "dramaticdoors:block/short_ms_iron_bar_door"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "5EAEED25AC1C024E"
+			height: 2.0d
+			image: "dramaticdoors:block/short_ms_iron_bar_door"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "40176F682B6EE792"
+			height: 2.0d
+			image: "dramaticdoors:block/short_ms_iron_bar_door"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "2ED8C067B332DBFA"
+			height: 2.0d
+			image: "dramaticdoors:block/short_ms_iron_bar_door"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "31F45A0210073ECD"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			id: "425AB26187072FF2"
+			height: 2.0d
+			image: "minecraft:block/stone_bricks"
+			order: -2
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "642A4C5D97340165"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			id: "2E332587F519E5FD"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 15.5d
+			y: 3.0d
+		}
+		{
+			id: "1B8496D538AFF291"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			id: "645510E514FEDA6B"
+			height: 2.0d
+			image: "ae2:block/controller"
+			rotation: 0.0d
+			width: 2.0d
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			id: "16DC3923333DA955"
+			height: 2.0d
+			image: "ae2:block/controller_lights"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			id: "534A7B2560FA1DDF"
+			height: 1.5d
+			image: "create:item/goggles"
+			order: 1
+			rotation: 0.0d
+			width: 1.5d
+			x: 17.5d
+			y: 0.5d
+		}
+		{
+			id: "2BBFECE776662EFE"
+			height: 2.0d
+			image: "createprism:block/andesite_glass_casing"
+			rotation: 0.0d
+			width: 2.0d
+			x: 17.5d
+			y: 0.5d
+		}
+		{
+			id: "5DC4800BD6E124C1"
+			height: 1.0d
+			image: "minecraft:item/nether_star"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			id: "2A0E0C8F1CA51780"
+			height: 1.0d
+			image: "minecraft:item/nether_star"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			id: "5B9046021FF55C7B"
+			height: 1.0d
+			image: "minecraft:item/nether_star"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			id: "6AAEF0D4DC18F9BB"
+			height: 1.0d
+			image: "minecraft:item/nether_star"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			id: "3A3DE43B8F1AA499"
+			height: 1.0d
+			image: "minecraft:item/nether_star"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			id: "071EA5F79A13DD8F"
+			height: 1.0d
+			image: "minecraft:item/nether_star"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.0d
+			y: 3.5d
+		}
+		{
+			id: "6C9BA0E3306A59A7"
+			height: 1.0d
+			image: "createdelightcore:textures/gui/qd_windy_word.png"
+			order: 4
+			rotation: 0.0d
+			width: 4.0d
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			id: "22F8E7644F43524D"
+			height: 1.8d
+			image: "art_of_forging:item/nano_insectoid"
+			order: 3
+			rotation: 0.0d
+			width: 1.8d
+			x: 22.0d
+			y: -0.5d
+		}
+		{
+			id: "49DA03F0FF825356"
+			height: 2.5d
+			image: "createdelightcore:textures/gui/mochenccc.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.5d
+			x: 26.5d
+			y: 3.0d
+		}
+		{
+			id: "410D68666E1BCC9B"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 25.63d
+			y: 3.0d
+		}
+		{
+			id: "7A6C42F45DA26349"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 27.36d
+			y: 3.0d
+		}
+		{
+			id: "34CF242F6E3EC155"
+			height: 1.5d
+			image: "create:block/andesite_casing"
+			order: 5
+			rotation: 0.0d
+			width: 1.5d
+			x: 23.0d
+			y: 3.0d
+		}
+		{
+			id: "2FE1E2E0B99173FF"
+			height: 1.5d
+			image: "create:item/brass_hand"
+			order: 2
+			rotation: 0.0d
+			width: 1.5d
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			id: "74057D4AFB9C4FA6"
+			height: 1.5d
+			image: "casualnessdelight:item/beef_noodles"
+			order: 4
+			rotation: 0.0d
+			width: 1.5d
+			x: 22.0d
+			y: 1.75d
+		}
+		{
+			id: "040E56DAAEE7741F"
+			height: 2.5d
+			image: "createdelightcore:textures/gui/mochenccc_.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.5d
+			x: 26.5d
+			y: 0.0d
+		}
+		{
+			id: "44AC812B72475753"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 25.63d
+			y: 0.0d
+		}
+		{
+			id: "6D8AFC36ABD5DED5"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 27.36d
+			y: 0.0d
+		}
+		{
+			id: "1C5B82B0A0F1A405"
+			height: 3.3d
+			image: "create:block/andesite_casing"
+			rotation: 0.0d
+			width: 3.3d
+			x: 22.0d
+			y: -0.5d
+		}
+		{
+			id: "63702C3E3D2E8DAD"
+			height: 3.3d
+			image: "create:block/andesite_casing"
+			rotation: 0.0d
+			width: 3.3d
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			id: "73B6DED1D3B2AD44"
+			height: 3.3d
+			image: "create:block/andesite_casing"
+			rotation: 0.0d
+			width: 3.3d
+			x: 22.0d
+			y: 4.5d
+		}
+		{
+			id: "3D78214D9B68F38F"
+			height: 2.0d
+			image: "cuisinedelight:item/plate"
+			order: 3
+			rotation: 0.0d
+			width: 2.0d
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			id: "0BEF99A76745A522"
+			height: 2.0d
+			image: "tetra:item/module/sword/blade/murasama_blade/murasama_blade_glow"
+			order: 2
+			rotation: 0.0d
+			width: 2.0d
+			x: 21.75d
+			y: 4.75d
+		}
+		{
+			id: "28CE16DE8E6155EC"
+			height: 1.7d
+			image: "create:block/palettes/stone_types/alternatives/andesite_cut_bond"
+			order: 1
+			rotation: 0.0d
+			width: 1.7d
+			x: 22.0d
+			y: 4.5d
+		}
+		{
+			id: "1A3151A2DAC8B919"
+			height: 1.5d
+			image: "create:item/brass_hand"
+			order: 2
+			rotation: 0.0d
+			width: 1.5d
+			x: 24.0d
+			y: 1.0d
+		}
+		{
+			id: "10C3F0FD47F41788"
+			height: 1.7d
+			image: "create:block/palettes/stone_types/alternatives/andesite_cut_bond"
+			order: 1
+			rotation: 0.0d
+			width: 1.7d
+			x: 22.0d
+			y: -0.5d
+		}
+		{
+			id: "6D79DECE334B0AE7"
+			height: 1.7d
+			image: "create:block/palettes/stone_types/alternatives/andesite_cut_bond"
+			order: 1
+			rotation: 0.0d
+			width: 1.7d
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			id: "04B7DB0E899915F9"
+			height: 3.0d
+			image: "createdelightcore:textures/gui/minecraft_csgo.png"
+			order: 4
+			rotation: 0.0d
+			width: 9.0d
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			id: "5CEFB7A24967D341"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/soridlu.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.0d
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			id: "388DFE0A6D8BDC0C"
+			height: 5.0d
+			image: "create:block/andesite_casing"
+			rotation: 0.0d
+			width: 5.0d
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			id: "199A2DE6903F4BEF"
+			height: 1.5d
+			image: "ae2:block/io_port_side"
+			order: 3
+			rotation: 0.0d
+			width: 1.5d
+			x: 5.5d
+			y: 14.5d
+		}
+		{
+			id: "5F9BA55DD96BF437"
+			height: 1.5d
+			image: "ae2:block/io_port_top"
+			rotation: 0.0d
+			width: 1.5d
+			x: 5.5d
+			y: 13.25d
+		}
+		{
+			id: "6259C356FADAD813"
+			height: 1.5d
+			image: "ae2:block/io_port_top"
+			rotation: 0.0d
+			width: 1.5d
+			x: 5.5d
+			y: 12.0d
+		}
+		{
+			id: "7121A382D86E4335"
+			height: 1.5d
+			image: "create:block/andesite_casing"
+			order: 5
+			rotation: 0.0d
+			width: 1.5d
+			x: 3.0d
+			y: 15.5d
+		}
+		{
+			id: "1847BDE8A0DA3AFB"
+			height: 3.0d
+			image: "createcafe:item/blood_orange"
+			order: 1
+			rotation: 0.0d
+			width: 3.0d
+			x: 35.0d
+			y: 3.5d
+		}
+		{
+			id: "2DCE7FFD49238403"
+			height: 6.0d
+			image: "fruitsdelight:item/orange_juice"
+			rotation: 0.0d
+			width: 6.0d
+			x: 34.0d
+			y: 2.0d
+		}
+		{
+			id: "4658A9905B3818B0"
+			height: 3.0d
+			image: "createcafe:item/blood_orange"
+			order: 1
+			rotation: 0.0d
+			width: 3.0d
+			x: 35.5d
+			y: 2.5d
+		}
+		{
+			id: "104401E531E75686"
+			height: 3.0d
+			image: "createcafe:item/blood_orange"
+			order: 1
+			rotation: 0.0d
+			width: 3.0d
+			x: 36.0d
+			y: 3.5d
+		}
+		{
+			id: "564DA5567BF7AB3D"
+			height: 1.5d
+			image: "create:block/andesite_casing"
+			order: 5
+			rotation: 0.0d
+			width: 1.5d
+			x: 34.0d
+			y: 3.5d
+		}
+		{
+			id: "0DEF536E4BA4D3D9"
+			height: 6.0d
+			image: "createdelightcore:textures/gui/y00_cool.png"
+			order: -1
+			rotation: 0.0d
+			width: 6.0d
+			x: 36.5d
+			y: 1.0d
+		}
+		{
+			id: "3DF285894096E602"
+			height: 7.0d
+			image: "create:block/andesite_casing"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: 36.5d
+			y: 1.0d
+		}
+		{
+			id: "1C9062D5057ABF15"
+			height: 3.0d
+			image: "createcafe:item/blood_orange"
+			order: 1
+			rotation: 0.0d
+			width: 3.0d
+			x: 33.5d
+			y: -2.0d
+		}
+		{
+			id: "66383162EF9B6F1F"
+			height: 4.0d
+			image: "fruitsdelight:block/orange_sapling"
+			rotation: 0.0d
+			width: 4.0d
+			x: 39.5d
+			y: 2.5d
+		}
+		{
+			id: "7F3069E2C845F034"
+			height: 3.0d
+			image: "minecraft:block/orange_tulip"
+			rotation: 0.0d
+			width: 3.0d
+			x: 38.5d
+			y: 3.0d
+		}
+		{
+			id: "220A4B7D81C17C68"
+			height: 2.6d
+			image: "alexscavesup:block/radon_lamp_orange"
+			order: 6
+			rotation: 0.0d
+			width: 2.6d
+			x: 39.0d
+			y: -1.5d
+		}
+		{
+			id: "39EFAE35D92D1549"
+			height: 4.0d
+			image: "cuisinedelight:item/plate"
+			order: -1
+			rotation: 0.0d
+			width: 4.0d
+			x: 39.0d
+			y: 3.5d
+		}
+		{
+			id: "43A4114485489D3F"
+			height: 4.0d
+			image: "create:item/crafting_blueprint"
+			order: 10
+			rotation: 0.0d
+			width: 4.0d
+			x: 44.5d
+			y: -1.0d
+		}
+		{
+			id: "179C7A2E15B7C828"
+			height: 11.0d
+			image: "create:entity/blueprint_large"
+			rotation: 0.0d
+			width: 11.0d
+			x: 49.0d
+			y: 2.0d
+		}
+		{
+			id: "38E47620BCC92B16"
+			height: 4.0d
+			image: "create:item/empty_schematic"
+			order: 10
+			rotation: 0.0d
+			width: 4.0d
+			x: 51.5d
+			y: -1.0d
+		}
+		{
+			id: "77C74AAE74410632"
+			height: 2.1d
+			image: "createdelightcore:textures/gui/yanming_1.png"
+			order: 5
+			rotation: 0.0d
+			width: 2.1d
+			x: 45.0d
+			y: 2.5d
+		}
+		{
+			id: "6FAA779F5CCE626E"
+			height: 4.0d
+			image: "farmersdelight:block/spruce_cabinet_side"
+			order: 2
+			rotation: 0.0d
+			width: 4.0d
+			x: 47.0d
+			y: 4.0d
+		}
+		{
+			id: "390D1F0A4AA04CC7"
+			height: 4.0d
+			image: "farmersdelight:block/spruce_cabinet_side"
+			order: 2
+			rotation: 0.0d
+			width: 4.0d
+			x: 49.5d
+			y: 4.0d
+		}
+		{
+			id: "0F803EB0EEF8C7E2"
+			height: 2.5d
+			image: "farmersdelight:block/spruce_cabinet_side"
+			order: 4
+			rotation: 0.0d
+			width: 2.5d
+			x: 45.0d
+			y: 2.5d
+		}
+		{
+			id: "7892083BB164D27D"
+			height: 2.5d
+			image: "farmersdelight:block/spruce_cabinet_side"
+			order: 4
+			rotation: 0.0d
+			width: 2.5d
+			x: 51.5d
+			y: 2.5d
+		}
+		{
+			id: "3947718E4183E4C2"
+			height: 2.1d
+			image: "createdelightcore:textures/gui/yanming_2.png"
+			order: 5
+			rotation: 0.0d
+			width: 2.1d
+			x: 51.5d
+			y: 2.5d
+		}
+		{
+			id: "734C4A344FB1ABA4"
+			height: 3.4d
+			image: "createdelightcore:textures/gui/yanming_3.png"
+			order: 3
+			rotation: 0.0d
+			width: 5.3d
+			x: 48.25d
+			y: 4.0d
+		}
+		{
+			id: "19DF5A35C83715B7"
+			height: 3.0d
+			image: "createdelightcore:textures/gui/yanming.png"
+			order: 6
+			rotation: 0.0d
+			width: 3.0d
+			x: 48.25d
+			y: 0.5d
+		}
+		{
+			id: "1F00FA79BA331BEC"
+			height: 3.5d
+			image: "farmersdelight:block/spruce_cabinet_side"
+			order: 4
+			rotation: 0.0d
+			width: 3.5d
+			x: 48.25d
+			y: 0.5d
+		}
+		{
+			id: "35C7D4C09BFBAAFA"
+			height: 1.5d
+			image: "create:block/andesite_casing"
+			order: 10
+			rotation: 0.0d
+			width: 1.5d
+			x: 48.25d
+			y: 2.0d
+		}
+		{
+			id: "3DD670E2E2F84B03"
+			height: 1.5d
+			image: "create:item/brass_hand"
+			order: 11
+			rotation: 0.0d
+			width: 1.5d
+			x: 44.0d
+			y: 3.5d
+		}
+		{
+			id: "125FA646D54A244E"
+			height: 1.5d
+			image: "create:item/brass_hand"
+			order: 11
+			rotation: 0.0d
+			width: 1.5d
+			x: 45.5d
+			y: 5.5d
+		}
+		{
+			id: "2D0B19DF1A1B02F1"
+			height: 1.5d
+			image: "create:item/brass_hand"
+			order: 11
+			rotation: 0.0d
+			width: 1.5d
+			x: 50.5d
+			y: 3.5d
+		}
+		{
+			id: "19D516E7D77FF476"
+			height: 3.0d
+			image: "fruitsdelight:item/orange_juice"
+			rotation: 0.0d
+			width: 3.0d
+			x: 31.0d
+			y: 3.0d
+		}
+		{
+			id: "7D65F79EB25BCB08"
+			height: 3.0d
+			image: "fruitsdelight:item/orange_juice"
+			rotation: 0.0d
+			width: 3.0d
+			x: 31.0d
+			y: 0.5d
+		}
+		{
+			id: "33B4C78B19457E4C"
+			height: 3.0d
+			image: "fruitsdelight:item/orange_juice"
+			rotation: 0.0d
+			width: 3.0d
+			x: 31.0d
+			y: -2.0d
+		}
+		{
+			id: "33545C535E293801"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			order: 2
+			rotation: 0.0d
+			width: 4.6d
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			id: "5CBEBDAD52CDC448"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/song_5007.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			id: "330CE32DA364BADC"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 15.5d
+			y: 12.0d
+		}
+		{
+			id: "7EDB2FB9519289F5"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 17.5d
+			y: 12.0d
+		}
+		{
+			id: "3CBC446F9791009C"
+			height: 2.5d
+			image: "createdelightcore:textures/gui/the_legend_of_2900.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.5d
+			x: 16.5d
+			y: 12.0d
+		}
+		{
+			id: "4006C455B96BD61B"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 15.5d
+			y: 15.0d
+		}
+		{
+			id: "78B2375589DF1AC7"
+			height: 2.5d
+			image: "createdelightcore:textures/gui/mechanomania.png"
+			order: 1
+			rotation: 0.0d
+			width: 4.5d
+			x: 16.5d
+			y: 15.0d
+		}
+		{
+			id: "42F39D66D057F442"
+			height: 3.3d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 3.3d
+			x: 17.5d
+			y: 15.0d
+		}
+		{
+			id: "1B49B133B9F2A9D0"
+			height: 1.5d
+			image: "create:block/andesite_casing"
+			order: 5
+			rotation: 0.0d
+			width: 1.5d
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			id: "247DAA0C6FA4C54B"
+			height: 1.5d
+			image: "create:block/andesite_casing"
+			order: 5
+			rotation: 0.0d
+			width: 1.5d
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			id: "54B26292B1DDC533"
+			height: 4.4d
+			image: "createdelightcore:textures/gui/an_sir.png"
+			order: 5
+			rotation: 0.0d
+			width: 4.4d
+			x: 61.0d
+			y: 1.0d
+		}
+		{
+			id: "0AE648DA6FE1003F"
+			height: 6.0d
+			image: "create:block/andesite_casing"
+			order: 4
+			rotation: 0.0d
+			width: 6.0d
+			x: 61.0d
+			y: 1.0d
+		}
+		{
+			id: "6528CE1FBCBD4AD6"
+			height: 3.0d
+			image: "createdelightcore:textures/gui/an_sir_bilibili.png"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 67.0d
+			y: -3.5d
+		}
+		{
+			id: "2841137B51EB2C96"
+			height: 3.0d
+			image: "createdelightcore:textures/gui/an_sir_create_delight_remake.png"
+			order: 1
+			rotation: 0.0d
+			width: 5.0d
+			x: 67.0d
+			y: 0.5d
+		}
+		{
+			id: "40D31D4AAC0E9A15"
+			height: 4.0d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.0d
+			x: 68.0d
+			y: -3.5d
+		}
+		{
+			id: "74C8C65E202591B8"
+			height: 7.0d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 8.0d
+			x: 57.5d
+			y: -3.5d
+		}
+		{
+			id: "03B31B5BE4372300"
+			height: 9.0d
+			image: "createdelightcore:textures/gui/an_sir_jie_li.png"
+			order: 2
+			rotation: 0.0d
+			width: 6.0d
+			x: 57.5d
+			y: -1.5d
+		}
+		{
+			id: "3FFDF09377BAC650"
+			height: 4.0d
+			image: "create:item/empty_clipboard"
+			order: 13
+			rotation: 0.0d
+			width: 4.0d
+			x: 58.5d
+			y: 3.5d
+		}
+		{
+			id: "3127023B94345F4B"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/wrench.png"
+			order: 14
+			rotation: -70.0d
+			width: 4.0d
+			x: 59.0d
+			y: 3.5d
+		}
+		{
+			id: "01839A57D4AF1EE8"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/schematic.png"
+			order: 14
+			rotation: 0.0d
+			width: 4.0d
+			x: 63.5d
+			y: 3.5d
+		}
+		{
+			id: "2456D11C12CDDCF2"
+			height: 3.0d
+			image: "create_pattern_schematics:item/pattern_schematic"
+			order: 11
+			rotation: 0.0d
+			width: 3.0d
+			x: 69.5d
+			y: 2.0d
+		}
+		{
+			id: "182CA256485F3539"
+			height: 3.0d
+			image: "create_pattern_schematics:item/pattern_schematic"
+			order: 11
+			rotation: 0.0d
+			width: 3.0d
+			x: 69.5d
+			y: 5.5d
+		}
+		{
+			id: "6BDB6E40ACE5AD04"
+			height: 3.0d
+			image: "create_pattern_schematics:item/pattern_schematic"
+			order: 11
+			rotation: 0.0d
+			width: 3.0d
+			x: 69.5d
+			y: -2.0d
+		}
+		{
+			id: "24887DFE23F3B8DE"
+			height: 1.5d
+			image: "create:block/andesite_casing"
+			order: 10
+			rotation: 0.0d
+			width: 1.5d
+			x: 61.0d
+			y: 3.5d
+		}
+		{
+			id: "064E001451399D56"
+			height: 7.0d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 8.0d
+			x: 57.5d
+			y: 0.5d
+		}
+		{
+			id: "09190F8C3C999A0E"
+			height: 4.0d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.0d
+			x: 66.0d
+			y: -3.5d
+		}
+		{
+			id: "19A122C3586B3658"
+			height: 4.0d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.0d
+			x: 66.0d
+			y: 0.5d
+		}
+		{
+			id: "703FCC83B1E2A640"
+			height: 4.0d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.0d
+			x: 68.0d
+			y: 0.5d
+		}
+		{
+			id: "270F2A1B6C4E2D3A"
+			height: 1.9d
+			image: "createdelightcore:textures/gui/an_sir_dou_yin.png"
+			order: 1
+			rotation: 0.0d
+			width: 5.7d
+			x: 67.0d
+			y: 4.5d
+		}
+		{
+			id: "60DFE9D6950C2966"
+			height: 3.0d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.0d
+			x: 65.5d
+			y: 4.5d
+		}
+		{
+			id: "4A6A96C61EE0409A"
+			height: 3.0d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.0d
+			x: 68.5d
+			y: 4.5d
+		}
+		{
+			id: "1361632730A0C8EE"
+			height: 0.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 0.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "321E75A31832758B"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: -5.0d
+			y: -13.5d
+		}
+		{
+			id: "74001B20228BE421"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: -5.0d
+			y: -13.5d
+		}
+		{
+			id: "54D054536D8F2A80"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			id: "5D5EE7B508831DDB"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			id: "7C8272C12793D87C"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 5.0d
+			y: -13.5d
+		}
+		{
+			id: "2C663C031D8C9F23"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 5.0d
+			y: -13.5d
+		}
+		{
+			id: "1886A0F76D868533"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 10.0d
+			y: -13.5d
+		}
+		{
+			id: "2B29491820BA9C56"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 10.0d
+			y: -13.5d
+		}
+		{
+			id: "6E0312CAB2329B4A"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 15.0d
+			y: -13.5d
+		}
+		{
+			id: "71398F009283E65B"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 15.0d
+			y: -13.5d
+		}
+		{
+			id: "4C5FEB7697ED6286"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 20.0d
+			y: -13.5d
+		}
+		{
+			id: "6DDC3BB5A7C60A20"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 20.0d
+			y: -13.5d
+		}
+		{
+			id: "795453B5F99E6527"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 25.0d
+			y: -13.5d
+		}
+		{
+			id: "0B7091E9117ECADB"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 25.0d
+			y: -13.5d
+		}
+		{
+			id: "63325D143FAAB298"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 30.0d
+			y: -13.5d
+		}
+		{
+			id: "6CE2C37EB2CF65EC"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 30.0d
+			y: -13.5d
+		}
+		{
+			id: "522FD0D18754EA41"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 35.0d
+			y: -13.5d
+		}
+		{
+			id: "6B17C29C932E1640"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 35.0d
+			y: -13.5d
+		}
+		{
+			id: "2E4AB490543D147D"
+			height: 4.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 40.0d
+			y: -13.5d
+		}
+		{
+			id: "518B1DED5A2E2D26"
+			height: 4.6d
+			image: "vintageimprovements:block/andesite_frame"
+			rotation: 0.0d
+			width: 4.6d
+			x: 40.0d
+			y: -13.5d
+		}
+		{
+			id: "62484CD4092021B7"
+			height: 0.0d
+			image: "createdelightcore:textures/gui/qd_windy.png"
+			rotation: 0.0d
+			width: 0.0d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "minecraft:writable_book" }
+			id: "6C3ED350AA7C4E08"
+			shape: "square"
+			tasks: [
+				{ id: "5E37890467D7E2BA", type: "checkmark" }
+			]
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			icon: { id: "minecraft:player_head" }
+			id: "29DF95CE1A83396C"
+			rewards: [
+				{
+					id: "67D2F0FA4995F833"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ id: "1E71FA92EBCF3F94", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			icon: { id: "minecraft:player_head" }
+			id: "12026DFD10F71758"
+			rewards: [
+				{
+					id: "431E8EABC0F061D4"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ id: "4A6F385B07F9043D", type: "checkmark" }
+			]
+			x: 34.0d
+			y: 3.5d
+		}
+		{
+			icon: { id: "minecraft:player_head" }
+			id: "571BD8F01BEFC03C"
+			rewards: [
+				{
+					id: "0DC14D0E972E9F71"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ id: "1FBE0508FDF59E32", type: "checkmark" }
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			icon: { id: "minecraft:player_head" }
+			id: "305E5B982C26DADB"
+			rewards: [
+				{
+					id: "716A81004865F5AC"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ id: "055BC3227061C5C3", type: "checkmark" }
+			]
+			x: 23.0d
+			y: 3.0d
+		}
+		{
+			icon: { id: "minecraft:player_head" }
+			id: "03194F6C5C2D8686"
+			rewards: [
+				{
+					id: "6484924EA52560BB"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ id: "086C3E55352250BF", type: "checkmark" }
+			]
+			x: 3.0d
+			y: 15.5d
+		}
+		{
+			icon: { id: "minecraft:player_head" }
+			id: "0AED8B8373AD8C79"
+			rewards: [
+				{
+					id: "36B894148AB92CA1"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ id: "1C1A6F32B076CDFC", type: "checkmark" }
+			]
+			x: 48.25d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"12026DFD10F71758"
+			]
+			icon: { id: "minecraft:player_head" }
+			id: "1FE0CF25565790DC"
+			rewards: [
+				{
+					count: 4
+					id: "0589BA04CE015E01"
+					item: { count: 1, id: "createcafe:orange_milk_tea" }
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{ id: "5A77AD0E1F390F8A", type: "checkmark" }
+				{
+					id: "4445521E660DB2C3"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "605D9BB0E5470356"
+					item: { count: 4, id: "createcafe:blood_orange" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"12026DFD10F71758"
+			]
+			icon: { id: "minecraft:player_head" }
+			id: "69C462326A1C4475"
+			rewards: [
+				{
+					count: 4
+					id: "6588232A20542074"
+					item: { count: 1, id: "fruitsdelight:orange_juice" }
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{ id: "1B5A9EA23189F5BF", type: "checkmark" }
+				{
+					id: "107E64D593EF8628"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1A3DED65D8D1779E"
+					item: { count: 4, id: "createcafe:blood_orange" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"12026DFD10F71758"
+			]
+			icon: { id: "minecraft:player_head" }
+			id: "2A9DEDC057449AFF"
+			rewards: [
+				{
+					count: 12
+					id: "08EDE1F0CC8693E2"
+					item: { count: 1, id: "minecraft:orange_stained_glass" }
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4436ADD79B2F1871"
+					item: { count: 1, id: "alexscavesup:radon_lamp_orange" }
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{ id: "77DC3C5CD44025D3", type: "checkmark" }
+				{
+					id: "276B1E51EC1CFE32"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6CA0AA721A46CD72"
+					item: { count: 4, id: "createcafe:blood_orange" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: 4.0d
+		}
+		{
+			icon: { id: "simplehats:digger" }
+			id: "77102957237A4BAE"
+			shape: "square"
+			tasks: [
+				{ id: "01617C8F5DC3B6D2", type: "checkmark" }
+			]
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			icon: { id: "minecraft:player_head" }
+			id: "030FA9D8319DBDA7"
+			rewards: [
+				{
+					id: "131E70E512F04002"
+					item: { count: 1, id: "minecraft:player_head" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ id: "23B31EC53D449141", type: "checkmark" }
+			]
+			x: 61.0d
+			y: 3.5d
+		}
+	]
+}

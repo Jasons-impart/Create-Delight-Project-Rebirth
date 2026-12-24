@@ -1,0 +1,517 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "Materials"
+	group: "57E934AC8166BC73"
+	icon: {
+		components: { "ftbquests:missing_item": "art_of_forging:endsteel_ingot" }
+		id: "ftbquests:missing_item"
+	}
+	id: "147FF9AE2E3A4650"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"73F6088E76969E13"
+			]
+			id: "38CD78E43A6497DC"
+			size: 1.0d
+			tasks: [
+				{
+					id: "41507FB3303D2212"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:vobrite_crystal" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"38CD78E43A6497DC"
+			]
+			id: "47ADAC6620C3FF87"
+			rewards: [
+				{
+					count: 3
+					id: "5079660030621FF5"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:vobrivium_ingot" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "36BD3E1BEBBF6A21"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:vobrivium_ingot" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"45AEEC23471D3A98"
+				"79324D33E24DFFB4"
+				"6BD5D68F02A01858"
+			]
+			id: "63B03A277D459A65"
+			rewards: [
+				{
+					id: "20B238F56AC6FF8D"
+					item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+					type: "item"
+				}
+				{
+					id: "5823F1A9393BDD98"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_ingot" }
+					type: "item"
+				}
+				{
+					id: "629A1ADD49658201"
+					item: { count: 1, id: "iceandfire:dragonsteel_lightning_ingot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7C61E5405BB8F177"
+					item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+					type: "item"
+				}
+				{
+					id: "0684B419D88E9743"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_ingot" }
+					type: "item"
+				}
+				{
+					id: "3336D82836E71280"
+					item: { count: 1, id: "iceandfire:dragonsteel_lightning_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"47ADAC6620C3FF87"
+			]
+			id: "37009649B2B8EC6C"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5B78C6B3E560AF87"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:fragment_of_eden" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"37009649B2B8EC6C"
+				"740D759F98D9A8CF"
+				"368633F5F14BEC91"
+			]
+			id: "691FF0ECF3FDC2ED"
+			rewards: [
+				{
+					id: "49116D48A89919DF"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:endsteel_ingot" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "27225645CA88DA29"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:endsteel_ingot" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"47ADAC6620C3FF87"
+			]
+			id: "740D759F98D9A8CF"
+			size: 1.0d
+			tasks: [
+				{
+					id: "54A6FCF5194E2AFC"
+					item: { count: 1, id: "minecraft:dragon_breath" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"141E662DB7E1864B"
+				"19B357651B572CC7"
+				"1ABE35B8CAAB3F83"
+			]
+			id: "19419665C1CD0351"
+			rewards: [
+				{
+					id: "21BDAED95057A629"
+					item: { count: 1, id: "dreadsteel:dreadsteel_ingot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6BA056B9D68E4DF4"
+					item: { count: 1, id: "dreadsteel:dreadsteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"63B03A277D459A65"
+			]
+			id: "141E662DB7E1864B"
+			size: 1.0d
+			tasks: [
+				{
+					id: "156579804A25CEAF"
+					item: { count: 1, id: "createdelightcore:dread_heart" }
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"63B03A277D459A65"
+			]
+			id: "19B357651B572CC7"
+			size: 1.0d
+			tasks: [
+				{
+					id: "39EA75ACC264A3EA"
+					item: { count: 1, id: "iceandfire:dread_shard" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4BA4050F5446B8E3"
+			]
+			id: "6EBD79B87E10DA7F"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48B5B9F5166ABCFC"
+					item: { count: 1, id: "createaddition:capacitor" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"4BA4050F5446B8E3"
+			]
+			id: "7779E241F787B373"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7C71531E849872E6"
+					item: { count: 1, id: "createdelightcore:bleak_electron_tube" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"4BA4050F5446B8E3"
+			]
+			id: "01A60A138E892348"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3305046C8DF55CEE"
+					item: { count: 1, id: "vintageimprovements:redstone_module" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 0.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "4BA4050F5446B8E3"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "67436E5550395678"
+					item: { count: 1, id: "createaddition:electrum_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "73F6088E76969E13"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2A51FC7AAB387CD5"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:forged_steel_ingot" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"73F6088E76969E13"
+			]
+			hide_dependency_lines: true
+			id: "45AEEC23471D3A98"
+			size: 1.0d
+			tasks: [
+				{
+					id: "417975C36DDA120A"
+					item: { count: 1, id: "createdelightcore:molten_martian_steel_bucket" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"63B03A277D459A65"
+			]
+			id: "1ABE35B8CAAB3F83"
+			size: 1.0d
+			tasks: [
+				{
+					id: "45F7301C7F8A7598"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:fragment_of_eden" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"73F6088E76969E13"
+			]
+			hide_dependency_lines: true
+			id: "79324D33E24DFFB4"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5DF4C0EB6595C9DB"
+					item: {
+						components: { "ftbfiltersystem:filter": "item_tag(iceandfire:dragon_bloods)" }
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"47ADAC6620C3FF87"
+			]
+			id: "368633F5F14BEC91"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A7EEC2A56BF04CB"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:heart_of_ender" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4BA4050F5446B8E3"
+			]
+			icon: { id: "createdelightcore:sky_solution_bucket" }
+			id: "0CCB51A12AA2417F"
+			size: 1.0d
+			tasks: [
+				{ id: "708AC65E50736AE3", type: "checkmark" }
+			]
+			x: 14.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"01A60A138E892348"
+				"0CCB51A12AA2417F"
+				"6EBD79B87E10DA7F"
+				"7779E241F787B373"
+			]
+			id: "5C1B7AAA928BCA00"
+			rewards: [
+				{ exclude_from_claim_all: true, id: "10254CED41B6EDAF", table_id: 1515464272228904394L, type: "random" }
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "68E8A2A882069137"
+					item: {
+						components: { "ftbquests:missing_item": "vvaddon:mine_ingot" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+					count: 50
+				}
+			]
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"691FF0ECF3FDC2ED"
+				"19419665C1CD0351"
+			]
+			id: "268643C6AE454B9F"
+			rewards: [
+				{
+					id: "119CD0F8A13EBE0B"
+					item: { count: 1, id: "createdelightcore:emerald_coin" }
+					type: "item"
+				}
+				{ exclude_from_claim_all: true, id: "685036F931BCFD52", table_id: 1515464272228904394L, type: "random" }
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6F0D1285271C87FA"
+					item: { count: 1, id: "alexscavesup:pure_darkness" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"268643C6AE454B9F"
+			]
+			icon: { id: "tetra:modular_double" }
+			id: "1F7DE13987C20264"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{ id: "2CEC0F05F7FA31F9", type: "checkmark" }
+			]
+			x: 6.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"73F6088E76969E13"
+			]
+			icon: { id: "createdelightcore:molten_forged_steel_bucket" }
+			id: "6BD5D68F02A01858"
+			tasks: [
+				{
+					id: "3D9C0E05B90613AB"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:forged_steel_ingot" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"63B03A277D459A65"
+			]
+			id: "111C12092510C3F4"
+			tasks: [
+				{
+					id: "61ED089516858741"
+					item: { count: 1, id: "tetra:modular_double" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.5d
+		}
+	]
+}

@@ -1,0 +1,94 @@
+{
+	icon: { id: "ends_delight:dragon_leg" }
+	id: "1603C40409076F5B"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			id: "739BBE2CDE49791A"
+			count: 2
+			item: { count: 1, id: "ends_delight:chorus_fruit_wine" }
+		}
+		{
+			id: "174C81E3BEB4DEAC"
+			count: 5
+			item: { count: 1, id: "ends_delight:bubble_tea" }
+		}
+		{
+			id: "618C663904475256"
+			item: { count: 1, id: "ends_delight:stuffed_rice_cake" }
+		}
+		{
+			id: "7D6D24FBA2C7EE74"
+			item: { count: 1, id: "ends_delight:roasted_dragon_meat" }
+		}
+		{
+			id: "1A6F214D41668B03"
+			item: { count: 1, id: "ends_delight:smoked_dragon_leg" }
+		}
+		{
+			id: "1C710562116AD3B2"
+			item: { count: 1, id: "ends_delight:roasted_shulker_meat" }
+		}
+		{
+			id: "57615C8485143DF4"
+			item: { count: 1, id: "ends_delight:shulker_meat" }
+		}
+		{
+			id: "5C13AB9ACAD373E6"
+			item: { count: 1, id: "ends_delight:fried_dragon_egg" }
+		}
+		{
+			id: "0394C47EC2235C0D"
+			item: { count: 1, id: "ends_delight:liquid_dragon_egg" }
+		}
+		{
+			id: "5600056A922A08AA"
+			item: { count: 1, id: "ends_delight:dragon_breath_soda" }
+		}
+		{
+			id: "6725804EE9E057B8"
+			count: 3
+			item: { count: 1, id: "ends_delight:chorus_fruit_milk_tea" }
+		}
+		{
+			id: "2E76E5A60B16FC3D"
+			item: { count: 1, id: "ends_delight:steamed_dragon_egg" }
+		}
+		{
+			id: "6DB767922CE28C79"
+			item: { count: 1, id: "ends_delight:dragon_leg_with_sauce" }
+		}
+		{
+			id: "0D63E6BE519930BA"
+			item: { count: 1, id: "ends_delight:end_barbecue_stick" }
+		}
+		{
+			id: "55E398603535E2ED"
+			item: { count: 1, id: "ends_delight:stir_fried_shulker_meat" }
+		}
+		{
+			id: "7D8075CA12AC35B1"
+			item: { count: 1, id: "ends_delight:roasted_dragon_steak" }
+		}
+		{
+			id: "670111CB26D98DA7"
+			count: 4
+			item: { count: 1, id: "ends_delight:chorus_fruit_pie_slice" }
+		}
+		{
+			id: "1D3EDF745008E184"
+			count: 10
+			item: { count: 1, id: "ends_delight:chorus_fruit_popsicle" }
+		}
+		{
+			id: "225AF5DBE1485026"
+			count: 2
+			item: { count: 1, id: "ends_delight:chorus_flower_tea" }
+		}
+		{
+			id: "0DBBBB74E2518BF7"
+			item: { count: 1, id: "ends_delight:grilled_shulker" }
+		}
+	]
+}

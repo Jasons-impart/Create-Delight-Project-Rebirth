@@ -1,0 +1,28 @@
+{
+	icon: { id: "vinery:white_grape_seeds" }
+	id: "3C9B3FC1B9184FBC"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			id: "436C286F7125C51D"
+			count: 3
+			item: { count: 1, id: "vinery:white_grape_seeds" }
+		}
+		{
+			id: "439B6A09D00FE4EA"
+			count: 3
+			item: { count: 1, id: "vinery:savanna_grape_seeds_white" }
+		}
+		{
+			id: "173EF7D8EAA85499"
+			count: 3
+			item: { count: 1, id: "vinery:taiga_grape_seeds_white" }
+		}
+		{
+			id: "4D67F956248EBC5A"
+			count: 3
+			item: { count: 1, id: "vinery:jungle_grape_seeds_white" }
+		}
+	]
+}

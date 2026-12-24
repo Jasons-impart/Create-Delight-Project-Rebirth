@@ -1,0 +1,41 @@
+{
+	icon: { id: "tetra:pristine_amethyst" }
+	id: "1CD4E0DD3154FC5C"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{
+			id: "25F960AD673A1DB6"
+			item: { count: 1, id: "minecraft:diamond" }
+		}
+		{
+			id: "7A94668DD3B3065B"
+			item: { count: 1, id: "tetra:pristine_diamond" }
+		}
+		{
+			id: "55712365906F085B"
+			item: { count: 1, id: "minecraft:lapis_lazuli" }
+		}
+		{
+			id: "6D307D34918A5440"
+			item: { count: 1, id: "tetra:pristine_lapis" }
+		}
+		{
+			id: "01D40B0E88EAC7A2"
+			item: { count: 1, id: "tetra:pristine_emerald" }
+		}
+		{
+			id: "324DEF6C7EFAC4E8"
+			item: { count: 1, id: "minecraft:amethyst_shard" }
+			weight: 5.0f
+		}
+		{
+			id: "43D0C83B11046A80"
+			item: { count: 1, id: "tetra:pristine_amethyst" }
+		}
+		{
+			id: "7847EA2CBE2ECA53"
+			item: { count: 1, id: "minecraft:ender_pearl" }
+		}
+	]
+}

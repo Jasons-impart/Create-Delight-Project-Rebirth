@@ -1,0 +1,31 @@
+{
+	id: "2AFC4E1002D1C32D"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			id: "70B6E9912C77A2D4"
+			count: 2
+			item: { count: 1, id: "youkaishomecoming:green_tea" }
+			random_bonus: 2
+		}
+		{
+			id: "599291E3DFAA5368"
+			count: 2
+			item: { count: 1, id: "youkaishomecoming:white_tea" }
+			random_bonus: 2
+		}
+		{
+			id: "46A0B16F3A56AE4A"
+			count: 2
+			item: { count: 1, id: "youkaishomecoming:black_tea" }
+			random_bonus: 2
+		}
+		{
+			id: "255701157B04C6BC"
+			count: 2
+			item: { count: 1, id: "youkaishomecoming:oolong_tea" }
+			random_bonus: 2
+		}
+	]
+}

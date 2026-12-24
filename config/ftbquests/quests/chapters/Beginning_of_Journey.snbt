@@ -1,0 +1,546 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "Beginning_of_Journey"
+	group: "0E7AEC0D0D9C1B1C"
+	icon: { id: "minecraft:writable_book" }
+	id: "1FBB3B0AC0A81E03"
+	images: [
+		{
+			id: "7B5EA1A448F27A78"
+			height: 3.0d
+			image: "quark:block/black_crystal_lamp"
+			rotation: 0.0d
+			width: 3.0d
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "192C85F89EA02467"
+			height: 2.0d
+			image: "minecraft:item/slime_ball"
+			rotation: 0.0d
+			width: 2.0d
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			id: "6E59F4FB959D58A0"
+			height: 2.0d
+			image: "quark:block/ender_watcher"
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			id: "4CC818749A4149D3"
+			height: 2.0d
+			image: "quark:block/blaze_lantern"
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			id: "01AC75B6E92E78D6"
+			height: 2.0d
+			image: "dungeonsdelight:item/ghastly_spirits"
+			rotation: 0.0d
+			width: 2.0d
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			id: "586F4DD7A31A9484"
+			alpha: 150
+			height: 2.0d
+			image: "minecraft:block/fire_0"
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			id: "64B4F57F88C08ACC"
+			height: 2.0d
+			image: "mynethersdelight:block/nether_stove_top_on"
+			order: -1
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			id: "0A0DAC2AF067EA93"
+			height: 2.0d
+			image: "mynethersdelight:block/nether_stove_top_soul"
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.5d
+			y: 9.5d
+		}
+		{
+			id: "5DF08F332BD63733"
+			height: 2.0d
+			image: "minecraft:item/nether_star"
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.55d
+			y: 10.0d
+		}
+		{
+			id: "17E80ABD05E8D4F4"
+			height: 2.0d
+			image: "minecraft:block/hay_block_side"
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			id: "3D3C83F1A7FA06B5"
+			height: 2.0d
+			image: "vinery:item/straw_hat_item"
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			id: "4824321EA91B7B7D"
+			height: 2.0d
+			image: "northstar:textures/environment/moon_close.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "4630000AB923C626"
+			click_action: "open_quest:5981A5D70F26A7A5"
+			height: 3.0d
+			image: "quark:block/black_crystal_lamp_on"
+			rotation: 0.0d
+			width: 3.0d
+			x: -1.0d
+			y: -3.0d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "minecraft:ender_pearl" }
+			id: "31628FC783AE3161"
+			rewards: [
+				{
+					count: 4
+					id: "1FC2DFE800C615BE"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					random_bonus: 8
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [
+				{ id: "21DA432C0CE1DA4E", type: "checkmark" }
+			]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"31628FC783AE3161"
+			]
+			id: "554ED4A8BCAAF378"
+			rewards: [
+				{ id: "239E237A771B1C1A", type: "xp_levels", xp_levels: 12 }
+			]
+			shape: "square"
+			tasks: [
+				{ advancement: "minecraft:adventure/kill_a_mob", criterion: "", id: "1A553A10A32488FD", type: "advancement" }
+			]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"554ED4A8BCAAF378"
+			]
+			id: "0229C1C79FE257F3"
+			rewards: [
+				{ exclude_from_claim_all: true, id: "19DB7B117BABAF34", table_id: 8248062892074393121L, type: "choice" }
+				{
+					count: 8
+					id: "271D86DFE8F5AF83"
+					item: { count: 1, id: "casualnessdelight:green_tongue" }
+					random_bonus: 6
+					type: "item"
+				}
+				{
+					id: "797A66CEFC49932A"
+					item: {
+						components: { "gateways:gateway": "gateways:basic/slime" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "679D613BA78A5ECD"
+					item: {
+						components: { "gateways:gateway": "gateways:basic/slime" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"554ED4A8BCAAF378"
+			]
+			id: "6A98BCA222849318"
+			rewards: [
+				{
+					id: "254CB5D455C7833D"
+					item: { count: 1, id: "ends_delight:end_mixed_salad" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "74C58787CB5FBA8B"
+					item: { count: 1, id: "ends_delight:ender_congee" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "6C0D87F927721F94"
+					item: {
+						components: { "gateways:gateway": "gateways:basic/enderman" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "78690DCDA7E3B137"
+					item: {
+						components: { "gateways:gateway": "gateways:basic/enderman" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"554ED4A8BCAAF378"
+			]
+			id: "3C992FDB9AA8CA28"
+			rewards: [
+				{
+					count: 2
+					id: "5D2A4A56D3FEB44E"
+					item: { count: 1, id: "mynethersdelight:spicy_skewer" }
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "3293477C442DA126"
+					item: { count: 1, id: "culturaldelights:spicy_curry" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "2A73EB28223CFDD0"
+					item: {
+						components: { "gateways:gateway": "gateways:basic/blaze" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "4EB10F9B466A7971"
+					item: {
+						components: { "gateways:gateway": "gateways:basic/blaze" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"554ED4A8BCAAF378"
+			]
+			id: "45902A2F17DBD52B"
+			rewards: [
+				{
+					id: "0EC511ECC3A4D1C6"
+					item: { count: 1, id: "mynethersdelight:twisted_ghasta" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1D40A33CB00FAA6F"
+					item: { count: 1, id: "mynethersdelight:bread_loaf" }
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "5118C453CE0254F0"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:ghast_trial" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7F2810A85F577AAC"
+					item: {
+						components: { "gateways:gateway": "createdelightcore:ghast_trial" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"3C992FDB9AA8CA28"
+			]
+			id: "4321131AB2437B04"
+			rewards: [
+				{
+					id: "4DFE1B7A953A462F"
+					item: { count: 1, id: "mynethersdelight:spicy_curry" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "7C09CD86E8A2B563"
+					item: { count: 1, id: "mynethersdelight:spicy_noodle_soup" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "45FDB8ECAD4BDCE3"
+					item: {
+						components: { "gateways:gateway": "gateways:endless/blaze" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "079B1C693C9094E0"
+					item: {
+						components: { "gateways:gateway": "gateways:endless/blaze" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"4321131AB2437B04"
+			]
+			id: "14BAD5E84CB36736"
+			rewards: [
+				{
+					id: "04E78EFFF1A84E6B"
+					item: { count: 1, id: "mynethersdelight:roast_stuffed_hoglin" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "3338A09151829760"
+					item: { count: 1, id: "brewinandchewin:fiery_fondue_pot" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "522925F773148068"
+					item: {
+						components: { "gateways:gateway": "gateways:hellish_fortress" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "300C2D63A7B97E77"
+					item: {
+						components: { "gateways:gateway": "gateways:hellish_fortress" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"554ED4A8BCAAF378"
+			]
+			id: "6F382488615A5891"
+			rewards: [
+				{
+					count: 2
+					id: "37B6CFC9966D9901"
+					item: { count: 1, id: "youkaishomecoming:tarte_lune" }
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					count: 2
+					id: "280BDF1CF387AD96"
+					item: { count: 1, id: "youkaishomecoming:full_moons_eve" }
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "2FB19D6B4E4A399D"
+					item: {
+						components: { "gateways:gateway": "gateways:overworldian_nights" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "1B5FCECAC9450A9C"
+					item: {
+						components: { "gateways:gateway": "gateways:overworldian_nights" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"554ED4A8BCAAF378"
+			]
+			id: "36C956A6AAF25A0B"
+			rewards: [
+				{
+					count: 2
+					id: "38D5ECC5AC68743F"
+					item: { count: 1, id: "refurbished_furniture:cooked_vegetable_pizza" }
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					count: 2
+					id: "52746A83CF58717F"
+					item: { count: 1, id: "minersdelight:pasta_with_veggieballs" }
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "03FD63A9CF725699"
+					item: {
+						components: { "gateways:gateway": "gateways:emerald_grove" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "64506C61B3DB66B6"
+					item: {
+						components: { "gateways:gateway": "gateways:emerald_grove" }
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"45902A2F17DBD52B"
+				"14BAD5E84CB36736"
+				"36C956A6AAF25A0B"
+				"6F382488615A5891"
+				"0229C1C79FE257F3"
+				"6A98BCA222849318"
+			]
+			hide_dependency_lines: true
+			icon: { id: "supplementaries:flute" }
+			id: "4C520BFAB5B97C59"
+			rewards: [
+				{ id: "291D634299BD1891", type: "xp_levels", xp_levels: 12 }
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [
+				{ id: "4562C91F55455148", type: "checkmark" }
+			]
+			x: -1.0d
+			y: -3.0d
+		}
+	]
+}

@@ -1,0 +1,4273 @@
+{
+	autofocus_id: "3821026AD7352739"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "Those_Who_Came_Before"
+	group: "57E934AC8166BC73"
+	icon: { id: "tetra:modular_double" }
+	id: "4B6A861104F42DC2"
+	images: [
+		{
+			id: "73BE362CF57F3616"
+			height: 1.17d
+			image: "minecraft:block/crafting_table_top"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			id: "39AF1739C2DBF4BB"
+			height: 1.17d
+			image: "tetra:block/crafting_table_top"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			id: "0781D3A20031D697"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/earthpiercer_0_1"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			id: "3894B1038E351DDB"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/earthpiercer_1_1"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			id: "73BA19145DBFE867"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/earthpiercer_0_0"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			id: "1916B01305780BA1"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/earthpiercer_1_0"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			id: "2E0E726F6E93B893"
+			height: 1.17d
+			image: "minecraft:block/crafting_table_front"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			id: "634C73ABE70FB44B"
+			height: 1.17d
+			image: "tetra:block/crafting_table_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			id: "416F9550E0CAE7BF"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			id: "4CFB723E37846AD4"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			id: "3A4ED89571A8CFBC"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			id: "12BB2554821341BB"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			id: "785749B97063E27D"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			id: "7A0757A69385BCC7"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			id: "3EF1B92BFB6382C1"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			id: "378A33783354AB56"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			id: "6F496A8F7030ADCB"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			id: "4F9894436B0DBE0D"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			id: "610040B35C89F2AE"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			id: "3CFAC990C3790064"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			id: "7FB5440A96872256"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			id: "541E79DADC021305"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			id: "320F292B05FA1381"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			id: "6868DFA537F85798"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: -1.5d
+		}
+		{
+			id: "2D9703650EDE81FB"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			id: "3C286E41C8A67CEC"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			id: "7AA0E9C4E4264497"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			id: "236F6A4CFFBAFAED"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			id: "0A3BD33C1FBDEFAE"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			id: "7281FCA5EB4DF028"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			id: "2DF5FF0F8E537A15"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			id: "7148534A94FBB19D"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			id: "732F330843EE245F"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			id: "125704C0ECAD5177"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			id: "043F6A6501020BB9"
+			height: 1.17d
+			image: "minecraft:block/iron_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			id: "7CF4DBBF0C543588"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			id: "657A8BE5857ED149"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			id: "3EC2A510B6070515"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: -0.5d
+		}
+		{
+			id: "45C267F32E507CC3"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			id: "6094CE8AE55DFD0A"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			id: "47D240A042157ED1"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			id: "5CB31C37AC6FA688"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			id: "6297191100C8517D"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			id: "16890D60669B432F"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			id: "0E65552C2613DFF0"
+			height: 1.17d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			id: "720E604D41AC9691"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			id: "2C2A1A810669FD63"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			id: "5208040552D56D68"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			id: "0D0FA9F18980DCE3"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			id: "5DF39025420DF4E6"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			id: "0B17B59A94D034DF"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			id: "0CF0B77BCC66EAF6"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 0.5d
+		}
+		{
+			id: "1CE4C47D81AF0C57"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			id: "50BD5E60F6170029"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			id: "575CDECAA327A9A1"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			id: "57B630035AC544AD"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			id: "13E9ECD73D496B80"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "4C5EC739C4D9AEDB"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			id: "58C8B9B5D0D20D43"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			id: "6D3B050A640B0F2F"
+			height: 1.17d
+			image: "minecraft:block/deepslate_coal_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "5BD53F032FD39813"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			id: "242524ED2F801B06"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			id: "6A3A82F27A99F35D"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			id: "0B2DAAE4D106953E"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			id: "76DFA3477E4F5F9F"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "7AECAB17D6BFD2D5"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			id: "1EB393EA2C8B416D"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			id: "5A52F457074B8691"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			id: "74DF7E7FBC63656C"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			id: "22D72173080EABF3"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			id: "72FFB4853518FEAB"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			id: "11036220DC8A0E28"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			id: "72D0AEC153A6E86C"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "7C90067604293F27"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			id: "47AC60677BF1857D"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			id: "3CC138483436B44E"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			id: "74DCE594A745EA86"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			id: "7E01BE1A926E08E1"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			id: "1CA6E30C08600A50"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			id: "022F04E034024E16"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			id: "79AA76E2E268466B"
+			height: 1.17d
+			image: "minecraft:block/deepslate_gold_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			id: "0CB65A1F0F016D3A"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			id: "3319834C6254FA25"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			id: "184E7DC2A71E7A6F"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			id: "20148EEC76A3713F"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			id: "49B4A7516B44DB6A"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			id: "7F3E8CB82160C698"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			id: "1E8E0A97C15A4A0C"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			id: "7AEB31AE087A2832"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			id: "3281965FC38E1B36"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			id: "72645D0E6CCCF090"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			id: "39D37967D0CA50A3"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			id: "3B04DEA04290385C"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			id: "084138391A18E316"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			id: "3BC6FD75A31D1A74"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			id: "64B16C6460FF668C"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 3.5d
+		}
+		{
+			id: "7F6EFF5FA24402D8"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 3.5d
+		}
+		{
+			id: "2CDFD4AE2A6869B6"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			id: "4F0B877BF448620B"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			id: "6DC9203031ECBF84"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			id: "3A066FE72D3ACDDA"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			id: "4043752D02C1529C"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			id: "41B39EE7C32D6441"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			id: "5E622939745F5F79"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			id: "049C12CC402C7C8E"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			id: "633E4F03ACBDAA1D"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			id: "7A9178B8708C92AB"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			id: "60B281DEE5170BC4"
+			height: 1.17d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			id: "14E51F91D2E19995"
+			height: 1.17d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			id: "4AC3AF9DFD962AC2"
+			height: 1.17d
+			image: "minecraft:block/iron_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			id: "6344319C8322B889"
+			height: 1.17d
+			image: "minecraft:block/deepslate_coal_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "46F1D628545CFE5D"
+			height: 1.17d
+			image: "minecraft:block/deepslate_gold_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			id: "1806C9461E13A3E5"
+			height: 1.17d
+			image: "minecraft:block/iron_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			id: "21000655FBEB3F99"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			id: "7CF996FC4FBED63B"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			id: "35840E9F8BCE216C"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			id: "18E1BF675E4411E8"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			id: "48C744A9E4EEEBAD"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "1EDCED140CFC96C1"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			id: "46786A7E4D4FDF2B"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			id: "60010A23CF1FE3E2"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			id: "00713CF439BF1072"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			id: "6AC56862FDD3ACAE"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			id: "7152A1DE0DD538F1"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/stonecutter_0_1"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			id: "3542D662BFB90CF8"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/stonecutter_1_1"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			id: "6C4711942DEDE876"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/stonecutter_2_1"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			id: "0165238D5EE0B61E"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/stonecutter_0_0"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			id: "768C5B8F52A55969"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/stonecutter_1_0"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			id: "785BF72C9EE6198D"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/stonecutter_2_0"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			id: "76EB4C831B8789DA"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_0_2"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			id: "0B64C3CDF9B56625"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_1_2"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			id: "2D79FB6B44A1B888"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_2_2"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			id: "672BC6F12434A85F"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_0_1"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			id: "78BAA38A222F889F"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_1_1"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 9.5d
+		}
+		{
+			id: "1A6C639E781FF493"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_2_1"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			id: "110923ADA2416167"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_0_0"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			id: "12A4A30DB383DCEA"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_1_0"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			id: "480D2312CBBA1348"
+			height: 1.17d
+			image: "tetra:block/forged_schematic/extractor_2_0"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			id: "181C42E249AAD8DF"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			id: "68311CAFF78C512A"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			id: "6380FC82CE194708"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			id: "0DDF629CE9BB0FB4"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			id: "7E0D6A6457DB4664"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			id: "7FA3241985059261"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			id: "02BEB2FBAC555D1F"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			id: "71FC0F85AA153B30"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			id: "4EF08CB1B585093A"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			id: "2E1979C9CC4F28C4"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 7.5d
+		}
+		{
+			id: "1DE1E4C218DBF709"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			id: "18A851DD6F7D5939"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			id: "2D9CFE36F7DB0381"
+			height: 1.17d
+			image: "tetra:block/forged_hammer/hammer_base_socket"
+			order: 1
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			id: "60DE1F7772AEC577"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			id: "7595B5F4E8056F79"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			id: "67407CE51594626C"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 8.5d
+		}
+		{
+			id: "60BB23E7D9669C6F"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 9.5d
+		}
+		{
+			id: "6AB01982AC9DFD1E"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 10.5d
+		}
+		{
+			id: "263517546F6B3270"
+			height: 1.17d
+			image: "tetra:block/forged_vent1"
+			rotation: 180.0d
+			width: 1.17d
+			x: -3.0d
+			y: 8.5d
+		}
+		{
+			id: "7983B3DB83ED509B"
+			height: 1.17d
+			image: "tetra:block/forged_vent2"
+			rotation: 180.0d
+			width: 1.17d
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			id: "7B246802E4FD6698"
+			height: 1.17d
+			image: "tetra:block/forged_vent2"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			id: "38135F6C8A7F6FF9"
+			height: 1.17d
+			image: "tetra:block/forged_vent1"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			id: "1D81F2182BCB4BFE"
+			height: 1.17d
+			image: "tetra:block/extractor_pipe_powered"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			id: "1376548337456FA3"
+			height: 1.17d
+			image: "tetra:block/hammer_head_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.113d
+			y: 8.7d
+		}
+		{
+			id: "7246E599F0953724"
+			height: 1.17d
+			image: "tetra:block/cell_top_charged"
+			order: 1
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.334d
+			y: 8.834d
+		}
+		{
+			id: "7225D51F0B9C2FF7"
+			height: 1.17d
+			image: "tetra:block/forged_bench_top"
+			rotation: 90.0d
+			width: 1.17d
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			id: "6F4C7DEC1EC478A3"
+			height: 1.17d
+			image: "tetra:block/forged_wall"
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			id: "2EB6FE07EB842A2E"
+			height: 1.17d
+			image: "tetra:block/forged_wall_2"
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			id: "6A7ECA89CD5A26C3"
+			height: 1.17d
+			image: "tetra:block/forged_wall_3"
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 6.5d
+		}
+		{
+			id: "0ACEFDF44FA78AB1"
+			height: 1.17d
+			image: "tetra:block/forged_wall"
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			id: "58BBE73A41F66E87"
+			height: 1.17d
+			image: "tetra:block/forged_wall"
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			id: "54C0BF9C8A281126"
+			height: 1.17d
+			image: "tetra:block/forged_wall_2"
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			id: "63DD15147477B6B0"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			id: "0865E1FB9B370650"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			id: "2E4609409E580226"
+			height: 1.17d
+			image: "tetra:block/forged_wall_2"
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			id: "1431F9592FCB859A"
+			height: 1.17d
+			image: "tetra:block/forged_wall_3"
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 8.5d
+		}
+		{
+			id: "42EC09F4C9A1E27A"
+			height: 1.17d
+			image: "tetra:block/forged_wall_3"
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 9.5d
+		}
+		{
+			id: "7565AAB11FDE73F9"
+			height: 1.17d
+			image: "tetra:block/forged_wall"
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 9.5d
+		}
+		{
+			id: "2349003FD803D924"
+			height: 1.17d
+			image: "tetra:block/forged_wall"
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 8.5d
+		}
+		{
+			id: "625047C5D29E169A"
+			height: 1.17d
+			image: "tetra:block/forged_wall"
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			id: "748790BB10237CE3"
+			height: 1.17d
+			image: "tetra:block/forged_wall"
+			rotation: 90.0d
+			width: 1.17d
+			x: 8.0d
+			y: 8.5d
+		}
+		{
+			id: "5CA5638435233159"
+			height: 1.17d
+			image: "tetra:block/forged_wall_3"
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			id: "34E647D58FFB1062"
+			height: 1.17d
+			image: "tetra:block/forged_wall_3"
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 9.5d
+		}
+		{
+			id: "7C10EBEDD6E53A50"
+			height: 1.17d
+			image: "tetra:block/forged_wall_2"
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			id: "53BA43EDF5923B60"
+			height: 1.17d
+			image: "tetra:block/forged_wall_2"
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 8.5d
+		}
+		{
+			id: "250D988661DB9A43"
+			height: 1.17d
+			image: "tetra:block/forged_wall_2"
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 10.5d
+		}
+		{
+			id: "58D54C9CCA1B3132"
+			height: 1.17d
+			image: "tetra:block/forged_wall_2"
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			id: "59FF30C9A47F5F47"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 10.5d
+		}
+		{
+			id: "78EBB95992F839E8"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			id: "5EF9784A4B968353"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 8.5d
+		}
+		{
+			id: "5AA01BD1C0E1C499"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 7.5d
+		}
+		{
+			id: "2A3A729D7B8EBB52"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 6.5d
+		}
+		{
+			id: "572BCB2CDA54D290"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 5.5d
+		}
+		{
+			id: "176A2CE5FB3F3256"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			id: "7AA4E961A719D826"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			id: "7F4E71C92A39F8F7"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			id: "2D412382C361B067"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			id: "58F67B92EA17F856"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			id: "4CD63DD9CA4D4978"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			id: "2C044F790B5EC4F1"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			id: "649972EC691C53EC"
+			height: 1.17d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			id: "6D574EA976515E74"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			id: "097F65CC3943697A"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			id: "42B820BE8A9D026F"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 7.5d
+		}
+		{
+			id: "0BB82A1276AB0963"
+			height: 1.17d
+			image: "minecraft:block/deepslate_diamond_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			id: "53FB08E821E80E82"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 7.5d
+		}
+		{
+			id: "6E6B2F55AE445286"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			id: "422EA76BFC7E8336"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 5.5d
+		}
+		{
+			id: "4FCC23FE3E869730"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			id: "43568947C3D60C6D"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 6.5d
+		}
+		{
+			id: "27C46A5D337E439E"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			id: "3C2262FFD10ED7B0"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 10.5d
+		}
+		{
+			id: "7129829C21FD8DE3"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 10.5d
+		}
+		{
+			id: "556608C479D18200"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 9.5d
+		}
+		{
+			id: "166CB2B615202006"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 8.5d
+		}
+		{
+			id: "2040B54EBA4C302F"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 7.5d
+		}
+		{
+			id: "5C13C785AE1058C7"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 6.5d
+		}
+		{
+			id: "23541CB4B9C0BA85"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 5.5d
+		}
+		{
+			id: "7CA4EB87131C75FC"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 5.5d
+		}
+		{
+			id: "23569A755762D5F5"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			id: "0A1F7C010DCD7879"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			id: "0D60D8B1766FEAD1"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 8.5d
+		}
+		{
+			id: "5FA4E03557CD48C9"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			id: "69783FD72CEF0113"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 10.5d
+		}
+		{
+			id: "7B36CA21A10A6BA2"
+			height: 1.17d
+			image: "minecraft:block/deepslate_diamond_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 8.5d
+		}
+		{
+			id: "09A0EE890EBDEF96"
+			height: 1.17d
+			image: "minecraft:block/deepslate_diamond_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 9.5d
+		}
+		{
+			id: "752D81AD32C28860"
+			height: 1.17d
+			image: "tetra:block/forged_crate"
+			rotation: 180.0d
+			width: 1.17d
+			x: 8.0d
+			y: 9.5d
+		}
+		{
+			id: "0B9BF0BB540B5C73"
+			height: 1.17d
+			image: "tetra:block/forged_crate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 10.5d
+		}
+		{
+			id: "0518A3756F9B5073"
+			height: 1.17d
+			image: "tetra:block/forged_crate"
+			rotation: -90.0d
+			width: 1.17d
+			x: 9.0d
+			y: 9.5d
+		}
+		{
+			id: "4D61C5444D0CF536"
+			height: 1.17d
+			image: "tetra:block/forged_crate"
+			rotation: 90.0d
+			width: 1.17d
+			x: 9.0d
+			y: 10.5d
+		}
+		{
+			id: "6009D3D6C44843C5"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: -4.0d
+			y: 11.5d
+		}
+		{
+			id: "1F2FD0E3E08A87C1"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			id: "4F67891D1D497E92"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: -2.0d
+			y: 11.5d
+		}
+		{
+			id: "037821F9C4F6E794"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 11.5d
+		}
+		{
+			id: "08C3634CC9FA570D"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			id: "3D8D66893E065E44"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 1.0d
+			y: 11.5d
+		}
+		{
+			id: "7849861A3D228AD5"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 90.0d
+			width: 1.17d
+			x: 2.0d
+			y: 11.5d
+		}
+		{
+			id: "106892CA5D45C45B"
+			height: 1.17d
+			image: "tetra:block/forged_pillar_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			id: "0B7FF4519EF68858"
+			height: 1.17d
+			image: "tetra:block/forged_container/forged_container_front"
+			order: 1
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.9d
+			y: 10.9d
+		}
+		{
+			id: "43B6F87DB26FD575"
+			height: 1.17d
+			image: "tetra:block/forged_container/forged_container_lid_front"
+			order: 1
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.9d
+			y: 10.75d
+		}
+		{
+			id: "2F8AE369C4EADB11"
+			height: 1.17d
+			image: "tetra:block/extractor_pipe"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 12.5d
+		}
+		{
+			id: "6FDF5F149E1E75BA"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 13.5d
+		}
+		{
+			id: "6EFA22DFD0377590"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 13.5d
+		}
+		{
+			id: "2B955F73370A10F3"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			id: "22379FD04686AEC1"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 13.5d
+		}
+		{
+			id: "5DC5E4DD7F8C759F"
+			height: 1.17d
+			image: "minecraft:block/deepslate_redstone_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			id: "33B3E184ED729CB0"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			id: "7585091DF00838ED"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 13.5d
+		}
+		{
+			id: "749EF952EFB72471"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			id: "2F6A7E6B3ABC6C57"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 13.5d
+		}
+		{
+			id: "7D94344BE82B147F"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 13.5d
+		}
+		{
+			id: "787754256D972BF9"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 13.5d
+		}
+		{
+			id: "68AA9596FEF35548"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 13.5d
+		}
+		{
+			id: "2CD1084585CB38CF"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 13.5d
+		}
+		{
+			id: "79E9E46F00D21610"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			id: "258C0C981FE128A6"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 12.5d
+		}
+		{
+			id: "78AE81E030D8F736"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 12.5d
+		}
+		{
+			id: "14D20E82328B93AB"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			id: "75CF0E4A8B7444F4"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 12.5d
+		}
+		{
+			id: "6AFE64C1605C273D"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			id: "1E1E2A66F78CDAC0"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 12.5d
+		}
+		{
+			id: "5B83814901F81638"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			id: "71A66435EA7BC6E9"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 12.5d
+		}
+		{
+			id: "5C2B2267157689B0"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 12.5d
+		}
+		{
+			id: "144A41C3B6003382"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 12.5d
+		}
+		{
+			id: "57A327A006DACFFB"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 12.5d
+		}
+		{
+			id: "259DB4103086B299"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 12.5d
+		}
+		{
+			id: "40ADE111F987E68A"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 12.5d
+		}
+		{
+			id: "75214509740FE59E"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 12.5d
+		}
+		{
+			id: "70ED8E1DC8C24115"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 12.5d
+		}
+		{
+			id: "38B576CAA33ABF91"
+			height: 1.17d
+			image: "tetra:block/seeping_bedrock_active"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 14.5d
+		}
+		{
+			id: "3CACAA7665906E95"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 15.5d
+		}
+		{
+			id: "0D462C50BE6D6742"
+			height: 1.17d
+			image: "tetra:block/seeping_bedrock_inactive"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 15.5d
+		}
+		{
+			id: "76976C2392ADEE2F"
+			height: 1.17d
+			image: "tetra:block/seeping_bedrock_active"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 16.5d
+		}
+		{
+			id: "67DE897788974C13"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 16.5d
+		}
+		{
+			id: "232E70086D5C3478"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 16.5d
+		}
+		{
+			id: "79AE2DDA0B47B95E"
+			height: 1.17d
+			image: "tetra:block/seeping_bedrock_inactive"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			id: "4D0D7B8A0C3CF933"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 15.5d
+		}
+		{
+			id: "57511C5EF0A07054"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 16.5d
+		}
+		{
+			id: "6D9F819B7675F3B9"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 14.5d
+		}
+		{
+			id: "1269CA1612340660"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			id: "1795C4A88B223ADD"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 16.5d
+		}
+		{
+			id: "40F199448C2B8924"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 16.5d
+		}
+		{
+			id: "35CD27F5611D4AD7"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 16.5d
+		}
+		{
+			id: "18D368606C6C5CA2"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 15.5d
+		}
+		{
+			id: "233FB0851611150E"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 14.5d
+		}
+		{
+			id: "28DB9CE255674B86"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 15.5d
+		}
+		{
+			id: "595CA63E4B056361"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 16.5d
+		}
+		{
+			id: "475151399998AD2B"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 16.5d
+		}
+		{
+			id: "5CBDAAD443176223"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 16.5d
+		}
+		{
+			id: "0E51E4705C8FC805"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 16.5d
+		}
+		{
+			id: "4BC67183BE359A20"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 16.5d
+		}
+		{
+			id: "79312502607378A2"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 16.5d
+		}
+		{
+			id: "460C5025B8E42E67"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 16.5d
+		}
+		{
+			id: "08616227274B06D8"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 15.5d
+		}
+		{
+			id: "041A5EFE8BD199D1"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 15.5d
+		}
+		{
+			id: "215B3069DA3248BF"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 14.5d
+		}
+		{
+			id: "115A9B13B1DD9B50"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 15.5d
+		}
+		{
+			id: "29F79F5AA7E891FE"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 14.5d
+		}
+		{
+			id: "602CF09C44768C13"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 14.5d
+		}
+		{
+			id: "2411099C3AE0DF27"
+			height: 1.17d
+			image: "tetra:block/extractor_pipe_powered"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 12.5d
+		}
+		{
+			id: "313397AD62476C20"
+			height: 1.17d
+			image: "tetra:block/extractor_pipe_powered"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 13.5d
+		}
+		{
+			id: "54B1BFF63F4FFE39"
+			height: 1.17d
+			image: "tetra:block/extractor_pipe_powered"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 13.5d
+		}
+		{
+			id: "775C6076930976C9"
+			height: 1.17d
+			image: "tetra:block/extractor_pipe_powered"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 14.5d
+		}
+		{
+			id: "7A2C343CADF0FFBE"
+			height: 1.17d
+			image: "tetra:block/extractor_pipe_powered"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 15.5d
+		}
+		{
+			id: "64A8822DDA301C9C"
+			height: 1.17d
+			image: "minecraft:block/lava_still"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 14.5d
+		}
+		{
+			id: "17E32A5516C5734E"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 15.5d
+		}
+		{
+			id: "418BB7067496DC81"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 15.5d
+		}
+		{
+			id: "291370BF0FDF9F83"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 15.5d
+		}
+		{
+			id: "538EC460B7716061"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 14.5d
+		}
+		{
+			id: "2F48383B9F0D1910"
+			height: 1.17d
+			image: "minecraft:block/deepslate_diamond_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 15.5d
+		}
+		{
+			id: "6941A10F9FF49EBD"
+			height: 1.17d
+			image: "minecraft:block/deepslate_diamond_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 14.5d
+		}
+		{
+			id: "78CB8D4BCF5328BF"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 14.5d
+		}
+		{
+			id: "3421BBD7E4C48097"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 15.5d
+		}
+		{
+			id: "1CF2C0A42929A83B"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 15.5d
+		}
+		{
+			id: "7AEE3F2231AAB649"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 14.5d
+		}
+		{
+			id: "5643873F61E6380A"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 14.5d
+		}
+		{
+			id: "7D4D163DA6DE5F3E"
+			height: 1.17d
+			image: "minecraft:block/deepslate_redstone_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			id: "1192925EA131156F"
+			height: 1.17d
+			image: "minecraft:block/deepslate_redstone_ore"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 14.5d
+		}
+		{
+			id: "01499B4E20058F36"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 10.5d
+		}
+		{
+			id: "7EF3FE640655D299"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 10.5d
+		}
+		{
+			id: "48BEA782492F3626"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 11.5d
+		}
+		{
+			id: "6299900446208418"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 11.5d
+		}
+		{
+			id: "02B04AA8F4CE7F81"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 11.5d
+		}
+		{
+			id: "1A85DCB0DE1065ED"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 11.5d
+		}
+		{
+			id: "6C3A1814FBD81257"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 11.5d
+		}
+		{
+			id: "7B5DF7ADF6E4F262"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 11.5d
+		}
+		{
+			id: "793BCB25D432C0C6"
+			height: 1.17d
+			image: "tetra:block/forged_platform_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 11.5d
+		}
+		{
+			id: "05038EF0753FB087"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 11.5d
+		}
+		{
+			id: "6C400E716D5462CF"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 11.5d
+		}
+		{
+			id: "05D12DF47CC56901"
+			height: 1.17d
+			image: "minecraft:block/lava_still"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 14.5d
+		}
+		{
+			id: "25A2AB6E000041D4"
+			height: 1.17d
+			image: "minecraft:block/lava_still"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 15.5d
+		}
+		{
+			id: "7598BB5AF3D75F98"
+			height: 1.17d
+			image: "minecraft:block/lava_still"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			id: "00617F7CEEEA83AE"
+			height: 1.17d
+			image: "minecraft:block/lava_still"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 14.5d
+		}
+		{
+			id: "601923515A592F77"
+			height: 1.17d
+			image: "minecraft:block/lava_still"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			id: "5492F3C1A28F75C5"
+			height: 1.17d
+			image: "tetra:block/seeping_bedrock_inactive"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 16.5d
+		}
+		{
+			id: "58E9E2CB4A184D87"
+			height: 1.17d
+			image: "tetra:block/forged_crate"
+			order: 2
+			rotation: -90.0d
+			width: 1.17d
+			x: -2.0d
+			y: 10.5d
+		}
+		{
+			id: "3D4219DF8994E95B"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			id: "6F938BD9FE6E7B20"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			id: "3B503DDD4F833974"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			id: "72960E602F0F2F07"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			id: "3CEC1482F53D5201"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			id: "1F74DFA5A5DD8F32"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			id: "5050B79E3A41B863"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			id: "671B0E38A77ADEC5"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			id: "0F788AAFB500B27A"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			id: "4DA8B0DA1C940AD0"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			id: "4AB87F9FC2A6097A"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			id: "258B6CDA0122F9DC"
+			height: 1.17d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: -2.5d
+		}
+		{
+			id: "6B44E0A9A3BB0D21"
+			height: 1.17d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			id: "74C9B12608CCE9C2"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			id: "6122C4829CC9A7D0"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			id: "0CFA8662C29F4A61"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			id: "44606A64D1CDAAC9"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			id: "529D6AD1DDB3A288"
+			height: 1.0d
+			image: "eclipticseasons:block/snowy_tall_grass_top"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			id: "0D579081F0D8C5FF"
+			height: 1.17d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			id: "68D537B9FA0885B9"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			id: "2B3F5E039E84D221"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			id: "63456901F7FCDDAD"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			id: "1927A8E8DAB226D5"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			id: "28955CF4AAE8412E"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			id: "24B1645CD397C86F"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 6.5d
+		}
+		{
+			id: "680297D0B6904DA2"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 7.5d
+		}
+		{
+			id: "734D0B68283821BC"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 8.5d
+		}
+		{
+			id: "7C1D774DE10F3671"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 9.5d
+		}
+		{
+			id: "556838F45E265709"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 10.5d
+		}
+		{
+			id: "1EB9F64186CAED1B"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 11.5d
+		}
+		{
+			id: "1785195C7F5E0985"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 12.5d
+		}
+		{
+			id: "0AD4F75EAF4E2FEB"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 13.5d
+		}
+		{
+			id: "220C19F4BCBCA4B6"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 14.5d
+		}
+		{
+			id: "1EB66B5923EAE8D2"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			id: "026A3645F29BFE90"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			id: "057C67E2A2681AC6"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			id: "2858E853DA2A4C66"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			id: "2FE2F4023A3D06D8"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			id: "793456D87F00F13C"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			id: "76B78C3B6E4AA667"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			id: "20289006DEA02513"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 6.5d
+		}
+		{
+			id: "51786C57102C525F"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			id: "1EFA74A87DD384A6"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 8.5d
+		}
+		{
+			id: "036EDCF4A078FDF9"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 9.5d
+		}
+		{
+			id: "1E6273D2237B31E2"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 10.5d
+		}
+		{
+			id: "17552F9CF5B64DC1"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 11.5d
+		}
+		{
+			id: "3DC0F694F9A05506"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 12.5d
+		}
+		{
+			id: "7C91DB44C6FDD817"
+			height: 1.17d
+			image: "minecraft:block/deepslate"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 13.5d
+		}
+		{
+			id: "4131858E2721D699"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			id: "144CFA7B2AB0695D"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			id: "42C781597229722C"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			id: "62D971EC82548C74"
+			height: 1.17d
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			id: "6D0CB791997D8122"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 14.5d
+		}
+		{
+			id: "6FFE10A4AA0E8B90"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 15.5d
+		}
+		{
+			id: "345DD5D689689FC2"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 16.5d
+		}
+		{
+			id: "73050E258B3C3A58"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 15.5d
+		}
+		{
+			id: "15E8E92AF1AABC28"
+			height: 1.17d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 16.5d
+		}
+		{
+			id: "2BB23E13E3A2E31D"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			id: "1453421891A148CB"
+			height: 1.17d
+			image: "minecraft:block/grass_block_snow"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			id: "30422B1019AB1EF6"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			id: "7F394A88AE9BEA79"
+			height: 1.17d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: -1.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"48DABAA5BA34BE62"
+				"54C4F4CBC1B3E14B"
+			]
+			dependency_requirement: "one_started"
+			id: "75C7395A84B2E478"
+			rewards: [
+				{
+					count: 4
+					id: "38EAF3656B644B56"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ advancement: "tetra:upgrades/hammer_2", criterion: "", id: "47E4C1E5FD157B6A", type: "advancement" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"31578474F05E7255"
+			]
+			id: "3821026AD7352739"
+			rewards: [
+				{
+					count: 4
+					id: "1053679CA5D8E3CA"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{ advancement: "tetra:upgrades/workbench", criterion: "", id: "434991F6270078B1", type: "advancement" }
+			]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"54C4F4CBC1B3E14B"
+				"75C7395A84B2E478"
+			]
+			dependency_requirement: "one_completed"
+			id: "0BAA9261B098316D"
+			rewards: [
+				{
+					count: 4
+					id: "1F6D3F6D8877E68A"
+					item: { count: 1, id: "minecraft:rabbit_hide" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ advancement: "tetra:upgrades/hammer_3", criterion: "", id: "72FE65B4F2183317", type: "advancement" }
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"01FC78875A324DE3"
+			]
+			id: "72908B9592992F33"
+			rewards: [
+				{ id: "548FEB5152692E76", type: "xp", xp: 100 }
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{ advancement: "tetra:spelunking/ancient_ruins", criterion: "", id: "171E19D26C841195", type: "advancement" }
+			]
+			x: 3.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"72908B9592992F33"
+			]
+			icon: { id: "tetra:forged_platform" }
+			id: "0941D2A2970EB5D1"
+			tasks: [
+				{ id: "1DBB3EAE23C5E5CB", type: "checkmark" }
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"72908B9592992F33"
+				"7D85F4D95B6CC9FD"
+			]
+			icon: { id: "tetra:forged_workbench" }
+			id: "27BFF02187AC557B"
+			rewards: [
+				{ id: "17D5677520AFB799", type: "xp", xp: 1000 }
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					icon: { id: "tetra:hammer_base" }
+					id: "32D5A9C9E4E992E8"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:hammer_base"
+					type: "observation"
+				}
+				{
+					icon: { id: "tetra:forged_workbench" }
+					id: "264A131323275452"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:forged_workbench"
+					type: "observation"
+				}
+			]
+			x: 3.75d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"5C346892D97CDD03"
+				"1E0BB246F04014C3"
+			]
+			dependency_requirement: "one_completed"
+			id: "692DB8953E05EAE5"
+			optional: true
+			shape: "square"
+			tasks: [
+				{ advancement: "tetra:upgrades/hammer_5", criterion: "", id: "01A6FA2B7630C275", type: "advancement" }
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"56758B34C00AEFF3"
+			]
+			id: "01D8FB94D56BB2E2"
+			tasks: [
+				{
+					id: "1B52F4DF65C456E2"
+					item: { count: 1, id: "tetra:planar_stabilizer" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"72908B9592992F33"
+			]
+			icon: { id: "tetra:forged_container" }
+			id: "5E3FECE8A3CF0983"
+			tasks: [
+				{
+					icon: { id: "tetra:forged_container" }
+					id: "43D2F55666F28441"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:forged_container"
+					type: "observation"
+				}
+			]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5C346892D97CDD03"
+				"692DB8953E05EAE5"
+				"1E0BB246F04014C3"
+			]
+			dependency_requirement: "one_completed"
+			id: "3A31CFC2ECFA2682"
+			rewards: [
+				{ id: "51B6E985AE16583D", type: "xp_levels", xp_levels: 5 }
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{ advancement: "tetra:upgrades/hammer_6", criterion: "", id: "381E1CC339B1997A", type: "advancement" }
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"54C4F4CBC1B3E14B"
+			]
+			id: "31578474F05E7255"
+			rewards: [
+				{
+					id: "4B19E52EC1E6EC90"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1635D32BF6CDB1B8"
+					item: { count: 1, id: "tetra:holo" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"27BFF02187AC557B"
+			]
+			icon: { id: "tetra:seeping_bedrock" }
+			id: "0D47AFE8234E04C6"
+			optional: true
+			tasks: [
+				{
+					icon: { id: "tetra:extractor_pipe" }
+					id: "6811C22CA43A795C"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:extractor_pipe"
+					type: "observation"
+				}
+				{
+					icon: { id: "tetra:core_extractor" }
+					id: "27AA89DE997830B3"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:core_extractor"
+					type: "observation"
+				}
+				{
+					icon: { id: "tetra:transfer_unit" }
+					id: "739BFEB155E4895E"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:transfer_unit"
+					type: "observation"
+				}
+			]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"56758B34C00AEFF3"
+			]
+			dependency_requirement: "one_completed"
+			id: "7D85F4D95B6CC9FD"
+			rewards: [
+				{
+					id: "2D6331C9515FDB39"
+					item: { count: 1, id: "tetra:thermal_cell" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "12374E522C8E74EB"
+					item: { count: 1, id: "tetra:thermal_cell" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"72908B9592992F33"
+			]
+			dependency_requirement: "one_completed"
+			id: "3629F1DBEEFAF2FF"
+			rewards: [
+				{
+					count: 8
+					id: "47AEAE9033BB0521"
+					item: { count: 1, id: "tetra:metal_scrap" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72F79831CE4BD424"
+					item: { count: 1, id: "tetra:metal_scrap" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3821026AD7352739"
+			]
+			id: "1AF1B7498D6B8705"
+			rewards: [
+				{ exclude_from_claim_all: true, id: "2A99FD290702E6C9", table_id: 2077532568744688732L, type: "random" }
+			]
+			tasks: [
+				{
+					id: "35E66C31CB7BC45B"
+					item: { count: 1, id: "tetra:geode" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"3A31CFC2ECFA2682"
+			]
+			icon: { id: "minecraft:nether_star" }
+			id: "1AA8B7F6B283121A"
+			optional: true
+			rewards: [
+				{
+					id: "6F021D02BD1F0BC4"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{ id: "67CA9F03C6B83A4B", type: "checkmark" }
+			]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"54C4F4CBC1B3E14B"
+				"75C7395A84B2E478"
+				"0BAA9261B098316D"
+			]
+			dependency_requirement: "one_completed"
+			id: "1E0BB246F04014C3"
+			rewards: [
+				{
+					count: 4
+					id: "5996F27088E17FF9"
+					item: { count: 1, id: "minecraft:twisting_vines" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{ advancement: "tetra:upgrades/hammer_4", criterion: "", id: "25ADD591E90B355A", type: "advancement" }
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1E0BB246F04014C3"
+				"0BAA9261B098316D"
+				"1CB33EA048068637"
+				"54C4F4CBC1B3E14B"
+				"75C7395A84B2E478"
+			]
+			dependency_requirement: "one_completed"
+			icon: { id: "tetra:forged_wall" }
+			id: "01FC78875A324DE3"
+			tasks: [
+				{ id: "42795E7AEF7135C5", type: "checkmark" }
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"72908B9592992F33"
+			]
+			hide_dependency_lines: true
+			icon: { id: "tetra:forged_crate" }
+			id: "56758B34C00AEFF3"
+			tasks: [
+				{
+					icon: { id: "tetra:forged_crate" }
+					id: "35F56781AD91C6CE"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:forged_crate"
+					type: "observation"
+				}
+			]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"27BFF02187AC557B"
+			]
+			id: "332D5E0455DC61E7"
+			optional: true
+			tasks: [
+				{ advancement: "tetra:spelunking/hammer_jam", criterion: "", id: "4D8444477A6DFD69", type: "advancement" }
+			]
+			x: 3.75d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"3629F1DBEEFAF2FF"
+			]
+			id: "7861A70169C19A1A"
+			rewards: [
+				{
+					count: 32
+					id: "76A1B85AA9CB057B"
+					item: { count: 1, id: "tetra:metal_scrap" }
+					type: "item"
+				}
+				{ id: "7986BEBCAF311885", type: "xp_levels", xp_levels: 5 }
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "172F2C142B0D0166"
+					item: {
+						components: { "ftbquests:missing_item": "art_of_forging:forged_steel_ingot" }
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			x: 7.75d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"01D8FB94D56BB2E2"
+			]
+			icon: { id: "minecraft:enchanted_book" }
+			id: "3C21C65039C98D92"
+			tasks: [
+				{ id: "1A25B9CA82C37B0A", type: "checkmark" }
+			]
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"3821026AD7352739"
+			]
+			id: "48056E10DEC79964"
+			shape: "rsquare"
+			tasks: [
+				{ advancement: "tetra:upgrades/sword_upgrade", criterion: "", id: "400A0D104F00AC5E", type: "advancement" }
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3821026AD7352739"
+			]
+			id: "49F8C50AE9B68585"
+			rewards: [
+				{
+					count: 4
+					id: "0B6FC779E66C6F30"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "73910FEC80C8262F"
+					item: { count: 1, id: "tetra:rack" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"3821026AD7352739"
+			]
+			icon: { id: "minecraft:shield" }
+			id: "03664386DA7FE6DC"
+			shape: "rsquare"
+			tasks: [
+				{ advancement: "tetra:upgrades/shield_upgrade", criterion: "", id: "3A5F987B65784F7E", type: "advancement" }
+				{
+					id: "2ADEC2908A50664E"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3821026AD7352739"
+			]
+			id: "3F5E3041FB441163"
+			shape: "rsquare"
+			tasks: [
+				{ advancement: "tetra:upgrades/bow_upgrade", criterion: "", id: "3A7423891F718E34", type: "advancement" }
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3821026AD7352739"
+			]
+			icon: { id: "minecraft:iron_pickaxe" }
+			id: "055C7F9D1D6A56BE"
+			min_required_tasks: 1
+			shape: "rsquare"
+			tasks: [
+				{ advancement: "tetra:upgrades/tool_upgrade", criterion: "", id: "2DC8A805BE45D83D", type: "advancement" }
+			]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3821026AD7352739"
+			]
+			icon: { id: "minecraft:iron_shovel" }
+			id: "6DEC3C0546CBC51E"
+			shape: "rsquare"
+			tasks: [
+				{
+					icon: { id: "minecraft:iron_shovel" }
+					id: "0526A1671CD836FA"
+					item: {
+						components: { "ftbfiltersystem:filter": "item_tag(c:tools/shovels)" }
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3821026AD7352739"
+			]
+			id: "6B19B1391FB0509C"
+			shape: "rsquare"
+			tasks: [
+				{ advancement: "tetra:upgrades/toolbelt", criterion: "", id: "4E98F97A2AB60256", type: "advancement" }
+				{
+					id: "73A5C8481EE6B759"
+					item: { count: 1, id: "tetra:modular_toolbelt" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			icon: { id: "tetra:modular_double" }
+			id: "48DABAA5BA34BE62"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ id: "6B9A4AE3FD428E57", type: "checkmark" }
+			]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"48DABAA5BA34BE62"
+			]
+			dependency_requirement: "one_started"
+			icon: { id: "tetra:modular_double" }
+			id: "54C4F4CBC1B3E14B"
+			rewards: [
+				{
+					count: 8
+					id: "289FFC4695B2B9B0"
+					item: { count: 1, id: "minecraft:vine" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					advancement: "tetra:upgrades/root"
+					criterion: ""
+					icon: { id: "tetra:modular_double" }
+					id: "37F1B2D2CD236322"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"56758B34C00AEFF3"
+			]
+			id: "4DC31D255E397C21"
+			tasks: [
+				{
+					id: "0CF014704163E18E"
+					item: { count: 1, id: "tetra:combustion_chamber" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"56758B34C00AEFF3"
+			]
+			id: "359BA6C41D42AB08"
+			tasks: [
+				{
+					id: "536709DF718FA996"
+					item: { count: 1, id: "tetra:vent_plate" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"56758B34C00AEFF3"
+			]
+			id: "5F969B33C6F74C4D"
+			tasks: [
+				{
+					id: "6F36D52F15473443"
+					item: { count: 1, id: "tetra:lubricant_dispenser" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"27BFF02187AC557B"
+			]
+			id: "5C346892D97CDD03"
+			tasks: [
+				{
+					id: "196004EBBC84A6D4"
+					item: { count: 1, id: "tetra:forged_workbench" }
+					type: "item"
+				}
+				{
+					id: "3B2BD590821E77B5"
+					item: { count: 1, id: "tetra:hammer_base" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"48DABAA5BA34BE62"
+			]
+			icon: { id: "minecraft:diamond_sword" }
+			id: "764C6E27E31CD698"
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{ id: "330FF678C7C1A533", type: "checkmark" }
+			]
+			x: -2.25d
+			y: -1.5d
+		}
+	]
+}

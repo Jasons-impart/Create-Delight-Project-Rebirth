@@ -1,0 +1,1472 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_schematic"
+	group: "57E934AC8166BC73"
+	hide_quest_details_until_startable: true
+	icon: {
+		components: {
+			"tetra:scroll_data": {
+				key: "gem_expertise"
+				intricate: false
+				material: 0
+				ribbon: "2bffee"
+				glyphs: [ 14, 13, 14, 15 ]
+				effects: [
+					"tetra:gem_expertise"
+				]
+			}
+		}
+		id: "tetra:scroll_rolled"
+	}
+	id: "3210F06665FFA1BC"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "5A514768646B5842"
+			rewards: [
+				{
+					id: "3FA45E62C94F08DE"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6825B37AA1F04371"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "hone/gild_1"
+								intricate: true
+								material: 2
+								ribbon: "c9ae69"
+								glyphs: [ 15, 14, 15, 15 ]
+								schematics: [
+									"tetra:hone/gild_1"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+				{
+					id: "7D674244A08B501D"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "hone/gild_5"
+								intricate: true
+								material: 2
+								ribbon: "f2b313"
+								glyphs: [ 12, 12, 12, 12 ]
+								schematics: [
+									"tetra:hone/gild_1"
+									"tetra:hone/gild_2"
+									"tetra:hone/gild_3"
+									"tetra:hone/gild_4"
+									"tetra:hone/gild_5"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "3EA5B5BF2F118493"
+			rewards: [
+				{
+					id: "39909C158A3140D7"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "03C8D4EF9395DF62"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/sturdy_guard"
+								intricate: false
+								material: 1
+								ribbon: "bcb8b5"
+								glyphs: [ 3, 2, 2, 1 ]
+								schematics: [
+									"tetra:sword/sturdy_guard"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "7C3B7E9AE14D105E"
+			rewards: [
+				{
+					id: "057932CD857C527E"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "583A2E30A7EDFA53"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/throwing_knife"
+								intricate: false
+								material: 1
+								ribbon: "b8ced9"
+								glyphs: [ 4, 1, 0, 5 ]
+								schematics: [
+									"tetra:sword/throwing_knife"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "1BB17365A0FC3BA4"
+			rewards: [
+				{
+					id: "25A4BCC1BC9EC613"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "308C3CDF0DA6A8CA"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/howling"
+								intricate: false
+								material: 1
+								ribbon: "faf396"
+								glyphs: [ 8, 9, 10, 5 ]
+								schematics: [
+									"tetra:sword/howling"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			hide_dependent_lines: true
+			id: "486D272AFE1DBA5A"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{ advancement: "tetra:spelunking/find_scroll", criterion: "", id: "3DD86715A903E524", type: "advancement" }
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "76E09B5E8A82B146"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6D3F652B64DF305E"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "single/head/halberd_head/halberd_head"
+								details: "art_of_forging"
+								intricate: false
+								material: 1
+								ribbon: "444aff"
+								glyphs: [ 8, 1, 4, 5 ]
+								schematics: [
+									"tetra:single/head/halberd_head/halberd_head"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "57188FC7FCD4413E"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5EA1B85087F9AC81"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/key_guard"
+								details: "art_of_forging"
+								intricate: false
+								material: 1
+								ribbon: "fae409"
+								glyphs: [ 0, 1, 9, 4 ]
+								schematics: [
+									"tetra:sword/key_guard"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "27E362E7B0A2C2E1"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0F008EBD4255D92F"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "single/head/mace_head/mace_head"
+								details: "art_of_forging"
+								intricate: false
+								material: 1
+								ribbon: "560060"
+								glyphs: [ 9, 3, 6, 2 ]
+								schematics: [
+									"tetra:single/head/mace_head/mace_head"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "04614503BFA9459C"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5A0C581E8F80967C"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "bow/stave/dreadnought_stave"
+								details: "art_of_forging"
+								intricate: false
+								material: 1
+								ribbon: "f3b31f"
+								glyphs: [ 8, 1, 9, 5 ]
+								schematics: [
+									"tetra:bow/stave/dreadnought_stave"
+									"tetra:bow/stave/dreadnought_cross_stave"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "509AC37B22CAA97D"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1E1460387436E3EB"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/tonal_blade"
+								details: "art_of_forging"
+								intricate: false
+								material: 1
+								ribbon: "daf7a6"
+								glyphs: [ 3, 5, 6, 9 ]
+								schematics: [
+									"tetra:sword/tonal_blade"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "6FDF8AA5CDD805B5"
+			tasks: [
+				{
+					id: "518EAD23A75FD3D0"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "warforge/axe"
+								details: "warforge"
+								intricate: false
+								material: 2
+								ribbon: "b35973"
+								glyphs: [ 5, 10, 8, 9 ]
+								schematics: [
+									"tetra:warforge/axe"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "09757593EF8E7D7A"
+			tasks: [
+				{
+					id: "4C28481D0C7EF9DF"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "warforge/hammer"
+								details: "warforge"
+								intricate: false
+								material: 2
+								ribbon: "3d4299"
+								glyphs: [ 9, 8, 11, 10 ]
+								schematics: [
+									"tetra:warforge/hammer"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "79245504AB8255E5"
+			tasks: [
+				{
+					id: "62AF56E03D0967FE"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "warforge/pickaxe"
+								details: "warforge"
+								intricate: false
+								material: 2
+								ribbon: "508cb3"
+								glyphs: [ 6, 11, 8, 7 ]
+								schematics: [
+									"tetra:warforge/pickaxe"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "30A2A8B3BCA32EBA"
+			tasks: [
+				{
+					id: "3B6247310780BB94"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "warforge/butt"
+								details: "warforge"
+								intricate: false
+								material: 2
+								ribbon: "b33636"
+								glyphs: [ 11, 5, 8, 9 ]
+								schematics: [
+									"tetra:warforge/butt"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "5B1747A82943DE4C"
+			tasks: [
+				{
+					id: "23AC7367DED4A313"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "warforge/claw"
+								details: "warforge"
+								intricate: false
+								material: 2
+								ribbon: "1d262f"
+								glyphs: [ 8, 10, 5, 11 ]
+								schematics: [
+									"tetra:warforge/claw"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "7508EEE289D0B370"
+			tasks: [
+				{
+					id: "5D694116D5DDDB87"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "warforge/hoe"
+								details: "warforge"
+								intricate: false
+								material: 2
+								ribbon: "93b350"
+								glyphs: [ 10, 7, 9, 5 ]
+								schematics: [
+									"tetra:warforge/hoe"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "5C23FF59757F3647"
+			tasks: [
+				{
+					id: "09E96946F77E9FBE"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "warforge/sickle"
+								details: "warforge"
+								intricate: false
+								material: 2
+								ribbon: "d99e4c"
+								glyphs: [ 5, 9, 6, 10 ]
+								schematics: [
+									"tetra:warforge/sickle"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3E31AAF7CCC313C2"
+				"486D272AFE1DBA5A"
+			]
+			id: "52673C55C6CC0045"
+			tasks: [
+				{
+					id: "7E8C34A124C5843C"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "warforge/adze"
+								details: "warforge"
+								intricate: false
+								material: 2
+								ribbon: "8559b3"
+								glyphs: [ 6, 7, 11, 7 ]
+								schematics: [
+									"tetra:warforge/adze"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "6D25C73453D680DC"
+			tasks: [
+				{
+					id: "1532B5CE11F5CA03"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "metal_expertise"
+								intricate: false
+								material: 0
+								ribbon: "ffffff"
+								glyphs: [ 4, 6, 6, 5 ]
+								effects: [
+									"tetra:metal_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "44C7F5AADFBAD796"
+			tasks: [
+				{
+					id: "62EAE47D6FDEBF27"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "gem_expertise"
+								intricate: false
+								material: 0
+								ribbon: "2bffee"
+								glyphs: [ 14, 13, 14, 15 ]
+								effects: [
+									"tetra:gem_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "413F41A2BF752ADD"
+			tasks: [
+				{
+					id: "55743834C514DCF7"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "wood_expertise"
+								intricate: false
+								material: 0
+								ribbon: "bf934b"
+								glyphs: [ 2, 1, 2, 1 ]
+								effects: [
+									"tetra:wood_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "0F86BAAB751A5F34"
+			tasks: [
+				{
+					id: "2B81679DBBEC26F9"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "stone_expertise"
+								intricate: false
+								material: 0
+								ribbon: "9a9a9a"
+								effects: [
+									"tetra:stone_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "51620E8D395C2FFF"
+			tasks: [
+				{
+					id: "2195AFD38C7FF662"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "scale_expertise"
+								intricate: false
+								material: 0
+								ribbon: "75a03e"
+								glyphs: [ 6, 7, 6, 8 ]
+								effects: [
+									"tetra:scale_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "194C3FA7C1238D43"
+			tasks: [
+				{
+					id: "63C70CA1CDDBE107"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "fibre_expertise"
+								intricate: false
+								material: 0
+								ribbon: "a88054"
+								glyphs: [ 5, 10, 11, 4 ]
+								effects: [
+									"tetra:fibre_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "318AF1F14FA9FE57"
+			tasks: [
+				{
+					id: "1A76A2882B295E9A"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "skin_expertise"
+								intricate: false
+								material: 0
+								ribbon: "bf6930"
+								glyphs: [ 0, 1, 1, 1 ]
+								effects: [
+									"tetra:skin_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "16BB0439F8B9FBDB"
+			tasks: [
+				{
+					id: "3FDFC3F781A1D180"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "bone_expertise"
+								intricate: false
+								material: 0
+								ribbon: "fff193"
+								glyphs: [ 12, 14, 12, 14 ]
+								effects: [
+									"tetra:bone_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "4449064935B98B17"
+			tasks: [
+				{
+					id: "07BD6FC004E4470F"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "fabric_expertise"
+								intricate: false
+								material: 0
+								ribbon: "ff3333"
+								glyphs: [ 5, 3, 6, 4 ]
+								effects: [
+									"tetra:fabric_expertise"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"72908B9592992F33"
+			]
+			id: "6B5B949436182B1E"
+			rewards: [
+				{
+					id: "628DF518BA78A2E1"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3612CE076E6BBEB4"
+					item: { count: 1, id: "tetra:extractor_0_2" }
+					type: "item"
+				}
+				{
+					id: "2D4EC83E1EE0CD94"
+					item: { count: 1, id: "tetra:extractor_1_2" }
+					type: "item"
+				}
+				{
+					id: "7CA7A75BB622E1AF"
+					item: { count: 1, id: "tetra:extractor_2_2" }
+					type: "item"
+				}
+				{
+					id: "091A8F1C925ED966"
+					item: { count: 1, id: "tetra:extractor_0_1" }
+					type: "item"
+				}
+				{
+					id: "6877D62E2B159EEB"
+					item: { count: 1, id: "tetra:extractor_1_1" }
+					type: "item"
+				}
+				{
+					id: "1A86F8AC6141C114"
+					item: { count: 1, id: "tetra:extractor_2_1" }
+					type: "item"
+				}
+				{
+					id: "3D96624B97F6CE5E"
+					item: { count: 1, id: "tetra:extractor_0_0" }
+					type: "item"
+				}
+				{
+					id: "46C079F5177FC90A"
+					item: { count: 1, id: "tetra:extractor_1_0" }
+					type: "item"
+				}
+				{
+					id: "2E8AA4F88B7BC34B"
+					item: { count: 1, id: "tetra:extractor_2_0" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"72908B9592992F33"
+			]
+			id: "3F4A3F77501A2DAB"
+			rewards: [
+				{
+					id: "4FF2D1089CC79D6B"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "04B085C98A334205"
+					item: { count: 1, id: "tetra:stonecutter_0_1" }
+					type: "item"
+				}
+				{
+					id: "2F519E215C8DE362"
+					item: { count: 1, id: "tetra:stonecutter_1_1" }
+					type: "item"
+				}
+				{
+					id: "24DCB41D928DB58E"
+					item: { count: 1, id: "tetra:stonecutter_2_1" }
+					type: "item"
+				}
+				{
+					id: "7559814E7BEC2B19"
+					item: { count: 1, id: "tetra:stonecutter_0_0" }
+					type: "item"
+				}
+				{
+					id: "140604E1CD3158DC"
+					item: { count: 1, id: "tetra:stonecutter_1_0" }
+					type: "item"
+				}
+				{
+					id: "7B22A65370BE813A"
+					item: { count: 1, id: "tetra:stonecutter_2_0" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"72908B9592992F33"
+			]
+			id: "79A590B109000F0E"
+			rewards: [
+				{
+					id: "009C68FDFE6E44AD"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1F84C616686C6B17"
+					item: { count: 1, id: "tetra:earthpiercer_0_1" }
+					type: "item"
+				}
+				{
+					id: "0A9C29807FCED9B7"
+					item: { count: 1, id: "tetra:earthpiercer_1_1" }
+					type: "item"
+				}
+				{
+					id: "6DBD5B749E412C3B"
+					item: { count: 1, id: "tetra:earthpiercer_0_0" }
+					type: "item"
+				}
+				{
+					id: "6A07D1F88ECF66B5"
+					item: { count: 1, id: "tetra:earthpiercer_1_0" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "2F8FBD3BEA2C775F"
+			tasks: [
+				{
+					id: "4479EFEA271BF865"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "hammer_efficiency"
+								intricate: false
+								material: 0
+								ribbon: "ff6666"
+								glyphs: [ 6, 7, 6, 11 ]
+								effects: [
+									"tetra:hammer_efficiency"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "7EB20DB1CD5F70BB"
+			tasks: [
+				{
+					id: "5E4F6BC8E20FD329"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "axe_efficiency"
+								intricate: false
+								material: 0
+								ribbon: "66ff66"
+								glyphs: [ 0, 1, 3, 3 ]
+								effects: [
+									"tetra:axe_efficiency"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "45D32249F6EBBFF8"
+			tasks: [
+				{
+					id: "669D2A3FEFB74E20"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "cut_efficiency"
+								intricate: false
+								material: 0
+								ribbon: "6666ff"
+								glyphs: [ 4, 0, 3, 5 ]
+								effects: [
+									"tetra:cut_efficiency"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "3AFBCCCC5A64372E"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7BED76009FEF3E12"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "bow/string/compound_string"
+								details: "art_of_forging"
+								intricate: false
+								material: 1
+								ribbon: "19e588"
+								glyphs: [ 15, 13, 12, 14 ]
+								schematics: [
+									"tetra:bow/string/compound_string"
+									"tetra:crossbow/string/compound_cross_string"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "545751E9842EC54B"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1B7D3A06D03E1D32"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "tetra/rending_scissor_complete"
+								details: "otherworldly"
+								intricate: false
+								material: 2
+								ribbon: "e32182"
+								glyphs: [ 1, 15, 2, 13 ]
+								schematics: [
+									"tetra:sword/scissor_blade_left"
+									"tetra:sword/scissor_blade_right"
+									"tetra:sword/rending_scissor_complete"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "074CC4506D4832EB"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "286EA3BE0421568A"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "tetra/crucible_blade"
+								details: "art_of_forging"
+								intricate: false
+								material: 2
+								ribbon: "ff1e00"
+								glyphs: [ 8, 7, 9, 2 ]
+								schematics: [
+									"tetra:sword/crucible_blade"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"074CC4506D4832EB"
+				"486D272AFE1DBA5A"
+			]
+			id: "1DA6EC12BD524232"
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "66D18B974282348E"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/crucible/architects_crucible_blade"
+								details: "true_crucible"
+								intricate: true
+								material: 2
+								ribbon: "ff0042"
+								glyphs: [ 8, 7, 9, 2 ]
+								schematics: [
+									"tetra:sword/crucible_blade"
+									"tetra:sword/crucible/architects_crucible_blade"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "28B55BF49C3B7D93"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1EE31C5339D82818"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/katana/katana_blade"
+								details: "art_of_forging"
+								intricate: false
+								material: 2
+								ribbon: "dbff10"
+								glyphs: [ 5, 10, 13, 2 ]
+								schematics: [
+									"tetra:sword/katana/katana_blade"
+									"tetra:sword/tsuba_guard"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"28B55BF49C3B7D93"
+				"486D272AFE1DBA5A"
+			]
+			id: "7D80A5762CA8F00E"
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "02C4285B32B451C1"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/katana/murasama_blade"
+								details: "otherworldly"
+								intricate: false
+								material: 2
+								ribbon: "c52323"
+								glyphs: [ 6, 7, 13, 15 ]
+								schematics: [
+									"tetra:sword/katana/murasama_blade"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"28B55BF49C3B7D93"
+				"486D272AFE1DBA5A"
+			]
+			id: "4C48FD7CE4422182"
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "0D2495651D644B12"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "sword/thousand_cold_nights"
+								details: "otherworldly"
+								intricate: true
+								material: 2
+								ribbon: "5c7c80"
+								glyphs: [ 7, 8, 14, 13 ]
+								schematics: [
+									"tetra:sword/katana/murasama_blade"
+									"tetra:sword/thousand_cold_nights"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"486D272AFE1DBA5A"
+			]
+			id: "77D68752D02ACAFE"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "04A4241F2B7B8DDB"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "tetra/flamberge_blade"
+								details: "art_of_forging"
+								intricate: false
+								material: 2
+								ribbon: "ff9612"
+								glyphs: [ 6, 15, 4, 7 ]
+								schematics: [
+									"tetra:sword/flamberge_blade"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"04614503BFA9459C"
+				"486D272AFE1DBA5A"
+			]
+			id: "0268CA57AECC707A"
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "13924ECF520592CD"
+					item: {
+						components: {
+							"tetra:scroll_data": {
+								key: "bow/stave/remembrance_stave"
+								intricate: true
+								material: 1
+								ribbon: "c10000"
+								glyphs: [ 1, 1, 4, 5 ]
+								schematics: [
+									"tetra:bow/stave/remembrance_stave"
+								]
+							}
+						}
+						count: 1
+						id: "tetra:scroll_rolled"
+					}
+					type: "item"
+					match_components: "fuzzy"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,144 @@
+{
+	id: "3C245C81C249772B"
+	loot_crate: {
+		color: 16777215
+		drops: { boss: 0, monster: 0, passive: 0 }
+		string_id: "_"
+	}
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			id: "78F6C6557C837457"
+			item: {
+				components: { "gateways:gateway": "gateways:basic/slime" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "65801946A9C5A075"
+			item: {
+				components: { "gateways:gateway": "gateways:basic/enderman" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "31CF707B913E97A6"
+			item: {
+				components: { "gateways:gateway": "gateways:basic/blaze" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "0C88F9F28577CC9E"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:ghast_trial" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "0CC82F58100FD0B9"
+			item: {
+				components: { "gateways:gateway": "gateways:overworldian_nights" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "3617932D40444CDB"
+			item: {
+				components: { "gateways:gateway": "gateways:emerald_grove" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "5272B4F98775105F"
+			item: {
+				components: { "gateways:gateway": "gateways:endless/blaze" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+		}
+		{
+			id: "22699F698F79C27A"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:ice_dragon" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "66554FA0FF28881F"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:lightning_dragon" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "6D520BEFBC2C5C7B"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:fire_dragon_eyes" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "0CDB6D93F46480EE"
+			item: {
+				components: { "gateways:gateway": "gateways:hellish_fortress" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "0FF55D9642077EB8"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:sweettide_brokenpoint" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "16E6B4AE93505E9B"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:infinite_and_dark_trials" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "5810DF24A7057D6F"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:the_gate_of_eternal_cold" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "123A84DF0862A210"
+			item: {
+				components: { "gateways:gateway": "createdelightcore:piercing_withering_trial" }
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.1f
+		}
+	]
+}
