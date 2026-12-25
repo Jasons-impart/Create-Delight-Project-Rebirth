@@ -1,0 +1,97 @@
+﻿{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:bowl"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "cosmopolitan:classic_ice_cream"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "cosmopolitan:glow_berry_ice_cream"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "cosmopolitan:carrot_ice_cream"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "cosmopolitan:apple_ice_cream"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "minecraft:bowl"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "create_neapolitan_recipe_tweaks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "cosmopolitan:config",
+      "value": "enable_apple_flavor"
+    },
+    {
+      "type": "cosmopolitan:config",
+      "value": "enable_carrot_flavor"
+    },
+    {
+      "type": "cosmopolitan:config",
+      "value": "enable_glow_berry_flavor"
+    }
+  ]
+}

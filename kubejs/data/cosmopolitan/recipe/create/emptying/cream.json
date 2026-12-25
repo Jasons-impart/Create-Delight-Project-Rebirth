@@ -1,0 +1,24 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "cosmopolitan:cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:bowl"
+    },
+    {
+      "type": "fluid_stack",
+      "id": "cosmopolitan:cream",
+      "amount": 250
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

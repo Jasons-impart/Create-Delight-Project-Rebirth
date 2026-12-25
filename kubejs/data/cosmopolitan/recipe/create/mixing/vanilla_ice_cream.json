@@ -1,0 +1,30 @@
+﻿{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "neapolitan:dried_vanilla_pods"
+    },
+    {
+      "tag": "c:ice_cubes"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:milk",
+      "amount": 750
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:vanilla_ice_cream",
+      "amount": 750
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

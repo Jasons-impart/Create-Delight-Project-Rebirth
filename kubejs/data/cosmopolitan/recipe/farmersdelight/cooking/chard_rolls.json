@@ -1,0 +1,25 @@
+﻿{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1,
+  "ingredients": [
+    {
+      "item": "cosmopolitan:chard"
+    },
+    {
+      "item": "cosmopolitan:chard"
+    },
+    {
+      "tag": "farmersdelight:cabbage_roll_ingredients"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "id": "cosmopolitan:chard_rolls"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

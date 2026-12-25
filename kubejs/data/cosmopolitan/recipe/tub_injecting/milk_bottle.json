@@ -1,0 +1,30 @@
+﻿{
+  "type": "cosmopolitan:tub_injecting",
+  "ingredient": {
+    "item": "neapolitan:milk_bottle"
+  },
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "minecraft:milk",
+      "amount": 250
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "neapolitan:milk_bottle"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    }
+  ]
+}
