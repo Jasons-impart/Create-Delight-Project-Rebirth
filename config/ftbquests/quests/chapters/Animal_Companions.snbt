@@ -16,7 +16,7 @@
 			size: 3.0d
 			tasks: [
 				{
-					advancement: "alexsmobsup:alexsmobs/root"
+					advancement: "alexsmobsup:alexsmobsup/root"
 					criterion: ""
 					icon: { id: "alexsmobsup:animal_dictionary" }
 					id: "443BF498DB0DC050"
@@ -232,7 +232,7 @@
 				}
 			]
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/la_cucaracha", criterion: "", id: "6097DF291FDF50D7", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/la_cucaracha", criterion: "", id: "6097DF291FDF50D7", type: "advancement" }
 				{
 					id: "3DBAD14BE85F1168"
 					item: { count: 1, id: "alexsmobsup:maraca" }
@@ -251,7 +251,7 @@
 				{ id: "02F0DDE020BB177A", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/tame_mantis_shrimp", criterion: "", id: "1EE8325CF046A4A1", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/tame_mantis_shrimp", criterion: "", id: "1EE8325CF046A4A1", type: "advancement" }
 			]
 			x: 5.0d
 			y: -4.5d
@@ -265,7 +265,7 @@
 				{ id: "64AC794577999387", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/mantis_shrimp_bucket", criterion: "", id: "3022698C57543B0A", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/mantis_shrimp_bucket", criterion: "", id: "3022698C57543B0A", type: "advancement" }
 			]
 			x: 6.0d
 			y: -3.0d
@@ -313,7 +313,7 @@
 			]
 			id: "495DDB24D781F836"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/stomp_leafcutter_anthill", criterion: "", id: "251DBB51F083D318", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/stomp_leafcutter_anthill", criterion: "", id: "251DBB51F083D318", type: "advancement" }
 			]
 			x: 4.0d
 			y: -9.0d
@@ -324,7 +324,7 @@
 			]
 			id: "279AA1CC6987C65C"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/gongylidia", criterion: "", id: "5EC34C6B01FF8506", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/gongylidia", criterion: "", id: "5EC34C6B01FF8506", type: "advancement" }
 			]
 			x: 5.0d
 			y: -9.5d
@@ -335,7 +335,7 @@
 			]
 			id: "1BB0B8F4B9E12E13"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/leafcutter_ant_pupa", criterion: "", id: "3CBC9DF85276CBEE", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/leafcutter_ant_pupa", criterion: "", id: "3CBC9DF85276CBEE", type: "advancement" }
 			]
 			x: 6.0d
 			y: -9.0d
@@ -346,7 +346,7 @@
 			]
 			id: "1D36D13A35180A3E"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/tarantula_hawk", criterion: "", id: "38CA26DA01C088D7", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/tarantula_hawk", criterion: "", id: "38CA26DA01C088D7", type: "advancement" }
 			]
 			x: 6.0d
 			y: -5.0d
@@ -357,7 +357,7 @@
 			]
 			id: "1DE8606EE07B72B2"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/tame_tarantula_hawk", criterion: "", id: "7E51741312EAB0AF", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/tame_tarantula_hawk", criterion: "", id: "7E51741312EAB0AF", type: "advancement" }
 			]
 			x: 7.5d
 			y: -5.0d
@@ -523,7 +523,7 @@
 			]
 			id: "252F78F22BBA6748"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/tame_gorilla", criterion: "", id: "465ECE066E6F6AE0", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/tame_gorilla", criterion: "", id: "465ECE066E6F6AE0", type: "advancement" }
 			]
 			x: 13.0d
 			y: 5.0d
@@ -546,7 +546,7 @@
 			id: "2A952709E62C7F2E"
 			invisible_until_tasks: 1
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/tame_capuchin", criterion: "", id: "031595708F4164FB", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/tame_capuchin", criterion: "", id: "031595708F4164FB", type: "advancement" }
 			]
 			x: 13.0d
 			y: -5.0d
@@ -619,8 +619,8 @@
 			]
 			id: "61CC1CD2B4540255"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/tame_elephant", criterion: "", id: "12C6E4FB4E52A36E", type: "advancement" }
-				{ advancement: "alexsmobsup:alexsmobs/tame_elephant_tusked", criterion: "", id: "30A25B597D5CB5BE", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/tame_elephant", criterion: "", id: "12C6E4FB4E52A36E", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/tame_elephant_tusked", criterion: "", id: "30A25B597D5CB5BE", type: "advancement" }
 			]
 			x: 15.5d
 			y: -4.0d
@@ -631,7 +631,7 @@
 			]
 			id: "0FC8BFDE2C473840"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/elephant_swag", criterion: "", id: "492A5ABFBB7523BE", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/elephant_swag", criterion: "", id: "492A5ABFBB7523BE", type: "advancement" }
 			]
 			x: 15.5d
 			y: -3.0d
@@ -687,7 +687,7 @@
 			]
 			id: "4638A0A6517DD591"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/kangaroo", criterion: "", id: "2699D27E3ADD295B", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/kangaroo", criterion: "", id: "2699D27E3ADD295B", type: "advancement" }
 			]
 			x: 15.5d
 			y: -1.0d
@@ -755,7 +755,7 @@
 			]
 			id: "2038EA092FA0866A"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/tigers_blessing", criterion: "", id: "272CCF7459FCB77D", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/tigers_blessing", criterion: "", id: "272CCF7459FCB77D", type: "advancement" }
 			]
 			x: 15.5d
 			y: 2.0d
@@ -784,7 +784,7 @@
 			]
 			id: "570C5C561EF72C08"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/breed_anteater", criterion: "", id: "2C9C3E14102D8117", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/breed_anteater", criterion: "", id: "2C9C3E14102D8117", type: "advancement" }
 			]
 			x: 15.5d
 			y: 3.0d
@@ -795,7 +795,7 @@
 			]
 			id: "391BB239A590E550"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/maned_wolf_apple", criterion: "", id: "5FF5CD05849D7050", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/maned_wolf_apple", criterion: "", id: "5FF5CD05849D7050", type: "advancement" }
 			]
 			x: 13.0d
 			y: 6.0d
@@ -887,7 +887,7 @@
 			]
 			id: "4FF63C846511501E"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/bison_spyglass", criterion: "", id: "334118673EF20472", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/bison_spyglass", criterion: "", id: "334118673EF20472", type: "advancement" }
 			]
 			x: 10.5d
 			y: 7.0d
@@ -934,7 +934,7 @@
 			]
 			id: "7454F22C77A7885B"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/skunk", criterion: "", id: "411B491992EA9948", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/skunk", criterion: "", id: "411B491992EA9948", type: "advancement" }
 			]
 			x: 9.5d
 			y: 7.0d
@@ -948,7 +948,7 @@
 				{ id: "18AAF35A21CD54AC", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/stink_bottle", criterion: "", id: "1059EE3CF5FC3FC7", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/stink_bottle", criterion: "", id: "1059EE3CF5FC3FC7", type: "advancement" }
 			]
 			x: 8.5d
 			y: 7.0d
@@ -959,7 +959,7 @@
 			]
 			id: "0761CA25B3C69985"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/orcas_might", criterion: "", id: "0F842D80E3F7C09E", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/orcas_might", criterion: "", id: "0F842D80E3F7C09E", type: "advancement" }
 			]
 			x: 2.0d
 			y: 5.0d
@@ -1029,7 +1029,7 @@
 			]
 			id: "7B65475E3465CD6D"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/save_cachalot_whale", criterion: "", id: "32DFF334920BEFF8", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/save_cachalot_whale", criterion: "", id: "32DFF334920BEFF8", type: "advancement" }
 			]
 			x: 3.0d
 			y: 4.0d
@@ -1477,7 +1477,7 @@
 				{ id: "50F718D6564F7C40", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/bald_eagle_challenge", criterion: "", id: "21AEB1C2D9472EE1", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/bald_eagle_challenge", criterion: "", id: "21AEB1C2D9472EE1", type: "advancement" }
 			]
 			x: -1.0d
 			y: -10.5d
@@ -1604,7 +1604,7 @@
 				{ id: "1334AFFB6CB22F14", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/breed_crocodile", criterion: "", id: "652579936E361641", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/breed_crocodile", criterion: "", id: "652579936E361641", type: "advancement" }
 			]
 			x: 7.5d
 			y: 8.0d
@@ -1826,7 +1826,7 @@
 				{ id: "12E7A4C5430AB663", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/sunbird_blessing", criterion: "", id: "34196DA460416746", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/sunbird_blessing", criterion: "", id: "34196DA460416746", type: "advancement" }
 			]
 			x: -5.5d
 			y: -11.0d
@@ -2228,7 +2228,7 @@
 			]
 			id: "3E540298ED0A5EF7"
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/ghostly_pickaxe", criterion: "", id: "1A3A0D8706FD209D", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/ghostly_pickaxe", criterion: "", id: "1A3A0D8706FD209D", type: "advancement" }
 			]
 			x: -5.5d
 			y: -2.0d
@@ -2591,7 +2591,7 @@
 				{ id: "2F6E459D09E43D15", type: "xp", xp: 100 }
 			]
 			tasks: [
-				{ advancement: "alexsmobsup:alexsmobs/laviathan_spyglass", criterion: "", id: "38CEB8B62BFBF56C", type: "advancement" }
+				{ advancement: "alexsmobsup:alexsmobsup/laviathan_spyglass", criterion: "", id: "38CEB8B62BFBF56C", type: "advancement" }
 			]
 			x: -6.5d
 			y: 4.5d

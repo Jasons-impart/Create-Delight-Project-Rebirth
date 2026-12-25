@@ -11,9 +11,9 @@ Thumbs.db
 *.7z
 
 # Repository maintenance files.
-docs
-pack
-scripts
+/docs/
+/pack/
+/scripts/
 .agents
 .github
 .vscode
