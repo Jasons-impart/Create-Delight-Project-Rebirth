@@ -1,0 +1,20 @@
+{
+    "key":  {
+                "A":  {
+                          "item":  "minecraft:barrier"
+                      }
+            },
+    "result":  {
+                   "id":  "minecraft:barrier",
+                   "count":  1
+               },
+    "neoforge:conditions":  [
+                                {
+                                    "type": "neoforge:false"
+                                }
+                            ],
+    "pattern":  [
+                    "A"
+                ],
+    "type":  "minecraft:crafting_shaped"
+}
