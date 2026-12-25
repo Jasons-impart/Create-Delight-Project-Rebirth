@@ -261,11 +261,7 @@
 			tasks: [
 				{
 					id: "3A53FFD5D9ED284F"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:sigil_of_eden" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:sigil_of_eden" }
 					type: "item"
 				}
 			]
@@ -359,11 +355,7 @@
 				{
 					count: 8L
 					id: "28E1342C31A6FB09"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:soul_ember" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:soul_ember" }
 					type: "item"
 				}
 				{

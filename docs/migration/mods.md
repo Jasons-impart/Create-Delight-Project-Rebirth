@@ -24,7 +24,7 @@
 | `world_preview` | 未接入，有候选 | 有 World Preview NeoForged 移植；世界预览功能待决定是否引入。 | [World Preview NeoForged](https://modrinth.com/mod/world-preview-neoforged-unofficial/version/AQCgiv4K) |
 | `zstdnet` | 未接入，有候选 | 有目标版本；如需接入，先测试客户端与服务端网络握手。 | [zstdnet-1.21.1-neoforge-1.5.0.jar](https://www.curseforge.com/minecraft/mc-mods/zstdnet/files/9044611) |
 
-## 未接入或只完成部分替代（15 项）
+## 未接入或只完成部分替代（13 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
@@ -40,16 +40,13 @@
 | `nethervinery` | 未接入 | Vinery 本体已在包内；下界两种葡萄种子交易仍挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lets-do-nethervinery) |
 | `taczaddon` | 未接入 | TACZ 本体已接入；旧附属独立缺失，核对背包与枪包联动后决定处理方式。 | 旧清单；未确认匹配发布文件 |
 | `tetracelium` | 未接入 | Tetra 本体已接入；材料联动按缺前置挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetracelium) |
-| `tetracompat` | 未接入 | 单独跟进此兼容附属，恢复前逐项核对旧词条和材料。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetra-compat) |
-| `tetratic_combat_expanded` | 未接入 | 缺依赖的战斗联动分支挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetratic-combat-expanded) |
 | `vvaddon` | 拟由 Core 复刻 | 拟由 Core 等效复刻；五种物品、词条、FE 能量条、材料获取和刀树解锁尚待实现或定案。 | 旧清单；未确认匹配发布文件 |
 
-## 已决定不加入、退出、重写或仅保留占位（14 项）
+## 已决定不加入、退出、重写或仅保留占位（13 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
 | `ad_astra` | 退出范围 | 已决定移除，依赖旧材料的失效交易退出迁移队列。 | [范围决定](status.md) |
-| `art_of_forging` | 退出范围 | 原联动、卷轴和对应枪械配方已决定退出范围。 | [范围决定](status.md) |
 | `cave_delight` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/cave-delight) |
 | `dreadsteel` | 同 ID 占位 | Core 提供同 ID 占位；维护者已决定占位即最终形态，完整装备属性、技能和染色退出范围。 | [范围决定](status.md) |
 | `endergetic` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/endergetic) |
@@ -63,7 +60,7 @@
 | `sqlite_jdbc` | 退出范围 | 已决定移除旧 JDBC 依赖。 | [范围决定](status.md) |
 | `vintage_kubejs` | 退出范围 | 已决定丢弃旧集成。 | [范围决定](status.md) |
 
-## 已纳入本体、移植版或替代模组（28 项）
+## 已纳入本体、移植版或替代模组（31 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
@@ -72,6 +69,7 @@
 | `alexsdelight` | 已纳入 | 已加入 Alex’s Delight；联动以包内 Alex’s Mobs Up 的实际 ID 验证。 | [alexsdelight-1.6.jar](../../mods/common/alexs-delight.pw.toml) |
 | `alexsmobs` | 已纳入 | 使用 Alex’s Mobs Up，保留 alexsmobsup 命名空间。 | [alexsmobsup-0.2.8.jar](../../mods/common/alexs-mobs-up.pw.toml) |
 | `always_eat / salwayseat` | 已纳入 | 本包已接入 Always Eat；罐头进食与放置冲突单独处理。 | [AlwaysEat-neoforge-1.0.0.jar](../../mods/common/always-eat.pw.toml) |
+| `art_of_forging` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`art_of_forging-1.21.1-1.8.4.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4` 的 1.21.1 验证改动；恢复旧 CDR AoF 配方、卷轴、任务、掉落与中文语言，并将锻造钢锭统一到 `art_of_forging:forged_steel_ingot`。 | [art_of_forging-1.21.1-1.8.4.jar](../../mods/common/art-of-forging.pw.toml) |
 | `casualness_delight` | 已纳入 | 已纳入新版本；旧配方引用仍按新版命名空间逐项核对。 | [casualnessdelight-0.6.jar](../../mods/common/casualness-delight.pw.toml) |
 | `cobblefordays` | 已纳入 | 采用 Create Cobblestone；原五级造石机出售交易已决定删除。 | [createcobblestone-1.5.0+neoforge-1.21.1-153.jar](../../mods/common/create-cobblestone.pw.toml) |
 | `collectorsreap` | 已纳入 | 使用社区移植，直链制品随包维护。 | [collectorsreap-1.21.1-1.5.5.jar](../../mods/common/collectors-reap.pw.toml) |
@@ -91,7 +89,9 @@
 | `solapplepie` | 已纳入 | 由 Lime Pie 承接，服务端专项已验；GUI、饭盒、真实进食与旧存档待验。 | [sollimepie-neoforge-1.21.1-3.1.0.jar](../../mods/common/spice-of-life-lime-pie-edition.pw.toml) |
 | `solcarrot` | 已纳入 | 已采用官方 NeoForge 版并迁移配置；客户端饮食体验另行验收。 | [solcarrot-1.21.1-1.16.6.jar](../../mods/common/solcarrot.pw.toml) |
 | `tacz` | 已纳入 | 使用 1.21.1 移植；补弹与图标已有验收，默认枪械获取和旧存档仍需验证。 | [tacz-neoforge-1.21.1-1.1.8-hotfix-r6.jar](../../mods/common/tacz-1-21-1.pw.toml) |
-| `tetra` | 已纳入 | 采用社区移植本体；附属与能量系统分别跟进。 | [tetra-1.21.1-6.13.0.jar](../../mods/common/tetra.pw.toml) |
+| `tetra` | 已纳入 | 采用社区移植本体；Art of Forging、Tetra Compat、Tetratic Combat Expanded 附属已接入，能量系统（vvaddon）继续跟进。 | [tetra-1.21.1-6.13.0.jar](../../mods/common/tetra.pw.toml) |
+| `tetracompat` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`tetracompat-1.21-1.21.1-1.0.0.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4`。 | [tetracompat-1.21-1.21.1-1.0.0.jar](../../mods/common/tetracompat.pw.toml) |
+| `tetratic_combat_expanded` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4`；Better Combat 2.4 依赖已随包。 | [tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar](../../mods/common/tetratic-combat-expanded.pw.toml) |
 | `vintagedelight` | 已纳入 | 采用社区移植；沿用包内描述符的来源。 | [vintagedelight-1.21.1-0.1.6.jar](../../mods/common/vintage-delight.pw.toml) |
 | `youkaishomecoming` | 已纳入 | 采用非官方移植；主线已补餐台寿司与茶咖配方。 | [youkaishomecoming-4.2.1.jar](../../mods/common/youkais-homecoming-unofficial-port.pw.toml) |
 | `youkaishomecoming_curios` | 本体功能随移植版提供（待验） | 旧记录称 Curios 功能由妖怪归宅移植版承接；不单装旧附属，饰品行为待客户端验收。 | [youkaishomecoming-4.2.1.jar](../../mods/common/youkais-homecoming-unofficial-port.pw.toml) |

@@ -2492,11 +2492,7 @@
 					consume_items: true
 					count: 8L
 					id: "464B36CA12B5D392"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:shards_of_malice" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:shards_of_malice" }
 					type: "item"
 				}
 			]

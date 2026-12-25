@@ -1,24 +1,33 @@
-// Latest legacy pack cfaaab7: custom forged steel replaces Art of Forging.
-// Item/fluid registration and assets belong to Core.
+// Forged steel uses Art of Forging's canonical ingot while Core keeps the
+// block, sheet and molten-fluid production line and legacy conversion path.
 ServerEvents.recipes((event) => {
-  if (!global.hasAllMods(['createdelightcore', 'create', 'createmetallurgy'])) return;
+  if (
+    !global.hasAllMods([
+      'createdelightcore',
+      'create',
+      'createmetallurgy',
+      'art_of_forging',
+      'tetra',
+    ])
+  ) {
+    return;
+  }
   const { create, createmetallurgy, vintageimprovements } = event.recipes;
-  const ingot = 'createdelightcore:forged_steel_ingot';
+  const ingot = 'art_of_forging:forged_steel_ingot';
+  const ingotIngredient = Ingredient.of('#c:ingots/forged_steel');
   const sheet = 'createdelightcore:forged_steel_sheet';
   const block = 'createdelightcore:forged_steel_block';
   const molten = 'createdelightcore:molten_forged_steel';
   const id = (path) => `createdelightcore:${path}`;
 
-  if (Platform.isLoaded('tetra')) {
-    createmetallurgy
-      .alloying(Fluid.of(molten, 360), [
-        Fluid.of('createmetallurgy:molten_netherite', 30),
-        Fluid.of('createdelightcore:spent_liquor', 250),
-        '4x tetra:metal_scrap',
-      ])
-      .heatRequirement('superheated')
-      .id(id('alloying/forged_steel'));
-  }
+  createmetallurgy
+    .alloying(Fluid.of(molten, 360), [
+      Fluid.of('createmetallurgy:molten_netherite', 30),
+      Fluid.of('createdelightcore:spent_liquor', 250),
+      '4x tetra:metal_scrap',
+    ])
+    .heatRequirement('superheated')
+    .id(id('alloying/forged_steel'));
   // The legacy helper receives "superheated" but tests "superheat", yielding 6.
   createmetallurgy
     .bulk_melting(Fluid.of(molten, 810), block)
@@ -26,7 +35,7 @@ ServerEvents.recipes((event) => {
     .processingTime(100)
     .id(id('bulk_melting/forged_steel_block'));
   createmetallurgy
-    .melting(Fluid.of(molten, 90), ingot)
+    .melting(Fluid.of(molten, 90), ingotIngredient)
     .heatRequirement('superheated')
     .processingTime(40)
     .id(id('melting/forged_steel_ingot'));
@@ -58,8 +67,11 @@ ServerEvents.recipes((event) => {
       .id(id('sequenced_assembly/forged_steel_block_to_forged_steel_sheet'));
   }
   event
-    .shaped(block, ['AAA', 'AAA', 'AAA'], { A: ingot })
+    .shaped(block, ['AAA', 'AAA', 'AAA'], { A: ingotIngredient })
     .id(id('crafting/forged_steel_ingot_2_forged_steel_block'));
   event.shapeless(`9x ${ingot}`, block).id(id('crafting/forged_steel_block_2_forged_steel_ingot'));
-  create.pressing(sheet, ingot).id(id('pressing/forged_steel_sheet'));
+  event
+    .shapeless(ingot, 'createdelightcore:forged_steel_ingot')
+    .id(id('crafting/forged_steel_ingot_compat_conversion'));
+  create.pressing(sheet, ingotIngredient).id(id('pressing/forged_steel_sheet'));
 });

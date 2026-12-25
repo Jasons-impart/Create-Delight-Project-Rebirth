@@ -5,27 +5,15 @@
 	rewards: [
 		{
 			id: "3135184F47D87A97"
-			item: {
-				components: { "ftbquests:missing_item": "art_of_forging:ancient_axe" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "art_of_forging:ancient_axe" }
 		}
 		{
 			id: "0710DA7F954B4985"
-			item: {
-				components: { "ftbquests:missing_item": "art_of_forging:ancient_blade" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "art_of_forging:ancient_blade" }
 		}
 		{
 			id: "241CF96CB5B9CA5C"
-			item: {
-				components: { "ftbquests:missing_item": "art_of_forging:ancient_flail" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "art_of_forging:ancient_flail" }
 		}
 	]
 }

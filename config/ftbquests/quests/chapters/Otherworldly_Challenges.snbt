@@ -439,29 +439,17 @@
 				{
 					count: 2
 					id: "0327A14ABFADFEA1"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:devils_soul_gem" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:devils_soul_gem" }
 					type: "item"
 				}
 				{
 					id: "581683A2875961F6"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:sigil_of_eden" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:sigil_of_eden" }
 					type: "item"
 				}
 				{
 					id: "3F4407F7AB5982B9"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:fang_charm" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:fang_charm" }
 					type: "item"
 				}
 			]
@@ -1170,11 +1158,7 @@
 				{
 					consume_items: true
 					id: "6D90B28B0E1E2BF9"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:fang_charm" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:fang_charm" }
 					type: "item"
 				}
 				{
@@ -1186,21 +1170,13 @@
 				{
 					consume_items: true
 					id: "0FA3ADFAA1610A1A"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:sigil_of_eden" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:sigil_of_eden" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "613AF56A73DBE820"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:devils_soul_gem" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:devils_soul_gem" }
 					type: "item"
 				}
 				{
@@ -2072,11 +2048,7 @@
 			rewards: [
 				{
 					id: "0999C4C13B2C5AB6"
-					item: {
-						components: { "ftbquests:missing_item": "tetra:pale_steel_needle" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "createdelightcore:pale_steel_needle" }
 					type: "item"
 				}
 				{
@@ -2115,10 +2087,7 @@
 				"4245E55901A10324"
 				"0E2D578692E751C0"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "tetra:pale_steel_needle" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "createdelightcore:pale_steel_needle" }
 			id: "20439C425BDC1CB3"
 			rewards: [
 				{
@@ -2150,11 +2119,7 @@
 				{
 					consume_items: true
 					id: "05CA54052737A37A"
-					item: {
-						components: { "ftbquests:missing_item": "tetra:pale_steel_needle" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "createdelightcore:pale_steel_needle" }
 					type: "item"
 				}
 				{

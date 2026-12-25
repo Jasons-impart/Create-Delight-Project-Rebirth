@@ -1,4 +1,4 @@
-﻿{
+{
   "block.createdelight.greenhouse_builder": "Greenhouse Builder",
   "tetra.material.feature.dragonfire": "dragonfire",
   "tetra.material.feature.dragonfire.tooltip": "",
@@ -207,5 +207,17 @@
   "createdelight.ponder.using_big_centrifuge.text_3": "Then connect those buses to your factory",
   "createdelight.ponder.using_big_centrifuge.text_4": "Insert the material you want to centrifuge (dirty iron dust is the example here)",
   "createdelight.ponder.using_big_centrifuge.text_5": "Insert dirty iron dust",
-  "createdelight.ponder.using_big_centrifuge.text_6": "After a short wait, iron dust and byproducts are produced"
+  "createdelight.ponder.using_big_centrifuge.text_6": "After a short wait, iron dust and byproducts are produced",
+  "tooltip.createdelight.hold_shift_to_see_more_info": "§r§8Hold [§r§7Shift§r§8] to see more information§r",
+  "tooltip.createdelight.hold_shift": "§r§8Hold [§r§rShift§8] to see more information§r",
+  "tooltip.createdelight.shift_encoded_canister": "§7Obtainable from a §eTetra forged container§7 in forging ruins",
+  "tooltip.createdelight.shift_shards_of_malice": "§7Crystals of malice from §bWither Skeletons",
+  "tooltip.createdelight.shift_fragment_of_eden": "§7Heart fragment of the §bWither",
+  "tooltip.createdelight.shift_dragon_soul": "§7Soul fragment of the §bEnder Dragon",
+  "tooltip.createdelight.shift_soul_ember": "§7Tears of §bBlazes§7 in the Soul Sand Valley",
+  "tooltip.createdelight.shift_nano_insectoid": "§7Ancient §btechnology§7 that breaks down corpses to produce §bbrand-new matter",
+  "tooltip.createdelight.shift_devils_soul_gem": "§7Obtained by killing the §bWither§7 with a weapon that has the §bNano Fused§7 effect",
+  "tooltip.createdelight.shift_eerie_shard": "§7Obtained by killing a §bWarden§7 with a weapon that has the §bNano Fused§7 effect",
+  "tooltip.createdelight.shift_heart_of_ender": "§7Obtained by killing an §bEnderman§7 with a weapon that has the §bNano Fused§7 effect",
+  "tooltip.createdelight.shift_potent_mixture": "§7Obtained by killing a §bCreeper§7 with a weapon that has the §bNano Fused§7 effect"
 }
