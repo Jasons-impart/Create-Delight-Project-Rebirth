@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "double/head_left"
+  ],
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:disabled_paxel"
+  },
+  "outcomes": []
+}

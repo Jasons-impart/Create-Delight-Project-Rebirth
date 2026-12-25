@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "mmt_crown/crown_ring"
+  ],
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:disabled_mod_goety"
+  },
+  "outcomes": []
+}

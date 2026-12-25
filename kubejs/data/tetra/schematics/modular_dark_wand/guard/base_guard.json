@@ -1,0 +1,11 @@
+﻿{
+  "replace": true,
+  "slots": [
+    "modular_dark_wand/guard"
+  ],
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:disabled_mod_goety"
+  },
+  "outcomes": []
+}
