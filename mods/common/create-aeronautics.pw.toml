@@ -1,14 +1,14 @@
 name = "Create Aeronautics"
-filename = "create-aeronautics-bundled-1.21.1-1.3.0.jar"
+filename = "create-aeronautics-bundled-1.21.1-1.3.3.jar"
 side = "both"
 
 [download]
-url = "https://edge.forgecdn.net/files/8240/058/create-aeronautics-bundled-1.21.1-1.3.0.jar"
+url = "https://edge.forgecdn.net/files/9711/672/create-aeronautics-bundled-1.21.1-1.3.3.jar"
 hash-format = "sha256"
-hash = "482c90e0e6fe72f33fe7abb079e5fda581cd660ee53c38c44448a64283e1044c"
+hash = "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
 mode = "url"
 
 [update]
 [update.curseforge]
-file-id = 8240058
+file-id = 9711672
 project-id = 676721
