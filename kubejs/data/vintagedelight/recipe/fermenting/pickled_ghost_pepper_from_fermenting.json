@@ -1,0 +1,28 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "tag": "c:chilipepper"
+    },
+    {
+      "tag": "c:chilipepper"
+    },
+    {
+      "tag": "c:chilipepper"
+    },
+    {
+      "tag": "c:chilipepper"
+    },
+    {
+      "tag": "c:chilipepper"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "output": {
+    "id": "vintagedelight:pickled_pepper",
+    "count": 5
+  },
+  "processingTime": 2400
+}

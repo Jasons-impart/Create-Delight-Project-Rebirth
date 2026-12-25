@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:condensed_milk"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lll",
+    "lll",
+    "mcm"
+  ],
+  "key": {
+    "c": {
+      "item": "farmersdelight:pie_crust"
+    },
+    "l": {
+      "item": "collectorsreap:lime_slice"
+    },
+    "m": {
+      "tag": "c:condensed_milk"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lime_pie",
+    "count": 1
+  }
+}

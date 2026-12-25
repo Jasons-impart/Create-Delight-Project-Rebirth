@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "result": {
+    "count": 1,
+    "id": "collectorsreap:chiseled_urchin_test_bricks"
+  },
+  "ingredient": {
+    "item": "collectorsreap:urchin_test_bricks"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:not",
+          "value": {
+            "type": "neoforge:tag_empty",
+            "tag": "neapolitan:roasted_adzuki_beans"
+          }
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "neapolitan"
+        }
+      ]
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "neapolitan:roasted_adzuki_beans"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minecraft:kelp"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:adzuki_gummy"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "mynethersdelight"
+        },
+        {
+          "type": "neoforge:not",
+          "value": {
+            "type": "neoforge:tag_empty",
+            "tag": "c:crops/bullet_pepper"
+          }
+        }
+      ]
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "c:crops/bullet_pepper"
+    },
+    {
+      "tag": "c:cheese/mild/cream"
+    },
+    {
+      "tag": "c:raw_clam"
+    },
+    {
+      "item": "farmersdelight:bacon"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:bullet_pepper_popper"
+  }
+}

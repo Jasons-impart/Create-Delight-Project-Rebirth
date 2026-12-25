@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:portobello_colony"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:portobello",
+        "count": 5
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

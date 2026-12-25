@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "collectorsreap:clam",
+    {
+      "id": "crabbersdelight:clam",
+      "required": false
+    }
+  ]
+}

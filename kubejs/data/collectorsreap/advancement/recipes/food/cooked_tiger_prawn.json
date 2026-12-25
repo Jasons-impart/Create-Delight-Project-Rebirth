@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "cooked_tiger_prawn": {
+      "conditions": {
+        "items": [
+          {
+            "items": "collectorsreap:tiger_prawn"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "collectorsreap:cooked_tiger_prawn"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "cooked_tiger_prawn",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "collectorsreap:cooked_tiger_prawn"
+    ]
+  },
+  "sends_telemetry_event": false
+}

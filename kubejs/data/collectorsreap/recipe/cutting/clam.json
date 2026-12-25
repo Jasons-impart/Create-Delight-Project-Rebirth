@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:clam"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:clam_meat",
+        "count": 2
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "id": "collectorsreap:clam_meat",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.1,
+      "item": {
+        "id": "collectorsreap:lunar_pearl",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

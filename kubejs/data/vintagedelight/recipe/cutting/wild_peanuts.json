@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "vintagedelight:wild_peanuts"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "vintagedelight:peanut",
+        "count": 1
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:yellow_dye",
+        "count": 2
+      }
+    },
+    {
+      "chance": 0.1,
+      "item": {
+        "id": "minecraft:green_dye",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

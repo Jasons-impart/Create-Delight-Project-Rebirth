@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "collectorsreap:pink_dragon_fruit"
+    },
+    {
+      "tag": "c:foods/pasta"
+    },
+    {
+      "tag": "c:crops/carrot"
+    },
+    {
+      "tag": "c:crops/beetroot"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:pink_noodles"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

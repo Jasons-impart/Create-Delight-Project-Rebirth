@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "## ",
+    "## ",
+    "   "
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:smooth_salt_block"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:salt_bricks",
+    "count": 4
+  }
+}

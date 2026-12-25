@@ -1,0 +1,32 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "farmersdelight:tree_bark"
+    },
+    {
+      "item": "farmersdelight:tree_bark"
+    },
+    {
+      "item": "vintagedelight:salt_dust"
+    },
+    {
+      "item": "vintagedelight:vinegar_bottle"
+    }
+  ],
+  "output": {
+    "id": "minecraft:leather",
+    "count": 2
+  },
+  "secondaryOutput": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "processingTime": 4800
+}

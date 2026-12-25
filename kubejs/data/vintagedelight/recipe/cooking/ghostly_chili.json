@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "vintagedelight:ghost_pepper"
+    },
+    {
+      "item": "vintagedelight:ghost_pepper"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "farmersdelight:minced_beef"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:ghostly_chili"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

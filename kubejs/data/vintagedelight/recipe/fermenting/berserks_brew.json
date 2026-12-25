@@ -1,0 +1,52 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "vintagedelight:salt_dust"
+    },
+    {
+      "item": "minecraft:crimson_fungus"
+    },
+    {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    }
+  ],
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "output": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:water",
+        "custom_color": 11141120,
+        "custom_effects": [
+          {
+            "id": "minecraft:strength",
+            "amplifier": 2,
+            "duration": 600
+          },
+          {
+            "id": "minecraft:resistance",
+            "amplifier": 3,
+            "duration": 600
+          },
+          {
+            "id": "minecraft:wither",
+            "amplifier": 0,
+            "duration": 400
+          }
+        ]
+      },
+      "minecraft:custom_name": "{\"text\":\"Berserker's Brew\",\"italic\":false}"
+    }
+  },
+  "processingTime": 400
+}

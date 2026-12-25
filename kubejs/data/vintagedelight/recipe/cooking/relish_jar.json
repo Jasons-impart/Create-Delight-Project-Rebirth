@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "cookingtime": 400,
+  "ingredients": [
+    {
+      "item": "vintagedelight:pickle"
+    },
+    {
+      "item": "vintagedelight:pickle"
+    },
+    {
+      "item": "vintagedelight:pickle"
+    },
+    {
+      "item": "vintagedelight:pickle"
+    },
+    {
+      "item": "vintagedelight:pickle"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:relish_mason_jar"
+  },
+  "container": {
+    "id": "vintagedelight:mason_jar",
+    "count": 1
+  }
+}

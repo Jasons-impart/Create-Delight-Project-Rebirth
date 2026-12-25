@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:lime"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:lime_slice",
+        "count": 2
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:lime_dye",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "id": "brewinandchewin:salty_folly"
+    },
+    "unit": "millibuckets"
+  },
+  "category": "drinks",
+  "experience": 1.0,
+  "fermenting_time": 9600,
+  "ingredients": [
+    {
+      "item": "collectorsreap:lunar_pearl"
+    },
+    {
+      "item": "collectorsreap:lunar_pearl"
+    },
+    {
+      "item": "minecraft:glow_ink_sac"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "collectorsreap:rose_moon"
+  },
+  "temperature": 1,
+  "unit": "millibuckets"
+}

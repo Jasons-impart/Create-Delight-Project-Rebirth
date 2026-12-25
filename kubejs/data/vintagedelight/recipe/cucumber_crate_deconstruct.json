@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vintagedelight:cucumber_crate"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:cucumber",
+    "count": 9
+  }
+}

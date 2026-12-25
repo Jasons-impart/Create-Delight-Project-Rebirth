@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "x",
+    "x"
+  ],
+  "key": {
+    "x": {
+      "item": "collectorsreap:urchin_test_brick_slab"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:chiseled_urchin_test_bricks",
+    "count": 1
+  }
+}

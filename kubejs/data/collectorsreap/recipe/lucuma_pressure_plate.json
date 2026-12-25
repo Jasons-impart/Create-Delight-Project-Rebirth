@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "wooden_pressure_plate",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "collectorsreap:lucuma_planks"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_pressure_plate",
+    "count": 1
+  }
+}

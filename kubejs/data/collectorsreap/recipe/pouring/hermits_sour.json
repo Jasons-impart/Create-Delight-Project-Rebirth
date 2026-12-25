@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "collectorsreap:hermits_sour"
+  },
+  "output": {
+    "id": "collectorsreap:hermits_sour"
+  },
+  "filling": true,
+  "strict": false,
+  "unit": "millibuckets"
+}

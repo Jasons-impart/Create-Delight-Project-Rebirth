@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "vintagedelight:cucumber_crate",
+    "vintagedelight:ghost_pepper_crate",
+    "vintagedelight:peanut_crate",
+    "vintagedelight:magic_vine",
+    "vintagedelight:stripped_magic_vine",
+    "vintagedelight:magic_vine_block",
+    "vintagedelight:stripped_magic_vine_block",
+    "vintagedelight:vine_tile"
+  ]
+}

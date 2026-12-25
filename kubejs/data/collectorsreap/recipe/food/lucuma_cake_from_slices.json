@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "collectorsreap:lucuma_cake_slice"
+    },
+    {
+      "item": "collectorsreap:lucuma_cake_slice"
+    },
+    {
+      "item": "collectorsreap:lucuma_cake_slice"
+    },
+    {
+      "item": "collectorsreap:lucuma_cake_slice"
+    },
+    {
+      "item": "collectorsreap:lucuma_cake_slice"
+    },
+    {
+      "item": "collectorsreap:lucuma_cake_slice"
+    },
+    {
+      "item": "collectorsreap:lucuma_cake_slice"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:lucuma_cake",
+    "count": 1
+  }
+}

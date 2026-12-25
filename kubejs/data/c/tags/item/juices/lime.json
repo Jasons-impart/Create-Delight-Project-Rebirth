@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "collectorsreap:limeade",
+    "collectorsreap:strong_limeade",
+    {
+      "id": "#c:juices/lime_juice",
+      "required": false
+    }
+  ]
+}

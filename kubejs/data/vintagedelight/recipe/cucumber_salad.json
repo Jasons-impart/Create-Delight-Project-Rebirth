@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:salad_ingredients"
+    },
+    {
+      "item": "vintagedelight:pickled_beetroot"
+    },
+    {
+      "item": "vintagedelight:pickled_onion"
+    },
+    {
+      "tag": "c:crops/cucumber"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:cucumber_salad",
+    "count": 1
+  }
+}

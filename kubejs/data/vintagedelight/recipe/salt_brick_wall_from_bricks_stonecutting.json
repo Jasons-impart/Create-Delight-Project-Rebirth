@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "result": {
+    "count": 1,
+    "id": "vintagedelight:salt_brick_wall"
+  },
+  "ingredient": {
+    "item": "vintagedelight:salt_bricks"
+  }
+}

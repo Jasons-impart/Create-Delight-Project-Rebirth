@@ -1,0 +1,49 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:dragon_breath"
+    },
+    {
+      "item": "minecraft:rabbit_foot"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:fire_coral"
+    },
+    {
+      "item": "vintagedelight:raw_oats"
+    }
+  ],
+  "output": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:water",
+        "custom_color": 16087807,
+        "custom_effects": [
+          {
+            "id": "minecraft:jump_boost",
+            "amplifier": 2,
+            "duration": 400
+          },
+          {
+            "id": "minecraft:levitation",
+            "amplifier": 0,
+            "duration": 400
+          },
+          {
+            "id": "minecraft:nausea",
+            "amplifier": 0,
+            "duration": 400
+          }
+        ]
+      },
+      "minecraft:custom_name": "{\"text\":\"Dragon's Belch\",\"italic\":false}"
+    }
+  },
+  "processingTime": 400
+}

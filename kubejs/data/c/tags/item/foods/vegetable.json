@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#c:crops/ghost_pepper",
+    "#c:crops/peanut",
+    "#c:crops/cucumber"
+  ]
+}

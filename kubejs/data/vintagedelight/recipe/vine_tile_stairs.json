@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:vine_tile"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:vine_tile_stairs",
+    "count": 4
+  }
+}

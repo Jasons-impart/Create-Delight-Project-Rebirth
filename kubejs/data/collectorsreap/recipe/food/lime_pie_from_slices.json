@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "collectorsreap:lime_pie_slice"
+    },
+    {
+      "item": "collectorsreap:lime_pie_slice"
+    },
+    {
+      "item": "collectorsreap:lime_pie_slice"
+    },
+    {
+      "item": "collectorsreap:lime_pie_slice"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:lime_pie",
+    "count": 1
+  }
+}

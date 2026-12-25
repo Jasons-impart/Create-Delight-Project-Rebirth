@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "c:raw_clam"
+    },
+    {
+      "tag": "c:milk"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:clam_chowder"
+  },
+  "container": {
+    "id": "minecraft:bread",
+    "count": 1
+  }
+}

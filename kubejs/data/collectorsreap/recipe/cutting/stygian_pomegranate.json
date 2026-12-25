@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:stygian_pomegranate"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:pomegranate_slice",
+        "count": 5
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:gunpowder",
+        "count": 2
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

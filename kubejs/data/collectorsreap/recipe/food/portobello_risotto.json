@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "collectorsreap:baked_portobello_cap"
+    },
+    {
+      "tag": "c:crops/rice"
+    },
+    {
+      "tag": "c:milk"
+    },
+    {
+      "tag": "c:crops/onion"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:portobello_risotto"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:cheese/mild/cream",
+    {
+      "id": "brewinandchewin:flaxen_cheese_wedge",
+      "required": false
+    }
+  ]
+}

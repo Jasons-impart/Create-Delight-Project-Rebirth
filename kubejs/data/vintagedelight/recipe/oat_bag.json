@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:raw_oats"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:oat_bag",
+    "count": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:foods/raw_strider"
+      }
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "c:foods/raw_strider"
+    },
+    {
+      "tag": "c:fruits/pomegranate"
+    },
+    {
+      "item": "minecraft:crimson_fungus"
+    },
+    {
+      "item": "minecraft:crimson_roots"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:glazed_strider"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "c:cooked_prawn"
+    },
+    {
+      "tag": "c:milk"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "tag": "c:crops/potato"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:prawn_stew"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

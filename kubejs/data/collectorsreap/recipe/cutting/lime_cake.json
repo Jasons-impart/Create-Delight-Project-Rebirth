@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:lime_cake"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:lime_cake_slice",
+        "count": 7
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

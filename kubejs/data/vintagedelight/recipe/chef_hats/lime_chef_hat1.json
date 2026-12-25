@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "A A",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:lime_wool"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:lime_chefs_hat",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "tag": "c:jam_jars"
+    },
+    {
+      "tag": "c:mushrooms"
+    }
+  ],
+  "output": {
+    "id": "vintagedelight:vinegar_mason_jar",
+    "count": 1
+  },
+  "secondaryOutput": {
+    "id": "vintagedelight:organic_mash",
+    "count": 3
+  },
+  "processingTime": 2400
+}

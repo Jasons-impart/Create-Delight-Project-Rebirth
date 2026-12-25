@@ -1,0 +1,19 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:sniffer_egg"
+    },
+    {
+      "item": "minecraft:coal"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "output": {
+    "id": "vintagedelight:century_egg",
+    "count": 1
+  },
+  "processingTime": 216000
+}

@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "sss",
+    "sis",
+    "sss"
+  ],
+  "key": {
+    "i": {
+      "item": "collectorsreap:lucuma_ice_cream"
+    },
+    "s": {
+      "item": "minecraft:snow_block"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_ice_cream_block",
+    "count": 8
+  }
+}

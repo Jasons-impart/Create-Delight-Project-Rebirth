@@ -1,0 +1,47 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:red_mushroom"
+    },
+    {
+      "item": "minecraft:spider_eye"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "farmersdelight:tomato_seeds"
+    }
+  ],
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "output": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:water",
+        "custom_color": 13458603,
+        "custom_effects": [
+          {
+            "id": "minecraft:regeneration",
+            "amplifier": 1,
+            "duration": 400
+          },
+          {
+            "id": "minecraft:slowness",
+            "amplifier": 1,
+            "duration": 400
+          }
+        ]
+      },
+      "minecraft:custom_name": "{\"text\":\"Brashing Tonic\",\"italic\":false}"
+    }
+  },
+  "processingTime": 600
+}

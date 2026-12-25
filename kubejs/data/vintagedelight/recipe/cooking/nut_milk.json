@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "cookingtime": 400,
+  "ingredients": [
+    {
+      "item": "vintagedelight:peanut"
+    },
+    {
+      "item": "vintagedelight:peanut"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:nut_milk_bottle"
+  },
+  "container": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  }
+}

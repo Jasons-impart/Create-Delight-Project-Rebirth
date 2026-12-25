@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lll",
+    "mmm",
+    "scs"
+  ],
+  "key": {
+    "c": {
+      "item": "farmersdelight:pie_crust"
+    },
+    "l": {
+      "tag": "c:fruits/lime"
+    },
+    "m": {
+      "tag": "c:milk/milk_bottle"
+    },
+    "s": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lime_pie",
+    "count": 1
+  }
+}

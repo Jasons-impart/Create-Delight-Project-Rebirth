@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " M ",
+    "XQX",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:deepslate_tiles"
+    },
+    "M": {
+      "tag": "c:dyes/light_gray"
+    },
+    "X": {
+      "item": "vintagedelight:salt_block"
+    },
+    "Q": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:salt_lamp_light_gray",
+    "count": 1
+  }
+}

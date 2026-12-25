@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vintagedelight:ghost_pepper_crate"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:ghost_pepper",
+    "count": 9
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ppp",
+    "pap",
+    "ppp"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:golden_apple"
+    },
+    "p": {
+      "item": "collectorsreap:lunar_pearl"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:shimmering_apple",
+    "count": 2
+  }
+}

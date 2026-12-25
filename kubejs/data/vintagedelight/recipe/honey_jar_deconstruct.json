@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X#",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:glass_bottle"
+    },
+    "X": {
+      "item": "vintagedelight:honey_mason_jar"
+    }
+  },
+  "result": {
+    "id": "minecraft:honey_bottle",
+    "count": 3
+  }
+}

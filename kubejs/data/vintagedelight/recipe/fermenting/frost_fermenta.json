@@ -1,0 +1,44 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "vintagedelight:ghost_pepper_seeds"
+    },
+    {
+      "item": "farmersdelight:rotten_tomato"
+    },
+    {
+      "item": "farmersdelight:milk_bottle"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "minecraft:kelp"
+    }
+  ],
+  "output": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:water",
+        "custom_color": 3937500,
+        "custom_effects": [
+          {
+            "id": "minecraft:fire_resistance",
+            "amplifier": 0,
+            "duration": 3600
+          },
+          {
+            "id": "minecraft:slowness",
+            "amplifier": 0,
+            "duration": 3600
+          }
+        ]
+      },
+      "minecraft:custom_name": "{\"text\":\"Frost Fermenta\",\"italic\":false}"
+    }
+  },
+  "processingTime": 600
+}

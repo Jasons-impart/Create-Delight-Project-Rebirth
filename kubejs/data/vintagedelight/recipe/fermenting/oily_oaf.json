@@ -1,0 +1,47 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:golden_carrot"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "vintagedelight:pickled_onion"
+    },
+    {
+      "item": "minecraft:glow_berries"
+    }
+  ],
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "output": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:water",
+        "custom_color": 5521732,
+        "custom_effects": [
+          {
+            "id": "minecraft:haste",
+            "amplifier": 1,
+            "duration": 1200
+          },
+          {
+            "id": "minecraft:hunger",
+            "amplifier": 0,
+            "duration": 1200
+          }
+        ]
+      },
+      "minecraft:custom_name": "{\"text\":\"Oily Oaf\",\"italic\":false}"
+    }
+  },
+  "processingTime": 600
+}

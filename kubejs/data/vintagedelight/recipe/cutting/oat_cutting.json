@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "vintagedelight:oat"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "vintagedelight:raw_oats",
+        "count": 1
+      }
+    },
+    {
+      "item": {
+        "id": "farmersdelight:straw",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

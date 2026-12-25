@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "collectorsreap:portobello_quiche_slice"
+    },
+    {
+      "item": "collectorsreap:portobello_quiche_slice"
+    },
+    {
+      "item": "collectorsreap:portobello_quiche_slice"
+    },
+    {
+      "item": "collectorsreap:portobello_quiche_slice"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:portobello_quiche",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "vintagedelight:cucumber"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "vintagedelight:cucumber_noodles",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

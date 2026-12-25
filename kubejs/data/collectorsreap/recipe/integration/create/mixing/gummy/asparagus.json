@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "sob"
+    }
+  ],
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:crops/asparagus"
+    },
+    {
+      "tag": "c:crops/carrot"
+    },
+    {
+      "tag": "c:storage_blocks/onion"
+    },
+    {
+      "item": "minecraft:kelp"
+    }
+  ],
+  "results": [
+    {
+      "id": "collectorsreap:asparagus_aspic",
+      "count": 9
+    }
+  ]
+}

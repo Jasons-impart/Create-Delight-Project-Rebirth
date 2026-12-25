@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "vintagedelight:wild_oats"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "vintagedelight:oat_seeds",
+        "count": 1
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:green_dye",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

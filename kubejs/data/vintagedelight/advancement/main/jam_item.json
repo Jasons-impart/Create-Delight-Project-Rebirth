@@ -1,0 +1,37 @@
+{
+  "parent": "vintagedelight:main/root",
+  "criteria": {
+    "jam": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#vintagedelight:jam_jars"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "vintagedelight.advancement.get_jam_item.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "vintagedelight:gearo_berry_mason_jar",
+      "count": 1
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "vintagedelight.advancement.get_jam_item"
+    }
+  },
+  "requirements": [
+    [
+      "jam"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

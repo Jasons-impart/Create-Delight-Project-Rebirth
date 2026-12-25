@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "r",
+    "a",
+    "s"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:gems/amethyst"
+    },
+    "r": {
+      "tag": "c:straw"
+    },
+    "s": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:straw_brush",
+    "count": 1
+  }
+}

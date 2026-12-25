@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farmersrespite:yellow_tea_leaves",
+      "required": false
+    }
+  ]
+}

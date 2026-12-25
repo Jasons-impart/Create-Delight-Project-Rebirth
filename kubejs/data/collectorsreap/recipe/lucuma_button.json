@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    {
+      "item": "collectorsreap:lucuma_planks"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:lucuma_button",
+    "count": 1
+  }
+}

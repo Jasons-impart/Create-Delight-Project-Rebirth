@@ -1,0 +1,31 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "vintagedelight:raw_oats"
+    },
+    {
+      "tag": "c:foods/berry"
+    },
+    {
+      "tag": "c:foods/berry"
+    },
+    {
+      "item": "farmersdelight:pumpkin_slice"
+    },
+    {
+      "item": "minecraft:melon_slice"
+    },
+    {
+      "item": "minecraft:apple"
+    }
+  ],
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "output": {
+    "id": "vintagedelight:overnight_oats",
+    "count": 1
+  },
+  "processingTime": 1200
+}

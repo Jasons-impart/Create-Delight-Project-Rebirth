@@ -25,6 +25,6 @@ if (global.hasMod('vintagedelight')) {
         'vintagedelight:ghost_pepper_seeds',
       ].filter((id) => global.itemExists(id))
     );
-    event.add('vintagedelight:sweet_jam_bottles', '#fruitsdelight:jelly');
+    event.add('vintagedelight:sweet_jam_bottles', '#fruitsdelight:jam');
   });
 }

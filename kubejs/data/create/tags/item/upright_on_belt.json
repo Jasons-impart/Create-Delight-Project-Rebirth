@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "vintagedelight:cheese_wheel",
+    "vintagedelight:pepper_jam_bottle",
+    "vintagedelight:relish_bottle",
+    "vintagedelight:apple_sauce_bottle",
+    "vintagedelight:sweet_berry_jam_bottle",
+    "vintagedelight:glow_berry_jam_bottle",
+    "vintagedelight:gearo_berry_jam_bottle",
+    "vintagedelight:pepper_jam_mason_jar",
+    "vintagedelight:relish_mason_jar",
+    "vintagedelight:apple_sauce_mason_jar",
+    "vintagedelight:sweet_berry_mason_jar",
+    "vintagedelight:glow_berry_mason_jar",
+    "vintagedelight:gearo_berry_mason_jar",
+    "vintagedelight:honey_mason_jar",
+    "vintagedelight:vinegar_bottle",
+    "vintagedelight:vinegar_mason_jar",
+    "vintagedelight:mason_jar"
+  ]
+}

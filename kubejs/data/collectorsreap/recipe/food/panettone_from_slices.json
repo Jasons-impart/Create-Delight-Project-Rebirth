@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "collectorsreap:panettone_slice"
+    },
+    {
+      "item": "collectorsreap:panettone_slice"
+    },
+    {
+      "item": "collectorsreap:panettone_slice"
+    },
+    {
+      "item": "collectorsreap:panettone_slice"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:panettone",
+    "count": 1
+  }
+}

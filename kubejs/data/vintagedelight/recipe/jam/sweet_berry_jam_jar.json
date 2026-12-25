@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X#",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:sweet_berry_jam_bottle"
+    },
+    "X": {
+      "item": "vintagedelight:mason_jar"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:sweet_berry_mason_jar",
+    "count": 1
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    },
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    },
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    },
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    },
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    },
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    },
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    },
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    },
+    {
+      "item": "collectorsreap:gilded_lucuma"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:gilded_lucuma_crate",
+    "count": 1
+  }
+}

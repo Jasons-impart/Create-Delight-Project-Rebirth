@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "collectorsreap:urchin_test_tile_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_urchin_test_tiles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "collectorsreap:urchin_test_tiles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_urchin_test_tiles",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "collectorsreap:urchin_test_tile_slab"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "collectorsreap:clam_meat",
+    {
+      "id": "crabbersdelight:raw_clam_meat",
+      "required": false
+    }
+  ]
+}

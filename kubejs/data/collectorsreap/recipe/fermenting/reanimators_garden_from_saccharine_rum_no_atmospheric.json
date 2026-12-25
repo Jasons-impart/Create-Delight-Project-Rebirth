@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:item_exists",
+        "item": "atmospheric:blood_orange"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:foods/strawberry"
+      }
+    }
+  ],
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "id": "brewinandchewin:saccharine_rum"
+    },
+    "unit": "millibuckets"
+  },
+  "category": "drinks",
+  "experience": 1.0,
+  "fermenting_time": 4800,
+  "ingredients": [
+    {
+      "tag": "c:fruits/lime"
+    },
+    {
+      "tag": "c:fruits/pomegranate"
+    },
+    {
+      "tag": "c:foods/strawberry"
+    },
+    {
+      "tag": "c:foods/strawberry"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "collectorsreap:reanimators_garden"
+  },
+  "temperature": 2,
+  "unit": "millibuckets"
+}

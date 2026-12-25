@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vintagedelight:roasted_peanut"
+    },
+    {
+      "item": "vintagedelight:roasted_peanut"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:honey_roasted_peanut",
+    "count": 2
+  }
+}

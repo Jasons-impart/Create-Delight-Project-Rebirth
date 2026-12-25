@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "collectorsreap:lime_slice"
+    },
+    {
+      "item": "collectorsreap:lime_slice"
+    },
+    {
+      "item": "collectorsreap:lime_slice"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:candied_lime",
+    "count": 3
+  }
+}

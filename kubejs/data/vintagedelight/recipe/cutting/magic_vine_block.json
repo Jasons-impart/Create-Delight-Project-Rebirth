@@ -1,0 +1,34 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "vintagedelight:magic_vine_block"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "vintagedelight:stripped_magic_vine_block",
+        "count": 1
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:green_dye",
+        "count": 1
+      }
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:item_ability",
+      "action": "axe_strip"
+    },
+    {
+      "tag": "minecraft:axes"
+    }
+  ],
+  "sound": {
+    "sound_id": "minecraft:item.axe.strip"
+  }
+}

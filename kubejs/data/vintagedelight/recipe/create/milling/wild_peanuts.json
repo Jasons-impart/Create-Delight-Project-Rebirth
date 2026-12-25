@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:milling",
+  "processing_time": 50,
+  "ingredients": [
+    {
+      "item": "vintagedelight:wild_peanuts"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:green_dye",
+      "count": 1
+    },
+    {
+      "chance": 0.2,
+      "id": "minecraft:yellow_dye",
+      "count": 1
+    },
+    {
+      "chance": 0.1,
+      "id": "minecraft:lime_dye",
+      "count": 1
+    }
+  ]
+}

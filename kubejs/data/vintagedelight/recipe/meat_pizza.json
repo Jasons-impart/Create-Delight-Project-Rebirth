@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " Q ",
+    "AAA",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:foods/dough"
+    },
+    "E": {
+      "item": "farmersdelight:tomato_sauce"
+    },
+    "A": {
+      "tag": "c:cheese"
+    },
+    "Q": [
+      {
+        "tag": "c:foods/cooked_beef"
+      },
+      {
+        "tag": "c:foods/cooked_pork"
+      },
+      {
+        "tag": "c:foods/cooked_chicken"
+      },
+      {
+        "tag": "c:foods/cooked_mutton"
+      },
+      {
+        "tag": "c:foods/cooked_fish"
+      },
+      {
+        "item": "minecraft:cooked_rabbit"
+      }
+    ]
+  },
+  "result": {
+    "id": "vintagedelight:meat_pizza",
+    "count": 1
+  }
+}

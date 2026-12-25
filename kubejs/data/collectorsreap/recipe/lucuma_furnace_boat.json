@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "boatload"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "furnace_boat",
+  "ingredients": [
+    {
+      "item": "minecraft:furnace"
+    },
+    {
+      "item": "collectorsreap:lucuma_boat"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:lucuma_furnace_boat",
+    "count": 1
+  }
+}

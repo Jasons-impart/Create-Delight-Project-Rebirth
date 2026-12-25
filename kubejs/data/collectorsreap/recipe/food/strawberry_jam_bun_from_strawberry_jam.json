@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "sob:strawberry_jam"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/dough"
+    },
+    {
+      "tag": "c:milk"
+    },
+    {
+      "item": "sob:strawberry_jam"
+    },
+    {
+      "tag": "c:fruits/lime"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:strawberry_jam_bun",
+    "count": 1
+  }
+}

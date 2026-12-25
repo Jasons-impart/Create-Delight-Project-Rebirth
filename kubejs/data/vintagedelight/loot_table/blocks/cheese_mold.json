@@ -1,0 +1,112 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "vintagedelight:cheese_mold"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "vintagedelight:cheese_curds",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 1,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "vintagedelight:cheese_mold",
+                  "properties": {
+                    "level": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 2,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "vintagedelight:cheese_mold",
+                  "properties": {
+                    "level": "2"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 3,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "vintagedelight:cheese_mold",
+                  "properties": {
+                    "level": "3"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 4,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "vintagedelight:cheese_mold",
+                  "properties": {
+                    "level": "4"
+                  }
+                }
+              ]
+            }
+          ],
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "vintagedelight:cheese_mold",
+              "properties": {
+                "level": {
+                  "min": "1",
+                  "max": "4"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "vintagedelight:cheese_wheel",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "vintagedelight:cheese_mold",
+              "properties": {
+                "level": "5"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

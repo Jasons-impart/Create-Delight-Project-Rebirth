@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "iSi",
+    "iWi",
+    "iii"
+  ],
+  "key": {
+    "S": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "i": {
+      "tag": "c:glass_blocks"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:fermenting_jar",
+    "count": 1
+  }
+}
