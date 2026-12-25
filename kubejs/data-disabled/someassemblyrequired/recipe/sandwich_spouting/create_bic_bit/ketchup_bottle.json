@@ -1,0 +1,17 @@
+{
+  "fluid": {
+    "amount": 250,
+    "fluid": "create_central_kitchen:tomato_sauce"
+  },
+  "result": {
+    "id": "create_bic_bit:ketchup_bottle",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "create_bic_bit",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "someassemblyrequired:sandwich_spouting"
+}
