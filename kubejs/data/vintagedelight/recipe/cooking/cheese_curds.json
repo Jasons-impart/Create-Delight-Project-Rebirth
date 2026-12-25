@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "cookingtime": 400,
+  "ingredients": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "tag": "c:dusts/salt"
+    },
+    {
+      "item": "vintagedelight:vinegar_bottle"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:cheese_curds",
+    "count": 4
+  }
+}

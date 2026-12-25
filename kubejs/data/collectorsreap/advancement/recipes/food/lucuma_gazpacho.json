@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lucuma": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:fruits/lucuma"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "collectorsreap:food/lucuma_gazpacho"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_lucuma",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "collectorsreap:food/lucuma_gazpacho"
+    ]
+  },
+  "sends_telemetry_event": true
+}

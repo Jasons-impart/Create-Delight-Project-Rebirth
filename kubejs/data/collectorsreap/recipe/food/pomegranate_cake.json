@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "mpm",
+    "ses",
+    "wpw"
+  ],
+  "key": {
+    "e": {
+      "tag": "c:eggs"
+    },
+    "m": {
+      "tag": "c:milk"
+    },
+    "p": {
+      "item": "collectorsreap:pomegranate_slice"
+    },
+    "s": {
+      "item": "minecraft:sugar"
+    },
+    "w": {
+      "tag": "c:crops/wheat"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:pomegranate_cake",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X#",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:glass_bottle"
+    },
+    "X": {
+      "item": "vintagedelight:nut_mash_mason_jar"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:nut_mash_bottle",
+    "count": 3
+  }
+}

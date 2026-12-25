@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "windswept:ginger_root",
+      "required": false
+    }
+  ]
+}

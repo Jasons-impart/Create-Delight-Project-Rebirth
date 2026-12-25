@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:skull_lily"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "minecraft:white_dye",
+        "count": 2
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

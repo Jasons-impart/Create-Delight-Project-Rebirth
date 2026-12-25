@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "collectorsreap:urchin_test_brick_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_urchin_test_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "collectorsreap:urchin_test_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_urchin_test_bricks",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "collectorsreap:urchin_test_brick_wall"
+    ]
+  },
+  "sends_telemetry_event": false
+}

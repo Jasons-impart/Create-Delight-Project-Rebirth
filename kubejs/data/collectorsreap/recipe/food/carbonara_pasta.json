@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "farmersdelight:bacon"
+    },
+    {
+      "tag": "c:foods/pasta"
+    },
+    {
+      "tag": "c:cheese/mild/cream"
+    },
+    {
+      "tag": "c:mushrooms"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:carbonara_pasta"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

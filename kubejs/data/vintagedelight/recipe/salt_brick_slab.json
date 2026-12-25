@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:salt_bricks"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:salt_brick_slab",
+    "count": 6
+  }
+}

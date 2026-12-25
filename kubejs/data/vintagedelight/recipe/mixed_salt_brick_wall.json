@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:mixed_salt_bricks"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:mixed_salt_brick_wall",
+    "count": 6
+  }
+}

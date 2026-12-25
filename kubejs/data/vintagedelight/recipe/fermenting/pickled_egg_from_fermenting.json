@@ -1,0 +1,28 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "output": {
+    "id": "vintagedelight:pickled_egg",
+    "count": 5
+  },
+  "processingTime": 2400
+}

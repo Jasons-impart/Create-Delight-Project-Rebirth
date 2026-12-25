@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "c:crops/potato"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "tag": "c:fruits/lime"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:potato_fritters"
+  }
+}

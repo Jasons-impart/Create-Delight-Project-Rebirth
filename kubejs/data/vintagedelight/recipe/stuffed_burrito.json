@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/bread"
+    },
+    {
+      "item": "farmersdelight:beef_patty"
+    },
+    {
+      "tag": "c:salad_ingredients"
+    },
+    {
+      "tag": "c:crops/tomato"
+    },
+    {
+      "tag": "c:cheese"
+    },
+    {
+      "tag": "c:crops/ghost_pepper"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:stuffed_burrito",
+    "count": 1
+  }
+}

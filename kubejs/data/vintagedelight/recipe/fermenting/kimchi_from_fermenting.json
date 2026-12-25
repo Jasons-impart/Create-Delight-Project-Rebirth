@@ -1,0 +1,31 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    },
+    {
+      "tag": "c:dusts/salt"
+    },
+    {
+      "tag": "c:chilipepper"
+    }
+  ],
+  "output": {
+    "id": "vintagedelight:kimchi",
+    "count": 4
+  },
+  "secondaryOutput": {
+    "id": "vintagedelight:pickled_pepper"
+  },
+  "processingTime": 2400
+}

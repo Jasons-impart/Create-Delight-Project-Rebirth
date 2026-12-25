@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "collectorsreap:lime_crate"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:lime",
+    "count": 9
+  }
+}

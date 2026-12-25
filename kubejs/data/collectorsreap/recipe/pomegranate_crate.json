@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "collectorsreap:pomegranate"
+    },
+    {
+      "item": "collectorsreap:pomegranate"
+    },
+    {
+      "item": "collectorsreap:pomegranate"
+    },
+    {
+      "item": "collectorsreap:pomegranate"
+    },
+    {
+      "item": "collectorsreap:pomegranate"
+    },
+    {
+      "item": "collectorsreap:pomegranate"
+    },
+    {
+      "item": "collectorsreap:pomegranate"
+    },
+    {
+      "item": "collectorsreap:pomegranate"
+    },
+    {
+      "item": "collectorsreap:pomegranate"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:pomegranate_crate",
+    "count": 1
+  }
+}

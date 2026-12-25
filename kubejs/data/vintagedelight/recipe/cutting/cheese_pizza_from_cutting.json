@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "vintagedelight:cheese_pizza"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "vintagedelight:cheese_pizza_slice",
+        "count": 4
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

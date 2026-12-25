@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "rr",
+    "rr"
+  ],
+  "key": {
+    "r": {
+      "item": "minecraft:vine"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:vine_net",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "wooden_fence",
+  "pattern": [
+    "W#W",
+    "W#W"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:rods/wooden"
+    },
+    "W": {
+      "item": "collectorsreap:lucuma_planks"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_fence",
+    "count": 3
+  }
+}

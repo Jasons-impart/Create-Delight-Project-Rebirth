@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "leaves",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "collectorsreap:lucuma_leaf_pile"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_leaves",
+    "count": 1
+  }
+}

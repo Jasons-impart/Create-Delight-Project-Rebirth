@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X#",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:relish_bottle"
+    },
+    "X": {
+      "item": "vintagedelight:mason_jar"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:relish_mason_jar",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "wooden_slab",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "collectorsreap:lucuma_planks"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_slab",
+    "count": 6
+  }
+}

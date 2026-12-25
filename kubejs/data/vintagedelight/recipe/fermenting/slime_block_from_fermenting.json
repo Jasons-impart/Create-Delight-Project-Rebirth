@@ -1,0 +1,28 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "tag": "vintagedelight:slime_ball_fermenting"
+    },
+    {
+      "tag": "vintagedelight:slime_ball_fermenting"
+    },
+    {
+      "tag": "vintagedelight:slime_ball_fermenting"
+    },
+    {
+      "tag": "vintagedelight:slime_ball_fermenting"
+    },
+    {
+      "tag": "vintagedelight:slime_ball_fermenting"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "output": {
+    "id": "minecraft:slime_block",
+    "count": 1
+  },
+  "processingTime": 2400
+}

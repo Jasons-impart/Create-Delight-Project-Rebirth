@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vintagedelight:gearo_berry_bag"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:gearo_berry",
+    "count": 9
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "wooden_fence_gate",
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:rods/wooden"
+    },
+    "W": {
+      "item": "collectorsreap:lucuma_planks"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_fence_gate",
+    "count": 1
+  }
+}

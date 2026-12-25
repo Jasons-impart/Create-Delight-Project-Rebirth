@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "#X#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "tag": "minecraft:logs"
+    },
+    "X": {
+      "item": "vintagedelight:salt_block"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:evaporator",
+    "count": 1
+  }
+}

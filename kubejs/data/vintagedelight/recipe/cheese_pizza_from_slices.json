@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:cheese_pizza_slice"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:cheese_pizza",
+    "count": 1
+  }
+}

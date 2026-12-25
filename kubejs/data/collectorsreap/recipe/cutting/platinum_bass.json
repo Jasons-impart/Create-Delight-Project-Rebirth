@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:platinum_bass"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:platinum_bass_slice",
+        "count": 3
+      }
+    },
+    {
+      "item": {
+        "id": "collectorsreap:platinum_bass_head",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

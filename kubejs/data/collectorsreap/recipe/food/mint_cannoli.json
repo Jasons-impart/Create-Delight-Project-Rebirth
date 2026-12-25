@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "neapolitan"
+        },
+        {
+          "type": "neoforge:not",
+          "value": {
+            "type": "neoforge:tag_empty",
+            "tag": "neapolitan:mint_leaves"
+          }
+        }
+      ]
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "c:foods/dough"
+    },
+    {
+      "tag": "c:cheese/mild/cream"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "neapolitan:mint_leaves"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:mint_cannoli"
+  }
+}

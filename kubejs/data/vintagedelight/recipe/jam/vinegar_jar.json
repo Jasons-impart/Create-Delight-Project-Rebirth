@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X#",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:vinegar_bottle"
+    },
+    "X": {
+      "item": "vintagedelight:mason_jar"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:vinegar_mason_jar",
+    "count": 1
+  }
+}

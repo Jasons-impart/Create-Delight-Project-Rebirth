@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 2.0,
+  "cookingtime": 400,
+  "ingredients": [
+    {
+      "item": "vintagedelight:roasted_peanut"
+    },
+    {
+      "item": "vintagedelight:roasted_peanut"
+    },
+    {
+      "item": "vintagedelight:roasted_peanut"
+    },
+    {
+      "item": "vintagedelight:roasted_peanut"
+    },
+    {
+      "item": "vintagedelight:roasted_peanut"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:nut_mash_mason_jar"
+  },
+  "container": {
+    "id": "vintagedelight:mason_jar",
+    "count": 1
+  }
+}

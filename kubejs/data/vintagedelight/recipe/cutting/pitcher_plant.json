@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:pitcher_plant"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "minecraft:cyan_dye",
+        "count": 2
+      }
+    },
+    {
+      "chance": 0.75,
+      "item": {
+        "id": "minecraft:pitcher_pod",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

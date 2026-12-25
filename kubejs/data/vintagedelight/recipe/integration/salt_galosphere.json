@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "galosphere"
+    }
+  ],
+  "type": "create:milling",
+  "processing_time": 150,
+  "ingredients": [
+    {
+      "item": "galosphere:pink_salt_shard"
+    }
+  ],
+  "results": [
+    {
+      "id": "vintagedelight:salt_dust",
+      "count": 2
+    },
+    {
+      "chance": 0.25,
+      "id": "vintagedelight:salt_dust"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "collectorsreap:rose_moon"
+  },
+  "output": {
+    "id": "collectorsreap:rose_moon"
+  },
+  "filling": true,
+  "strict": false,
+  "unit": "millibuckets"
+}

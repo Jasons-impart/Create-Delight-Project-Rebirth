@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "salt": {
+      "conditions": {},
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "vintagedelight:textures/block/salt_bricks.png",
+    "description": {
+      "translate": "vintagedelight.advancement.root.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "vintagedelight:fermenting_jar",
+      "count": 1
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "vintagedelight.advancement.root"
+    }
+  },
+  "requirements": [
+    [
+      "salt"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

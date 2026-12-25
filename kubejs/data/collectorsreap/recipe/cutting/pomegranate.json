@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:pomegranate"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:pomegranate_slice",
+        "count": 4
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:red_dye",
+        "count": 2
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

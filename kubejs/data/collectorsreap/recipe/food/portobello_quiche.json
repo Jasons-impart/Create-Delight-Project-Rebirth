@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "pop",
+    "mcm",
+    "ere"
+  ],
+  "key": {
+    "c": {
+      "tag": "c:cheese"
+    },
+    "e": {
+      "tag": "c:eggs"
+    },
+    "m": {
+      "tag": "c:milk"
+    },
+    "o": {
+      "tag": "c:crops/onion"
+    },
+    "p": {
+      "tag": "c:mushrooms/portobello"
+    },
+    "r": {
+      "item": "farmersdelight:pie_crust"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:portobello_quiche",
+    "count": 1
+  }
+}

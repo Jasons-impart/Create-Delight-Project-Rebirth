@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X#",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:glass_bottle"
+    },
+    "X": {
+      "item": "vintagedelight:apple_sauce_mason_jar"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:apple_sauce_bottle",
+    "count": 3
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ice_cubes"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " cc",
+    "icc",
+    "si "
+  ],
+  "key": {
+    "c": {
+      "tag": "c:fruits/lime"
+    },
+    "i": {
+      "tag": "c:ice_cubes"
+    },
+    "s": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lime_popsicle",
+    "count": 1
+  }
+}

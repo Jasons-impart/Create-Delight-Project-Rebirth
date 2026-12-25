@@ -1,0 +1,44 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "vintagedelight:gearo_berry"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "output": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:water",
+        "custom_color": 16771840,
+        "custom_effects": [
+          {
+            "id": "minecraft:speed",
+            "amplifier": 2,
+            "duration": 600
+          },
+          {
+            "id": "minecraft:weakness",
+            "amplifier": 1,
+            "duration": 600
+          }
+        ]
+      },
+      "minecraft:custom_name": "{\"text\":\"Goblin's Piss\",\"italic\":false}"
+    }
+  },
+  "processingTime": 600
+}

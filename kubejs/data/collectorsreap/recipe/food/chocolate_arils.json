@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:not",
+          "value": {
+            "type": "neoforge:tag_empty",
+            "tag": "neapolitan:chocolate_bar"
+          }
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "neapolitan"
+        }
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:seeds/pomegranate"
+    },
+    {
+      "tag": "neapolitan:chocolate_bar"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:chocolate_arils",
+    "count": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:not",
+          "value": {
+            "type": "neoforge:tag_empty",
+            "tag": "neapolitan:mint_leaves"
+          }
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "neapolitan"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "create"
+        }
+      ]
+    }
+  ],
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "neapolitan:mint_leaves"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:honey_block"
+    },
+    {
+      "item": "minecraft:kelp"
+    }
+  ],
+  "results": [
+    {
+      "id": "collectorsreap:mint_gummy",
+      "count": 9
+    }
+  ]
+}

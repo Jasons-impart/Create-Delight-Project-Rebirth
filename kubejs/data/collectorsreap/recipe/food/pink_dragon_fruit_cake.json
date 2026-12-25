@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "mpm",
+    "ses",
+    "wpw"
+  ],
+  "key": {
+    "e": {
+      "tag": "c:eggs"
+    },
+    "m": {
+      "tag": "c:milk"
+    },
+    "p": {
+      "item": "collectorsreap:pink_dragon_fruit"
+    },
+    "s": {
+      "item": "minecraft:sugar"
+    },
+    "w": {
+      "tag": "c:crops/wheat"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:pink_dragon_fruit_cake",
+    "count": 1
+  }
+}

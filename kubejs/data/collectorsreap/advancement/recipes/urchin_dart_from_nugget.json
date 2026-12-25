@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:nuggets/copper"
+      }
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "collectorsreap:urchin_dart_from_nugget"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_urchin_needle": {
+      "conditions": {
+        "items": [
+          {
+            "items": "collectorsreap:urchin_needle"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_urchin_needle",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "collectorsreap:urchin_dart_from_nugget"
+    ]
+  },
+  "sends_telemetry_event": false
+}

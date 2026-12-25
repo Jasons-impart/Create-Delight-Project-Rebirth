@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "x  ",
+    "xx ",
+    "xxx"
+  ],
+  "key": {
+    "x": {
+      "item": "collectorsreap:urchin_test_tiles"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:urchin_test_tile_stairs",
+    "count": 4
+  }
+}

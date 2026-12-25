@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:tag_empty",
+      "tag": "c:nuggets/copper"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "n",
+    "c",
+    "f"
+  ],
+  "key": {
+    "c": {
+      "tag": "c:ingots/copper"
+    },
+    "f": {
+      "tag": "c:feathers"
+    },
+    "n": {
+      "item": "collectorsreap:urchin_needle"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:urchin_dart",
+    "count": 1
+  }
+}

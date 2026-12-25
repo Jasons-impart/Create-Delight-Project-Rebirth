@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X# ",
+    "#X ",
+    "   "
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:salt_bricks"
+    },
+    "X": {
+      "item": "minecraft:bricks"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:mixed_salt_bricks",
+    "count": 4
+  }
+}

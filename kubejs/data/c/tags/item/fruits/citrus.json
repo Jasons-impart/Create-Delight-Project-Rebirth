@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:fruits/lime",
+    {
+      "id": "#c:fruits/lemon",
+      "required": false
+    }
+  ]
+}

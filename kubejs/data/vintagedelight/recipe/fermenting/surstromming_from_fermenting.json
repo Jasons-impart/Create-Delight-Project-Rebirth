@@ -1,0 +1,28 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "tag": "vintagedelight:raw_fish"
+    },
+    {
+      "tag": "vintagedelight:raw_fish"
+    },
+    {
+      "tag": "vintagedelight:raw_fish"
+    },
+    {
+      "tag": "vintagedelight:raw_fish"
+    },
+    {
+      "tag": "vintagedelight:raw_fish"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "output": {
+    "id": "vintagedelight:surstromming",
+    "count": 5
+  },
+  "processingTime": 2400
+}

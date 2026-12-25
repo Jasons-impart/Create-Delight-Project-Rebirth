@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "c:cheese/mild/cream"
+    },
+    {
+      "item": "farmersdelight:tomato_sauce"
+    },
+    {
+      "tag": "c:foods/pasta"
+    },
+    {
+      "tag": "c:cooked_crab_meat"
+    },
+    {
+      "tag": "c:cooked_crab_meat"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:crab_lasagna"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

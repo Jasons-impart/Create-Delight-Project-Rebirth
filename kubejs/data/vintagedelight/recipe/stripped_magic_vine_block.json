@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "bark",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:stripped_magic_vine"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:stripped_magic_vine_block",
+    "count": 3
+  }
+}

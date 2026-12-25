@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "vintagedelight:apple_sauce_bottle",
+    "vintagedelight:sweet_berry_jam_bottle",
+    "vintagedelight:glow_berry_jam_bottle",
+    "vintagedelight:gearo_berry_jam_bottle",
+    "#fruitsdelight:jam"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "parent": "vintagedelight:main/harvest_salt",
+  "criteria": {
+    "fermenting_jar": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "vintagedelight:fermenting_jar"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "vintagedelight.advancement.place_fermenting_jar.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "id": "vintagedelight:fermenting_jar",
+      "count": 1
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "vintagedelight.advancement.place_fermenting_jar"
+    }
+  },
+  "requirements": [
+    [
+      "fermenting_jar"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

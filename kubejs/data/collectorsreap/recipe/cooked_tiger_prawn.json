@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "collectorsreap:tiger_prawn"
+  },
+  "result": {
+    "id": "collectorsreap:cooked_tiger_prawn"
+  }
+}

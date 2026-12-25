@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "fd_cabinet",
+  "pattern": [
+    "SSS",
+    "T T",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "collectorsreap:lucuma_slab"
+    },
+    "T": {
+      "item": "collectorsreap:lucuma_trapdoor"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_cabinet",
+    "count": 1
+  }
+}

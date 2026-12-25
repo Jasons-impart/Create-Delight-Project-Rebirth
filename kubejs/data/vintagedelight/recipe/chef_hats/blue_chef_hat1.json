@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "A A",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:blue_chefs_hat",
+    "count": 1
+  }
+}

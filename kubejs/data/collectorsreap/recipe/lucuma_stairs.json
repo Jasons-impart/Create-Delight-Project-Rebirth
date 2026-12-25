@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "wooden_stairs",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "collectorsreap:lucuma_planks"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_stairs",
+    "count": 4
+  }
+}

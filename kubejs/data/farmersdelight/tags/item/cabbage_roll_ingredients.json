@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#c:raw_crab_meat",
+    "#c:raw_clam",
+    "#c:raw_prawn",
+    "#c:raw_urchin"
+  ]
+}

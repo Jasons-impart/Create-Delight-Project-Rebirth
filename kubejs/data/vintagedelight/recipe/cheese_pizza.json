@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "   ",
+    "AAA",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:foods/dough"
+    },
+    "E": {
+      "item": "farmersdelight:tomato_sauce"
+    },
+    "A": {
+      "tag": "c:cheese"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:cheese_pizza",
+    "count": 1
+  }
+}

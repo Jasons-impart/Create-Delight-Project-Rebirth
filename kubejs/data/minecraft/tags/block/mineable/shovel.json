@@ -9,6 +9,9 @@
     "netherexp:fossil_fuel_ore",
     "netherexp:suspicious_soul_sand",
     "netherexp:soul_permafrost",
-    "netherexp:silt"
+    "netherexp:silt",
+    "vintagedelight:lush_grass_block",
+    "vintagedelight:salt",
+    "vintagedelight:salt_block"
   ]
 }

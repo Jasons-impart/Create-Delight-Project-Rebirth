@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:dragon_bush"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:pink_dragon_fruit",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.3,
+      "item": {
+        "id": "minecraft:pink_dye",
+        "count": 1
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "vintagedelight:mixed_salt_bricks"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:mixed_salt_brick_stairs",
+    "count": 4
+  }
+}

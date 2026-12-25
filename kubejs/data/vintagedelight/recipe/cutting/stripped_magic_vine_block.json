@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "processing_time": 50,
+  "ingredients": [
+    {
+      "item": "vintagedelight:stripped_magic_vine_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "vintagedelight:vine_tile",
+      "count": 6
+    }
+  ]
+}

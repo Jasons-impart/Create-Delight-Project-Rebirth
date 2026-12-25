@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "collectorsreap:pink_dragon_fruit_cake"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "collectorsreap:pink_dragon_fruit_cake_slice",
+        "count": 7
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

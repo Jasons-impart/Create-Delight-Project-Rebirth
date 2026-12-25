@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "collectorsreap:reanimators_garden"
+  },
+  "output": {
+    "id": "collectorsreap:reanimators_garden"
+  },
+  "filling": true,
+  "strict": false,
+  "unit": "millibuckets"
+}

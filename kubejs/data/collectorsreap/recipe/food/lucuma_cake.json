@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "mlm",
+    "ses",
+    "wlw"
+  ],
+  "key": {
+    "e": {
+      "tag": "c:eggs"
+    },
+    "l": {
+      "tag": "c:fruits/lucuma"
+    },
+    "m": {
+      "tag": "c:milk"
+    },
+    "s": {
+      "item": "minecraft:sugar"
+    },
+    "w": {
+      "tag": "c:crops/wheat"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:lucuma_cake",
+    "count": 1
+  }
+}

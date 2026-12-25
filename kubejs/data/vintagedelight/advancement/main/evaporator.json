@@ -1,0 +1,42 @@
+{
+  "parent": "vintagedelight:main/farm_salt",
+  "criteria": {
+    "evaporator": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "vintagedelight:evaporator"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "vintagedelight.advancement.place_evaporator.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "id": "vintagedelight:evaporator",
+      "count": 1
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "vintagedelight.advancement.place_evaporator"
+    }
+  },
+  "requirements": [
+    [
+      "evaporator"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

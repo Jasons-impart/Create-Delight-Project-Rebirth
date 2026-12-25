@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:crops/cucumber"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:cucumber_crate",
+    "count": 1
+  }
+}

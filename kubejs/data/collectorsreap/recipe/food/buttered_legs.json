@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "collectorsreap:chieftain_leg"
+    },
+    {
+      "item": "collectorsreap:chieftain_leg"
+    },
+    {
+      "item": "collectorsreap:chieftain_leg"
+    },
+    {
+      "tag": "c:milk"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:buttered_legs"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

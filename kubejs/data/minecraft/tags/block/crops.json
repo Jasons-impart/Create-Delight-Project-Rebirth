@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "vintagedelight:oat_crop",
+    "vintagedelight:ghost_pepper_crop",
+    "vintagedelight:cucumber_crop",
+    "vintagedelight:peanut_crop"
+  ]
+}

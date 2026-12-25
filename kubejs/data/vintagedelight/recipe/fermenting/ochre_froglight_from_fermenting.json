@@ -1,0 +1,32 @@
+{
+  "type": "vintagedelight:fermenting",
+  "ingredients": [
+    {
+      "item": "minecraft:slime_block"
+    },
+    {
+      "item": "minecraft:slime_block"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:magma_cream"
+    },
+    {
+      "item": "vintagedelight:salt_block"
+    },
+    {
+      "item": "vintagedelight:vinegar_bottle"
+    }
+  ],
+  "output": {
+    "id": "minecraft:ochre_froglight",
+    "count": 3
+  },
+  "secondaryOutput": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "processingTime": 2400
+}

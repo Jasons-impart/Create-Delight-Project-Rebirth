@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:dusts/salt"
+    }
+  },
+  "result": {
+    "id": "vintagedelight:salt_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:tag_empty",
+      "tag": "c:nuts"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bbb",
+    "ccc",
+    "mds"
+  ],
+  "key": {
+    "b": {
+      "tag": "c:foods/berry"
+    },
+    "c": {
+      "tag": "c:fruits/citrus"
+    },
+    "d": {
+      "tag": "c:foods/dough"
+    },
+    "m": {
+      "tag": "c:milk"
+    },
+    "s": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:panettone",
+    "count": 1
+  }
+}

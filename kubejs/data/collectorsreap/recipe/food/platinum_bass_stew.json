@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "item": "collectorsreap:platinum_bass_head"
+    },
+    {
+      "item": "collectorsreap:platinum_bass_slice"
+    },
+    {
+      "tag": "c:crops/rice"
+    },
+    {
+      "item": "collectorsreap:lime_slice"
+    }
+  ],
+  "result": {
+    "id": "collectorsreap:platinum_bass_stew"
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  }
+}

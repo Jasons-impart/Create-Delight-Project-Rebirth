@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vintagedelight:salt_block"
+    }
+  ],
+  "result": {
+    "id": "vintagedelight:salt_dust",
+    "count": 9
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:cooked_nuts"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bcn",
+    "bcn",
+    "mds"
+  ],
+  "key": {
+    "b": {
+      "tag": "c:foods/berry"
+    },
+    "c": {
+      "tag": "c:fruits/citrus"
+    },
+    "d": {
+      "tag": "c:foods/dough"
+    },
+    "m": {
+      "tag": "c:milk"
+    },
+    "n": {
+      "tag": "c:cooked_nuts"
+    },
+    "s": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:panettone",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "dried_pink_dragon_fruit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "collectorsreap:pink_dragon_fruit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "collectorsreap:dried_pink_dragon_fruit_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "dried_pink_dragon_fruit",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "collectorsreap:dried_pink_dragon_fruit_from_smoking"
+    ]
+  },
+  "sends_telemetry_event": false
+}

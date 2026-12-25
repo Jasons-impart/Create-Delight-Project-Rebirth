@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "bark",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "collectorsreap:stripped_lucuma_log"
+    }
+  },
+  "result": {
+    "id": "collectorsreap:stripped_lucuma_wood",
+    "count": 3
+  }
+}
