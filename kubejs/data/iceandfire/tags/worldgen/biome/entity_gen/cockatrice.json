@@ -2,7 +2,7 @@
   "replace": true,
   "values": [
     {
-      "id": "#northstar:moon_biomes",
+      "id": "northstar:lunar_hills",
       "required": false
     }
   ]
