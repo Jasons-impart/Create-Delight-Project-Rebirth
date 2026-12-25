@@ -75,6 +75,8 @@
     'northstar:solar_panel',
     'northstar:circuit_engraver',
     'northstar:electrolysis_machine',
+    'northstar:moon_titanium_ore',
+    'northstar:moon_deep_titanium_ore',
   ];
 
   const LUSH_CONFITURE_ITEMS = [

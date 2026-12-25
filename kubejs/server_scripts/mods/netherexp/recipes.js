@@ -73,8 +73,8 @@ if (global.hasMod('netherexp')) {
 
     create
       .sequenced_assembly('netherexp:nether_pizza', 'create:dough', [
-        create.deploying('create:dough', ['create:dough', 'trailandtales_delight:cheese_slice']),
         create.deploying('create:dough', ['create:dough', 'mynethersdelight:hoglin_loin']),
+        create.deploying('create:dough', ['create:dough', 'trailandtales_delight:cheese_slice']),
         create.deploying('create:dough', ['create:dough', 'netherexp:warped_wart']),
         create.deploying('create:dough', ['create:dough', 'minecraft:nether_wart']),
       ])

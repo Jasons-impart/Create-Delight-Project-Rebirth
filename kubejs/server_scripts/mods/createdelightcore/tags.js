@@ -39,7 +39,6 @@ if (global.hasMod('createdelightcore')) {
       'quark:egg_parrot_red_blue',
       'iceandfire:myrmex_desert_egg',
       'iceandfire:myrmex_jungle_egg',
-      'endertrigon:baby_dragon_egg',
     ]);
     event.add('c:eggs', extraEggs);
 

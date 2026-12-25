@@ -236,8 +236,8 @@ if (global.hasMod('refurbished_furniture')) {
 
     cuttingBoardCombining('refurbished_furniture:raw_vegetable_pizza', [
       'create:dough',
-      'trailandtales_delight:cheese_slice',
       'minecraft:carrot',
+      'trailandtales_delight:cheese_slice',
       'minecraft:beetroot',
       'minecraft:potato',
     ]);

@@ -947,11 +947,11 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
             [
               createdelightcoreSushiDeployingStep(
                 'youkaishomecoming:roe_california_roll',
-                'farmersdelight:salmon_slice'
+                'farmersdelight:cod_slice'
               ),
               createdelightcoreSushiDeployingStep(
                 'youkaishomecoming:roe_california_roll',
-                'farmersdelight:cod_slice'
+                'farmersdelight:salmon_slice'
               ),
               createdelightcoreSushiDeployingStep(
                 'youkaishomecoming:roe_california_roll',

@@ -1,3 +1,18 @@
+if (global.hasMod('supplementaries')) {
+  ServerEvents.recipes((event) => {
+    const { kubejs } = event.recipes;
+    const id = (path) => `createdelightcore:supplementaries/${path}`;
+
+    remove_recipes_id(event, ['supplementaries:netherite_trapdoor']);
+
+    kubejs
+      .shaped('supplementaries:netherite_trapdoor', ['AA', 'AA'], {
+        A: 'minecraft:netherite_ingot',
+      })
+      .id(id('crafting/netherite_trapdoor'));
+  });
+}
+
 if (
   global.hasAllMods([
     'supplementaries',

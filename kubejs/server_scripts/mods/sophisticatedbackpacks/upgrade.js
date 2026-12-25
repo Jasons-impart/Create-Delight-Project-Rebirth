@@ -1,3 +1,35 @@
+if (global.hasMod('sophisticatedbackpacks')) {
+  ServerEvents.recipes((event) => {
+    remove_recipes_id(event, ['sophisticatedbackpacks:diamond_backpack']);
+
+    event
+      .custom({
+        'neoforge:conditions': [
+          {
+            type: 'sophisticatedcore:item_enabled',
+            itemRegistryName: 'sophisticatedbackpacks:diamond_backpack',
+          },
+        ],
+        type: 'sophisticatedbackpacks:backpack_upgrade',
+        category: 'misc',
+        key: {
+          B: {
+            item: 'sophisticatedbackpacks:gold_backpack',
+          },
+          D: {
+            item: 'minecraft:diamond',
+          },
+        },
+        pattern: ['DDD', 'DBD', 'DDD'],
+        result: {
+          count: 1,
+          id: 'sophisticatedbackpacks:diamond_backpack',
+        },
+      })
+      .id('sophisticatedbackpacks:diamond_backpack');
+  });
+}
+
 if (global.hasAllMods(['sophisticatedbackpacks', 'trailandtales_delight'])) {
   ServerEvents.recipes((event) => {
     remove_recipes_id(event, [
