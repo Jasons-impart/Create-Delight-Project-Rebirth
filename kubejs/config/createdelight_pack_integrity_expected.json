@@ -1620,7 +1620,7 @@
     {
       "side": "common",
       "metadata": "mods/common/create-delight-core.pw.toml",
-      "filename": "createdelightcore-2.0.0.9-1.21.1.jar",
+      "filename": "createdelightcore-2.0.0.10-1.21.1.jar",
       "modIds": [
         "createdelightcore"
       ]
