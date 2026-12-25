@@ -431,6 +431,7 @@
     },
     {
       "materials": [
+        "tetra:metal/endsteel_ingot",
         "tetra:metal/dreadsteel_ingot"
       ],
       "key": "basic_hammer/",

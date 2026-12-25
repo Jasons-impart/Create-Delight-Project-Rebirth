@@ -4010,11 +4010,7 @@
 			tasks: [
 				{
 					id: "172F2C142B0D0166"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:forged_steel_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:forged_steel_ingot" }
 					type: "item"
 				}
 			]

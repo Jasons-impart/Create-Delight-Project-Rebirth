@@ -1,6 +1,6 @@
 // 机器制作配方；注册项和运行逻辑由 Core 提供。
 ServerEvents.recipes((event) => {
-  if (!global.hasAllMods(['createdelightcore', 'mbd2', 'create'])) return;
+  if (!global.hasAllMods(['createdelightcore', 'mbd2', 'create', 'art_of_forging'])) return;
   let create = event.recipes.create;
 
   create
@@ -24,7 +24,7 @@ ServerEvents.recipes((event) => {
   create
     .item_application('createdelightcore:forge_steel_casing', [
       'northstar:tungsten_sheetmetal',
-      'createdelightcore:forged_steel_ingot',
+      'art_of_forging:forged_steel_ingot',
     ])
     .id('createdelightcore:forge_steel_casing');
 

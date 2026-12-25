@@ -1852,20 +1852,13 @@
 			dependencies: [
 				"32AAEC0414A9ECA6"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:nano_insectoid" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:nano_insectoid" }
 			id: "52C424A4D57F21DE"
 			tasks: [
 				{ id: "64754F4501F21D0D", type: "checkmark" }
 				{
 					id: "48C0592B3ED7BE3D"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:nano_insectoid" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:nano_insectoid" }
 					type: "item"
 				}
 			]

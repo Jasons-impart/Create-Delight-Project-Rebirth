@@ -12,11 +12,7 @@
 		{
 			id: "3C7882F6E3797720"
 			count: 2
-			item: {
-				components: { "ftbquests:missing_item": "art_of_forging:endsteel_ingot" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "art_of_forging:endsteel_ingot" }
 		}
 		{
 			id: "3FD8F9D8009F2224"
@@ -40,28 +36,16 @@
 		}
 		{
 			id: "2F5F336E73EF8CD7"
-			item: {
-				components: { "ftbquests:missing_item": "art_of_forging:dragon_soul" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "art_of_forging:dragon_soul" }
 		}
 		{
 			id: "6C6094057D0C45A6"
 			count: 4
-			item: {
-				components: { "ftbquests:missing_item": "art_of_forging:fragment_of_eden" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "art_of_forging:fragment_of_eden" }
 		}
 		{
 			id: "6D3975E54FF96243"
-			item: {
-				components: { "ftbquests:missing_item": "art_of_forging:sigil_of_eden" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "art_of_forging:sigil_of_eden" }
 			weight: 0.2f
 		}
 		{

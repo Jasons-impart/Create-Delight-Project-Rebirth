@@ -370,6 +370,7 @@
       'createdeco:netherite_nugget',
     ],
     'createdelightcore:food': LUSH_CONFITURE_ITEMS,
+    'createdelightcore:materials': ['createdelightcore:forged_steel_ingot'],
     'createdieselgenerators:cdg_creative_tab': [
       'createdieselgenerators:burner',
       'createdieselgenerators:wire_cutters',
@@ -526,6 +527,12 @@
   };
 
   const ADDITIONS = {
+    'art_of_forging:art_of_forging': [
+      'createdelightcore:demonic_codex',
+      'createdelightcore:otherworld_note',
+      'createdelightcore:dread_heart',
+      'createdelightcore:devil_eye',
+    ],
     'bakeries:1_bakeries_sfp_tab': [
       'bakeries:mould_toast',
       'bakeries:mould_cheese_cocoa_toast',

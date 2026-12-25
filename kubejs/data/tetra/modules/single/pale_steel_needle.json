@@ -22,6 +22,7 @@
       },
       "effects": {
         "lunge": 160,
+        "art_of_forging:life_steal": [5, 50],
         "armorPenetration": 60,
         "criticalStrike": [50, 1.5],
         "skewering": [5, 10],
@@ -30,7 +31,7 @@
       "magicCapacity": 300,
       "glyph": {
         "tint": "FFFAFA",
-        "textureLocation": "tetra:textures/gui/glyphs.png",
+        "textureLocation": "tetra:textures/gui/aof_glyph.png",
         "textureX": 176,
         "textureY": 0
       },

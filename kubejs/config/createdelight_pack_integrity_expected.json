@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:10:21Z",
+  "generatedAt": "2026-12-25T22:40:07Z",
   "generatedBy": "devtool generate-integrity-manifest",
   "expectedModIds": {
     "common": [
@@ -24,6 +24,7 @@
       "appleskin",
       "appliedcreate",
       "architectury",
+      "art_of_forging",
       "athena",
       "attributefix",
       "bakeries",
@@ -331,6 +332,8 @@
       "tenshilib",
       "terralith",
       "tetra",
+      "tetracompat",
+      "tetratic_combat_expanded",
       "the_bumblezone",
       "tiny_config",
       "tipsmod",
@@ -1095,6 +1098,14 @@
       "filename": "architectury-13.0.11-neoforge.jar",
       "modIds": [
         "architectury"
+      ]
+    },
+    {
+      "side": "common",
+      "metadata": "mods/common/art-of-forging.pw.toml",
+      "filename": "art_of_forging-1.21.1-1.8.4.jar",
+      "modIds": [
+        "art_of_forging"
       ]
     },
     {
@@ -2852,6 +2863,22 @@
       "filename": "tetra-1.21.1-6.13.0.jar",
       "modIds": [
         "tetra"
+      ]
+    },
+    {
+      "side": "common",
+      "metadata": "mods/common/tetracompat.pw.toml",
+      "filename": "tetracompat-1.21-1.21.1-1.0.0.jar",
+      "modIds": [
+        "tetracompat"
+      ]
+    },
+    {
+      "side": "common",
+      "metadata": "mods/common/tetratic-combat-expanded.pw.toml",
+      "filename": "tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar",
+      "modIds": [
+        "tetratic_combat_expanded"
       ]
     },
     {

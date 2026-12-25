@@ -1,0 +1,9 @@
+name = "Tetra Compat"
+filename = "tetracompat-1.21-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/releases/download/deps-tetra-addons-2026-12-26/tetracompat-1.21-1.21.1-1.0.0.jar"
+hash-format = "sha256"
+hash = "c1283bc8e58eb8325cb8b8dddde8866f9bd4c68ad7436d292cf259ac56a1960c"
+mode = "url"

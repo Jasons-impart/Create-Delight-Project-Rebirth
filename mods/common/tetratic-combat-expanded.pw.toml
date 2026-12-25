@@ -1,0 +1,9 @@
+name = "Tetratic Combat Expanded"
+filename = "tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/releases/download/deps-tetra-addons-2026-12-26/tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar"
+hash-format = "sha256"
+hash = "5389abe9b4aa3768298fd6199e1011f4a588637372ce4afcaf6faa31a516ef78"
+mode = "url"

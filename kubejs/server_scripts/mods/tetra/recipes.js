@@ -1,6 +1,16 @@
-if (global.hasAllMods(['tetra', 'create', 'vintageimprovements', 'createmetallurgy'])) {
+if (
+  global.hasAllMods([
+    'tetra',
+    'create',
+    'createaddition',
+    'vintageimprovements',
+    'createmetallurgy',
+    'createdelightcore',
+    'art_of_forging',
+  ])
+) {
   ServerEvents.recipes((event) => {
-    const { create, createmetallurgy, vintageimprovements } = event.recipes;
+    const { create, createaddition, createmetallurgy, vintageimprovements } = event.recipes;
     const id = (path) => `createdelightcore:tetra/${path}`;
 
     const pristineAssembly = (result, input, path, chance) => {
@@ -82,5 +92,36 @@ if (global.hasAllMods(['tetra', 'create', 'vintageimprovements', 'createmetallur
         'tetra:pristine_lapis'
       )
       .id(id('cutting/pristine_lapis'));
+
+    create
+      .deploying(
+        ['tetra:forged_mesh', CreateItem.of('art_of_forging:nano_insectoid', 0.1)],
+        ['createdelightcore:forged_steel_sheet', 'art_of_forging:nano_insectoid']
+      )
+      .keepHeldItem()
+      .id(id('deploying/forged_mesh'));
+
+    createaddition
+      .rolling('2x tetra:forged_beam', 'art_of_forging:forged_steel_ingot')
+      .id(id('rolling/forged_beam'));
+
+    create
+      .deploying('2x tetra:forged_bolt', [
+        'tetra:forged_beam',
+        'createdelightcore:forged_steel_sheet',
+      ])
+      .id(id('deploying/forged_bolt'));
+
+    vintageimprovements
+      .pressurizing(
+        [
+          CreateItem.of('art_of_forging:nano_insectoid', 0.95),
+          '3x tetra:metal_scrap',
+          CreateItem.of(Item.of('2x tetra:metal_scrap'), 0.5),
+          CreateItem.of(Item.of('2x tetra:metal_scrap'), 0.25),
+        ],
+        ['art_of_forging:nano_insectoid', 'art_of_forging:forged_steel_ingot']
+      )
+      .id(id('pressurizing/metal_scrap'));
   });
 }

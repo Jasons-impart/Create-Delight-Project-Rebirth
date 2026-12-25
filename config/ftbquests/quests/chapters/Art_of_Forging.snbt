@@ -4,10 +4,7 @@
 	default_quest_shape: ""
 	filename: "Art_of_Forging"
 	group: "57E934AC8166BC73"
-	icon: {
-		components: { "ftbquests:missing_item": "art_of_forging:sigil_of_eden" }
-		id: "ftbquests:missing_item"
-	}
+	icon: { id: "art_of_forging:sigil_of_eden" }
 	id: "55436AC0A0C01843"
 	order_index: 2
 	quest_links: [ ]
@@ -69,11 +66,7 @@
 			tasks: [
 				{
 					id: "1C104AC1E0A6BB93"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:shards_of_malice" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:shards_of_malice" }
 					type: "item"
 				}
 			]
@@ -88,11 +81,7 @@
 			tasks: [
 				{
 					id: "3114D559C5159C66"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:life_fiber" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:life_fiber" }
 					type: "item"
 				}
 			]
@@ -103,28 +92,17 @@
 			dependencies: [
 				"7F9D35C4E62EBE86"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:rending_scissor_red" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:rending_scissor_red" }
 			id: "06833E5F5569DFA6"
 			tasks: [
 				{
 					id: "42BB001312F43D89"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:rending_scissor_red" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:rending_scissor_red" }
 					type: "item"
 				}
 				{
 					id: "0437FA2F881C71D1"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:rending_scissor_purple" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:rending_scissor_purple" }
 					type: "item"
 				}
 			]
@@ -157,11 +135,7 @@
 			tasks: [
 				{
 					id: "647A84739BB9675A"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:rending_scissor_complete" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:rending_scissor_complete" }
 					type: "item"
 				}
 				{
@@ -195,38 +169,23 @@
 			dependencies: [
 				"033C857187DC6731"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:ancient_blade" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:ancient_blade" }
 			id: "137C9220F86DD557"
 			min_required_tasks: 1
 			tasks: [
 				{
 					id: "083CFDFAEA3DE401"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:ancient_blade" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:ancient_blade" }
 					type: "item"
 				}
 				{
 					id: "3163DEC754A400AD"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:ancient_axe" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:ancient_axe" }
 					type: "item"
 				}
 				{
 					id: "35992FBD1265DFF1"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:ancient_flail" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:ancient_flail" }
 					type: "item"
 				}
 			]
@@ -384,40 +343,25 @@
 			dependencies: [
 				"74CBB9E36AC536AA"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:mark_of_the_architect" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:mark_of_the_architect" }
 			id: "77A9515AA98A2567"
 			rewards: [
 				{
 					id: "7B34D9A8C0D9A68A"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:mark_of_the_architect" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:mark_of_the_architect" }
 					type: "item"
 				}
 				{
 					count: 3
 					id: "0CD0A198936423D5"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:encoded_canister" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:encoded_canister" }
 					type: "item"
 				}
 			]
 			tasks: [
 				{
 					id: "4740D1077991AF05"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:encoded_canister" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:encoded_canister" }
 					type: "item"
 				}
 			]
@@ -429,10 +373,7 @@
 				"137C9220F86DD557"
 				"19C9240CC2FCED23"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:demonic_blade" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:demonic_blade" }
 			id: "7259774FF36EFCA6"
 			rewards: [
 				{
@@ -445,11 +386,7 @@
 			tasks: [
 				{
 					id: "4C1F5DF05E48FC4B"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:demonic_blade" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:demonic_blade" }
 					type: "item"
 				}
 			]
@@ -523,11 +460,7 @@
 			tasks: [
 				{
 					id: "5228691B7AF83F40"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:devils_soul_gem" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:devils_soul_gem" }
 					type: "item"
 				}
 			]
@@ -545,11 +478,7 @@
 			tasks: [
 				{
 					id: "5BBFAA1C222297B5"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:nano_insectoid" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:nano_insectoid" }
 					type: "item"
 				}
 			]
@@ -590,11 +519,7 @@
 			tasks: [
 				{
 					id: "6F8CAE1DE6EC4EC0"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:eerie_shard" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:eerie_shard" }
 					type: "item"
 				}
 			]
@@ -610,11 +535,7 @@
 			tasks: [
 				{
 					id: "1815BC1FE4BB247A"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:heart_of_ender" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:heart_of_ender" }
 					type: "item"
 				}
 			]
@@ -630,11 +551,7 @@
 			tasks: [
 				{
 					id: "6853C39CED2388F4"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:potent_mixture" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:potent_mixture" }
 					type: "item"
 				}
 			]
@@ -754,11 +671,7 @@
 			tasks: [
 				{
 					id: "7DA4B957FAF9F0B3"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:esoteric_codex" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:esoteric_codex" }
 					type: "item"
 				}
 			]
@@ -809,19 +722,12 @@
 			dependencies: [
 				"137C9220F86DD557"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:demonic_flail" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:demonic_flail" }
 			id: "29F86BBDE05E7D14"
 			tasks: [
 				{
 					id: "636E4A1BEA080934"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:demonic_flail" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:demonic_flail" }
 					type: "item"
 				}
 			]
@@ -832,19 +738,12 @@
 			dependencies: [
 				"137C9220F86DD557"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:demonic_axe" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:demonic_axe" }
 			id: "61CAC1C2E3248C4A"
 			tasks: [
 				{
 					id: "6853EB1D8CEB011F"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:demonic_axe" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:demonic_axe" }
 					type: "item"
 				}
 			]
@@ -1019,11 +918,7 @@
 				}
 				{
 					id: "38D0CD2B04D56E62"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:enigmatic_construct" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:enigmatic_construct" }
 					type: "item"
 				}
 			]
@@ -1038,11 +933,7 @@
 			tasks: [
 				{
 					id: "69CAE4221DE6D2DB"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:rending_scissor_complete" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:rending_scissor_complete" }
 					type: "item"
 				}
 			]
@@ -1053,10 +944,7 @@
 			dependencies: [
 				"443E4E48D9EB4F40"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:dragon_soul" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:dragon_soul" }
 			id: "11701B8C1482DEB2"
 			rewards: [
 				{ id: "1F14AE63C9C67DE3", type: "xp", xp: 500 }
@@ -1064,11 +952,7 @@
 			tasks: [
 				{
 					id: "7B35A82955162B4C"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:dragon_soul" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:dragon_soul" }
 					type: "item"
 				}
 			]
@@ -1080,10 +964,7 @@
 			dependencies: [
 				"137C9220F86DD557"
 			]
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:ancient_blade" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:ancient_blade" }
 			id: "4CB67EAA986CC50C"
 			min_required_tasks: 1
 			optional: true
@@ -1094,31 +975,19 @@
 				{
 					consume_items: true
 					id: "076CE94FBF63FCE4"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:ancient_axe" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:ancient_axe" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "1F22F5585DCE0745"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:ancient_blade" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:ancient_blade" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "18DDA124D7045599"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:demonic_flail" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:demonic_flail" }
 					type: "item"
 				}
 			]
@@ -1162,10 +1031,7 @@
 				"4178108D392476B9"
 			]
 			hide_dependency_lines: true
-			icon: {
-				components: { "ftbquests:missing_item": "art_of_forging:life_fiber" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "art_of_forging:life_fiber" }
 			id: "6A55E5F7C7309D1D"
 			tasks: [
 				{
@@ -1175,11 +1041,7 @@
 				}
 				{
 					id: "309D554420FC46B1"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:life_fiber" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:life_fiber" }
 					type: "item"
 				}
 				{
@@ -1233,11 +1095,7 @@
 			tasks: [
 				{
 					id: "624BB381205E156C"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:nano_insectoid" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:nano_insectoid" }
 					type: "item"
 				}
 			]
@@ -1298,11 +1156,7 @@
 			tasks: [
 				{
 					id: "6D425F3222F1226F"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:fragment_of_eden" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:fragment_of_eden" }
 					type: "item"
 				}
 			]

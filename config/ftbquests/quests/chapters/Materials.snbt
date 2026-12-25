@@ -3,10 +3,7 @@
 	default_quest_shape: ""
 	filename: "Materials"
 	group: "57E934AC8166BC73"
-	icon: {
-		components: { "ftbquests:missing_item": "art_of_forging:endsteel_ingot" }
-		id: "ftbquests:missing_item"
-	}
+	icon: { id: "art_of_forging:endsteel_ingot" }
 	id: "147FF9AE2E3A4650"
 	order_index: 4
 	quest_links: [ ]
@@ -20,11 +17,7 @@
 			tasks: [
 				{
 					id: "41507FB3303D2212"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:vobrite_crystal" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:vobrite_crystal" }
 					type: "item"
 				}
 			]
@@ -40,11 +33,7 @@
 				{
 					count: 3
 					id: "5079660030621FF5"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:vobrivium_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:vobrivium_ingot" }
 					type: "item"
 				}
 			]
@@ -53,11 +42,7 @@
 			tasks: [
 				{
 					id: "36BD3E1BEBBF6A21"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:vobrivium_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:vobrivium_ingot" }
 					type: "item"
 				}
 			]
@@ -119,11 +104,7 @@
 			tasks: [
 				{
 					id: "5B78C6B3E560AF87"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:fragment_of_eden" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:fragment_of_eden" }
 					type: "item"
 				}
 			]
@@ -140,11 +121,7 @@
 			rewards: [
 				{
 					id: "49116D48A89919DF"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:endsteel_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:endsteel_ingot" }
 					type: "item"
 				}
 			]
@@ -153,11 +130,7 @@
 			tasks: [
 				{
 					id: "27225645CA88DA29"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:endsteel_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:endsteel_ingot" }
 					type: "item"
 				}
 			]
@@ -309,11 +282,7 @@
 			tasks: [
 				{
 					id: "2A51FC7AAB387CD5"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:forged_steel_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:forged_steel_ingot" }
 					type: "item"
 				}
 			]
@@ -346,11 +315,7 @@
 			tasks: [
 				{
 					id: "45F7301C7F8A7598"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:fragment_of_eden" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:fragment_of_eden" }
 					type: "item"
 				}
 			]
@@ -387,11 +352,7 @@
 			tasks: [
 				{
 					id: "6A7EEC2A56BF04CB"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:heart_of_ender" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:heart_of_ender" }
 					type: "item"
 				}
 			]
@@ -487,11 +448,7 @@
 			tasks: [
 				{
 					id: "3D9C0E05B90613AB"
-					item: {
-						components: { "ftbquests:missing_item": "art_of_forging:forged_steel_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "art_of_forging:forged_steel_ingot" }
 					type: "item"
 				}
 			]
