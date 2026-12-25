@@ -104,16 +104,13 @@ if (global.hasAllMods(['alexscavesup', 'create', 'vintageimprovements'])) {
       .id(id('mixing/seeking_arrow'));
 
     create
-      .mixing('alexscavesup:ferrouslime_ball', [
-        'minecraft:slime_ball',
-        Ingredient.of('#c:dusts/iron'),
-      ])
+      .mixing('alexscavesup:ferrouslime_ball', ['minecraft:slime_ball', '9x minecraft:iron_nugget'])
       .id(id('mixing/ferrouslime_ball'));
 
     create
       .mixing(Fluid.of('createdelightcore:ferrouslime', 90), [
         Fluid.of('createdelightcore:slime', 90),
-        Ingredient.of('#c:dusts/iron'),
+        '9x minecraft:iron_nugget',
       ])
       .id(id('mixing/ferrouslime'));
 
@@ -146,14 +143,10 @@ if (global.hasAllMods(['alexscavesup', 'create', 'create_new_age', 'vintageimpro
 
     create
       .sequenced_assembly('alexscavesup:heart_of_iron', 'minecraft:iron_block', [
-        vintageimprovements.turning('alexscavesup:heart_of_iron', 'alexscavesup:heart_of_iron'),
-        create_new_age.energising(
-          'alexscavesup:heart_of_iron',
-          'alexscavesup:heart_of_iron',
-          20000
-        ),
+        vintageimprovements.turning('minecraft:iron_block', 'minecraft:iron_block'),
+        create_new_age.energising('minecraft:iron_block', 'minecraft:iron_block', 20000),
       ])
-      .transitionalItem('alexscavesup:heart_of_iron')
+      .transitionalItem('minecraft:iron_block')
       .loops(1)
       .id(id('sequenced_assembly/heart_of_iron'));
 

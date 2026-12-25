@@ -138,7 +138,7 @@ if (global.hasAllMods(['createaddition', 'create', 'create_sa', 'vintageimprovem
           create.deploying('createaddition:spool', ['createaddition:spool', spool[1]]),
         ])
         .transitionalItem('createaddition:spool')
-        .loops(2)
+        .loops(4)
         .id(id(`sequenced_assembly/${spool[0].split(':')[1]}`));
     });
   });

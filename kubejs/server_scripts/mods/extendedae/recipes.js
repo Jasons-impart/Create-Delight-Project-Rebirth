@@ -8,7 +8,6 @@ if (global.hasAllMods(['ae2', 'extendedae', 'create'])) {
     const incompleteCrystalFixer = 'createdelightcore:incomplete_crystal_fixer';
 
     remove_recipes_id(event, [
-      'extendedae:assembler/ex_drive',
       'extendedae:assembler/assembler_matrix_crafter',
       'extendedae:assembler_matrix_frame',
       'extendedae:assembler/assembler_matrix_pattern',

@@ -377,11 +377,11 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       .sequenced_assembly('bakeries:brown_sugar_roll_dough', 'bakeries:round_bread_dough', [
         create.deploying('bakeries:round_bread_dough', [
           'bakeries:round_bread_dough',
-          'createdelightcore:butter',
+          'bakeries:brown_sugar_cube',
         ]),
         create.deploying('bakeries:round_bread_dough', [
           'bakeries:round_bread_dough',
-          'bakeries:brown_sugar_cube',
+          'createdelightcore:butter',
         ]),
       ])
       .loops(1)
