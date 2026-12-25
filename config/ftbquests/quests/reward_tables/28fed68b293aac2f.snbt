@@ -3,7 +3,7 @@
 	loot_crate: {
 		color: 0
 		drops: { boss: 0, monster: 0, passive: 0 }
-		string_id: "_"
+		string_id: "targeted_extraction"
 	}
 	loot_size: 1
 	order_index: 23

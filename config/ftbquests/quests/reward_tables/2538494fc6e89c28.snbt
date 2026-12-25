@@ -3,7 +3,7 @@
 	loot_crate: {
 		color: 43690
 		drops: { boss: 0, monster: 0, passive: 0 }
-		string_id: "_"
+		string_id: "deep_extraction"
 	}
 	loot_size: 1
 	order_index: 22
