@@ -158,6 +158,8 @@ ServerEvents.recipes((event) => {
       '5x butchercraft:fat',
       'minecraft:rabbit_foot',
       `butchercraft:rabbit_${color}_head_item`,
+      'minecraft:rabbit_hide',
+      `butchercraft:${color}_bunny_tail`,
     ]);
     butcher(`rabbit_${color}_head`, `butchercraft:rabbit_${color}_head_item`, 40, 0, [
       'butchercraft:rabbit_skull_head_item',
