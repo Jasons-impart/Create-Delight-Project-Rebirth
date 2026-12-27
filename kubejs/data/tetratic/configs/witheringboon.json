@@ -1,0 +1,16 @@
+{
+  "Version": 1.0,
+  "attributemap": {
+    "double/head_left": {
+      "double/reaping_scythe_left": {
+        "config": {
+          "scaleY": 2.0,
+          "scaleZ": 2.0,
+          "attributes": {
+            "parent": "bettercombat:scythe"
+          }
+        }
+      }
+    }
+  }
+}

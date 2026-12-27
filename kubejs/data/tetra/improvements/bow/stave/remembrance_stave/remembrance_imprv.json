@@ -1,0 +1,60 @@
+[
+    {
+        "key": "bow/remembrance_imprv",
+        "integrity": -1,
+        "effects": {
+            "spread": [ 0, 99 ],
+            "suspend": 1,
+            "velocity": 20,
+            "art_of_forging:esoteric_edge": 99
+        },
+        "attributes": {
+            "tetra:draw_speed": 0.5,
+            "tetra:draw_strength": 12
+        },
+        "models": [
+            {
+                "type": "tetra:grid_texture",
+                "location": "tetra:item/module/bow/stave/remembrance/remembrance_stave"
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "filter": "draw_0",
+                "location": "tetra:item/module/bow/stave/remembrance/0_remembrance_stave"
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "filter": "draw_1",
+                "location": "tetra:item/module/bow/stave/remembrance/1_remembrance_stave"
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "filter": "draw_2",
+                "location": "tetra:item/module/bow/stave/remembrance/2_remembrance_stave"
+            },
+            {
+                "type": "tetra:grid_texture",
+                "location": "tetra:item/module/bow/stave/remembrance/remembrance_stave_glow",
+                "emission": 8
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "filter": "draw_0",
+                "location": "tetra:item/module/bow/stave/remembrance/0_remembrance_stave_glow",
+                "emission": 8
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "filter": "draw_1",
+                "location": "tetra:item/module/bow/stave/remembrance/1_remembrance_stave_glow",
+                "emission": 10
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "filter": "draw_2",
+                "location": "tetra:item/module/bow/stave/remembrance/2_remembrance_stave_glow",
+                "emission": 15
+            }
+        ]
+    }
+]

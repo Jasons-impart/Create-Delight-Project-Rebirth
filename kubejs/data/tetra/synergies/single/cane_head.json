@@ -1,0 +1,24 @@
+[
+    {
+        "modules": ["single/cane_head", "single/basic_handle"],
+        "attributes": {
+            "generic.jump_strength": 0.4 ,
+            "generic.step_height": 0.8,
+            "generic.movement_speed": 0.01
+        }
+    },
+    {
+        "modules": ["single/cane_head", "single/long_handle"],
+        "attributes": {
+            "generic.step_height": 1.2
+        }
+    },
+    {
+        "modules": ["single/cane_head", "single/light_handle"],
+        "attributes": {
+            "generic.jump_strength": 1.2 ,
+            "generic.step_height": 0.4,
+            "generic.movement_speed": 0.02
+        }
+    }
+]

@@ -49,17 +49,15 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				components: { "ftbquests:missing_item": "northstar:star_map" }
-				id: "ftbquests:missing_item"
+				id: "northstar:space_atlas"
 			}
 			id: "6C6B2505ED53D1F2"
 			rewards: [
 				{
 					id: "7F2F4D3C69B824EF"
 					item: {
-						components: { "ftbquests:missing_item": "northstar:star_map" }
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "northstar:space_atlas"
 					}
 					type: "item"
 				}
@@ -85,9 +83,8 @@
 				{
 					id: "05EEF2BA49205DC1"
 					item: {
-						components: { "ftbquests:missing_item": "northstar:star_map" }
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "northstar:space_atlas"
 					}
 					type: "item"
 				}
