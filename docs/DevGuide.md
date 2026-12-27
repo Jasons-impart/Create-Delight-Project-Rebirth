@@ -38,4 +38,6 @@ npm install
 
 ## Hotai 补丁
 
+默认仅在无法通过 `Create Delight Core`（CDC）Mixin 实现时才使用 `hotai` 字节码补丁，最常见场景是某个正式版发布后 CDC 在对应正式版分支冻结、后续热修无法改动 CDC 时使用；开发主线（如测试版周期）能通过 CDC Mixin 实现的修复一律优先在 CDC 实现。
+
 确需共享字节码修复时，将确认过的 `.badiff` 放在 `hotai/`。在历史记录中写清来源 JAR 和版本、目标类、修复的问题、补丁路径、做过的修改及启动日志证据。执行 `./devtool.sh refresh` 后检查补丁进入 `index.toml`。上游修复后移除失效补丁，同时登记替代版本。
