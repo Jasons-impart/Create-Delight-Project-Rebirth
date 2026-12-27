@@ -3953,7 +3953,7 @@
 	quest.55C42BCE0E399B3D.quest_desc: [
 		"QQ或微信扫码访问整合包官网："
 		""
-		"{image:createdelightcore:textures/images_for_readme/document_qr_code.png width:100 height:100 align:center}"
+		"{image:createdelight:textures/images_for_readme/document_qr_code.png width:100 height:100 align:center}"
 	]
 	quest.55C42BCE0E399B3D.quest_subtitle: "欢迎来到齿轮盛宴的世界！"
 	quest.55C42BCE0E399B3D.title: "齿轮盛宴"
