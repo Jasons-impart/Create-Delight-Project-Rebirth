@@ -1,13 +1,15 @@
 if (global.hasAllMods(['createdeco', 'create', 'createaddition', 'vintageimprovements'])) {
   ServerEvents.recipes((event) => {
-    remove_recipes_id(event, ['create:industrial_iron_block_from_ingots_iron_stonecutting']);
+    remove_recipes_id(event, [
+      'create:industrial_iron_block_from_ingots_iron_stonecutting',
+      'createdeco:pressing/andesite_sheet',
+      'createdeco:pressing/zinc_sheet',
+      'createdeco:netherite_ingot',
+      'createdeco:industrial_iron_block',
+    ]);
 
     [
       'createdeco:industrial_iron_ingot',
-      // 呃呃啊啊: createdeco:industrial_iron_block is missing for now.
-      // 'createdeco:industrial_iron_block',
-      // 呃呃啊啊: createdeco:netherite_ingot is missing for now.
-      // 'createdeco:netherite_ingot',
       'createdeco:netherite_nugget',
       'createdeco:copper_coin',
       'createdeco:iron_coin',

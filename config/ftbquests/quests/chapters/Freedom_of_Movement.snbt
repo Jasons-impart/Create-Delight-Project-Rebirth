@@ -868,7 +868,7 @@
 			id: "27F30A468AFE992E"
 			tasks: [
 				{
-					advancement: "create_enchantment_industry:first_order"
+					advancement: "create_enchantment_industry:blazing_enchantment"
 					criterion: ""
 					icon: { id: "create:experience_nugget" }
 					id: "2A9A2957E4D3D674"
