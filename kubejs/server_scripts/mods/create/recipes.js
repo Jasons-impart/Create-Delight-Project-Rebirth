@@ -108,13 +108,13 @@ if (global.hasMod('create')) {
     shapedIfPresent(
       'create:andesite_tunnel',
       ['AA', 'BB'],
-      { A: 'createdeco:andesite_sheet', B: 'minecraft:dried_kelp' },
+      { A: 'vintageimprovements:andesite_sheet', B: 'minecraft:dried_kelp' },
       'crafting/logistics/andesite_tunnel'
     );
     shapedIfPresent(
       'create:andesite_funnel',
       ['A', 'B'],
-      { A: 'createdeco:andesite_sheet', B: 'minecraft:dried_kelp' },
+      { A: 'vintageimprovements:andesite_sheet', B: 'minecraft:dried_kelp' },
       'crafting/logistics/andesite_funnel'
     );
 

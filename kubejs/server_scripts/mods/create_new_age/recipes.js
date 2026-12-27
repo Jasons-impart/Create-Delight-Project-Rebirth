@@ -192,7 +192,7 @@ if (
         'create_new_age:generator_coil',
         [' A A ', 'ABCBA', ' CDC ', 'ABCBA', ' A A '],
         {
-          A: 'createdeco:andesite_sheet',
+          A: 'vintageimprovements:andesite_sheet',
           B: 'createaddition:copper_spool',
           C: 'minecraft:copper_block',
           D: 'createaddition:alternator',

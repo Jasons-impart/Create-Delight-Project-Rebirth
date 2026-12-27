@@ -48,6 +48,18 @@
         }
       }
     },
+    "4": {
+      "title": "打开全息球",
+      "icon": {
+        "stack": "{count:1,id:\"tetra:basic_workbench\"}"
+      },
+      "action": {
+        "command": {
+          "command": "/openholo",
+          "clipboard": false
+        }
+      }
+    },
     "5": {
       "title": "开关武器挖掘方块的能力",
       "icon": {
