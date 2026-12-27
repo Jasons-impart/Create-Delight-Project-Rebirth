@@ -9,7 +9,7 @@
 		{
 			id: "68CE5B1121E5A575"
 			height: 8.0d
-			image: "createdelightcore:textures/gui/youkai_homecoming.png"
+			image: "createdelight:textures/gui/youkai_homecoming.png"
 			rotation: 0.0d
 			width: 10.0d
 			x: 7.0d

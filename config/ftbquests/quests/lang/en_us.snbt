@@ -842,7 +842,7 @@
 	quest.10FDC3EC0D8AF9CD.title: "点起火焰"
 	quest.11140619C490BA12.quest_desc: [
 		"在武器消耗耐久后会使得武器更加稳固，当右上角弹出某个部件已稳固时，这把武器将额外获得完整度，最多可获得四点（剑刃两点、剑柄两点）。在加工台上点击武器的剑刃或剑柄，点击详情即可查看稳固进度。"
-		"{image:createdelightcore:textures/gui/wengu.png width:100 height:100 align:center}"
+		"{image:createdelight:textures/gui/wengu.png width:100 height:100 align:center}"
 	]
 	quest.11140619C490BA12.quest_subtitle: "本章的武器均设计好了完整度，如果出现打磨时完整度不够，将全部的武器部件刷到稳固即可。如果出现完整度溢出或是不够进行全部的打磨，欢迎反馈。"
 	quest.11140619C490BA12.title: "稳固"
@@ -898,7 +898,7 @@
 		"部分打磨会消耗&4完整度或材料&r。"
 		"本章中&e任务中要求获得的材料&r即为&4进行对应打磨时需要消耗的材料&r。"
 		"此外，也可在打磨值满后点击想要进行的打磨，鼠标移至下图箭头处可直接查看打磨所需的材料。"
-		"{image:createdelightcore:textures/gui/hone_material.png width:200 height:55 align:center}"
+		"{image:createdelight:textures/gui/hone_material.png width:200 height:55 align:center}"
 	]
 	quest.1212A1119421142D.title: "打磨"
 	quest.12315226920C2F25.title: "汉博格!"
@@ -948,7 +948,7 @@
 	quest.1453031D685ED650.quest_subtitle: "想要&e反季节&r种植作物？想要在&c干燥地区&r种植&9湿润作物&r？看这里就对了！"
 	quest.14613C15CED4E5BA.quest_desc: [
 		"对于只想要一个大箱子的人来说，使用&4存储总线&r连接容器（箱子/保险箱/抽屉），然后再接上&4发电机&r并连上&4合成终端&r，就可以使用合成终端统一访问存储总线连接的所有容器。"
-		"{image:createdelightcore:textures/gui/simple_network_example.png width:98 height:90 align:center}"
+		"{image:createdelight:textures/gui/simple_network_example.png width:98 height:90 align:center}"
 		"{@pagebreak}"
 	]
 	quest.14613C15CED4E5BA.title: "想要一个大箱子"
@@ -1749,13 +1749,13 @@
 		"在此介绍本包编写的&e订单系统&r。"
 		"首先，你要制作一个&e订单交付器&r，并将其放置在&e白色桌布&r上。然后，沿着本方块的&e东南西北四个方向放置桌布（最多可延申8格）&r，如下图所示。"
 		""
-		"{image:createdelightcore:textures/gui/order_deliverer_usage_1.png width:256 height:133 align:center}"
+		"{image:createdelight:textures/gui/order_deliverer_usage_1.png width:256 height:133 align:center}"
 		"{@pagebreak}"
 		"如何执行一个订单："
 		"首先将一个未开封的订单打开（未开封的订单目前从拍卖行获取）。放置一个&e开封后的订单&r在一个桌布上。此时其&e所在以及后方任意格桌布&r都可以&e放置任意数量&r的包裹。其会将其本体以及后方的所有桌布上的&e包裹的内容作为订单交付的物品&r，直到遇上&e另一个含有订单&r的桌布。"
 		"如果没有看懂的话，可以看下面的图："
 		""
-		"{image:createdelightcore:textures/gui/order_deliverer_usage_2.png width:256 height:133 align:center}"
+		"{image:createdelight:textures/gui/order_deliverer_usage_2.png width:256 height:133 align:center}"
 		""
 		"上图列举了几种&e划分订单所用包裹&r的行为。"
 		"{@pagebreak}"
@@ -2900,7 +2900,7 @@
 	quest.3EB042CCCB8D54FA.quest_subtitle: "从此开始&4动力合成&r！"
 	quest.3EBE8C557492A57D.quest_desc: [
 		"使用20个铜块，1个奥秘引擎，6个深海玻璃搭建。搭建后，会产生一个潜水艇载具实体。"
-		"{image:createdelightcore:textures/gui/submarine.png width:100 height:100 align:center}"
+		"{image:createdelight:textures/gui/submarine.png width:100 height:100 align:center}"
 	]
 	quest.3EBE8C557492A57D.title: "打造一艘潜艇"
 	quest.3EE311AC8DEDD23E.quest_subtitle: "当玩家操控白头海雕击杀了100个方块以外的任何生物，会完成进度[致命一击]。（渲染距离需要调高到16个区块以上）"
@@ -3543,7 +3543,7 @@
 		"穿透护甲，打磨达到三级时将无视目标护甲"
 		"灵魂鹫百科页面，截图识别文字或扫描下方二维码访问"
 		"https://www.mcmod.cn/item/409426.html"
-		"{image:createdelightcore:textures/gui/linghunjiu_mcmod.png width:100 height:100 align:center}"
+		"{image:createdelight:textures/gui/linghunjiu_mcmod.png width:100 height:100 align:center}"
 	]
 	quest.4C7B6C7706868D7B.quest_subtitle: "灵魂之心由击杀灵魂等级大于二级的灵魂鹫掉落，详见McMod百科“灵魂鹫”页面"
 	quest.4C7B6C7706868D7B.title: "秘刃"
@@ -3904,7 +3904,7 @@
 	quest.54C4F4CBC1B3E14B.quest_desc: [
 		"&e锤子&r为tetra中独有且最重要的一项工具"
 		"它是tetra体系中加工各种工具的基础"
-		"{image:createdelightcore:textures/gui/woodenhammercrafting.png width:200 height:100 align:center}"
+		"{image:createdelight:textures/gui/woodenhammercrafting.png width:200 height:100 align:center}"
 	]
 	quest.54C4F4CBC1B3E14B.quest_subtitle: "玩个锤子"
 	quest.54C4F4CBC1B3E14B.title: "基础工艺"
@@ -5112,18 +5112,18 @@
 	quest.6E1EE3D2E983FA61.quest_subtitle: "“太阳的神圣远胜于无数光年之外的星辰，但其原因只是人类见识短浅罢了。”"
 	quest.6E1FD913939810BE.title: "葡萄酒大师！"
 	quest.6E314AD4717C615D.quest_desc: [
-		"{image:createdelightcore:textures/gui/how_to_filter_vein_1.png width:256 height:136 align:center}"
+		"{image:createdelight:textures/gui/how_to_filter_vein_1.png width:256 height:136 align:center}"
 		"1.在&e区块内&r放置采样钻机，然后在采样钻机上放置一个&e有气压的背罐&r。"
 		"2.右击采样钻机进行采样，采样完成后，使用&e矿脉地图册&r右击采样钻机。"
 		"{@pagebreak}"
-		"{image:createdelightcore:textures/gui/how_to_filter_vein_2.png width:210 height:130 align:center}"
+		"{image:createdelight:textures/gui/how_to_filter_vein_2.png width:210 height:130 align:center}"
 		"此为矿物地图册的界面。"
 		"左侧列出的矿脉地图册，在&e点击&r时会列出所选矿脉的坐标，开采余量等信息。"
 		"右侧列出的矿脉类型，对于每个选项："
 		"在点击右侧的&e单选框&r后会将选中的矿脉&e过滤&r掉，使探矿仪不再寻找该种矿脉。"
 		"&e直接点击选项&r会&e选中&r矿脉，使得探矿仪只会寻找该矿脉。"
 		"{@pagebreak}"
-		"{image:createdelightcore:textures/gui/how_to_filter_vein_3_1.png width:120 height:25 align:center}"
+		"{image:createdelight:textures/gui/how_to_filter_vein_3_1.png width:120 height:25 align:center}"
 		"如上图，将\"水\"矿脉&e过滤&r掉后，即使处于水矿脉中，也不再显示矿脉。之后只要&e跟随探矿仪&r，再将&e找到的矿脉&r过滤掉即可找到所有矿脉。"
 	]
 	quest.6E314AD4717C615D.quest_subtitle: "妈妈再也不用担心我找不到想要的矿物了"
