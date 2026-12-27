@@ -48,4 +48,55 @@ ChuteBlockEntity.handleDownwardOutput
 
 ## 版本边界
 
-[标准 test7](../../pack/pack.toml) 的发布范围见 [#355](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/355)。[#94](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/94) 和 [#353](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/353) 涉及航空学接入。#353 描述的 Aeronautics 1.3.0 和 Sable 2.0.3 与本样本不同。CarryOnAeroCompat 1.1.1 在 27 日最后一份模组清单中已缺席，AeronauticsCompat 1.1.3 仍在，两者应分开排查。尚未在标准包复现以上异常。
+[标准 test7](../../pack/pack.toml) 的发布范围见 [#355](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/355)。[#94](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/94) 和 [#353](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/353) 涉及航空学接入。#353 描述的 Aeronautics 1.3.0 和 Sable 2.0.3 与本样本不同。CarryOnAeroCompat 1.1.1 在 27 日最后一份模组清单中已缺席，AeronauticsCompat 1.1.3 仍在，两者应分开排查。完整标准包尚未验证，精简环境结果见下文。
+
+## 12 月 27 日补丁验证
+
+### 打包机入口
+
+[生成器](../../scripts/package-guard/PackageGuard.java) 给 Create 6.0.10 的 PackagerItemHandler.insertItem 增加前置条件。NeoForge 的 ItemContainerContents.getSlots() 超过 9 时，模拟和实际插入都返回原栈。正常情况仍执行原方法。该保护只覆盖打包机物品接口。故障包裹会堵住上游，需另行隔离，不能据此认定其他开包方式安全。支持扩容的第三方包裹也可能被拒收。
+
+从仓库根目录执行，S 指向已安装 NeoForge 21.1.251 的隔离目录，HOTAI 和 CREATE 指向对应原始 JAR。Java 21，Hotai 2.0，ASM 9.10.1。默认只验证，需要重建才在 PackageGuard 命令末尾加 `--generate`。更换 Create 时先移除旧差分并重新验证，上游修复后删除补丁。
+
+```sh
+out=$(mktemp -d)
+cp="$out:$HOTAI:$(find "$S/libraries" \( -name 'asm*-9.10.1.jar' -o -name 'modlauncher-11.0.5.jar' -o -name 'slf4j-api-2.0.9.jar' \) | paste -sd : -)"
+javac -cp "$cp" -d "$out" scripts/package-guard/*.java
+java -cp "$cp" PackageGuard "$CREATE"
+java -cp "$cp" Replay "$CREATE"
+bash devtool.sh refresh
+grep PackagerItemHandler.badiff index.toml
+```
+
+补丁路径为 `hotai/com/simibubi/create/content/logistics/packager/PackagerItemHandler.badiff`。日志确认 `[Hotai/]: Patched class: com/simibubi/create/content/logistics/packager/PackagerItemHandler`。隔离服仅加载 Create、Hotai、Deployer API 0.1.3 和 Additional Logistics 1.4.5 及内嵌依赖。以下命令只在一次性新世界运行，未打补丁的对照服会崩溃。
+
+```text
+forceload add 0 0
+setblock 5 99 5 minecraft:chest
+setblock 5 100 5 create:packager[facing=up]
+setblock 5 101 5 create:chute[facing=down]{Item:{id:"create:cardboard_package_10x8",count:1,components:{"create:package_contents":[{slot:9,item:{id:"minecraft:diamond",count:7}}]}},ItemPosition:0.5f}
+setblock 7 99 5 minecraft:chest
+setblock 7 100 5 create:packager[facing=up]
+setblock 7 101 5 create:chute[facing=down]{Item:{id:"create:cardboard_package_10x8",count:1,components:{"create:package_contents":[{slot:8,item:{id:"minecraft:diamond",count:7}}]}},ItemPosition:0.5f}
+```
+
+待物流运行后，在 reload 前后及保存重启后各查一次。
+
+```text
+data get block 5 101 5 Item
+data get block 5 99 5 Items
+data get block 7 101 5 Item
+data get block 7 99 5 Items
+```
+
+对照服在 slot 9 复现 ChuteBlockEntity.handleDownwardOutput:379 和相同越界。补丁服三次均为原包裹内 7 颗钻石、空箱、空溜槽、箱内 7 颗钻石。两次 stop 正常退出。精简服缺少 ComputerCraft 和 Numismatics，出现相关配方和数据映射错误，另有平坦世界参数告警。未验证完整整合包或原存档。
+
+### 可选的 Carry On 兼容处理
+
+仅适用于额外安装 [CarryOnAeroCompat 1.1.1](https://modrinth.com/mod/carryon-aeronautics-compat) 的环境。Carry On 2.2.6.13 已在 isInDistance 使用 ServerPlayer.distanceToSqr，canCarryGeneral 内没有原重定向要求的 Vec3.distanceTo。以下工具校验两份输入的 SHA-256，输出新文件，仅取消已失效的 PickupHandlerMixin 注册。保留黑名单和 Carry On 自身距离检查。**这会停用附属提供的距离修正，移动结构上的拾取能力未经验证。**
+
+```sh
+java scripts/carry-compat/BuildCarryCompat.java "$CARRY_ON" "$COMPAT" "$OUT/compat-local.jar"
+```
+
+在隔离副本中用输出替换原兼容 JAR，备份放在 mods 外，勿同时加载两份。还原时换回原版。标准包无需执行。测试在 ServerStartedEvent 主动加载 tschipp.carryon.common.carry.PickupHandler，原组合报 InjectionError，替换后成功加载，list 有响应且 stop 正常退出。该测试未加入航空学，存在未注册黑名单条目及认证公钥请求失败日志。两组故障对照均能退出，尚不能复现原服进程残留，未引入强制结束进程或关闭看门狗的逻辑。
