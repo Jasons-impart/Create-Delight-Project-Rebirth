@@ -2386,7 +2386,7 @@
 				}
 			]
 			tasks: [
-				{ dimension: "createdelightcore:abyssal_chasm_dimension", id: "0ABAFDDE3718F8B8", type: "dimension" }
+				{ dimension: "createdelightcore:enceladus_dimension", id: "0ABAFDDE3718F8B8", type: "dimension" }
 			]
 			x: 3.5d
 			y: 5.5d
@@ -2405,7 +2405,7 @@
 				}
 			]
 			tasks: [
-				{ dimension: "createdelightcore:candy_cavity_dimension", id: "253D73D5DF86F700", type: "dimension" }
+				{ dimension: "createdelightcore:ceres_dimension", id: "253D73D5DF86F700", type: "dimension" }
 			]
 			x: 3.5d
 			y: 6.5d
@@ -2424,29 +2424,10 @@
 				}
 			]
 			tasks: [
-				{ dimension: "createdelightcore:forlorn_hollows_dimension", id: "69FA9C531CABE582", type: "dimension" }
+				{ dimension: "createdelightcore:pluto_dimension", id: "69FA9C531CABE582", type: "dimension" }
 			]
 			x: 3.5d
 			y: 7.5d
-		}
-		{
-			can_repeat: false
-			id: "02CDAAFB14D1E36A"
-			rewards: [
-				{
-					auto: "no_toast"
-					id: "2995B82DBD88454A"
-					tags: [
-						"rank_unrepeatable_10"
-					]
-					type: "custom"
-				}
-			]
-			tasks: [
-				{ dimension: "createdelightcore:primordial_caves_dimension", id: "790A922C98A787A7", type: "dimension" }
-			]
-			x: 3.5d
-			y: 8.5d
 		}
 		{
 			can_repeat: false

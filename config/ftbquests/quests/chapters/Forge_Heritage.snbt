@@ -137,25 +137,6 @@
 			dependencies: [
 				"3F2289F40B3CEEEA"
 			]
-			id: "4AAA5BB44805E5A2"
-			tasks: [
-				{
-					id: "4B2DF53B67996206"
-					item: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:pistonexciter" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 4.0d
-		}
-		{
-			dependencies: [
-				"3F2289F40B3CEEEA"
-			]
 			id: "51238C6B9E481CD1"
 			tasks: [
 				{

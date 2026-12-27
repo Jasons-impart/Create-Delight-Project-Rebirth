@@ -643,11 +643,7 @@
 			tasks: [
 				{
 					id: "4078E5D27B70DEFB"
-					item: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:pistonexciter" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "create:mechanical_piston" }
 					type: "item"
 				}
 			]
@@ -671,11 +667,7 @@
 			tasks: [
 				{
 					id: "30E8DEF63AE8BAA5"
-					item: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:barrel" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "create:fluid_pipe" }
 					type: "item"
 				}
 			]
@@ -699,11 +691,7 @@
 			tasks: [
 				{
 					id: "31C42A029F3B1771"
-					item: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:ammunitionbox" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "createdelightcore:iron_casing" }
 					type: "item"
 				}
 			]
@@ -727,11 +715,7 @@
 			tasks: [
 				{
 					id: "5E48B38752EB0C35"
-					item: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:strikerexciter" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "create:precision_mechanism" }
 					type: "item"
 				}
 			]
@@ -869,15 +853,19 @@
 			]
 			hide_dependent_lines: true
 			icon: {
-				components: { "ftbquests:missing_item": "kinetic_pixel:laboratorialfirearmblueprint" }
-				id: "ftbquests:missing_item"
+				components: {
+					"minecraft:custom_data": { BlockId: "create_armorer:create_workbench" }
+				}
+				id: "tacz:workbench_b"
 			}
 			id: "5C9DFDBC0105016B"
 			tasks: [
 				{
 					icon: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:laboratorialfirearmblueprint" }
-						id: "ftbquests:missing_item"
+						components: {
+							"minecraft:custom_data": { BlockId: "create_armorer:create_workbench" }
+						}
+						id: "tacz:workbench_b"
 					}
 					id: "4C987B80B2D53DC0"
 					stat: "minecraft:play_time"
@@ -897,8 +885,10 @@
 			tasks: [
 				{
 					icon: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:heatpoweredfirearmblueprint" }
-						id: "ftbquests:missing_item"
+						components: {
+							"minecraft:custom_data": { BlockId: "create_armorer:create_workbench" }
+						}
+						id: "tacz:workbench_b"
 					}
 					id: "6FDE09C399BDEDF8"
 					stat: "minecraft:play_time"
@@ -1231,8 +1221,10 @@
 			tasks: [
 				{
 					icon: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:heatpoweredfirearmblueprint" }
-						id: "ftbquests:missing_item"
+						components: {
+							"minecraft:custom_data": { BlockId: "create_armorer:create_workbench" }
+						}
+						id: "tacz:workbench_b"
 					}
 					id: "7C35D46687354973"
 					stat: "minecraft:play_time"
@@ -1249,15 +1241,19 @@
 			]
 			hide_dependent_lines: true
 			icon: {
-				components: { "ftbquests:missing_item": "kinetic_pixel:laboratorialfirearmblueprint" }
-				id: "ftbquests:missing_item"
+				components: {
+					"minecraft:custom_data": { BlockId: "create_armorer:create_workbench" }
+				}
+				id: "tacz:workbench_b"
 			}
 			id: "27D41B0BD0B3BD0F"
 			tasks: [
 				{
 					icon: {
-						components: { "ftbquests:missing_item": "kinetic_pixel:laboratorialfirearmblueprint" }
-						id: "ftbquests:missing_item"
+						components: {
+							"minecraft:custom_data": { BlockId: "create_armorer:create_workbench" }
+						}
+						id: "tacz:workbench_b"
 					}
 					id: "5D62D01711F57CC7"
 					stat: "minecraft:play_time"

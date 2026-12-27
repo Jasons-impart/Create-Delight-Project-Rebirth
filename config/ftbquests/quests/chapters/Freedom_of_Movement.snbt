@@ -735,9 +735,8 @@
 				{
 					id: "121589E89F15DAA9"
 					item: {
-						components: { "ftbquests:missing_item": "create_enchantment_industry:enchanting_guide" }
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "create_enchantment_industry:blazes_enchanting_handbook"
 					}
 					type: "item"
 				}
@@ -834,9 +833,8 @@
 				{
 					id: "360698F9348E1A09"
 					item: {
-						components: { "ftbquests:missing_item": "create_enchantment_industry:hyper_experience_bottle" }
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "create_enchantment_industry:experience_cake"
 					}
 					type: "item"
 				}

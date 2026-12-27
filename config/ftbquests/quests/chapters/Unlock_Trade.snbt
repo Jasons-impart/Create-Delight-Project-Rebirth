@@ -14,6 +14,7 @@
 			id: "7D54AF3A775B6E9E"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "573303E67651AA32", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade create:andesite_alloy", id: "799488BCA38A0DA5", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -30,6 +31,7 @@
 			id: "7A608C48C3947975"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "28C7939A0F5FBEFE", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade create:brass_ingot", id: "398632589989513B", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -46,6 +48,7 @@
 			id: "3A1374A5FCBE5558"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "2CFE90AC17DF4C7A", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade create:electron_tube", id: "11F6B96FA9C0A692", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -62,6 +65,7 @@
 			id: "2C75BC13E58E3293"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "6A595D480AEB32E3", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade create:precision_mechanism", id: "B5B0DD4D1C0E522F", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -78,6 +82,7 @@
 			id: "027EEF0721C497D3"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "4981AB4D4934A8ED", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade createmetallurgy:steel_ingot", id: "ACDE504C9899233E", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -94,6 +99,7 @@
 			id: "7794F6910AF7591C"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "71E67BED8BD74C25", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade createdelightcore:bronze_ingot", id: "313528A2B93EF6F1", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -110,6 +116,7 @@
 			id: "52CAEFBED4952D92"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "3612193510C12676", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade createaddition:electrum_ingot", id: "D68F70913F2AB6E5", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -126,6 +133,7 @@
 			id: "50B7170A5AAEBA8A"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "576DB7F516735A5C", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade ae2:logic_processor", id: "E676FB54E8E8B2EC", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -142,6 +150,7 @@
 			id: "1219B75C2EB5BDD3"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "5C20AC0EF126EC0E", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade ae2:calculation_processor", id: "792670A7AE82E102", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -158,6 +167,7 @@
 			id: "5B0583F6E1474359"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "3081725AC206A31F", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade ae2:engineering_processor", id: "5CAEBC46ACCC0124", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -174,6 +184,7 @@
 			id: "555915045BD9EEC0"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "1416AA9D0A3C2CBC", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade megacells:accumulation_processor", id: "E0E21242AF1CC211", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -190,6 +201,7 @@
 			id: "611F3C0D64351D0F"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "571A23ED58FF4745", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade ae2:fluix_crystal", id: "BC8C2E37E206F7BF", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -206,6 +218,7 @@
 			id: "7781E14E3569EDC6"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "7E94862A4DCD8112", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade ae2:certus_quartz_crystal", id: "7173BD7AC92DC5F6", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -222,6 +235,7 @@
 			id: "3042E8CAEFF3F7CE"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "601858FB3AD4103E", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade ae2:formation_core", id: "3C6C7FF4C45C1525", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -238,6 +252,7 @@
 			id: "6098CD2DFB98E121"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "689A8CDFD3E5F215", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade ae2:annihilation_core", id: "84F21F50C83E0390", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -254,6 +269,11 @@
 			id: "63356DE1A41FB7E0"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "6D78680FD048795D", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader minecraft:copper_ingot", id: "6C9868ECA077D330", permission_level: 2, silent: true, type: "command" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader minecraft:iron_ingot", id: "68EB6793B27A43A2", permission_level: 2, silent: true, type: "command" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader minecraft:coal", id: "201D99F35A563E4E", permission_level: 2, silent: true, type: "command" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader createdelightcore:tin_ingot", id: "75E3EA4CF9C91F0E", permission_level: 2, silent: true, type: "command" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader create:zinc_ingot", id: "CD934EFC526BF43F", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -270,6 +290,9 @@
 			id: "441F72B76AC3D7AC"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "3FA77512E37574BF", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader minecraft:gold_ingot", id: "1F70F5130182A2EA", permission_level: 2, silent: true, type: "command" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader minecraft:diamond", id: "4E65F8C563EB1A9E", permission_level: 2, silent: true, type: "command" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader iceandfire:silver_ingot", id: "CB0B0EA5E3930A9C", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -286,6 +309,8 @@
 			id: "36114A8D5283E6E5"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "6671669B0F094B57", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader createmetallurgy:tungsten_ingot", id: "94BA7810457BAA38", permission_level: 2, silent: true, type: "command" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s resource_trader minecraft:ancient_debris", id: "FBF90D5842AFD56C", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -312,6 +337,7 @@
 			id: "02FD263E4D2BFD82"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "7B9DEE75A55B6D08", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade createmetallurgy:obdurium_ingot", id: "4B7A6DCD90831835", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{
@@ -328,6 +354,7 @@
 			id: "256EC76BA5595E4C"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "4A096A376FA3CD2E", table_id: 8248062892074393121L, type: "random" }
+				{ auto: "invisible", command: "/createdelightcore trader unlock-id @s technology_help_trade createutilities:void_steel_ingot", id: "90EE13A733FABA47", permission_level: 2, silent: true, type: "command" }
 			]
 			tasks: [
 				{

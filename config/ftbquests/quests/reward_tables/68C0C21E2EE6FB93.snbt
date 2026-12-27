@@ -210,14 +210,6 @@
 			}
 		}
 		{
-			id: "036B173521C982B6"
-			item: {
-				components: { "ftbquests:missing_item": "ulterlands:inferno_potions" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
-		}
-		{
 			id: "50E1FFB08DC42FCC"
 			command: "/effect give @p blindness 10 255"
 			silent: true
