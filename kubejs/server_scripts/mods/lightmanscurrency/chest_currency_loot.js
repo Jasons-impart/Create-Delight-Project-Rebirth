@@ -369,6 +369,13 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
       'integrated_stronghold:chests/torture_chamber',
       'integrated_stronghold:chests/treasure',
     ];
+    const KAISYN_OUTPOST_CHEST_TABLES = [
+      'kaisyn:outpost/common/armory',
+      'kaisyn:outpost/common/food',
+      'kaisyn:outpost/exclusives/outpost_beach_barrel',
+      'kaisyn:outpost/exclusives/outpost_mediterranean_barrel',
+      'kaisyn:outpost/exclusives/outpost_rustic_barrel',
+    ];
 
     const hasKey = (id, keys) => keys.some((key) => id.indexOf(key) !== -1);
 
@@ -545,7 +552,11 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
         });
       }
 
-      // kaisyn is not installed in CDPR 1.21.1, so the CDR outpost currency pass is omitted.
+      if (global.hasMod('t_and_t')) {
+        KAISYN_OUTPOST_CHEST_TABLES.forEach((id) => {
+          addCurrencyPools(event, appliedTables, id, Math.max(1, tierForTable(id)));
+        });
+      }
     };
 
     LootJS.modifiers((event) => {
