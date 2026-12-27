@@ -19,6 +19,6 @@ schema 位于 `kubejs/data/<namespace>/kubejs/recipe_schema/<类型>.json`。`ke
 
 ## 格式化和验收
 
-1. 从根目录执行 `npm run format:js:check` 检查格式。提交钩子只格式化已暂存的 KubeJS JavaScript，再刷新包索引。Prettier 处理格式，Rhino 的语言兼容性仍需实际加载确认。
-2. 在当前测试实例验证。若隔离服有独立的 `kubejs/` 副本，先将本次改动同步到 `CDPR_TEST_SERVER_DIR` 下实际加载的位置。server script 和数据包通常用 `/reload`；启动脚本、模组 JAR 或注册变化需要完整重启。
+1. 按变更规模分级验证（详见 [headless-server-test](../../.agents/skills/headless-server-test/SKILL.md)）。简单配方/标签/提示词改动（沿用已有 schema 与已核实 ID）只需 Tier 1 快速静态与语法检查：`node --check`、`python .agents/skills/headless-server-test/scripts/run_client_kubejs_smoke.py --source . --static-only` 和 `npm run format:js:check`，并核对 JSON/SNBT 括号与已安装 JAR 中的 ID；多个小改动应合并为一批再验证。
+2. `startup_scripts`、新增 `Java.loadClass`/Rhino 反射或事件逻辑、配方 schema、数据包改动，或累积的一批改动，需要 Tier 2/3 验证：同步到隔离服 `CDPR_TEST_SERVER_DIR` 做无头启动和 `/reload`（启动脚本、模组 JAR 或注册变化需完整重启），并在 `client_scripts`/Ponder/启动脚本/模组/Core 变化或发布前统一验证时运行隔离离线客户端冒烟测试（`CDPR_TEST_CLIENT_DIR`）。
 3. 查看该实例的 KubeJS 日志及 `logs/latest.log`，核对脚本错误、序列化和缺失 ID。在游戏内验证配方是否能显示并完成制作，客户端交互、旧存档和服务端逻辑分别记下验收结果。

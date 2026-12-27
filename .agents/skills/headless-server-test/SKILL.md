@@ -1,11 +1,26 @@
 ---
 name: headless-server-test
-description: Sync a Create Delight Project Rebirth (CDPR) checkout into an isolated server dir (CDPR_TEST_SERVER_DIR) with packwiz filtering, run headless NeoForge boot/reload/log checks, and run automated offline client KubeJS (client_scripts/startup_scripts/Ponder) static + smoke verification before merging PRs.
+description: Tiered verification for a Create Delight Project Rebirth (CDPR) checkout — fast static/syntax checks for small edits (Tier 0–1), batched isolated headless NeoForge server boot/reload (CDPR_TEST_SERVER_DIR, Tier 2) and offline client KubeJS smoke (CDPR_TEST_CLIENT_DIR, Tier 3) for complex changes or accumulated batches / pre-release checks.
 ---
 
 # Headless Server Testing
 
 Use an isolated dedicated server directory (`CDPR_TEST_SERVER_DIR`) outside the pack repository and separate from any legacy 1.20.1 test server. Never commit server runtime files (`world/`, `logs/`, `libraries/`, `mods/*.jar`, `eula.txt`, `server.properties`).
+
+## Tiered Verification Policy (Match Depth to Change Size)
+
+Choose the lowest tier that honestly covers the change. Do not boot the server or client for every small edit; accumulate small changes into a batch or defer the heavy boot to the next complex change / pre-release sweep.
+
+| Tier | Applies to | Time | Required checks |
+| --- | --- | --- | --- |
+| **Tier 0 — Format / Text / Schema Only** | Pure docs (`docs/`), comments, language files (`lang/*.json`, quest lang `.snbt`), formatting-only edits, removing dead/unused files | `<5s`, **NO server/client boot** | JSON/SNBT syntax, LF/no-BOM, `git diff --check`, `devtool check` if pack metadata/docs rules apply |
+| **Tier 1 — Fast Static & Syntax Check** | Simple KubeJS `server_scripts` recipe/tag/loot tweaks using existing schemas and verified IDs; minor `client_scripts` tooltip/JEI-hide tweaks; simple config value edits; FTB Quests reward/text edits; trivial 1–5 line follow-up fixes right after a passing full run | `<10s`, **NO server/client boot by default** | `node --check`; `run_client_kubejs_smoke.py --static-only` (global-write + client syntax); scoped `npm run format:js:check`; JSON/SNBT balance & ID verification against installed JARs; optional Node mock-eval for data scripts |
+| **Tier 2 — Headless Dedicated Server** | Java/Mixin or Core JAR changes; adding/upgrading/removing mods (`.pw.toml`); new/modified `startup_scripts`; new `Java.loadClass` / Rhino reflection / custom event handlers; new/modified KubeJS recipe schemas; new/edited datapacks (Tetra modules/improvements/schematics, worldgen, biomes, structures, dimensions, major LootJS rewrites); a consolidated batch of accumulated Tier-1 changes or pre-release verification | `~50–90s`, `CDPR_TEST_SERVER_DIR` | Step 1 sync + Step 2 headless boot/`/reload`/commands per pass criteria. Use `--fresh-world` **ONLY** for worldgen/biome/structure/dimension changes |
+| **Tier 3 — Isolated Offline Client Smoke** | `client_scripts` (new scripts, Ponder scenes, complex client reflection), `startup_scripts`, mods (`.pw.toml`), pack integrity manifest, or Core JAR changed; pre-release consolidated sweep | `~65s`, `CDPR_TEST_CLIENT_DIR` | Step 3 Layer 1 `--static-only` + Layer 2 offline client smoke. Skip Layer 2 client boot for pure `server_scripts`, datapack, server-config or quest-only changes (Layer 1 suffices) |
+
+**Batching rule (Tier 1):** Accumulate multiple Tier-1 changes into one consolidated Tier-2/3 test run, or defer the heavy boot until the next Tier-2/3 complex change or pre-release sweep — do NOT boot the server for every single small recipe edit.
+
+**Follow-up & Re-test Rule:** Once Tier 2/3 passes on a branch, subsequent small review fixes (docs, dead-file removal, 1–2 line guard/typo fixes without new schemas/modules/Java reflection) only need Tier 0/1 static verification.
 
 ## Prerequisites & Path Resolution
 
@@ -114,6 +129,6 @@ Notes:
 
 ## Scope Boundary
 
-Default to verifying everything testable server-side (boot, `/reload`, Mixin/Java behavior, configs, datapacks, worldgen, biomes, structures, `forceload` chunk entities, loot, tags, KubeJS `startup_scripts`/`server_scripts`) autonomously via this skill, plus client-side KubeJS (`kubejs/client_scripts/` loading, Ponder scripts, and client resource reload) via Step 3, and only ask the user to manually test items automated verification cannot cover.
+Apply this skill according to the Tiered Verification Policy above: match the verification depth to the change size/risk, run Tier 0/1 static checks for small low-risk edits, and reserve full Step 1–3 headless server and isolated offline client boots for complex/high-risk changes (Tier 2/3), consolidated batches of accumulated Tier-1 changes, and pre-release sweeps. Within the selected tier, default to automating everything testable (boot, `/reload`, Mixin/Java behavior, configs, datapacks, worldgen, biomes, structures, `forceload` chunk entities, loot, tags, KubeJS `startup_scripts`/`server_scripts` on the server; `kubejs/client_scripts/` loading, Ponder scripts and client resource reload via Step 3), and only ask the user to manually test items automated verification cannot cover.
 
 Headless server and isolated offline client smoke verification do **not** cover in-game rendering, Curios/GUI overlays and visual aesthetics, shaderpacks, resourcepacks, JEI visual layout, or interactive client-only gameplay. Report remaining visual/interactive client checks separately when handing off.
