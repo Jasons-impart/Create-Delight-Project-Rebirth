@@ -28,7 +28,7 @@
 		{
 			id: "58234A54B3B1E90E"
 			height: 2.8d
-			image: "createdelightcore:textures/gui/windy_create.png"
+			image: "createdelight:textures/gui/windy_create.png"
 			order: 2
 			rotation: 0.0d
 			width: 5.5d
@@ -38,7 +38,7 @@
 		{
 			id: "1B133347B83DE70A"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 12.0d
@@ -177,7 +177,7 @@
 		{
 			id: "1C78F46FCBEEF117"
 			height: 1.0d
-			image: "createdelightcore:textures/gui/ceneralcimera117.png"
+			image: "createdelight:textures/gui/ceneralcimera117.png"
 			order: 3
 			rotation: 0.0d
 			width: 1.0d
@@ -187,7 +187,7 @@
 		{
 			id: "1C4C272EDEBDAAAC"
 			height: 1.8d
-			image: "createdelightcore:textures/gui/ceneralcimera117_s_video.png"
+			image: "createdelight:textures/gui/ceneralcimera117_s_video.png"
 			order: 6
 			rotation: 0.0d
 			width: 3.4d
@@ -477,7 +477,7 @@
 		{
 			id: "6C9BA0E3306A59A7"
 			height: 1.0d
-			image: "createdelightcore:textures/gui/qd_windy_word.png"
+			image: "createdelight:textures/gui/qd_windy_word.png"
 			order: 4
 			rotation: 0.0d
 			width: 4.0d
@@ -497,7 +497,7 @@
 		{
 			id: "49DA03F0FF825356"
 			height: 2.5d
-			image: "createdelightcore:textures/gui/mochenccc.png"
+			image: "createdelight:textures/gui/mochenccc.png"
 			order: 1
 			rotation: 0.0d
 			width: 4.5d
@@ -555,7 +555,7 @@
 		{
 			id: "040E56DAAEE7741F"
 			height: 2.5d
-			image: "createdelightcore:textures/gui/mochenccc_.png"
+			image: "createdelight:textures/gui/mochenccc_.png"
 			order: 1
 			rotation: 0.0d
 			width: 4.5d
@@ -670,7 +670,7 @@
 		{
 			id: "04B7DB0E899915F9"
 			height: 3.0d
-			image: "createdelightcore:textures/gui/minecraft_csgo.png"
+			image: "createdelight:textures/gui/minecraft_csgo.png"
 			order: 4
 			rotation: 0.0d
 			width: 9.0d
@@ -680,7 +680,7 @@
 		{
 			id: "5CEFB7A24967D341"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/soridlu.png"
+			image: "createdelight:textures/gui/soridlu.png"
 			order: 1
 			rotation: 0.0d
 			width: 4.0d
@@ -786,7 +786,7 @@
 		{
 			id: "0DEF536E4BA4D3D9"
 			height: 6.0d
-			image: "createdelightcore:textures/gui/y00_cool.png"
+			image: "createdelight:textures/gui/y00_cool.png"
 			order: -1
 			rotation: 0.0d
 			width: 6.0d
@@ -883,7 +883,7 @@
 		{
 			id: "77C74AAE74410632"
 			height: 2.1d
-			image: "createdelightcore:textures/gui/yanming_1.png"
+			image: "createdelight:textures/gui/yanming_1.png"
 			order: 5
 			rotation: 0.0d
 			width: 2.1d
@@ -933,7 +933,7 @@
 		{
 			id: "3947718E4183E4C2"
 			height: 2.1d
-			image: "createdelightcore:textures/gui/yanming_2.png"
+			image: "createdelight:textures/gui/yanming_2.png"
 			order: 5
 			rotation: 0.0d
 			width: 2.1d
@@ -943,7 +943,7 @@
 		{
 			id: "734C4A344FB1ABA4"
 			height: 3.4d
-			image: "createdelightcore:textures/gui/yanming_3.png"
+			image: "createdelight:textures/gui/yanming_3.png"
 			order: 3
 			rotation: 0.0d
 			width: 5.3d
@@ -953,7 +953,7 @@
 		{
 			id: "19DF5A35C83715B7"
 			height: 3.0d
-			image: "createdelightcore:textures/gui/yanming.png"
+			image: "createdelight:textures/gui/yanming.png"
 			order: 6
 			rotation: 0.0d
 			width: 3.0d
@@ -1050,7 +1050,7 @@
 		{
 			id: "5CBEBDAD52CDC448"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/song_5007.png"
+			image: "createdelight:textures/gui/song_5007.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 12.0d
@@ -1077,7 +1077,7 @@
 		{
 			id: "3CBC446F9791009C"
 			height: 2.5d
-			image: "createdelightcore:textures/gui/the_legend_of_2900.png"
+			image: "createdelight:textures/gui/the_legend_of_2900.png"
 			order: 1
 			rotation: 0.0d
 			width: 4.5d
@@ -1096,7 +1096,7 @@
 		{
 			id: "78B2375589DF1AC7"
 			height: 2.5d
-			image: "createdelightcore:textures/gui/mechanomania.png"
+			image: "createdelight:textures/gui/mechanomania.png"
 			order: 1
 			rotation: 0.0d
 			width: 4.5d
@@ -1135,7 +1135,7 @@
 		{
 			id: "54B26292B1DDC533"
 			height: 4.4d
-			image: "createdelightcore:textures/gui/an_sir.png"
+			image: "createdelight:textures/gui/an_sir.png"
 			order: 5
 			rotation: 0.0d
 			width: 4.4d
@@ -1155,7 +1155,7 @@
 		{
 			id: "6528CE1FBCBD4AD6"
 			height: 3.0d
-			image: "createdelightcore:textures/gui/an_sir_bilibili.png"
+			image: "createdelight:textures/gui/an_sir_bilibili.png"
 			order: 1
 			rotation: 0.0d
 			width: 5.0d
@@ -1165,7 +1165,7 @@
 		{
 			id: "2841137B51EB2C96"
 			height: 3.0d
-			image: "createdelightcore:textures/gui/an_sir_create_delight_remake.png"
+			image: "createdelight:textures/gui/an_sir_create_delight_remake.png"
 			order: 1
 			rotation: 0.0d
 			width: 5.0d
@@ -1193,7 +1193,7 @@
 		{
 			id: "03B31B5BE4372300"
 			height: 9.0d
-			image: "createdelightcore:textures/gui/an_sir_jie_li.png"
+			image: "createdelight:textures/gui/an_sir_jie_li.png"
 			order: 2
 			rotation: 0.0d
 			width: 6.0d
@@ -1213,7 +1213,7 @@
 		{
 			id: "3127023B94345F4B"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/wrench.png"
+			image: "createdelight:textures/gui/wrench.png"
 			order: 14
 			rotation: -70.0d
 			width: 4.0d
@@ -1223,7 +1223,7 @@
 		{
 			id: "01839A57D4AF1EE8"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/schematic.png"
+			image: "createdelight:textures/gui/schematic.png"
 			order: 14
 			rotation: 0.0d
 			width: 4.0d
@@ -1309,7 +1309,7 @@
 		{
 			id: "270F2A1B6C4E2D3A"
 			height: 1.9d
-			image: "createdelightcore:textures/gui/an_sir_dou_yin.png"
+			image: "createdelight:textures/gui/an_sir_dou_yin.png"
 			order: 1
 			rotation: 0.0d
 			width: 5.7d
@@ -1337,7 +1337,7 @@
 		{
 			id: "1361632730A0C8EE"
 			height: 0.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 0.0d
 			x: 0.0d
@@ -1346,7 +1346,7 @@
 		{
 			id: "321E75A31832758B"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: -5.0d
@@ -1364,7 +1364,7 @@
 		{
 			id: "54D054536D8F2A80"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 0.0d
@@ -1382,7 +1382,7 @@
 		{
 			id: "7C8272C12793D87C"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 5.0d
@@ -1400,7 +1400,7 @@
 		{
 			id: "1886A0F76D868533"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 10.0d
@@ -1418,7 +1418,7 @@
 		{
 			id: "6E0312CAB2329B4A"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 15.0d
@@ -1436,7 +1436,7 @@
 		{
 			id: "4C5FEB7697ED6286"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 20.0d
@@ -1454,7 +1454,7 @@
 		{
 			id: "795453B5F99E6527"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 25.0d
@@ -1472,7 +1472,7 @@
 		{
 			id: "63325D143FAAB298"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 30.0d
@@ -1490,7 +1490,7 @@
 		{
 			id: "522FD0D18754EA41"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 35.0d
@@ -1508,7 +1508,7 @@
 		{
 			id: "2E4AB490543D147D"
 			height: 4.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 40.0d
@@ -1526,7 +1526,7 @@
 		{
 			id: "62484CD4092021B7"
 			height: 0.0d
-			image: "createdelightcore:textures/gui/qd_windy.png"
+			image: "createdelight:textures/gui/qd_windy.png"
 			rotation: 0.0d
 			width: 0.0d
 			x: 0.0d
