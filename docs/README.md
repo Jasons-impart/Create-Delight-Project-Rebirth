@@ -4,6 +4,7 @@
 
 | 任务 | 入口 |
 | --- | --- |
+| 排查 test7 航空学测试服崩溃 | [报告分类与复现步骤](archive/test7-server-crashes.md) |
 | 游玩、开服或从源码部署实例 | [安装指南](install/README.md) |
 | 参与开发、提交配置或排查文件归属 | [开发指南](DevGuide.md) |
 | 增删模组、处理完整性提示或升级 NeoForge | [模组与打包工具](development/pack.md) |

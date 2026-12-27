@@ -4,6 +4,7 @@
 
 | 要维护的功能 | 实现 | 操作指南 |
 | --- | --- | --- |
+| 汇总服务端崩溃报告 | [离线统计](summarize-crashes.mjs) | [用法与样本](../docs/archive/test7-server-crashes.md) |
 | 本地开发工具 | [devtool.mjs](devtool.mjs)、[devtool.test.mjs](devtool.test.mjs) | [模组维护](../docs/development/pack.md) |
 | 完整性清单 | [pack-integrity.mjs](pack-integrity.mjs)、[CI 校验](validate-integrity-manifest.py) | [清单生成与诊断](../docs/development/pack.md#完整性清单) |
 | 安装源码实例 | [PCL](Install-PCL.ps1)、[Prism](install-prism.sh) | [安装指南](../docs/install/README.md) |
