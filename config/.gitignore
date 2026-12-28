@@ -39,6 +39,10 @@
 !/vinery.toml
 !/waystones-common.toml
 !/tacz-pre.toml
+!/extendedae_plus-client.toml
+!/extendedae_plus-server.toml
+!/lithium.properties
+!/neruina.json5
 !/corn_delight-common.toml
 !/create_bitterballen.toml
 !/create_cyber_goggles.toml
@@ -67,6 +71,9 @@
 !/drippyloadingscreen/
 /drippyloadingscreen/*
 !/drippyloadingscreen/options.txt
+!/euphoria_patcher/
+/euphoria_patcher/*
+!/euphoria_patcher/settings.toml
 !/apotheosis/
 /apotheosis/*
 !/apotheosis/apothic_attributes.cfg

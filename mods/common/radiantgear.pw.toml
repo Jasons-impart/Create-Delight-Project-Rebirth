@@ -1,0 +1,13 @@
+name = "radiantgear-5.0.0-1.21.1.jar"
+filename = "radiantgear-5.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1f81027e509f9110135f8ef28fb2ecf4e53044e9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9703392
+project-id = 1817124

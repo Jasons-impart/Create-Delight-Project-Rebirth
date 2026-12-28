@@ -1,0 +1,13 @@
+name = "extendedae_plus-1.6.4.2.jar"
+filename = "extendedae_plus-1.6.4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8029a71e442f93638422f97927039bde973c11e2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9677920
+project-id = 1337639
