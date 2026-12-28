@@ -1,13 +1,13 @@
-name = "Create Delight Core 2.0.0.10+1.21.1 for Minecraft 1.21.1"
-filename = "createdelightcore-2.0.0.10-1.21.1.jar"
+name = "Create Delight Core 2.0.0.11+1.21.1 for Minecraft 1.21.1"
+filename = "createdelightcore-2.0.0.11-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d149799902392c4c5586e760dbb1238e9628d556"
+hash = "edf3175f5119990af4c639a51abc478d9822abe5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10602502
+file-id = 10680254
 project-id = 1062344
