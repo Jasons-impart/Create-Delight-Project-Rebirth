@@ -144,7 +144,7 @@
 			]
 			id: "089E81F7DCA47A98"
 			tasks: [
-				{ advancement: "northstar:one_small_step", criterion: "", id: "00682A403F82D3BF", type: "advancement" }
+				{ advancement: "create:one_small_step", criterion: "", id: "00682A403F82D3BF", type: "advancement" }
 			]
 			x: 10.5d
 			y: 0.0d
@@ -253,7 +253,7 @@
 			]
 			id: "77DBDCB991847E35"
 			tasks: [
-				{ advancement: "northstar:one_giant_leap", criterion: "", id: "596E02BC4409566D", type: "advancement" }
+				{ advancement: "create:one_giant_leap", criterion: "", id: "596E02BC4409566D", type: "advancement" }
 			]
 			x: 16.0d
 			y: 0.0d

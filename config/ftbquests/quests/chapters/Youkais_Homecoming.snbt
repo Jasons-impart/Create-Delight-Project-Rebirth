@@ -578,7 +578,7 @@
 		{
 			id: "1B27D5F99326884E"
 			height: 2.0d
-			image: "farmersdelight:block/basket_side"
+			image: "farmersdelight:block/wooden_basket_side"
 			rotation: 0.0d
 			width: 2.0d
 			x: 13.5d
