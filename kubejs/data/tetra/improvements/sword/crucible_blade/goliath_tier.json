@@ -1,0 +1,33 @@
+[
+      {
+        "key": "blade/goliath_tier",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "createdelightcore:overwhelm": 2
+        }
+    },
+    {
+        "key": "blade/goliath_tier",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "createdelightcore:overwhelm": 4
+        }
+    },
+    {
+        "key": "blade/goliath_tier",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+          "honed": 3
+        },
+        "effects": {
+            "createdelightcore:overwhelm": 8
+        }
+    }
+]
