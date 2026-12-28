@@ -6,5 +6,6 @@
   "effect.alexscavesup.magnetizing.description": "使玩家不穿金属盔甲也可以被磁力吸引和排斥",
   "effect.alexscavesup.rage.description": "剩余血量越低，攻击伤害越高，但具有该效果的生物会无差别攻击附近生物",
   "effect.alexscavesup.stunned.description": "禁止玩家移动和攻击，并左右晃动屏幕。",
-  "effect.alexscavesup.sugar_rush.description": "减慢时间，提升速度，减慢时间流动"
+  "effect.alexscavesup.sugar_rush.description": "减慢时间，提升速度，减慢时间流动",
+  "item.alexscavesup.deep_sea_sushi_roll": "深海太卷"
 }
