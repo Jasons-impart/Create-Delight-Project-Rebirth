@@ -27,10 +27,7 @@ if (global.hasMod('youkaishomecoming')) {
         .custom({
           type: 'create:emptying',
           ingredients: [{ item: itemId }],
-          results: [
-            { item: { id: 'minecraft:glass_bottle' } },
-            { amount: 250, id: fluidId },
-          ],
+          results: [{ item: { id: 'minecraft:glass_bottle' } }, { amount: 250, id: fluidId }],
         })
         .id(id(`emptying/${emptyingPath}`));
     };
@@ -209,12 +206,24 @@ if (global.hasMod('youkaishomecoming')) {
     }
     event.replaceInput({}, 'youkaishomecoming:tea_leaves', Ingredient.of('#c:tea_leaves/green'));
 
-    remove_recipes_output(event, [
-      'youkaishomecoming:tea_leaf_bag',
-      'youkaishomecoming:green_coffee_bean',
-      'youkaishomecoming:coffee_beans',
-      'youkaishomecoming:ice_cube',
+    remove_recipes_output(event, ['youkaishomecoming:tea_leaf_bag', 'youkaishomecoming:ice_cube']);
+    // ItemUnification rewrites Youkai coffee bean outputs to CreateCafe's
+    // canonical items before KubeJS runs; remove both the explicit recipe ids
+    // and any remaining mod-scoped recipes producing those canonical outputs.
+    remove_recipes_id(event, [
+      'youkaishomecoming:cutting/coffee_berries_cutting',
+      'youkaishomecoming:coffee_beans_from_coffee_bean_bag',
+      'youkaishomecoming:coffee_beans_from_green_coffee_bean_smelting',
+      'youkaishomecoming:coffee_beans_from_green_coffee_bean_smoking',
     ]);
+    event.remove({
+      mod: 'youkaishomecoming',
+      output: [
+        'createcafe:coffee_beans',
+        'createcafe:roasted_coffee_beans',
+        'createcafe:coffee_grounds',
+      ],
+    });
     remove_recipes_id(event, [
       'youkaishomecoming:redbean_bag',
       'youkaishomecoming:coffee_bean_bag',
@@ -246,7 +255,7 @@ if (global.hasMod('youkaishomecoming')) {
       'youkaishomecoming:green_tea_leaves_from_tea_leaves_drying',
       'youkaishomecoming:black_grape_crate',
       'youkaishomecoming:black_grape_from_black_grape_crate',
-      'youkaishomecoming:coffee_powder',
+      'youkaishomecoming:cutting/coffee_beans',
       'youkaishomecoming:straw_from_wheat_drying',
       'youkaishomecoming:doughnut',
       'youkaishomecoming:sake_bottle_from_glass_stonecutting',
@@ -459,12 +468,7 @@ if (global.hasMod('youkaishomecoming')) {
       'genmai_tea',
       'green_water',
     ].forEach((tea) => {
-      fillAndEmptyBottle(
-        `youkaishomecoming:${tea}`,
-        `createdelightcore:${tea}`,
-        tea,
-        tea
-      );
+      fillAndEmptyBottle(`youkaishomecoming:${tea}`, `createdelightcore:${tea}`, tea, tea);
     });
 
     [

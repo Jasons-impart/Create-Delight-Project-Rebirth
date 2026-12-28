@@ -851,7 +851,7 @@
 			id: "12DF597B6B5CD4A3"
 			tasks: [
 				{
-					advancement: "create_enchantment_industry:additional_order"
+					advancement: "create_enchantment_industry:sigil_forging"
 					criterion: ""
 					icon: { id: "create_sa:heap_of_experience" }
 					id: "5DADDEB866CA0624"

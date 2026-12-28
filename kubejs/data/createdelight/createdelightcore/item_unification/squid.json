@@ -1,0 +1,20 @@
+[
+  {
+    "matchItems": [
+      "minersdelight:squid"
+    ],
+    "resultItems": "culturaldelights:squid"
+  },
+  {
+    "matchItems": [
+      "minersdelight:glow_squid"
+    ],
+    "resultItems": "culturaldelights:glow_squid"
+  },
+  {
+    "matchItems": [
+      "minersdelight:baked_squid"
+    ],
+    "resultItems": "culturaldelights:cooked_squid"
+  }
+]

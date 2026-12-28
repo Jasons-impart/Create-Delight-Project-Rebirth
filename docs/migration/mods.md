@@ -54,7 +54,7 @@
 | `ftbquestlocalizer` | 旧任务重写 | 旧任务体系重写；新版任务依设计选择本地化工具。 | [范围决定](status.md) |
 | `kinetic_pixel` | 退出范围 | 整体丢弃；Create Armorer 配方与任务占位已迁出，graycottonseed 种子单独自实现仍挂起。 | [范围决定](status.md) |
 | `oceanic_delight` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/oceanic-delight) |
-| `oneenoughitem` | 已决定不加入 | 保留手动操作。 | 2026-11-25 维护者决定；[上游目标版本](https://www.curseforge.com/minecraft/mc-mods/one-enough-item/files/9405255) |
+| `oneenoughitem` | 已决定不加入 | 不安装 OEI 模组；同类物品统一改由 Create Delight Core 的轻量 `ItemUnification` 数据包承载（`kubejs/data/createdelight/createdelightcore/item_unification/`，共 78 条规则 / 93 个源物品；`createdeco:andesite_sheet` 统一到 `vintageimprovements:andesite_sheet`），见[当前迁移状态](status.md)。 | 2026-11-25 维护者决定；[上游目标版本](https://www.curseforge.com/minecraft/mc-mods/one-enough-item/files/9405255) |
 | `questsadditions` | 旧任务重写 | 旧任务体系重写；任务扩展由新设计选择。 | [范围决定](status.md) |
 | `seasonals` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/seasonals) |
 | `sqlite_jdbc` | 退出范围 | 已决定移除旧 JDBC 依赖。 | [范围决定](status.md) |
@@ -69,7 +69,7 @@
 | `alexsdelight` | 已纳入 | 已加入 Alex’s Delight；联动以包内 Alex’s Mobs Up 的实际 ID 验证。 | [alexsdelight-1.6.jar](../../mods/common/alexs-delight.pw.toml) |
 | `alexsmobs` | 已纳入 | 使用 Alex’s Mobs Up，保留 alexsmobsup 命名空间。 | [alexsmobsup-0.2.8.jar](../../mods/common/alexs-mobs-up.pw.toml) |
 | `always_eat / salwayseat` | 已纳入 | 本包已接入 Always Eat；罐头进食与放置冲突单独处理。 | [AlwaysEat-neoforge-1.0.0.jar](../../mods/common/always-eat.pw.toml) |
-| `art_of_forging` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`art_of_forging-1.21.1-1.8.4.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4` 的 1.21.1 验证改动；恢复旧 CDR AoF 配方、卷轴、任务、掉落与中文语言，并将锻造钢锭统一到 `art_of_forging:forged_steel_ingot`。 | [art_of_forging-1.21.1-1.8.4.jar](../../mods/common/art-of-forging.pw.toml) |
+| `art_of_forging` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`art_of_forging-1.21.1-1.8.4.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4` 的 1.21.1 验证改动；恢复旧 CDR AoF 配方、卷轴、任务、掉落与中文语言，并将锻造钢锭统一到 `art_of_forging:forged_steel_ingot`（旧 `createdelightcore:forged_steel_ingot` 继续保留现有 KJS 1:1 兼容转换，未纳入新的 `ItemUnification` 数据包）。 | [art_of_forging-1.21.1-1.8.4.jar](../../mods/common/art-of-forging.pw.toml) |
 | `casualness_delight` | 已纳入 | 已纳入新版本；旧配方引用仍按新版命名空间逐项核对。 | [casualnessdelight-0.6.jar](../../mods/common/casualness-delight.pw.toml) |
 | `cobblefordays` | 已纳入 | 采用 Create Cobblestone；原五级造石机出售交易已决定删除。 | [createcobblestone-1.5.0+neoforge-1.21.1-153.jar](../../mods/common/create-cobblestone.pw.toml) |
 | `collectorsreap` | 已纳入 | 使用社区移植，直链制品随包维护。 | [collectorsreap-1.21.1-1.5.5.jar](../../mods/common/collectors-reap.pw.toml) |

@@ -297,7 +297,7 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
         crops: [
           'dumplings_delight:garlic_chive_seeds',
           'culturaldelights:eggplant_seeds',
-          'culturaldelights:cucumber_seeds',
+          'vintagedelight:cucumber_seeds',
         ],
       },
       marketstead_village: {
@@ -320,7 +320,7 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
         crops: [
           'farmersdelight:cabbage_seeds',
           'farmersdelight:tomato_seeds',
-          'corn_delight:corn_seeds',
+          'culturaldelights:corn_kernels',
         ],
       },
       mediterranean_village: {
@@ -402,7 +402,7 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
         crops: [
           'createcafe:cassava_seeds',
           'collectorsreap:lime_seeds',
-          'culturaldelights:cucumber_seeds',
+          'vintagedelight:cucumber_seeds',
         ],
       },
       pirate_village: {
@@ -421,7 +421,11 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
           '_shepard',
           '_treasure',
         ],
-        crops: ['corn_delight:corn_seeds', 'farmersdelight:cabbage_seeds', 'minecraft:melon_seeds'],
+        crops: [
+          'culturaldelights:corn_kernels',
+          'farmersdelight:cabbage_seeds',
+          'minecraft:melon_seeds',
+        ],
       },
       swamp_village: {
         suffixes: [

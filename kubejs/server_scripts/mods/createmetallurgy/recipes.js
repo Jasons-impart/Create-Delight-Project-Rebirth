@@ -19,7 +19,7 @@ if (
       'createmetallurgy:gold_dust': ['minecraft:quartz', 0.5],
       'createmetallurgy:tungsten_dust': ['2x minecraft:gold_nugget', 0.5],
       'createdelightcore:tin_dust': ['minecraft:glowstone_dust', 0.5],
-      'createdelightcore:silver_dust': ['vintageimprovements:sulfur_chunk', 0.5],
+      'createdelightcore:silver_dust': ['alexscavesup:sulfur_dust', 0.5],
     };
     const oreDustLines = [
       {
