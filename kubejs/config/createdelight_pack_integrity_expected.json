@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:56:37Z",
+  "generatedAt": "2026-12-28T20:14:31Z",
   "generatedBy": "devtool generate-integrity-manifest",
   "expectedModIds": {
     "common": [
@@ -29,6 +29,7 @@
       "attributefix",
       "bakeries",
       "balm",
+      "bandwidthoptimizer",
       "bcc",
       "betteradvancedtooltips",
       "bettercombat",
@@ -79,6 +80,7 @@
       "comforts",
       "compat_manager",
       "conditional_mixin",
+      "configurable",
       "constructionwand",
       "copycats",
       "corn_delight",
@@ -152,6 +154,7 @@
       "esl",
       "explorerscompass",
       "extendedae",
+      "extendedae_plus",
       "extra_gauges",
       "fabric_api",
       "fabric_api_base",
@@ -255,6 +258,7 @@
       "lctech",
       "ldlib2",
       "lightmanscurrency",
+      "lithium",
       "lithostitched",
       "lmft",
       "lodestone",
@@ -276,6 +280,7 @@
       "naturescompass",
       "neapolitan",
       "neobeefix",
+      "neruina",
       "netherexp",
       "netmusic",
       "nochatreports",
@@ -299,6 +304,7 @@
       "quality_food",
       "quark",
       "quarkoddities",
+      "radiantgear",
       "ratatouille",
       "refurbished_furniture",
       "resourcefulconfig",
@@ -339,6 +345,7 @@
       "tipsmod",
       "titanium",
       "torchmaster",
+      "torqueapi",
       "totw_modded",
       "traderefresh",
       "trailandtales_delight",
@@ -384,6 +391,7 @@
       "enchdesc",
       "enhancedbossbars",
       "entityculling",
+      "euphoria_patcher",
       "fabric_api_base",
       "fabric_block_view_api_v2",
       "fabric_renderer_api_v1",
@@ -403,6 +411,9 @@
       "jecharacters",
       "jeed",
       "jei",
+      "lambdynlights",
+      "lambdynlights_api",
+      "lambdynlights_runtime",
       "libbamboo",
       "mcwifipnp",
       "mezz_config",
@@ -414,6 +425,7 @@
       "ponder",
       "ponderjs",
       "presencefootsteps",
+      "pride",
       "reeses_sodium_options",
       "renderjs",
       "resourcify",
@@ -423,6 +435,7 @@
       "skinlayers3d",
       "sodium",
       "sodiumextras",
+      "spruceui",
       "toastcontrol",
       "transition",
       "trashslot",
@@ -431,7 +444,8 @@
       "xaerolib",
       "xaerominimap",
       "xaeroworldmap",
-      "yeetusexperimentus"
+      "yeetusexperimentus",
+      "yumi_mc_core"
     ],
     "server": []
   },
@@ -633,6 +647,14 @@
     },
     {
       "side": "client",
+      "metadata": "mods/client/euphoriapatcher.pw.toml",
+      "filename": "EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar",
+      "modIds": [
+        "euphoria_patcher"
+      ]
+    },
+    {
+      "side": "client",
       "metadata": "mods/client/fancymenu.pw.toml",
       "filename": "fancymenu_neoforge_3.9.12_MC_1.21.1.jar",
       "modIds": [
@@ -751,6 +773,19 @@
       "modIds": [
         "jei",
         "mezz_config"
+      ]
+    },
+    {
+      "side": "client",
+      "metadata": "mods/client/lambdynamiclights.pw.toml",
+      "filename": "lambdynamiclights-4.8.12-1.21.1.jar",
+      "modIds": [
+        "lambdynlights",
+        "lambdynlights_api",
+        "lambdynlights_runtime",
+        "pride",
+        "spruceui",
+        "yumi_mc_core"
       ]
     },
     {
@@ -1144,6 +1179,15 @@
     },
     {
       "side": "common",
+      "metadata": "mods/common/bandwidth-optimizer.pw.toml",
+      "filename": "BandwidthOptimizer-5.11.36.185-neoforge-1.21.1.jar",
+      "modIds": [
+        "bandwidthoptimizer",
+        "torqueapi"
+      ]
+    },
+    {
+      "side": "common",
       "metadata": "mods/common/better-compatibility-checker.pw.toml",
       "filename": "better-compatability-checker-neoforge-21.1.8.jar",
       "modIds": [
@@ -1349,6 +1393,14 @@
       "modIds": [
         "comforts",
         "spectrelib"
+      ]
+    },
+    {
+      "side": "common",
+      "metadata": "mods/common/configurable.pw.toml",
+      "filename": "configurable-3.5.3+1.21.1-neoforge.jar",
+      "modIds": [
+        "configurable"
       ]
     },
     {
@@ -1908,6 +1960,14 @@
     },
     {
       "side": "common",
+      "metadata": "mods/common/extendedae-plus.pw.toml",
+      "filename": "extendedae_plus-1.6.4.2.jar",
+      "modIds": [
+        "extendedae_plus"
+      ]
+    },
+    {
+      "side": "common",
       "metadata": "mods/common/ex-pattern-provider.pw.toml",
       "filename": "ExtendedAE-1.21-2.2.37-neoforge.jar",
       "modIds": [
@@ -2315,6 +2375,14 @@
     },
     {
       "side": "common",
+      "metadata": "mods/common/lithium.pw.toml",
+      "filename": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "modIds": [
+        "lithium"
+      ]
+    },
+    {
+      "side": "common",
       "metadata": "mods/common/lithostitched.pw.toml",
       "filename": "lithostitched-1.8.0+beta6-neoforge-21.1.jar",
       "modIds": [
@@ -2503,6 +2571,14 @@
     },
     {
       "side": "common",
+      "metadata": "mods/common/neruina.pw.toml",
+      "filename": "neruina-3.3.5+1.21.1-neoforge.jar",
+      "modIds": [
+        "neruina"
+      ]
+    },
+    {
+      "side": "common",
       "metadata": "mods/common/net-music.pw.toml",
       "filename": "netmusic-1.5.2-neoforge+mc1.21.1.jar",
       "modIds": [
@@ -2653,6 +2729,14 @@
       "filename": "QuarkOddities-1.21.1.jar",
       "modIds": [
         "quarkoddities"
+      ]
+    },
+    {
+      "side": "common",
+      "metadata": "mods/common/radiantgear.pw.toml",
+      "filename": "radiantgear-5.0.0-1.21.1.jar",
+      "modIds": [
+        "radiantgear"
       ]
     },
     {
