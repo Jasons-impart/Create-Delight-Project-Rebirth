@@ -398,7 +398,7 @@
 				{
 					dimension: "minecraft:the_nether"
 					icon: {
-						components: { "ftbquests:icon": "supplementaries:textures/map_marker/nether_portal.png" }
+						components: { "ftbquests:icon": "supplementaries:textures/map/decorations/nether_portal.png" }
 						count: 1
 						id: "ftbquests:custom_icon"
 					}

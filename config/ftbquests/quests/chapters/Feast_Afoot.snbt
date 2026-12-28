@@ -1165,15 +1165,6 @@
 					item: { count: 1, id: "vinery:winemaker_boots" }
 					type: "item"
 				}
-				{
-					id: "35CEA6C1AB7B6F23"
-					item: {
-						components: { "ftbquests:missing_item": "vinery:basket" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
-					type: "item"
-				}
 			]
 			x: -10.0d
 			y: 2.5d

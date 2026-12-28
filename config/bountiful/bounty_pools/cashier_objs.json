@@ -2,7 +2,7 @@
     "content": {
         "cashier_obj_spicy_strips": {
             "type": "item",
-            "content": "casualness_delight:spicy_strips",
+            "content": "casualnessdelight:spicy_strips",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -272,7 +272,7 @@
         },
         "cashier_obj_bread_slice": {
             "type": "item",
-            "content": "some_assembly_required:bread_slice",
+            "content": "someassemblyrequired:bread_slice",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -281,7 +281,7 @@
         },
         "cashier_obj_toasted_bread_slice": {
             "type": "item",
-            "content": "some_assembly_required:toasted_bread_slice",
+            "content": "someassemblyrequired:toasted_bread_slice",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -290,7 +290,7 @@
         },
         "cashier_obj_toasted_green_tongue": {
             "type": "item",
-            "content": "casualness_delight:green_tongue",
+            "content": "casualnessdelight:green_tongue",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -299,7 +299,7 @@
         },
         "cashier_obj_toasted_roast_gluten": {
             "type": "item",
-            "content": "casualness_delight:roast_gluten",
+            "content": "casualnessdelight:roast_gluten",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -527,7 +527,7 @@
         "cashier_obj_potato_chip": {
             "type": "item",
             "rarity": "UNCOMMON",
-            "content": "casualness_delight:potato_chip",
+            "content": "casualnessdelight:potato_chip",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -537,7 +537,7 @@
         "cashier_obj_quiche_lorraine_slice": {
             "type": "item",
             "rarity": "UNCOMMON",
-            "content": "casualness_delight:quiche_lorraine_slice",
+            "content": "casualnessdelight:quiche_lorraine_slice",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -547,7 +547,7 @@
         "cashier_obj_stargazy_pie_slice": {
             "type": "item",
             "rarity": "UNCOMMON",
-            "content": "casualness_delight:stargazy_pie_slice",
+            "content": "casualnessdelight:stargazy_pie_slice",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -877,7 +877,7 @@
         "cashier_obj_phantom_puff": {
             "type": "item",
             "rarity": "RARE",
-            "content": "casualness_delight:phantom_puff",
+            "content": "casualnessdelight:phantom_puff",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -977,7 +977,7 @@
         "cashier_obj_spring_roll": {
             "type": "item",
             "rarity": "RARE",
-            "content": "casualness_delight:spring_roll",
+            "content": "casualnessdelight:spring_roll",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -1157,7 +1157,7 @@
         "cashier_obj_cooked_donkey_meat": {
             "type": "item",
             "rarity": "RARE",
-            "content": "casualness_delight:cooked_donkey_meat",
+            "content": "casualnessdelight:cooked_donkey_meat",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -1187,7 +1187,7 @@
         "cashier_obj_tonkatsu": {
             "type": "item",
             "rarity": "RARE",
-            "content": "casualness_delight:tonkatsu",
+            "content": "casualnessdelight:tonkatsu",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -1197,7 +1197,7 @@
         "cashier_obj_fried_fish": {
             "type": "item",
             "rarity": "RARE",
-            "content": "casualness_delight:fried_fish",
+            "content": "casualnessdelight:fried_fish",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -1267,7 +1267,7 @@
         "cashier_obj_fried_chicken_chip": {
             "type": "item",
             "rarity": "RARE",
-            "content": "casualness_delight:fried_chicken_chip",
+            "content": "casualnessdelight:fried_chicken_chip",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -1557,7 +1557,7 @@
         "cashier_obj_donkey_burger": {
             "type": "item",
             "rarity": "RARE",
-            "content": "casualness_delight:donkey_burger",
+            "content": "casualnessdelight:donkey_burger",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -1697,7 +1697,7 @@
         "cashier_obj_bowl_of_sweet_rice": {
             "type": "item",
             "rarity": "RARE",
-            "content": "casualness_delight:bowl_of_sweet_rice",
+            "content": "casualnessdelight:bowl_of_sweet_rice",
             "amount": {
                 "min": 1,
                 "max": 3
@@ -2667,7 +2667,7 @@
         "cashier_obj_paper_wrapped_fish": {
             "type": "item",
             "rarity": "EPIC",
-            "content": "casualness_delight:paper_wrapped_fish",
+            "content": "casualnessdelight:paper_wrapped_fish",
             "amount": {
                 "min": 1,
                 "max": 5
@@ -2677,7 +2677,7 @@
         "cashier_obj_bobo_chicken": {
             "type": "item",
             "rarity": "EPIC",
-            "content": "casualness_delight:bobo_chicken",
+            "content": "casualnessdelight:bobo_chicken",
             "amount": {
                 "min": 1,
                 "max": 5
@@ -2687,7 +2687,7 @@
         "cashier_obj_stargazy_pie": {
             "type": "item",
             "rarity": "EPIC",
-            "content": "casualness_delight:stargazy_pie",
+            "content": "casualnessdelight:stargazy_pie",
             "amount": {
                 "min": 1,
                 "max": 5
@@ -2697,7 +2697,7 @@
         "cashier_obj_quiche_lorraine": {
             "type": "item",
             "rarity": "EPIC",
-            "content": "casualness_delight:quiche_lorraine",
+            "content": "casualnessdelight:quiche_lorraine",
             "amount": {
                 "min": 1,
                 "max": 5
@@ -2717,7 +2717,7 @@
         "cashier_obj_sweet_rice": {
             "type": "item",
             "rarity": "EPIC",
-            "content": "casualness_delight:sweet_rice",
+            "content": "casualnessdelight:sweet_rice",
             "amount": {
                 "min": 1,
                 "max": 5
@@ -2727,22 +2727,12 @@
         "cashier_obj_spring_roll_medley": {
             "type": "item",
             "rarity": "EPIC",
-            "content": "casualness_delight:spring_roll_medley",
+            "content": "casualnessdelight:spring_roll_medley",
             "amount": {
                 "min": 1,
                 "max": 5
             },
             "unitWorth": 10500
-        },
-        "cashier_obj_plate_of_fried_dumpling": {
-            "type": "item",
-            "rarity": "EPIC",
-            "content": "casualness_delight:plate_of_fried_dumpling",
-            "amount": {
-                "min": 1,
-                "max": 5
-            },
-            "unitWorth": 8800
         },
         "cashier_obj_pickle_soup": {
             "type": "item",
@@ -2893,16 +2883,6 @@
                 "max": 5
             },
             "unitWorth": 8400
-        },
-        "cashier_obj_fried_dumpling": {
-            "type": "item",
-            "rarity": "EPIC",
-            "content": "casualness_delight:fried_dumpling",
-            "amount": {
-                "min": 1,
-                "max": 5
-            },
-            "unitWorth": 8200
         },
         "cashier_obj_fried_dragon_egg": {
             "type": "item",

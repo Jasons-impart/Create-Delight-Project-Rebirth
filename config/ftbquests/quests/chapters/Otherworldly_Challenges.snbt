@@ -286,7 +286,7 @@
 		{
 			id: "7B0278912BB9C8EC"
 			height: 4.0d
-			image: "iceandfire:textures/particles/sea_serpent_bubble.png"
+			image: "iceandfire:textures/particle/serpent_bubble.png"
 			rotation: 0.0d
 			width: 4.0d
 			x: 1.5d
@@ -323,7 +323,7 @@
 		{
 			id: "4D0C14CDEF784F56"
 			height: 3.0d
-			image: "tetra:item/module/modles/pale_steel_needle/pale_steel_needle"
+			image: "tetra:item/module/single/head/pale_steel_needle/pale_steel_needle"
 			rotation: -180.0d
 			width: 3.0d
 			x: 14.0d
@@ -341,7 +341,7 @@
 		{
 			id: "4D5783CADC0A1D43"
 			height: 3.0d
-			image: "tetra:item/module/modles/pale_steel_needle/pale_steel_needle"
+			image: "tetra:item/module/single/head/pale_steel_needle/pale_steel_needle"
 			rotation: 0.0d
 			width: 3.0d
 			x: 11.5d

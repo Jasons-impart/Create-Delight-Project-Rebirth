@@ -715,7 +715,7 @@
 		[tweaks.map_tweaks.random_adventurer_maps]
 			#Cartographers will sell 'adventurer maps' that will lead to a random vanilla structure (choosen from a thought out preset list).
 			#Best kept disabled if you are adding custom adventurer maps with datapack (check the wiki for more)
-			enabled = true
+			enabled = false
 			#Maximum number of structure types from the tag that road signs will attempt to look for every time. Decrease to speed up search at the cost of making them not point to the nearest structure out of all. Also if made too low and in cases it were to pick a structure that only spawns very rarely, this would actually slow down the search
 			# Default: 100
 			# Range: 1 ~ 1000

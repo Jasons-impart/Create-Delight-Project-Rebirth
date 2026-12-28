@@ -1303,6 +1303,146 @@
             "Chain": "main",
             "type": "lightmanscurrency:coins"
           }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "tetra:scroll_rolled",
+            "count": 1,
+            "components": {
+              "tetra:scroll_data": {
+                "key": "single/head/halberd_head/halberd_head",
+                "details": "art_of_forging",
+                "intricate": false,
+                "material": 1,
+                "ribbon": "444aff",
+                "glyphs": [8, 1, 4, 5],
+                "schematics": ["tetra:single/head/halberd_head/halberd_head"]
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "tetra:scroll_rolled",
+            "count": 1,
+            "components": {
+              "tetra:scroll_data": {
+                "key": "sword/key_guard",
+                "details": "art_of_forging",
+                "intricate": false,
+                "material": 1,
+                "ribbon": "fae409",
+                "glyphs": [0, 1, 9, 4],
+                "schematics": ["tetra:sword/key_guard"]
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "tetra:scroll_rolled",
+            "count": 1,
+            "components": {
+              "tetra:scroll_data": {
+                "key": "single/head/mace_head/mace_head",
+                "details": "art_of_forging",
+                "intricate": false,
+                "material": 1,
+                "ribbon": "560060",
+                "glyphs": [9, 3, 6, 2],
+                "schematics": ["tetra:single/head/mace_head/mace_head"]
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "tetra:scroll_rolled",
+            "count": 1,
+            "components": {
+              "tetra:scroll_data": {
+                "key": "bow/stave/dreadnought_stave",
+                "details": "art_of_forging",
+                "intricate": false,
+                "material": 1,
+                "ribbon": "f3b31f",
+                "glyphs": [8, 1, 9, 5],
+                "schematics": ["tetra:bow/stave/dreadnought_stave", "tetra:bow/stave/dreadnought_cross_stave"]
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "tetra:scroll_rolled",
+            "count": 1,
+            "components": {
+              "tetra:scroll_data": {
+                "key": "sword/tonal_blade",
+                "details": "art_of_forging",
+                "intricate": false,
+                "material": 1,
+                "ribbon": "daf7a6",
+                "glyphs": [3, 5, 6, 9],
+                "schematics": ["tetra:sword/tonal_blade"]
+              }
+            }
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:gold_coin",
+                "Amount": 5
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
         }
       ]
     },
