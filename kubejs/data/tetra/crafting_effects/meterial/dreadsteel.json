@@ -1,0 +1,50 @@
+{
+  "replace": true,
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:craft_type",
+        "craft": "module"
+      },
+      {
+        "type": "tetra:material",
+        "material": {
+          "items": [
+            "dreadsteel:dreadsteel_ingot"
+          ]
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "count": 1,
+      "effects": [
+        {
+          "requirement": {
+            "type": "tetra:or",
+            "requirements": [
+              {
+                "type": "tetra:aspect",
+                "aspect": "block_breaker"
+              },
+              {
+                "type": "tetra:aspect",
+                "aspect": "breakable"
+              }
+            ]
+          },
+          "outcome": {
+            "type": "tetra:apply_enchantments",
+            "force": true,
+            "enchantments": {
+              "minecraft:soul_fire_aspect": 2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

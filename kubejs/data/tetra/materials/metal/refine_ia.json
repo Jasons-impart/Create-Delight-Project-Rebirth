@@ -1,0 +1,53 @@
+{
+  "key": "refine_ia",
+  "category": "metal",
+  "hidden": true,
+  "hiddenOutcomes": true,
+  "primary": 8,
+  "secondary": 2.8,
+  "tertiary": 3,
+  "durability": 850,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 118,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 7.8,
+  "improvements": {
+    "createdelightcore/nightvisioneffect": 0,
+    "createdelightcore/speedeffect": 0,
+    "createdelightcore/strengtheffect": 0,
+    "createdelightcore/hasteeffect": 0,
+    "createdelightcore/bloodfull": 0,
+    "createdelightcore/bloodlow": 0,
+    "createdelightcore/height": 0,
+    "createdelightcore/sniper": 0,
+    "createdelightcore/combo": 0,
+    "createdelightcore/hitaway": 0,
+    "createdelightcore/charge": 0,
+    "createdelightcore/evil": 0,
+    "createdelightcore/honor": 0,
+    "createdelightcore/homology": 0,
+    "createdelightcore/rush": 0,
+    "createdelightcore/phantom_persuit": 0,
+    "createdelightcore/phantom_rain": 0,
+    "createdelightcore/exp_i": 0,
+    "createdelightcore/exp_ii": 0,
+    "createdelightcore/exp_iii": 0
+  },
+  "tints": {
+    "glyph": "8A2BE2",
+    "texture": "8A2BE2"
+  },
+  "textures": [
+    "metal",
+    "default"
+  ],
+  "material": {
+    "items": [
+      "createdelightcore:refine_ia"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:diamond"
+  }
+}

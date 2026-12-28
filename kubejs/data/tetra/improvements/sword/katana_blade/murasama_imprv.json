@@ -1,0 +1,29 @@
+[
+  {
+    "key": "sword/murasama_imprv",
+    "integrity": -1,
+    "effects": {
+      "truesweep": 1,
+      "armorPenetration": 30,
+      "bleeding": 5,
+      "createdelightcore:charge": [
+        4,
+        10000
+      ]
+    },
+    "attributes": {
+      "generic.attack_speed": 0.5
+    },
+    "models": [
+      {
+        "type": "tetra:grid_texture",
+        "location": "tetra:item/module/sword/blade/murasama_blade/murasama_blade"
+      },
+      {
+        "type": "tetra:grid_texture",
+        "location": "tetra:item/module/sword/blade/murasama_blade/murasama_blade_glow",
+        "emission": 15
+      }
+    ]
+  }
+]

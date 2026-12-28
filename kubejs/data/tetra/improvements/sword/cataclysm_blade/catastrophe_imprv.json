@@ -1,0 +1,33 @@
+[
+  {
+    "key": "sword/catastrophe_imprv",
+    "integrity": -1,
+    "effects": {
+      "createdelightcore:evil": 1,
+      "art_of_forging:devouring": [
+        3,
+        5
+      ],
+      "art_of_forging:life_steal": [
+        3,
+        25
+      ],
+      "armorPenetration": 20
+    },
+    "attributes": {
+      "generic.attack_speed": 0.2,
+      "generic.attack_damage": 5
+    },
+    "models": [
+      {
+        "type": "tetra:grid_texture",
+        "location": "tetra:item/module/sword/blade/cataclysm_blade/cataclysm_blade"
+      },
+      {
+        "type": "tetra:grid_texture",
+        "location": "tetra:item/module/sword/blade/cataclysm_blade/cataclysm_blade_glow",
+        "emission": 15
+      }
+    ]
+  }
+]

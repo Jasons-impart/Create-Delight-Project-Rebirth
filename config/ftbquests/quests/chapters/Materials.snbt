@@ -388,11 +388,7 @@
 			tasks: [
 				{
 					id: "68E8A2A882069137"
-					item: {
-						components: { "ftbquests:missing_item": "vvaddon:mine_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "createdelightcore:mine_ingot" }
 					type: "item"
 					count: 50
 				}

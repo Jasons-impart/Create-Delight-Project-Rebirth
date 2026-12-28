@@ -1,0 +1,78 @@
+{
+  "replace": true,
+  "slots": [
+    "sword/blade"
+  ],
+  "type": "tetra:basic_major_module",
+  "improvements": [
+    "tetra:sword/short_blade/",
+    "tetra:sword/shared_blade/",
+    "tetra:sword/shared/",
+    "tetra:shared/"
+  ],
+  "variants": [
+    {
+      "materials": [
+        "tetra:stone/flint",
+        "tetra:metal/",
+        "tetra:gem/",
+        "tetra:bone/"
+      ],
+      "key": "knife/",
+      "aspects": {
+        "edged_weapon": 2,
+        "breakable": 2
+      },
+      "attributes": {
+        "generic.attack_speed": -1.6,
+        "generic.attack_damage": -2.5,
+        "generic.attack_knockback": -0.1
+      },
+      "tools": {
+        "blade_cut": 1
+      },
+      "durability": -20,
+      "tags": [
+        "c:tools",
+        "c:tools/knife",
+        "c:tools/knives",
+        "farmersdelight:straw_harvesters",
+        "farmersdelight:tools/knives"
+      ],
+      "extract": {
+        "primaryAttributes": {
+          "generic.attack_damage": 1
+        },
+        "tools": {
+          "cut": [
+            0.7,
+            1
+          ],
+          "blade_cut": [
+            1,
+            1
+          ]
+        },
+        "durability": 0.8,
+        "integrity": -1,
+        "magicCapacity": 1,
+        "glyph": {
+          "textureLocation": "tetra:textures/gui/tetracelium_glyphs.png",
+          "textureX": 0,
+          "textureY": 0
+        },
+        "availableTextures": [
+          "metal",
+          "shiny",
+          "crude"
+        ],
+        "models": [
+          {
+            "type": "tetra:grid_texture",
+            "location": "tetra:item/module/sword/blade/knife/"
+          }
+        ]
+      }
+    }
+  ]
+}
