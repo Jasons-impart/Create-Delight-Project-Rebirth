@@ -1,17 +1,16 @@
 # 逐模组迁移与缺失清单
 
-核对日期 **2026-11-25**（Wave 2A 更新 **2026-12-29**），目标 Minecraft **1.21.1 / NeoForge**，包源码 `05e5d52`。本页合并旧《未安装 mod 清单》和《模组迁移与替代方案跟进》的全部独立条目，并补入已决定移除的 Ad Astra。
+核对日期 **2026-11-25**（Wave 2A 更新 **2026-12-29**；Wave 2B 接入 OneEnoughValue），目标 Minecraft **1.21.1 / NeoForge**，包源码 `05e5d52`。本页合并旧《未安装 mod 清单》和《模组迁移与替代方案跟进》的全部独立条目，并补入已决定移除的 Ad Astra。
 
 包内状态按描述符及[预期 mod ID 清单](../../kubejs/config/createdelight_pack_integrity_expected.json)核对。候选链接指向具体发布文件；“CF 原项目”表示本次在该项目按游戏版本和加载器过滤未查到匹配文件。未确认来源的条目保留待核。采用、挂起和放弃按项目已有记录填写；候选仍需在隔离实例验证。
 
-## 未接入，已有目标版本或替代候选（4 项）
+## 未接入，已有目标版本或替代候选（3 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
 | `cosmopolitan` | 未接入，有候选 | 有 Neo Cosmopolitan 移植；确认 cream 物品、流体、交易和 Bakeries 用法后决定是否采用。 | [Neo Cosmopolitan](https://www.curseforge.com/minecraft/mc-mods/neo-cosmopolitan-modern-port/files/9273287) |
 | `createrailwaysnavigator` | 挂起 / 暂缓（HOLD） | 有 NeoForge 构建；原调查提示列车导航可能影响性能，Wave 2A 保持挂起，待实际线路与性能验收后再决定是否采用。 | [createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar](https://www.curseforge.com/minecraft/mc-mods/create-railways-navigator/files/8974254) |
 | `farmersrespite` | 未接入，有候选 | 有非官方移植。茶种子已由妖怪归宅承接；茶饮流体、煮茶配方、交易及 Lime Pie 食物覆盖需核对实际 ID 后再决定接入。 | [非官方移植](https://www.curseforge.com/minecraft/mc-mods/farmers-respite-unofficial-port/files/8711341) |
-| `oneenoughvalue` | 未接入，有候选 | 旧清单写无目标版本，现已有可下载的 NeoForge 构建；待决定是否采用。 | [OneEnoughValue-1.21.1-neoforge-1.1.1.jar](https://www.curseforge.com/minecraft/mc-mods/one-enough-value/files/9609589) |
 
 ## 未接入或只完成部分替代（10 项）
 
@@ -55,7 +54,7 @@
 | `world_preview` | 已决定不加入 | 2026-12-28 用户确认不加入；不引入世界预览功能。 | [World Preview NeoForged](https://modrinth.com/mod/world-preview-neoforged-unofficial/version/AQCgiv4K) |
 | `zstdnet` | 已决定不加入（由 BandwidthOptimizer 替代） | Wave 2A 不接入 zstdnet，改由 BandwidthOptimizer 5.11.36.185 承担流式 Zstd 网络压缩（内置 TorqueAPI 1.3.3）；Tier-2/3 已验证网络通道与客户端初始化。 | [bandwidth-optimizer.pw.toml](../../mods/common/bandwidth-optimizer.pw.toml) · [zstdnet-1.21.1-neoforge-1.5.0.jar](https://www.curseforge.com/minecraft/mc-mods/zstdnet/files/9044611) |
 
-## 已纳入本体、移植版或替代模组（40 项）
+## 已纳入本体、移植版或替代模组（41 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
@@ -87,6 +86,7 @@
 | `lithium` | 已纳入 | Wave 2A 接入 `lithium-neoforge-0.15.4+mc1.21.1.jar`（CF `360438` / file `8330365`），替代 harium；`config/lithium.properties` 关闭 `mixin.ai`/`mixin.entity`。Tier-2 与 C2ME/ServerCore/ByePregen 共存（ByePregen 兼容规则生效），Tier-3 通过。 | [lithium.pw.toml](../../mods/common/lithium.pw.toml) |
 | `mutil` | 已纳入 | 使用社区版本，作为 Tetra 的配套依赖维护。 | [mutil-1.21.1-6.3.1.jar](../../mods/common/mutil.pw.toml) |
 | `neruina` | 已纳入 | Wave 2A 接入 `neruina-3.3.5+1.21.1-neoforge.jar`（CF `851046` / file `9220575`），依赖 Configurable 3.5.3；1.21.1 Configurable 实际读取 `config/neruina.json5`，已迁移并仅维护该文件，5 个 `handle_ticking_*` 均设为 `false`；Tier-2/3 配置加载通过。 | [neruina.pw.toml](../../mods/common/neruina.pw.toml) |
+| `oneenoughvalue` | 已纳入 | Wave 2B 接入 `OneEnoughValue-1.21.1-neoforge-1.1.1.jar`（CF `1413802` / file `9609589`，SHA-1 `7de5ee0d17208a553104f83f1c786899ba07c561`）。按 1.1.1 字节码迁移：`config/oneenoughvalue-client.toml`（`addValueTooltip = true`）、`kubejs/startup_scripts/custom/value_data.js`（旧命名空间重映射，`vintagedelight:oats`→`raw_oats`、`ossobusco_block`→`ossobuco_block`，保留 `farmersrespite`/`cosmopolitan` 待 Wave 3，缺失项由 `base_value.js` 运行期 `itemExists` 忽略）、`kubejs/startup_scripts/utils/money.js`（直接 `Java.loadClass` Lightman’s Currency 2.3 / OEV / Quality Food 2.3.6 / Core 桥接，`FoodProperties.saturation` 换算与 `Component` 字体 API 适配）及 `kubejs/server_scripts/mods/oneenoughvalue/{base_value,recipe_handler}.js`（1.1.1 移除 KubeJS `addRecipeHandler`，改用 NeoForge 总线 `OEVRegisterRecipeHandlersEvent` + `NativeEvents`，`safeExtractItem` 支持 Create `ProcessingOutput`、农夫乐事 `ChanceResult` 与普通 `ItemStack`，并兼容 Create 6.0.10 `SequencedAssemblyRecipe.resultPool` / `DeployerApplicationRecipe.shouldKeepHeldItem`）。Tier-2 隔离无头服（266 服务端 JAR、`--fresh-world --reload`、live probe 150/150 recipe types）与 Tier-3 离线客户端冒烟（329 JAR、7/7 PASS）通过；后续需决策 Core `2.0.0.11` 的 `MbdRecipeValues`/`MbdFoodEconomy`/`MbdEconomyTooltip` + `values.json` 与 OEV 双估值口径的收敛（当前 F3+H 同时显示两套价格）。 | [oneenoughvalue.pw.toml](../../mods/common/oneenoughvalue.pw.toml) |
 | `polyeng` | 已纳入 | 已随 Polymorphic Energistics 引入，实际 mod ID 为 polyeng。 | [polyeng-0.4.1.jar](../../mods/common/polymorphic-energistics.pw.toml) |
 | `radiantgear` | 已纳入 | Wave 2A 采用 Radiant Gear: Reforged 5.0.0（CF `1817124` / file `9703392`，`radiantgear-5.0.0-1.21.1.jar`），在 Curios 9.5.1 + LambDynamicLights 4.8.12 环境启用 Curios 动态光源桥接；NeoForged 候选未选用。Tier-2/3 通过。 | [radiantgear.pw.toml](../../mods/common/radiantgear.pw.toml) |
 | `silentsdelight` | 已纳入 | 使用社区移植，直链制品随包维护。 | [silentsdelight-1.21.1-1.0.1.jar](../../mods/common/silents-delight.pw.toml) |

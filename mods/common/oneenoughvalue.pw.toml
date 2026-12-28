@@ -1,0 +1,13 @@
+name = "OneEnoughValue-1.21.1-neoforge-1.1.1.jar"
+filename = "OneEnoughValue-1.21.1-neoforge-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7de5ee0d17208a553104f83f1c786899ba07c561"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9609589
+project-id = 1413802

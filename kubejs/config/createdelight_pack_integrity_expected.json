@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:14:31Z",
+  "generatedAt": "2026-12-28T21:42:42Z",
   "generatedBy": "devtool generate-integrity-manifest",
   "expectedModIds": {
     "common": [
@@ -287,6 +287,7 @@
       "northstar",
       "northstar_curios_compat",
       "observable",
+      "oneenoughvalue",
       "owo",
       "oworld2create",
       "packetfixer",
@@ -2615,6 +2616,14 @@
       "filename": "observable-5.4.4.jar",
       "modIds": [
         "observable"
+      ]
+    },
+    {
+      "side": "common",
+      "metadata": "mods/common/oneenoughvalue.pw.toml",
+      "filename": "OneEnoughValue-1.21.1-neoforge-1.1.1.jar",
+      "modIds": [
+        "oneenoughvalue"
       ]
     },
     {
