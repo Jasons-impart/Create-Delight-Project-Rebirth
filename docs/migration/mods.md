@@ -4,7 +4,7 @@
 
 包内状态按描述符及[预期 mod ID 清单](../../kubejs/config/createdelight_pack_integrity_expected.json)核对。候选链接指向具体发布文件；“CF 原项目”表示本次在该项目按游戏版本和加载器过滤未查到匹配文件。未确认来源的条目保留待核。采用、挂起和放弃按项目已有记录填写；候选仍需在隔离实例验证。
 
-## 未接入，已有目标版本或替代候选（15 项）
+## 未接入，已有目标版本或替代候选（13 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
@@ -20,8 +20,6 @@
 | `neruina` | 未接入，有候选 | 有目标版本；需先决定是否采用其 ticking 异常处理行为。 | [neruina-3.3.5+1.21.1-neoforge.jar](https://www.curseforge.com/minecraft/mc-mods/neruina/files/9220575) |
 | `oneenoughvalue` | 未接入，有候选 | 旧清单写无目标版本，现已有可下载的 NeoForge 构建；待决定是否采用。 | [OneEnoughValue-1.21.1-neoforge-1.1.1.jar](https://www.curseforge.com/minecraft/mc-mods/one-enough-value/files/9609589) |
 | `radiantgear` | 未接入，有候选 | 已有 NeoForged 和 Reforged 两条候选；按 Curios 与动态光源后端验证，再决定采用哪一个。 | [NeoForged](https://www.curseforge.com/minecraft/mc-mods/radiant-gear-neoforged/files/8242427) · [Reforged](https://www.curseforge.com/minecraft/mc-mods/radiant-gear-reforged/files/9703392) |
-| `trueuuid` | 未接入，有候选 | 有目标版本；是否有 UUID 修复需求仍待评估。 | [trueuuid-1.3.0-neoforge-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/project-1539688/files/8875983) |
-| `world_preview` | 未接入，有候选 | 有 World Preview NeoForged 移植；世界预览功能待决定是否引入。 | [World Preview NeoForged](https://modrinth.com/mod/world-preview-neoforged-unofficial/version/AQCgiv4K) |
 | `zstdnet` | 未接入，有候选 | 有目标版本；如需接入，先测试客户端与服务端网络握手。 | [zstdnet-1.21.1-neoforge-1.5.0.jar](https://www.curseforge.com/minecraft/mc-mods/zstdnet/files/9044611) |
 
 ## 未接入或只完成部分替代（13 项）
@@ -39,10 +37,10 @@
 | `moestweaks` | 未接入 | 原调查列为可先排除；有具体微调需求时再评估。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/moestweaks) |
 | `nethervinery` | 未接入 | Vinery 本体已在包内；下界两种葡萄种子交易仍挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lets-do-nethervinery) |
 | `taczaddon` | 未接入 | TACZ 本体已接入；旧附属独立缺失，核对背包与枪包联动后决定处理方式。 | 旧清单；未确认匹配发布文件 |
-| `tetracelium` | 部分替代（Core+包侧已完成） | Tetra 本体已接入；Core+包侧等效承接已在 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) + [Core PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233) 完成（含刀模块与 `tetracelium_glyphs.png`，缺依赖 `cherry_iron_knife` 放弃），待 Core 发布同步描述符及客户端验收。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetracelium) |
-| `vvaddon` | 等效实现已合并 | Core [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233)（纯 Java 机制、5 个物品、实体/渲染器/音效、语言、Mixins 与 4 个客户端 `stat_bars`）+ 包侧 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) 及包内 `kubejs/data/tetra/` 的 35 份数据包 JSON（20 份词条/改良 + 14 份模块覆写 + 合并 `sword/heavy_blade.json`）已完成等效实现与合并 Tier-2/3 冒烟，待 Core 发布 `v2.0.0.11+1.21.1` 后同步描述符及客户端验收。 | 旧清单；未确认匹配发布文件 |
+| `tetracelium` | 部分替代（Core+包侧已完成） | Tetra 本体已接入；Core+包侧等效承接已在 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) + [Core PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233) 完成（含刀模块与 `tetracelium_glyphs.png`，缺依赖 `cherry_iron_knife` 放弃），Core `v2.0.0.11+1.21.1` 已发布并同步描述符（`v2.0.0.0-test8`），待客户端验收。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetracelium) |
+| `vvaddon` | 等效实现已合并 | Core [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233)（纯 Java 机制、5 个物品、实体/渲染器/音效、语言、Mixins 与 4 个客户端 `stat_bars`）+ 包侧 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) 及包内 `kubejs/data/tetra/` 的 35 份数据包 JSON（20 份词条/改良 + 14 份模块覆写 + 合并 `sword/heavy_blade.json`）已完成等效实现与合并 Tier-2/3 冒烟，Core `v2.0.0.11+1.21.1` 已发布并同步描述符（`v2.0.0.0-test8`），待客户端验收。 | 旧清单；未确认匹配发布文件 |
 
-## 已决定不加入、退出、重写或仅保留占位（13 项）
+## 已决定不加入、退出、重写或仅保留占位（15 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
@@ -58,7 +56,9 @@
 | `questsadditions` | 旧任务重写 | 旧任务体系重写；任务扩展由新设计选择。 | [范围决定](status.md) |
 | `seasonals` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/seasonals) |
 | `sqlite_jdbc` | 退出范围 | 已决定移除旧 JDBC 依赖。 | [范围决定](status.md) |
+| `trueuuid` | 已决定不加入 | 2026-12-28 用户确认不加入；无 UUID 修复需求。 | [trueuuid-1.3.0-neoforge-1.21.1.jar](https://www.curseforge.com/minecraft/mc-mods/project-1539688/files/8875983) |
 | `vintage_kubejs` | 退出范围 | 已决定丢弃旧集成。 | [范围决定](status.md) |
+| `world_preview` | 已决定不加入 | 2026-12-28 用户确认不加入；不引入世界预览功能。 | [World Preview NeoForged](https://modrinth.com/mod/world-preview-neoforged-unofficial/version/AQCgiv4K) |
 
 ## 已纳入本体、移植版或替代模组（31 项）
 
@@ -76,7 +76,7 @@
 | `create_better_storages` | 已纳入 | 包内采用 Create: Bigger Storage NeoFork。已有存档、库存和旧方块 ID 需单独核对。 | [biggerstorage1.21.1-neoforge-1.0.0.jar](../../mods/common/create-bigger-storage-neofork.pw.toml) |
 | `create_utilities_j` | 已纳入 | 已接入，移出缺失队列。 | [Create-Utilities-J-1.21.1-0.3.4+1.21.1.jar](../../mods/common/create-utilities-j.pw.toml) |
 | `createbiggerstoragetocreate6` | 旧补丁待核 | 已有 NeoFork 存储本体；旧 Create 6 适配补丁是否仍有独立功能待核。 | [biggerstorage1.21.1-neoforge-1.0.0.jar](../../mods/common/create-bigger-storage-neofork.pw.toml) |
-| `createdelightcore` | 已纳入 | 已纳入公开 Core，当前描述符为 `2.0.0.10+1.21.1`；[PR #222](https://github.com/Jasons-impart/Create-Delight-Core/pull/222)（流体行为）、[PR #223](https://github.com/Jasons-impart/Create-Delight-Core/pull/223)（Northstar 月壤 `#71`）与 `Core #225`（Collectors Reap 孤立上半果丛防护）已随 `2.0.0.10` 发布；[PR #229](https://github.com/Jasons-impart/Create-Delight-Core/pull/229)/[PR #231](https://github.com/Jasons-impart/Create-Delight-Core/pull/231) 已合入 `1.21.1`，[PR #232](https://github.com/Jasons-impart/Create-Delight-Core/pull/232)（轻量 OEI）与 [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233)（Batch D）已就绪，等待 approve 及发布 `v2.0.0.11+1.21.1` 后同步描述符并验收。 | [createdelightcore-2.0.0.10-1.21.1.jar](../../mods/common/create-delight-core.pw.toml) |
+| `createdelightcore` | 已纳入 | 已纳入公开 Core，当前描述符为 `2.0.0.11+1.21.1`（供 `v2.0.0.0-test8`）；[PR #222](https://github.com/Jasons-impart/Create-Delight-Core/pull/222)（流体行为）、[PR #223](https://github.com/Jasons-impart/Create-Delight-Core/pull/223)（Northstar 月壤 `#71`）与 `Core #225`（Collectors Reap 孤立上半果丛防护）的既有修复已并入 Core 历史发布；[PR #229](https://github.com/Jasons-impart/Create-Delight-Core/pull/229)/[PR #231](https://github.com/Jasons-impart/Create-Delight-Core/pull/231) 已合入 `1.21.1`，[PR #232](https://github.com/Jasons-impart/Create-Delight-Core/pull/232)（轻量 OEI）与 [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233)（Batch D）均已合并至 `1.21.1` 并随 `v2.0.0.11+1.21.1` 发布、同步描述符；Core PR #230（81 格包裹修复）仍待外部维护者合入，实机客户端验收待执行。 | [createdelightcore-2.0.0.11-1.21.1.jar](../../mods/common/create-delight-core.pw.toml) |
 | `createfluidstuffs` | 已纳入 | 采用 NeoForge 移植版。 | [createfluidstuffs-neoforge-1.2.1.jar](../../mods/common/create-fluid-stuffs-neoforge.pw.toml) |
 | `createmetallurgy` | 已纳入 | 已接入。当前配方使用 raw_tungsten、crushed_raw_tungsten、dirty_tungsten_dust、tungsten_dust；旧交易的四个 wolframite 系列 ID 需核对映射。 | [createmetallurgy-1.0.3-1.21.1.jar](../../mods/common/create-metallurgy.pw.toml) |
 | `customportalapi` | 已纳入 | 已采用 Custom Portal API Reforged。 | [cpapireforged-neo-1.21.1-1.2.2.jar](../../mods/common/custom-portal-api-reforged.pw.toml) |
