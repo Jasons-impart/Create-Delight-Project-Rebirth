@@ -1,0 +1,39 @@
+{
+  "replace": true,
+  "slots": [
+    "sword/blade"
+  ],
+  "materialSlotCount": 1,
+  "displayType": "major",
+  "glyph": {
+    "textureLocation": "tetra:textures/gui/tetracelium_glyphs.png",
+    "textureX": 0,
+    "textureY": 0
+  },
+  "translation": {
+    "primaryAttributes": {
+      "generic.attack_damage": 3
+    },
+    "tools": {
+      "cut": [
+        2,
+        3
+      ]
+    },
+    "durability": 4,
+    "integrity": -3,
+    "magicCapacity": 3
+  },
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:stone/flint",
+        "tetra:metal/",
+        "tetra:gem/",
+        "tetra:bone/"
+      ],
+      "moduleKey": "sword/knife",
+      "moduleVariant": "knife/"
+    }
+  ]
+}

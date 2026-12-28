@@ -226,11 +226,7 @@
 				{
 					count: 2L
 					id: "288B11EC345F9C3C"
-					item: {
-						components: { "ftbquests:missing_item": "vvaddon:mine_ingot" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "createdelightcore:mine_ingot" }
 					type: "item"
 				}
 			]
