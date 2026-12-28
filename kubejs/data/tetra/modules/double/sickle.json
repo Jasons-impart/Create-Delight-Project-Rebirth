@@ -1,0 +1,22 @@
+{
+    "replace": false,
+    "improvements": [
+      "tetra:createdelightcore/hasteeffect",
+      "tetra:createdelightcore/speedeffect",
+      "tetra:createdelightcore/strengtheffect",
+      "tetra:createdelightcore/nightvisioneffect",
+      "tetra:createdelightcore/bloodfull",
+      "tetra:createdelightcore/bloodlow",
+      "tetra:createdelightcore/height",
+      "tetra:createdelightcore/charge",
+      "tetra:createdelightcore/combo",
+      "tetra:createdelightcore/sniper",
+      "tetra:createdelightcore/homology",
+      "tetra:createdelightcore/honor",
+      "tetra:createdelightcore/evil",
+      "tetra:createdelightcore/hitaway",
+      "tetra:createdelightcore/exp_i",
+      "tetra:createdelightcore/exp_ii",
+      "tetra:createdelightcore/exp_iii"
+    ]
+  }
