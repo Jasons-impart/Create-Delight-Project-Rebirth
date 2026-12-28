@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T14:58:42Z",
+  "generatedAt": "2026-12-28T15:56:37Z",
   "generatedBy": "devtool generate-integrity-manifest",
   "expectedModIds": {
     "common": [
@@ -367,6 +367,7 @@
       "catalogue",
       "certain_questing_additions",
       "chat_heads",
+      "citresewn",
       "colorfulhearts",
       "commonnetworking",
       "configured",
@@ -497,6 +498,14 @@
       "filename": "chat_heads-0.15.7-neoforge-1.21.jar",
       "modIds": [
         "chat_heads"
+      ]
+    },
+    {
+      "side": "client",
+      "metadata": "mods/client/cit-resewn-neoforge.pw.toml",
+      "filename": "CITResewn-1.21.1-neoforge-0.7.22.jar",
+      "modIds": [
+        "citresewn"
       ]
     },
     {
