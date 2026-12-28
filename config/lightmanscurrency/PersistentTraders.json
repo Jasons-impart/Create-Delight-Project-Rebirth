@@ -1179,6 +1179,23 @@
             "count": 1
           },
           "IgnoreNBT": [3]
+        },
+        {
+          "TradeType": "SALE",
+          "SellItem": {
+            "id": "createcobblestone:mechanical_generator",
+            "count": 1
+          },
+          "Price": {
+            "Value": [
+              {
+                "Coin": "createdelightcore:emerald_coin",
+                "Amount": 1
+              }
+            ],
+            "Chain": "main",
+            "type": "lightmanscurrency:coins"
+          }
         }
       ]
     },

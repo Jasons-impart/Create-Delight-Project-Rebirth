@@ -46,6 +46,7 @@ global.INFINITE_SOURCE_FLUIDS = [
   'createdelightcore:vinegar',
   'netherexp:ectoplasm',
   'the_bumblezone:sugar_water_still',
+  'vintageimprovements:sulfuric_acid',
 ];
 
 global.COLORS = [
