@@ -250,7 +250,7 @@ if (
       'alexscavesup:polymer_plate',
       'northstar:unfinished_circuit',
       (incomplete) => [
-        create.deploying(incomplete, [incomplete, 'northstar:polished_amethyst']),
+        create.deploying(incomplete, [incomplete, 'createutilities:polished_amethyst']),
         create.deploying(incomplete, [incomplete, 'create:copper_sheet']),
         create.deploying(incomplete, [incomplete, Ingredient.of('ae2:logic_processor')]),
         vintageimprovements.laser_cutting(incomplete, incomplete),

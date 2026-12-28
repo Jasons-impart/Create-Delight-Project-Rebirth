@@ -31,6 +31,7 @@ if (global.hasMod('northstar')) {
 
     event.add('northstar:tier_1_heat_resistance', [
       'northstar:tungsten_block',
+      'createmetallurgy:tungsten_block',
       'northstar:tungsten_sheetmetal',
       'northstar:tungsten_plating',
       'northstar:tungsten_pillar',

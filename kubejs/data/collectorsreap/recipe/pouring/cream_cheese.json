@@ -10,10 +10,15 @@
     "amount": 250,
     "id": "collectorsreap:cream_cheese"
   },
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
   "output": {
+    "count": 1,
     "id": "collectorsreap:cream_cheese"
   },
-  "filling": true,
+  "can_fill": false,
   "strict": false,
   "unit": "millibuckets"
 }

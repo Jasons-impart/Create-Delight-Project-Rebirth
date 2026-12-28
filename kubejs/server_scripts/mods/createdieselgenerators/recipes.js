@@ -112,7 +112,7 @@ if (
     );
     fermenting(
       'coal_sulfur',
-      ['vintageimprovements:sulfur_chunk', CreateItem.of('vintageimprovements:sulfur_chunk', 0.25)],
+      ['alexscavesup:sulfur_dust', CreateItem.of('alexscavesup:sulfur_dust', 0.25)],
       Ingredient.of('#minecraft:coals'),
       100,
       'heated'
