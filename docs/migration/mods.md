@@ -40,7 +40,7 @@
 | `nethervinery` | 未接入 | Vinery 本体已在包内；下界两种葡萄种子交易仍挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lets-do-nethervinery) |
 | `taczaddon` | 未接入 | TACZ 本体已接入；旧附属独立缺失，核对背包与枪包联动后决定处理方式。 | 旧清单；未确认匹配发布文件 |
 | `tetracelium` | 部分替代（Core+包侧已完成） | Tetra 本体已接入；Core+包侧等效承接已在 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) + [Core PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233) 完成（含刀模块与 `tetracelium_glyphs.png`，缺依赖 `cherry_iron_knife` 放弃），待 Core 发布同步描述符及客户端验收。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetracelium) |
-| `vvaddon` | 等效实现已合并 | Core [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233) + 包侧 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) 已完成等效实现与合并 Tier-2/3 冒烟，待 Core 发布 `v2.0.0.11+1.21.1` 后同步描述符及客户端验收。 | 旧清单；未确认匹配发布文件 |
+| `vvaddon` | 等效实现已合并 | Core [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233)（纯 Java 机制、5 个物品、实体/渲染器/音效、语言、Mixins 与 4 个客户端 `stat_bars`）+ 包侧 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) 及包内 `kubejs/data/tetra/` 的 35 份数据包 JSON（20 份词条/改良 + 14 份模块覆写 + 合并 `sword/heavy_blade.json`）已完成等效实现与合并 Tier-2/3 冒烟，待 Core 发布 `v2.0.0.11+1.21.1` 后同步描述符及客户端验收。 | 旧清单；未确认匹配发布文件 |
 
 ## 已决定不加入、退出、重写或仅保留占位（13 项）
 
@@ -89,7 +89,7 @@
 | `solapplepie` | 已纳入 | 由 Lime Pie 承接，服务端专项已验；GUI、饭盒、真实进食与旧存档待验。 | [sollimepie-neoforge-1.21.1-3.1.0.jar](../../mods/common/spice-of-life-lime-pie-edition.pw.toml) |
 | `solcarrot` | 已纳入 | 已采用官方 NeoForge 版并迁移配置；客户端饮食体验另行验收。 | [solcarrot-1.21.1-1.16.6.jar](../../mods/common/solcarrot.pw.toml) |
 | `tacz` | 已纳入 | 使用 1.21.1 移植；补弹与图标已有验收，Create Armorer 枪械/配件/子弹配方已迁入（`create_armorer.js`），默认枪械获取和旧存档仍需验证。 | [tacz-neoforge-1.21.1-1.1.8-hotfix-r6.jar](../../mods/common/tacz-1-21-1.pw.toml) |
-| `tetra` | 已纳入 | 采用社区移植本体；Art of Forging、Tetra Compat、Tetratic Combat Expanded 附属已接入，`Batch A/B/C 32 份 + M3 57 份（PR #377）+ Batch D3 42 份（PR #378），共 131 份 Tetra JSON` 与 4 份 Tetratic 配置已迁入；`vvaddon`/`tetracelium` 能量与词条已随 Core PR #233 + 包侧 PR #378 完成。 | [tetra-1.21.1-6.13.0.jar](../../mods/common/tetra.pw.toml) |
+| `tetra` | 已纳入 | 采用社区移植本体；Art of Forging、Tetra Compat、Tetratic Combat Expanded 附属已接入，`Batch A/B/C 32 份 + M3 57 份（PR #377）+ Batch D3 42 份（PR #378）+ Batch D 34 份新增（20 份词条/改良 + 14 份模块覆写），另合并既有 `sword/heavy_blade.json`（总数 165 = 131 + 34 新增），共 165 份 Tetra JSON` 与 4 份 Tetratic 配置已迁入；`vvaddon`/`tetracelium` 能量与词条已随 Core PR #233 + 包侧 PR #378 完成，35 份 Tetra 数据包 JSON 已归包侧 `kubejs/data/tetra/` 维护。 | [tetra-1.21.1-6.13.0.jar](../../mods/common/tetra.pw.toml) |
 | `tetracompat` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`tetracompat-1.21-1.21.1-1.0.0.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4`。 | [tetracompat-1.21-1.21.1-1.0.0.jar](../../mods/common/tetracompat.pw.toml) |
 | `tetratic_combat_expanded` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4`；Better Combat 2.4 依赖已随包。 | [tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar](../../mods/common/tetratic-combat-expanded.pw.toml) |
 | `vintagedelight` | 已纳入 | 采用社区移植；沿用包内描述符的来源。 | [vintagedelight-1.21.1-0.1.6.jar](../../mods/common/vintage-delight.pw.toml) |

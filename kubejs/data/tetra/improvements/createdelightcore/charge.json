@@ -1,0 +1,8 @@
+[
+    {
+      "key": "createdelightcore/charge",
+      "effects": {
+        "createdelightcore:certus_charge": 1
+      }
+    }
+  ]
