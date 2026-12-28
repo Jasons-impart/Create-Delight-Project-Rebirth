@@ -1,0 +1,22 @@
+﻿{
+  "type": "cosmopolitan:tub_injecting",
+  "ingredient": {
+    "item": "cosmopolitan:apple_ice_cream"
+  },
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:bowl"
+    },
+    {
+      "id": "cosmopolitan:apple_ice_cream",
+      "amount": 750
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+﻿{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 1200,
+  "experience": 1,
+  "ingredients": [
+    {
+      "tag": "c:crops/beetroot"
+    },
+    {
+      "tag": "c:crops/beetroot"
+    },
+    {
+      "tag": "c:crops/beetroot"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "container": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "result": {
+    "id": "cosmopolitan:molasses_bottle"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ]
+}

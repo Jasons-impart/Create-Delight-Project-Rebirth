@@ -1,0 +1,28 @@
+﻿{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "brewinandchewin:tankard"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "cosmopolitan:smoggy_aperol"
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:smoggy_aperol"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ]
+}

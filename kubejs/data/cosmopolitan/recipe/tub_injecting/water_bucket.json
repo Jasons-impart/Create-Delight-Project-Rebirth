@@ -1,0 +1,26 @@
+﻿{
+  "type": "cosmopolitan:tub_injecting",
+  "ingredient": {
+    "item": "minecraft:water_bucket"
+  },
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:bucket"
+    },
+    {
+      "id": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:water_bucket"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:bucket"
+    }
+  ]
+}

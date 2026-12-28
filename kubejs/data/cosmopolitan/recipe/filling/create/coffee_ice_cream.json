@@ -1,0 +1,44 @@
+﻿{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 750,
+      "fluid": "cosmopolitan:coffee_ice_cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "respiteful:coffee_ice_cream"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "respiteful:coffee_ice_cream"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "farmersrespite:coffee_beans"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "respiteful"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersrespite"
+    }
+  ]
+}

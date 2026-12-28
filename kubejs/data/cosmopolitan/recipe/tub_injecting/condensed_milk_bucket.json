@@ -1,0 +1,26 @@
+﻿{
+  "type": "cosmopolitan:tub_injecting",
+  "ingredient": {
+    "item": "cosmopolitan:condensed_milk_bucket"
+  },
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:bucket"
+    },
+    {
+      "id": "cosmopolitan:condensed_milk",
+      "amount": 1000
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cosmopolitan:condensed_milk_bucket"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:bucket"
+    }
+  ]
+}

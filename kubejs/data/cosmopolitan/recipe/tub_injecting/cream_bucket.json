@@ -1,0 +1,26 @@
+﻿{
+  "type": "cosmopolitan:tub_injecting",
+  "ingredient": {
+    "item": "cosmopolitan:cream_bucket"
+  },
+  "result": [
+    {
+      "count": 1,
+      "id": "minecraft:bucket"
+    },
+    {
+      "id": "cosmopolitan:cream",
+      "amount": 1000
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "cosmopolitan:cream_bucket"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "minecraft:bucket"
+    }
+  ]
+}

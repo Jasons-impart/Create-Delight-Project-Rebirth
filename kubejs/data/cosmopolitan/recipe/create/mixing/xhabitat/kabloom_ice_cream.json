@@ -1,0 +1,51 @@
+﻿{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "habitat:kabloom_pulp"
+    },
+    {
+      "tag": "c:ice_cubes"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "type": "neoforge:tag",
+      "tag": "c:milk",
+      "amount": 750
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:kabloom_ice_cream",
+      "amount": 750
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "create_neapolitan_recipe_tweaks"
+    },
+    {
+      "type": "cosmopolitan:config",
+      "value": "enable_kabloom_flavor"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neapolitan"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "habitat:kabloom_pulp"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "habitat"
+    }
+  ]
+}
