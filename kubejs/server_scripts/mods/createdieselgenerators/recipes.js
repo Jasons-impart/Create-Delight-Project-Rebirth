@@ -222,9 +222,15 @@ if (
             base: {
               tag: 'c:seeds',
             },
-            subtracted: {
-              item: 'youkaishomecoming:soybean',
-            },
+            subtracted: global.itemExists('frycooks_delight:canola_seeds')
+              ? {
+                  type: 'neoforge:compound',
+                  children: [
+                    { item: 'youkaishomecoming:soybean' },
+                    { item: 'frycooks_delight:canola_seeds' },
+                  ],
+                }
+              : { item: 'youkaishomecoming:soybean' },
           },
         ],
         results: [

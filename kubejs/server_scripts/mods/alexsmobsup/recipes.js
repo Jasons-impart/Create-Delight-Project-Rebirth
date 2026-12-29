@@ -7,12 +7,12 @@ if (global.hasMod('alexsmobsup')) {
   });
 }
 
-if (global.hasAllMods(['alexsmobsup', 'festival_delicacies', 'neapolitan'])) {
+if (global.hasAllMods(['alexsmobsup', 'createdelightcore', 'neapolitan'])) {
   ServerEvents.recipes((event) => {
     event.recipes.kubejs
       .shapeless('alexsmobsup:mosquito_repellent_stew', [
         'minecraft:bowl',
-        'festival_delicacies:mugwort',
+        'createdelightcore:mugwort',
         '2x neapolitan:roasted_adzuki_beans',
       ])
       .id('createdelightcore:alexsmobsup/mosquito_repellent_stew_from_mugwort');

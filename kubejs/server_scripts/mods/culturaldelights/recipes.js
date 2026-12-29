@@ -33,6 +33,14 @@ if (global.hasMod('culturaldelights')) {
       Ingredient.of('#c:cheese')
     );
 
+    if (global.hasMod('someassemblyrequired')) {
+      event.replaceInput(
+        { id: 'culturalrecipes:smelting/smoked_tomato' },
+        'farmersdelight:tomato',
+        'someassemblyrequired:tomato_slices'
+      );
+    }
+
     event
       .shapeless('createdelightcore:raw_empanada', [
         '2x culturaldelights:corn_dough',

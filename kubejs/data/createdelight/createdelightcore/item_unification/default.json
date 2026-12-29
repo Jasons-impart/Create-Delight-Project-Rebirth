@@ -184,7 +184,8 @@
   },
   {
     "matchItems": [
-      "youkaishomecoming:doughnut"
+      "youkaishomecoming:doughnut",
+      "frycooks_delight:plain_donut"
     ],
     "resultItems": "create_deepfried:donut"
   },

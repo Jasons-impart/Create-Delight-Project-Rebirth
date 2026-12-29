@@ -430,6 +430,15 @@
     "ingredient": {
       "type": "fluid_stack",
       "ingredient": {
+        "id": "frycooks_delight:hot_grease"
+      }
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "type": "fluid_stack",
+      "ingredient": {
         "id": "northstar:brine"
       }
     }

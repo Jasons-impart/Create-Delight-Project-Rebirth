@@ -1,13 +1,14 @@
 name = "Always Eat"
-filename = "AlwaysEat-neoforge-1.0.0.jar"
+filename = "always_eat-neoforge-1.0.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "5948137fed00d7bf3fe688e1aecc310b4fa5aaf7"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/yasvseig/versions/eDTmxuzw/always_eat-neoforge-1.0.1.jar"
+hash-format = "sha512"
+hash = "b0f1d776004453eb1224db5479221f61b37421fdc7cc01e339f7cd435c280100beea97f9a2a33e4d649da8c7afa28198f27bf8261c1da10b6c1c0f9f1776656c"
+mode = "url"
 
 [update]
-[update.curseforge]
-file-id = 6498183
-project-id = 1259229
+[update.modrinth]
+mod-id = "yasvseig"
+version = "eDTmxuzw"

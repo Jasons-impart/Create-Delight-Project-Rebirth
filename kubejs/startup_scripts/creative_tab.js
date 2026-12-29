@@ -381,6 +381,14 @@
     ],
     'createoreexcavation:create_ore_excavation': ['createoreexcavation:vein_finder'],
     'createutilities:base': ['createutilities:void_chest', 'createutilities:gearcube'],
+    'frycooks_delight:frycooks_delight_tab': [
+      'frycooks_delight:burnt_morsel',
+      'frycooks_delight:fried_fish_slice',
+      'frycooks_delight:fried_onion_ring',
+      'frycooks_delight:hot_grease_bucket',
+      'frycooks_delight:lard',
+      'frycooks_delight:lard_block',
+    ],
     'dumplings_delight:dumplings_delight': [
       'dumplings_delight:chinese_cabbage',
       'dumplings_delight:chinese_cabbage_leaf',

@@ -78,6 +78,20 @@ if (
         'minecraft:paper',
       ])
       .id(id('mixing/guncotton_paper_lumisene'));
+    create
+      .mixing('16x createdelightcore:guncotton', [
+        acid(),
+        'minecraft:gunpowder',
+        'createdelightcore:graycotton',
+      ])
+      .id(id('mixing/guncotton_graycotton_gunpowder'));
+    create
+      .mixing('16x createdelightcore:guncotton', [
+        acid(),
+        Fluid.of('supplementaries:lumisene', 100),
+        'createdelightcore:graycotton',
+      ])
+      .id(id('mixing/guncotton_graycotton_lumisene'));
 
     addGun(
       'pistol_revolver_torque',

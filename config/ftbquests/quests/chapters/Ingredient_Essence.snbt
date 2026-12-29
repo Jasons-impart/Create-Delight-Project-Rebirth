@@ -161,11 +161,7 @@
 			tasks: [
 				{
 					id: "34E5FCC276FD932C"
-					item: {
-						components: { "ftbquests:missing_item": "frycooks_delight:canola" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "frycooks_delight:canola" }
 					type: "item"
 				}
 			]
@@ -1079,11 +1075,7 @@
 			tasks: [
 				{
 					id: "29FE7B9E0C4CD5D4"
-					item: {
-						components: { "ftbquests:missing_item": "festival_delicacies:mugwort" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "createdelightcore:mugwort" }
 					type: "item"
 				}
 			]

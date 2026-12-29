@@ -132,6 +132,15 @@ if (global.hasAllMods(['casualnessdelight', 'createdelightcore'])) {
       ['culturaldelights:empanada', 'createdelightcore:raw_empanada'],
     ].forEach((recipe) => deepFrying(recipe[0], recipe[1], 100));
 
+    if (global.hasMod('frycooks_delight')) {
+      deepFrying('frycooks_delight:fried_potato', 'createdelightcore:unfried_potato', 100);
+      deepFrying(
+        'frycooks_delight:fried_chicken_leg',
+        'createdelightcore:unfried_chicken_leg',
+        100
+      );
+    }
+
     event
       .shapeless('casualnessdelight:fish_and_chips', [
         'vintagedelight:salt_dust',

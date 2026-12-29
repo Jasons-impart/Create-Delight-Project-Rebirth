@@ -14,6 +14,15 @@ if (global.hasMod('minersdelight')) {
       'minersdelight:vegan_hamburger',
     ]);
 
+    if (global.hasAllMods(['farmersdelight', 'createdelightcore'])) {
+      event.recipes.farmersdelight
+        .cutting('minersdelight:gossypium', '#c:tools/shear', [
+          'createdelightcore:graycotton',
+          { id: 'createdelightcore:graycotton', chance: 0.25 },
+        ])
+        .id('createdelightcore:minersdelight/cutting/graycotton');
+    }
+
     if (global.hasMod('someassemblyrequired')) {
       event
         .shapeless('minersdelight:vegan_hamburger', [

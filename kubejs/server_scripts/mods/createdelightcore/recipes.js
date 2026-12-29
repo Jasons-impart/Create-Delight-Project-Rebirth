@@ -1184,5 +1184,33 @@ if (global.hasAllMods(['createdelightcore', 'create', 'vintageimprovements'])) {
         .pressing('minecraft:paper', 'createdelightcore:incomplete_paper')
         .id(id('pressing/paper'));
     }
+
+    if (global.hasMod('ratatouille')) {
+      event.recipes.ratatouille
+        .threshing(
+          [
+            '2x minecraft:string',
+            CreateItem.of(Item.of('2x minecraft:string'), 0.5),
+            'createdelightcore:graycotton_seed',
+          ],
+          'createdelightcore:graycotton'
+        )
+        .processingTime(200)
+        .id('createdelightcore:ratatouille/threshing/graycotton');
+    }
+
+    if (global.hasAllMods(['ratatouille', 'createaddition'])) {
+      event.recipes.ratatouille
+        .threshing(
+          [
+            'createdelightcore:artemisia_argyi_seed',
+            CreateItem.of(Item.of('createdelightcore:artemisia_argyi_seed'), 0.5),
+            'createaddition:biomass',
+          ],
+          'createdelightcore:mugwort'
+        )
+        .processingTime(200)
+        .id('createdelightcore:ratatouille/threshing/mugwort');
+    }
   });
 }
