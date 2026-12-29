@@ -48,3 +48,10 @@ if (global.hasAllMods(['vinery', 'create', 'farmersdelight'])) {
     });
   });
 }
+
+if (global.hasMod('vinery')) {
+  // 禁用 Vinery 原版发酵桶右键交互，强制走 Create / Brewin' and Chewin' / CDC 酿造流程
+  BlockEvents.rightClicked('vinery:fermentation_barrel', (event) => {
+    event.cancel();
+  });
+}
