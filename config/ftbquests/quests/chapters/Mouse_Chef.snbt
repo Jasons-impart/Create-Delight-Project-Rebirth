@@ -3388,11 +3388,7 @@
 			tasks: [
 				{
 					id: "7B5BB5683FCE9C1C"
-					item: {
-						components: { "ftbquests:missing_item": "frycooks_delight:fried_chicken_leg" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "frycooks_delight:fried_chicken_leg" }
 					type: "item"
 				}
 			]
@@ -3656,11 +3652,7 @@
 			tasks: [
 				{
 					id: "039286C343684573"
-					item: {
-						components: { "ftbquests:missing_item": "frycooks_delight:fried_potato" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "frycooks_delight:fried_potato" }
 					type: "item"
 				}
 			]

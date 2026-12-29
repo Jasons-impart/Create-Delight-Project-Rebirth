@@ -83,6 +83,8 @@ if (global.hasMod('eclipticseasons')) {
       'vintagedelight:oat_seeds',
       'trailandtales_delight:lantern_fruit_seeds',
       'youkaishomecoming:soybean',
+      'createdelightcore:graycotton_seed',
+      // Legacy parity: 1.20.1 graycotton_seed only had dry_moist and no growth-season tag.
     ]);
     addExisting('eclipticseasons:crops/dry_humid', [
       'fruitsdelight:mango_leaves',

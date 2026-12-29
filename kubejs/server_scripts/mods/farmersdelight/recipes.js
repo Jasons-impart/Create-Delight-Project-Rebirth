@@ -34,13 +34,10 @@ ServerEvents.compostableRecipes((event) => {
     ['dumplings_delight:chinese_cabbage_seeds', 0.3],
     ['dumplings_delight:garlic_chive_seeds', 0.3],
     ['dumplings_delight:fennel_seeds', 0.3],
-    // ['createdelightcore:artemisia_argyi_seed', 0.3],
     ['dumplings_delight:chinese_cabbage', 0.65],
     ['dumplings_delight:garlic_chive', 0.65],
     ['dumplings_delight:fennel', 0.65],
     ['dumplings_delight:eggplant', 0.65],
-    // 呃呃啊啊: dumplings_delight:mugwort is missing for now.
-    // ['dumplings_delight:mugwort', 0.5],
     ['dumplings_delight:garlic', 0.5],
     ['dumplings_delight:greenonion', 0.5],
     ['dumplings_delight:chinese_cabbage_leaf', 0.5],

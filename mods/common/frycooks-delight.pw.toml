@@ -1,0 +1,9 @@
+name = "Frycook's Delight"
+filename = "frycooks_delight-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Junnaturefox/FrycooksDelight/releases/download/v1.21.1-1.1.0/frycooks_delight-1.21.1-1.1.0.jar"
+hash-format = "sha256"
+hash = "a1d0772e27a49d7a89ca9fb35100cba2dbcf004a1ab14e192839ba6db6be0eee"
+mode = "url"

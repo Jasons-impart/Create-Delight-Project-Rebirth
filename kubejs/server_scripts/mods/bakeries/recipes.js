@@ -521,15 +521,6 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
     );
 
     if (global.hasAllMods(['ratatouille', 'createdieselgenerators'])) {
-      // 呃呃啊啊: frycooks_delight:canola_oil is missing for now.
-      // kubejs
-      //   .shaped('bakeries:focaccia_dough', ['ABC', ' D '], {
-      //     A: Ingredient.of('#c:vegetables/onion'),
-      //     B: Ingredient.of('#c:vegetables/tomato'),
-      //     C: 'frycooks_delight:canola_oil',
-      //     D: 'ratatouille:salty_dough',
-      //   })
-      //   .id(id('crafting/focaccia_dough'));
       create
         .mixing('bakeries:focaccia_dough', [
           Fluid.of('createdieselgenerators:plant_oil', 250),
@@ -538,6 +529,20 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
           'ratatouille:salty_dough',
         ])
         .id(id('mixing/focaccia_dough'));
+    }
+
+    if (
+      global.hasAllMods(['ratatouille', 'frycooks_delight']) &&
+      global.itemExists('frycooks_delight:canola_oil')
+    ) {
+      kubejs
+        .shaped('bakeries:focaccia_dough', ['ABC', ' D '], {
+          A: Ingredient.of('#c:vegetables/onion'),
+          B: Ingredient.of('#c:vegetables/tomato'),
+          C: 'frycooks_delight:canola_oil',
+          D: 'ratatouille:salty_dough',
+        })
+        .id(id('crafting/focaccia_dough'));
     }
 
     vintageimprovements
