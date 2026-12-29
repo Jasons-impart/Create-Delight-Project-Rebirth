@@ -1031,11 +1031,7 @@
 				{
 					count: 2
 					id: "15FC0192510F3D27"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:coffee_cake_slice" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:coffee_cake_slice" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -1099,11 +1095,7 @@
 				{
 					count: 4L
 					id: "60742EC7CC4360CE"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:tea_seeds" }
-						count: 4
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 4, id: "farmersrespite:tea_seeds" }
 					type: "item"
 				}
 			]
@@ -1235,11 +1227,7 @@
 				{
 					count: 8
 					id: "6E87FB0FBB120799"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:black_cod" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:black_cod" }
 					random_bonus: 8
 					type: "item"
 				}
@@ -1449,11 +1437,7 @@
 				{
 					count: 2
 					id: "55D0404AA482142E"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:coffee_cake_slice" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:coffee_cake_slice" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -1707,10 +1691,7 @@
 				"1CC439738E5A030F"
 			]
 			hide_dependency_lines: true
-			icon: {
-				components: { "ftbquests:missing_item": "farmersrespite:yellow_tea_leaves" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "farmersrespite:yellow_tea_leaves" }
 			id: "21B8B14AD0EF29D9"
 			rewards: [
 				{ id: "5550EE926946B4FD", type: "xp_levels", xp_levels: 2 }
@@ -1728,10 +1709,7 @@
 				"1CC439738E5A030F"
 			]
 			hide_dependency_lines: true
-			icon: {
-				components: { "ftbquests:missing_item": "farmersrespite:black_tea_leaves" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "farmersrespite:black_tea_leaves" }
 			id: "3ABCE05AAE7D94B1"
 			rewards: [
 				{ id: "1E3E19BE4A6A2D59", type: "xp_levels", xp_levels: 2 }

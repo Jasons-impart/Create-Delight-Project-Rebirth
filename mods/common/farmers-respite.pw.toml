@@ -1,0 +1,13 @@
+name = "FarmersRespite-1.21.1-3.0.1.jar"
+filename = "FarmersRespite-1.21.1-3.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ed6523a923f00ff4adba982da4a8ab39cb529a9e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8711341
+project-id = 1475195

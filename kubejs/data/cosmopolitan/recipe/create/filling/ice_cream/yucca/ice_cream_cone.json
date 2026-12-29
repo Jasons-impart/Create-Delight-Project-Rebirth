@@ -1,0 +1,32 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "cosmopolitan:wafer_cone"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "cosmopolitan:yucca_ice_cream",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:yucca_ice_cream_cone"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "create_neapolitan_recipe_tweaks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "peculiars"
+    }
+  ]
+}

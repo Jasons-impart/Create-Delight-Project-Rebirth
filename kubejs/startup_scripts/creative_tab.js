@@ -538,6 +538,28 @@
     ],
   };
 
+  if (global.hasMod('farmersrespite')) {
+    REMOVALS['farmersrespite:farmersrespite'] = [
+      'farmersrespite:wild_tea_bush',
+      'farmersrespite:coffee',
+    ];
+    REMOVALS['minecraft:food_and_drinks'] = ['farmersrespite:coffee'];
+  }
+
+  if (global.hasMod('cosmopolitan')) {
+    REMOVALS['cosmopolitan:cosmo_tab_block'] = [
+      'cosmopolitan:frozen_dessert_tub',
+      'cosmopolitan:copper_frozen_dessert_tub',
+      'cosmopolitan:netherite_frozen_dessert_tub',
+    ];
+    REMOVALS['cosmopolitan:cosmo_tab_item'] = [
+      'cosmopolitan:chorus_fruit_popsicle',
+      'cosmopolitan:bagel',
+      'cosmopolitan:sugarcane_pieces',
+      'cosmopolitan:bagasse',
+    ];
+  }
+
   const ADDITIONS = {
     'art_of_forging:art_of_forging': [
       'createdelightcore:demonic_codex',

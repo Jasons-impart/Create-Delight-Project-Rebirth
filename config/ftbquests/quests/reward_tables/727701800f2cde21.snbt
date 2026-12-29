@@ -6,61 +6,37 @@
 		{
 			id: "199CA98AAFF52A1E"
 			count: 4
-			item: {
-				components: { "ftbquests:missing_item": "cosmopolitan:glimmering_gulime" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "cosmopolitan:glimmering_gulime" }
 			random_bonus: 8
 		}
 		{
 			id: "0A7E5A03CFE8276A"
 			count: 4
-			item: {
-				components: { "ftbquests:missing_item": "cosmopolitan:chorus_gulime" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "cosmopolitan:chorus_gulime" }
 			random_bonus: 8
 		}
 		{
 			id: "68B1D19ED795753A"
 			count: 4
-			item: {
-				components: { "ftbquests:missing_item": "cosmopolitan:taiga_gulime" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "cosmopolitan:taiga_gulime" }
 			random_bonus: 8
 		}
 		{
 			id: "484029631461B5D4"
 			count: 4
-			item: {
-				components: { "ftbquests:missing_item": "cosmopolitan:underground_gulime" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "cosmopolitan:underground_gulime" }
 			random_bonus: 8
 		}
 		{
 			id: "6C940B5E5BEA917E"
 			count: 4
-			item: {
-				components: { "ftbquests:missing_item": "cosmopolitan:strawberry_gulime" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "cosmopolitan:strawberry_gulime" }
 			random_bonus: 8
 		}
 		{
 			id: "5280C3F27196E0AF"
 			count: 4
-			item: {
-				components: { "ftbquests:missing_item": "cosmopolitan:gulime" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "cosmopolitan:gulime" }
 			random_bonus: 8
 		}
 	]

@@ -1,0 +1,32 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "tag": "forge:milk/milk_bottle"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "cosmopolitan:beetroot_ice_cream",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "seasonals:beetroot_milkshake"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "create_neapolitan_recipe_tweaks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "seasonals"
+    }
+  ]
+}

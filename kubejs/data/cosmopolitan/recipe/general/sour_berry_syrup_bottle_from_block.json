@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cosmopolitan:sour_berry_syrup_block"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "cosmopolitan:berry_syrup_bottle",
+    "components": {
+      "minecraft:custom_data": {
+        "berrySyrupFlavor": "sour"
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "cosmopolitan:config",
+      "value": "enable_flavored_syrup"
+    }
+  ]
+}

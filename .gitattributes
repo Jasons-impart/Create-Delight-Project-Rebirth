@@ -8,6 +8,8 @@
 *.bat text eol=crlf
 *.ps1 text eol=crlf
 *.toml text eol=lf
+config/farmersrespite-common.toml whitespace=-blank-at-eol,-blank-at-eof
+config/sollimepie-server.toml whitespace=-blank-at-eol,-blank-at-eof
 *.json text eol=lf
 *.json5 text eol=lf
 *.cfg text eol=lf

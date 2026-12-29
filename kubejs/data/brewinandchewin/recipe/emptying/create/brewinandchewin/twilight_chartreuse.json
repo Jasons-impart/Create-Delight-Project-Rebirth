@@ -1,0 +1,27 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "cosmopolitan:twilight_chartreuse"
+    }
+  ],
+  "results": [
+    {
+      "id": "brewinandchewin:tankard"
+    },
+    {
+      "id": "cosmopolitan:twilight_chartreuse",
+      "amount": 250
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ]
+}

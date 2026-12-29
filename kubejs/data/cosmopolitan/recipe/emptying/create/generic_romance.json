@@ -1,0 +1,27 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "cosmopolitan:generic_romance"
+    }
+  ],
+  "results": [
+    {
+      "id": "brewinandchewin:tankard"
+    },
+    {
+      "id": "cosmopolitan:generic_romance",
+      "amount": 250
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ]
+}

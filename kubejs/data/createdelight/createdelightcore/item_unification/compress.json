@@ -72,5 +72,29 @@
       "youkaishomecoming:redbean_bag"
     ],
     "resultItems": "neapolitan:adzuki_crate"
+  },
+  {
+    "matchItems": [
+      "youkaishomecoming:oolong_tea_bag"
+    ],
+    "resultItems": "farmersrespite:yellow_tea_leaves_sack"
+  },
+  {
+    "matchItems": [
+      "youkaishomecoming:black_tea_bag"
+    ],
+    "resultItems": "farmersrespite:black_tea_leaves_sack"
+  },
+  {
+    "matchItems": [
+      "youkaishomecoming:green_tea_bag"
+    ],
+    "resultItems": "farmersrespite:green_tea_leaves_sack"
+  },
+  {
+    "matchItems": [
+      "youkaishomecoming:coffee_bean_bag"
+    ],
+    "resultItems": "farmersrespite:coffee_beans_sack"
   }
 ]

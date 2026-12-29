@@ -296,11 +296,7 @@
 			tasks: [
 				{
 					id: "04821AB2C09101F3"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:coffee_cake" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:coffee_cake" }
 					type: "item"
 				}
 			]
@@ -859,11 +855,7 @@
 			tasks: [
 				{
 					id: "1265789CBA60A7D0"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:green_pasta" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:green_pasta" }
 					type: "item"
 				}
 			]
@@ -1097,11 +1089,7 @@
 			tasks: [
 				{
 					id: "16FE382B292B57AC"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:nether_wart_sourdough" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:nether_wart_sourdough" }
 					type: "item"
 				}
 			]
@@ -2036,10 +2024,7 @@
 				"054F7B992E6D7205"
 			]
 			hide_dependency_lines: true
-			icon: {
-				components: { "ftbquests:missing_item": "farmersrespite:green_tea" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "farmersrespite:green_tea" }
 			id: "5885AB5ADC9823EC"
 			rewards: [
 				{
@@ -2062,11 +2047,7 @@
 			tasks: [
 				{
 					id: "672B679507553966"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:black_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:black_tea" }
 					type: "item"
 				}
 			]
@@ -2079,11 +2060,7 @@
 			tasks: [
 				{
 					id: "35EAE74212C69425"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:long_black_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:black_tea_with_milk" }
 					type: "item"
 				}
 			]
@@ -2096,11 +2073,7 @@
 			tasks: [
 				{
 					id: "6A019191009E5CBE"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:strong_black_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:black_tea_with_sugar" }
 					type: "item"
 				}
 			]
@@ -2169,11 +2142,7 @@
 			tasks: [
 				{
 					id: "78177BD20AB8CFF2"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:green_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:green_tea" }
 					type: "item"
 				}
 			]
@@ -2255,11 +2224,7 @@
 			tasks: [
 				{
 					id: "5EB782F2D28AC70A"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:long_green_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:green_tea_with_milk" }
 					type: "item"
 				}
 			]
@@ -2272,11 +2237,7 @@
 			tasks: [
 				{
 					id: "58AE5CA45FC21876"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:strong_green_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:green_tea_with_sugar" }
 					type: "item"
 				}
 			]
@@ -2328,11 +2289,7 @@
 			tasks: [
 				{
 					id: "39DE9C16E9F865CF"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:yellow_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:yellow_tea" }
 					type: "item"
 				}
 			]
@@ -2345,11 +2302,7 @@
 			tasks: [
 				{
 					id: "79DB29E542411875"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:strong_yellow_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:yellow_tea_with_sugar" }
 					type: "item"
 				}
 			]
@@ -2362,11 +2315,7 @@
 			tasks: [
 				{
 					id: "6F015FD8F29BD542"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:long_yellow_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:yellow_tea_with_milk" }
 					type: "item"
 				}
 			]
@@ -3817,10 +3766,7 @@
 				"64617AA24DBCFB81"
 			]
 			hide_dependency_lines: true
-			icon: {
-				components: { "ftbquests:missing_item": "cosmopolitan:potato_pancakes" }
-				id: "ftbquests:missing_item"
-			}
+			icon: { id: "cosmopolitan:potato_pancakes" }
 			id: "6A073BA63BE48A68"
 			rewards: [
 				{
@@ -4679,11 +4625,7 @@
 			tasks: [
 				{
 					id: "35E56DB08FA395D7"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:chorus_fruit_popsicle_double" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:chorus_fruit_popsicle_double" }
 					type: "item"
 				}
 			]
@@ -4774,11 +4716,7 @@
 			tasks: [
 				{
 					id: "73EBA2B4DAC3DB3F"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:lime_popsicle_double" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:lime_popsicle_double" }
 					type: "item"
 				}
 			]
@@ -4817,11 +4755,7 @@
 			tasks: [
 				{
 					id: "561423D5B1DE88A7"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:berry_popsicle" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:berry_popsicle" }
 					type: "item"
 				}
 			]
@@ -4834,11 +4768,7 @@
 			tasks: [
 				{
 					id: "30DF1A5C2BC004F6"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:berry_popsicle_double" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:berry_popsicle_double" }
 					type: "item"
 				}
 			]
@@ -4931,11 +4861,7 @@
 				}
 				{
 					id: "6F20B40DDF119419"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:lime_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:lime_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -4959,11 +4885,7 @@
 				}
 				{
 					id: "4744F981AC518D91"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:pomegranate_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:pomegranate_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -4987,11 +4909,7 @@
 				}
 				{
 					id: "58D96AD46F6D3A81"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:vanilla_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:vanilla_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5015,11 +4933,7 @@
 				}
 				{
 					id: "195FC2A7360A5551"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:chocolate_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:chocolate_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5043,11 +4957,7 @@
 				}
 				{
 					id: "5F59E6962ABFBC2A"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:strawberry_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:strawberry_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5071,11 +4981,7 @@
 				}
 				{
 					id: "7ECDC649112873E6"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:banana_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:banana_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5099,11 +5005,7 @@
 				}
 				{
 					id: "038C4319E4FF6DF1"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:mint_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:mint_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5127,11 +5029,7 @@
 				}
 				{
 					id: "361F59A85D9FBDEE"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:adzuki_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:adzuki_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5155,11 +5053,7 @@
 				}
 				{
 					id: "03505255F0EA42FE"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:neapolitan_ice_cream_sandwich" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:neapolitan_ice_cream_sandwich" }
 					type: "item"
 				}
 			]
@@ -5173,29 +5067,17 @@
 			tasks: [
 				{
 					id: "48245D9D7FEA32B2"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:apple_ice_cream" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:apple_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "4C731E67580870FE"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:apple_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:apple_ice_cream_cone" }
 					type: "item"
 				}
 				{
 					id: "0838F0F70E9C98DF"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:apple_milkshake" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:apple_milkshake" }
 					type: "item"
 				}
 			]
@@ -5209,29 +5091,17 @@
 			tasks: [
 				{
 					id: "0F024618F57B3D4C"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:carrot_ice_cream" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:carrot_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "651343F7D827EB74"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:carrot_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:carrot_ice_cream_cone" }
 					type: "item"
 				}
 				{
 					id: "014A13DF45CA95D1"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:carrot_milkshake" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:carrot_milkshake" }
 					type: "item"
 				}
 			]
@@ -5245,29 +5115,17 @@
 			tasks: [
 				{
 					id: "3F827D1E8CE600F7"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:glow_berry_ice_cream" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:glow_berry_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "3EF2AC8D3564E1B4"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:glow_berry_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:glow_berry_ice_cream_cone" }
 					type: "item"
 				}
 				{
 					id: "0DF65BA8E8782B71"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:glow_berry_milkshake" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:glow_berry_milkshake" }
 					type: "item"
 				}
 			]
@@ -5281,29 +5139,17 @@
 			tasks: [
 				{
 					id: "18DCBDCA21C96282"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:enchanted_fruit_ice_cream" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:enchanted_fruit_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "7813427356BE279E"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:enchanted_fruit_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:enchanted_fruit_ice_cream_cone" }
 					type: "item"
 				}
 				{
 					id: "73ACF16C3845A75B"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:enchanted_fruit_milkshake" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:enchanted_fruit_milkshake" }
 					type: "item"
 				}
 			]
@@ -5326,11 +5172,7 @@
 				}
 				{
 					id: "54097BE8693EC3D4"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:pumpkin_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:pumpkin_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5362,11 +5204,7 @@
 				}
 				{
 					id: "707F46937FAA1BDD"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:sweet_berry_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:sweet_berry_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5398,11 +5236,7 @@
 				}
 				{
 					id: "51DA69019A1276E8"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:beetroot_ice_cream_cone" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:beetroot_ice_cream_cone" }
 					type: "item"
 				}
 				{
@@ -5425,20 +5259,12 @@
 			tasks: [
 				{
 					id: "6C86575AA4B42B0D"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:classic_ice_cream" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:classic_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "0EAF1DF5492831F3"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:classic_ice_cream_sandwich" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:classic_ice_cream_sandwich" }
 					type: "item"
 				}
 			]
@@ -5452,20 +5278,12 @@
 			tasks: [
 				{
 					id: "0CCFF26BF62A8D07"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:seasonal_ice_cream" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:seasonal_ice_cream" }
 					type: "item"
 				}
 				{
 					id: "18A08A18C7E9DA62"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:seasonal_ice_cream_sandwich" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:seasonal_ice_cream_sandwich" }
 					type: "item"
 				}
 			]

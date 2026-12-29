@@ -32,3 +32,4 @@ earlyWindowSquir = false
 #dependencyOverrides.targetMod = ["-dep1", "+dep2"]
 [dependencyOverrides]
 	extendedae_plus = ["-jei"]
+	cosmopolitan = ["-farmersdelight", "+farmersdelight", "-supplementaries", "+supplementaries"]

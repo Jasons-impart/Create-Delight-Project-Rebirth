@@ -5,27 +5,15 @@
 	rewards: [
 		{
 			id: "05B7894EBCDB81E6"
-			item: {
-				components: { "ftbquests:missing_item": "farmersrespite:green_tea" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "farmersrespite:green_tea" }
 		}
 		{
 			id: "7B76354240A39D94"
-			item: {
-				components: { "ftbquests:missing_item": "farmersrespite:yellow_tea" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "farmersrespite:yellow_tea" }
 		}
 		{
 			id: "72DDCD0F3A28B1CC"
-			item: {
-				components: { "ftbquests:missing_item": "farmersrespite:black_tea" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "farmersrespite:black_tea" }
 		}
 		{
 			id: "5B059044E62FBA72"

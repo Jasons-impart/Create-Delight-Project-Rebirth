@@ -1,0 +1,28 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "brewinandchewin:tankard"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "cosmopolitan:morning_fog",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:morning_fog"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ]
+}

@@ -1107,11 +1107,7 @@
 			tasks: [
 				{
 					id: "79F332103CC03CF4"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:arbutus_berries" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:arbutus_berries" }
 					type: "item"
 				}
 			]
