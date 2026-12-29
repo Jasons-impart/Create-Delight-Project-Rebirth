@@ -140,6 +140,10 @@ if (global.hasMod('quality_food')) {
         'create:dough',
         'farmersdelight:brown_mushroom_colony',
         'farmersrespite:coffee_beans',
+        'farmersrespite:coffee_berries',
+        'farmersrespite:green_tea_leaves',
+        'farmersrespite:yellow_tea_leaves',
+        'farmersrespite:black_tea_leaves',
         'farmersdelight:red_mushroom_colony',
         'mynethersdelight:crimson_fungus_colony',
         'mynethersdelight:warped_fungus_colony',
@@ -237,6 +241,10 @@ if (global.hasMod('quality_food')) {
         'collectorsreap:urchin',
         'brewinandchewin:unripe_scarlet_cheese_wheel',
       ])
+    );
+    event.add(
+      'createdelightcore:life_matter_sources',
+      existingItems(['cosmopolitan:arbutus_berries', 'cosmopolitan:wildberry'])
     );
   });
 }

@@ -22,6 +22,7 @@
 !/dynamiccrosshair.json5
 !/eclipticseasons-common.toml
 !/fml.toml
+!/farmersrespite-common.toml
 !/generalfeedback_config.toml
 !/imblocker.json
 !/itemborders.toml
@@ -120,7 +121,6 @@
 # - youkaishomecoming-common.toml
 # - ad_astra*
 # - xbob.json
-# - farmersrespite-common.toml
 # - DistantHorizons.toml
 # - itemborders-common.toml (current path: itemborders.toml)
 # - vvaddon.toml

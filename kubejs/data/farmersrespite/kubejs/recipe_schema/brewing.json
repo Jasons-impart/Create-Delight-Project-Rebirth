@@ -1,0 +1,75 @@
+{
+  "keys": [
+    {
+      "name": "base",
+      "role": "input",
+      "type": {
+        "type": "custom_object",
+        "keys": [
+          {
+            "name": "fluid",
+            "component": "string"
+          },
+          {
+            "name": "count",
+            "component": "int"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ingredients",
+      "role": "input",
+      "type": {
+        "type": "list",
+        "component": "ingredient"
+      }
+    },
+    {
+      "name": "result",
+      "role": "output",
+      "type": {
+        "type": "custom_object",
+        "keys": [
+          {
+            "name": "fluid",
+            "component": "string"
+          },
+          {
+            "name": "count",
+            "component": "int"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cookingtime",
+      "role": "other",
+      "type": "int",
+      "optional": 2400
+    },
+    {
+      "name": "experience",
+      "role": "other",
+      "type": "float",
+      "optional": 0.0
+    },
+    {
+      "name": "group",
+      "role": "other",
+      "type": "optional_string",
+      "optional": ""
+    }
+  ],
+  "constructors": [
+    {
+      "keys": ["base", "ingredients", "result"]
+    },
+    {
+      "keys": ["base", "ingredients", "result", "cookingtime", "experience"]
+    },
+    {
+      "keys": ["base", "ingredients", "result", "cookingtime", "experience", "group"]
+    }
+  ]
+}

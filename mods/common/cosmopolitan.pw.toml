@@ -1,0 +1,13 @@
+name = "cosmopolitan-1.5.6-neoforge-1.21.1.jar"
+filename = "cosmopolitan-1.5.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c5702600b98aa955725078b8b6c9f1c05945020c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9273287
+project-id = 1745625

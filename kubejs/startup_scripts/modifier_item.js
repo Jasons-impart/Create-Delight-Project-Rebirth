@@ -26,7 +26,12 @@
           opts.nutrition !== undefined ? opts.nutrition : oldFood ? oldFood.nutrition() : 0;
         let saturation =
           opts.saturation !== undefined ? opts.saturation : oldFood ? oldFood.saturation() : 0;
-        let canAlwaysEat = oldFood ? oldFood.canAlwaysEat() : false;
+        let canAlwaysEat =
+          opts.canAlwaysEat !== undefined
+            ? Boolean(opts.canAlwaysEat)
+            : oldFood
+              ? oldFood.canAlwaysEat()
+              : false;
         let eatSeconds = opts.fastToEat ? 0.8 : oldFood ? oldFood.eatSeconds() : 1.6;
         let usingConvertsTo = oldFood ? oldFood.usingConvertsTo() : Optional.empty();
 
@@ -247,9 +252,7 @@
         : 'createcafe:caffeinated';
 
     function coffeeEffect(id, caffeinatedDuration, caffeinatedStrength, soberDuration) {
-      const addEffects = [
-        [preferredCaffeineEffect, caffeinatedDuration, caffeinatedStrength, 1],
-      ];
+      const addEffects = [[preferredCaffeineEffect, caffeinatedDuration, caffeinatedStrength, 1]];
       if (soberDuration !== undefined) {
         addEffects.push(['youkaishomecoming:sober', soberDuration, 0, 1]);
       }
@@ -322,6 +325,8 @@
       'fruitsdelight:blueberry_muffin',
       'fruitsdelight:cranberry_muffin',
       'bakeries:cup_cake',
+      'farmersrespite:rose_hip_pie_slice',
+      'cosmopolitan:water_pie_slice',
     ].forEach((id) => foodFastToEat(id));
 
     // 食物饱食度修改
@@ -366,6 +371,8 @@
       ['alexscavesup:deep_sea_sushi_roll', 14, 26],
       ['youkaishomecoming:california_roll_slice', 7, 7],
       ['youkaishomecoming:rainbow_roll_slice', 10, 13],
+      ['farmersrespite:rose_hip_pie_slice', 2.5, 3],
+      ['cosmopolitan:water_pie_slice', 2, 1],
     ].forEach(([id, hunger, saturation]) => foodHungers(id, hunger, saturation));
 
     // 食物效果修改
@@ -403,6 +410,9 @@
       ['alexscavesup:small_peppermint', 'neapolitan:berserking', 45],
       ['alexscavesup:large_peppermint', 'neapolitan:berserking', 120],
       ['alexscavesup:fiddlehead', 'minecraft:poison', 5, 0, 0.2],
+      ['farmersrespite:rose_hip_pie_slice', 'minecraft:regeneration', 5],
+      ['cosmopolitan:sunny_ice_cream_sandwich', 'collectorsreap:rebound', 80, 1],
+      ['cosmopolitan:sunny_ice_cream_sandwich', 'neapolitan:vanilla_scent'],
     ].forEach(([id, effectId, duration, strength, probability]) =>
       foodEffects(id, effectId, duration, strength, probability)
     );
@@ -431,6 +441,7 @@
       'casualnessdelight:green_tongue',
       'collectorsreap:lime_popsicle',
       'cosmopolitan:berry_popsicle',
+      'cosmopolitan:gamblers_popsicle',
     ].forEach((id) => foodEffects(id, 'minecraft:fire_resistance', 10));
 
     [
@@ -442,7 +453,14 @@
     // 发光鱿鱼与软糖、鱼籽效果替换（仅在新效果已注册时移除旧效果）
     [
       ['culturaldelights:glow_squid', 'minecraft:glowing', 'minecraft:glowing', 6, 1, 1],
-      ['collectorsreap:lime_gummy', 'collectorsreap:corrosion', 'collectorsreap:corrosion', 10, 2, 1],
+      [
+        'collectorsreap:lime_gummy',
+        'collectorsreap:corrosion',
+        'collectorsreap:corrosion',
+        10,
+        2,
+        1,
+      ],
       [
         'collectorsreap:pomegranate_gummy',
         'collectorsreap:volatility',
@@ -454,9 +472,23 @@
       ['collectorsreap:apple_gummy', 'farmersdelight:comfort', 'cosmopolitan:exuberant', 10, 2, 1],
       ['collectorsreap:glow_berry_gummy', 'minecraft:glowing', 'cosmopolitan:tracer', 10, 2, 1],
       ['collectorsreap:melon_gummy', 'minecraft:absorption', 'minecraft:regeneration', 10, 2, 1],
-      ['collectorsreap:vanilla_gummy', 'neapolitan:vanilla_scent', 'neapolitan:vanilla_scent', 10, 2, 1],
+      [
+        'collectorsreap:vanilla_gummy',
+        'neapolitan:vanilla_scent',
+        'neapolitan:vanilla_scent',
+        10,
+        2,
+        1,
+      ],
       ['collectorsreap:adzuki_gummy', 'neapolitan:harmony', 'neapolitan:harmony', 10, 2, 1],
-      ['oceanic_delight:salmon_eggs', 'minecraft:conduit_power', 'minecraft:conduit_power', 10, 0, 0.3],
+      [
+        'oceanic_delight:salmon_eggs',
+        'minecraft:conduit_power',
+        'minecraft:conduit_power',
+        10,
+        0,
+        0.3,
+      ],
     ].forEach(([id, oldEffectId, newEffectId, duration, strength, probability]) =>
       replaceFoodEffect(id, oldEffectId, newEffectId, duration, strength, probability)
     );
@@ -516,11 +548,30 @@
       coffeeEffect(id, duration, strength, soberDuration)
     );
 
+    // FR 3.0.1 non-food RespiteDrinkItems (and 3 drinks with edible FR food components):
+    // attach always-edible zero-nutrition FoodProperties BEFORE the tea effect blocks so ONLY
+    // these 6 FR drinks get canAlwaysEat=true; RespiteDrinkItem.affectConsumer() still fires
+    // natively alongside DataComponents.FOOD, and red/yellow/greenTeaEffect preserve oldFood=true.
+    if (global.hasMod('farmersrespite')) {
+      [
+        'farmersrespite:green_tea',
+        'farmersrespite:yellow_tea',
+        'farmersrespite:black_tea',
+        'farmersrespite:coffee',
+        'farmersrespite:rose_hip_tea',
+        'farmersrespite:dandelion_tea',
+      ].forEach((id) => {
+        updateFood(id, {
+          nutrition: 0,
+          saturation: 0,
+          canAlwaysEat: true,
+        });
+      });
+    }
+
     // 红茶效果
     [
       ['farmersrespite:black_tea', 60, 0, 60, 30],
-      ['farmersrespite:long_black_tea', 90, 0, 90, 45],
-      ['farmersrespite:strong_black_tea', 30, 1, 30, 30],
       ['collectorsreap:pomegranate_black_tea', 60, 0, 60, 30],
       ['collectorsreap:black_tea_gummy', 20, 2, 20, 10],
       ['ends_delight:chorus_fruit_milk_tea', 45, 0, 45, 20],
@@ -549,8 +600,6 @@
     // 乌龙茶效果
     [
       ['farmersrespite:yellow_tea', 60, 0, 60, 30],
-      ['farmersrespite:long_yellow_tea', 90, 0, 90, 45],
-      ['farmersrespite:strong_yellow_tea', 30, 1, 30, 30],
       ['trailandtales_delight:torchflower_tea', 45, 0, 45, 20],
       ['trailandtales_delight:cherry_petal_tea', 45, 0, 45, 20],
       ['fruitsdelight:hawberry_tea', 45, 0, 45, 20],
@@ -569,8 +618,6 @@
     // 绿茶效果
     [
       ['farmersrespite:green_tea', 60, 1, 60, 30],
-      ['farmersrespite:long_green_tea', 90, 1, 90, 45],
-      ['farmersrespite:strong_green_tea', 30, 2, 30, 30],
       ['collectorsreap:lime_green_tea', 45, 0, 45, 20],
       ['fruitsdelight:mangosteen_tea', 45, 0, 45, 20],
       ['trailandtales_delight:pitcher_plant_tea', 45, 0, 45, 20],

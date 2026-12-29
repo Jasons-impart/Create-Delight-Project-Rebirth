@@ -6,29 +6,17 @@
 		{
 			id: "583BD17ABC2CFB7D"
 			count: 3
-			item: {
-				components: { "ftbquests:missing_item": "farmersrespite:green_tea_leaves" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "farmersrespite:green_tea_leaves" }
 		}
 		{
 			id: "236A49CF579C9719"
 			count: 3
-			item: {
-				components: { "ftbquests:missing_item": "farmersrespite:yellow_tea_leaves" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "farmersrespite:yellow_tea_leaves" }
 		}
 		{
 			id: "0F8BFE70C4982951"
 			count: 3
-			item: {
-				components: { "ftbquests:missing_item": "farmersrespite:black_tea_leaves" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "farmersrespite:black_tea_leaves" }
 		}
 	]
 }

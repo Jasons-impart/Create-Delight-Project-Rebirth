@@ -1,0 +1,24 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "cosmopolitan:steeleaf_nectar",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "cosmopolitan:steeleaf_nectar"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

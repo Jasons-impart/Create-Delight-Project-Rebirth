@@ -1,16 +1,14 @@
 # 逐模组迁移与缺失清单
 
-核对日期 **2026-11-25**（Wave 2A 更新 **2026-12-29**；Wave 2B 接入 OneEnoughValue），目标 Minecraft **1.21.1 / NeoForge**，包源码 `05e5d52`。本页合并旧《未安装 mod 清单》和《模组迁移与替代方案跟进》的全部独立条目，并补入已决定移除的 Ad Astra。
+核对日期 **2026-11-25**（Wave 2A 更新 **2026-12-29**；Wave 2B 接入 OneEnoughValue；Wave 3 接入 Farmer’s Respite 与 Cosmopolitan），目标 Minecraft **1.21.1 / NeoForge**，包源码 `05e5d52`。本页合并旧《未安装 mod 清单》和《模组迁移与替代方案跟进》的全部独立条目，并补入已决定移除的 Ad Astra。
 
 包内状态按描述符及[预期 mod ID 清单](../../kubejs/config/createdelight_pack_integrity_expected.json)核对。候选链接指向具体发布文件；“CF 原项目”表示本次在该项目按游戏版本和加载器过滤未查到匹配文件。未确认来源的条目保留待核。采用、挂起和放弃按项目已有记录填写；候选仍需在隔离实例验证。
 
-## 未接入，已有目标版本或替代候选（3 项）
+## 未接入，已有目标版本或替代候选（1 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
-| `cosmopolitan` | 未接入，有候选 | 有 Neo Cosmopolitan 移植；确认 cream 物品、流体、交易和 Bakeries 用法后决定是否采用。 | [Neo Cosmopolitan](https://www.curseforge.com/minecraft/mc-mods/neo-cosmopolitan-modern-port/files/9273287) |
 | `createrailwaysnavigator` | 挂起 / 暂缓（HOLD） | 有 NeoForge 构建；原调查提示列车导航可能影响性能，Wave 2A 保持挂起，待实际线路与性能验收后再决定是否采用。 | [createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar](https://www.curseforge.com/minecraft/mc-mods/create-railways-navigator/files/8974254) |
-| `farmersrespite` | 未接入，有候选 | 有非官方移植。茶种子已由妖怪归宅承接；茶饮流体、煮茶配方、交易及 Lime Pie 食物覆盖需核对实际 ID 后再决定接入。 | [非官方移植](https://www.curseforge.com/minecraft/mc-mods/farmers-respite-unofficial-port/files/8711341) |
 
 ## 未接入或只完成部分替代（10 项）
 
@@ -21,7 +19,7 @@
 | `curiouslanterns` | 部分承接（待实机验收） | Radiant Gear: Reforged 5.0.0 已接入并桥接 Curios 9.5.1 + LambDynamicLights 4.8.12；旧 Curious Lanterns 专属功能/行为待实机核对，NeoForged 备用未选用。 | [radiantgear.pw.toml](../../mods/common/radiantgear.pw.toml) |
 | `display` | 身份待核 | 旧清单指向 `display-1.0.2-forge-1.20.1.jar`；当前有 Display Delight（`displaydelight`），两者身份或功能等效性待核。 | 旧清单；未确认匹配发布文件 |
 | `festival_delicacies` | 部分已替代；挂起 / 暂缓（HOLD） | 白菜、茄子、茴香、韭菜种子交易与结构战利品种子已改用 Dumplings Delight、Neapolitan 与 Cultural Delights；其余节日料理 Wave 2A 保持挂起，暂无整体替代决定。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/festival-delicacies) |
-| `just_enough_couriers` | 挂起 / 暂缓（HOLD） | 快递包裹的 JEI 联动暂缺，Wave 2A 保持挂起，旧清单仅提出后续升级。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/just-enough-couriers) |
+| `just_enough_couriers` | 不再需要 / 已替代 | 纸飞机物流的远程终端已经能下单包裹，预期不再需要 `just_enough_couriers`。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/just-enough-couriers) |
 | `lucent` | 未接入 | 动态光源后端仍待选型；需与饰品及渲染组合验证。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lucent) |
 | `nethervinery` | 未接入 | Vinery 本体已在包内；下界两种葡萄种子交易仍挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lets-do-nethervinery) |
 | `tetracelium` | 部分替代（Core+包侧已完成） | Tetra 本体已接入；Core+包侧等效承接已在 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) + [Core PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233) 完成（含刀模块与 `tetracelium_glyphs.png`，缺依赖 `cherry_iron_knife` 放弃），Core `v2.0.0.11+1.21.1` 已发布并同步描述符（`v2.0.0.0-test8`），待客户端验收。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetracelium) |
@@ -44,7 +42,7 @@
 | `kinetic_pixel` | 退出范围 | 整体丢弃；Create Armorer 配方与任务占位已迁出，graycottonseed 种子单独自实现仍挂起。 | [范围决定](status.md) |
 | `moestweaks` | 已决定不加入 | Wave 2A 决定排除；当前无具体微调需求，保持原调查的可先排除结论。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/moestweaks) |
 | `oceanic_delight` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/oceanic-delight) |
-| `oneenoughitem` | 已决定不加入 | 不安装 OEI 模组；同类物品统一改由 Create Delight Core 的轻量 `ItemUnification` 数据包承载（`kubejs/data/createdelight/createdelightcore/item_unification/`，共 78 条规则 / 93 个源物品；`createdeco:andesite_sheet` 统一到 `vintageimprovements:andesite_sheet`），见[当前迁移状态](status.md)。 | 2026-11-25 维护者决定；[上游目标版本](https://www.curseforge.com/minecraft/mc-mods/one-enough-item/files/9405255) |
+| `oneenoughitem` | 已决定不加入 | 不安装 OEI 模组；同类物品统一改由 Create Delight Core 的轻量 `ItemUnification` 数据包承载（`kubejs/data/createdelight/createdelightcore/item_unification/`，共 89 条规则 / 106 个源物品；`createdeco:andesite_sheet` 统一到 `vintageimprovements:andesite_sheet`；Wave 3 补回 FR/Cosmo 有效规则 11 条并扩展 2 条咖啡规则，旧 `farmersrespite:tea_seeds` 规则因任务/交易/作物标签冲突保留省略），见[当前迁移状态](status.md)。 | 2026-11-25 维护者决定；[上游目标版本](https://www.curseforge.com/minecraft/mc-mods/one-enough-item/files/9405255) |
 | `questsadditions` | 旧任务重写 | 旧任务体系重写；任务扩展由新设计选择。 | [范围决定](status.md) |
 | `seasonals` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/seasonals) |
 | `sqlite_jdbc` | 退出范围 | 已决定移除旧 JDBC 依赖。 | [范围决定](status.md) |
@@ -54,7 +52,7 @@
 | `world_preview` | 已决定不加入 | 2026-12-28 用户确认不加入；不引入世界预览功能。 | [World Preview NeoForged](https://modrinth.com/mod/world-preview-neoforged-unofficial/version/AQCgiv4K) |
 | `zstdnet` | 已决定不加入（由 BandwidthOptimizer 替代） | Wave 2A 不接入 zstdnet，改由 BandwidthOptimizer 5.11.36.185 承担流式 Zstd 网络压缩（内置 TorqueAPI 1.3.3）；Tier-2/3 已验证网络通道与客户端初始化。 | [bandwidth-optimizer.pw.toml](../../mods/common/bandwidth-optimizer.pw.toml) · [zstdnet-1.21.1-neoforge-1.5.0.jar](https://www.curseforge.com/minecraft/mc-mods/zstdnet/files/9044611) |
 
-## 已纳入本体、移植版或替代模组（41 项）
+## 已纳入本体、移植版或替代模组（43 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
@@ -69,6 +67,7 @@
 | `cobblefordays` | 已纳入 | 采用 Create Cobblestone；原五级造石机出售交易已决定删除。 | [createcobblestone-1.5.0+neoforge-1.21.1-153.jar](../../mods/common/create-cobblestone.pw.toml) |
 | `collectorsreap` | 已纳入 | 使用社区移植，直链制品随包维护。 | [collectorsreap-1.21.1-1.5.5.jar](../../mods/common/collectors-reap.pw.toml) |
 | `configurable` | 已纳入 | Wave 2A 接入 `configurable-3.5.3+1.21.1-neoforge.jar`（CF `1092048` / file `9191007`），作为 Neruina 3.3.5 的必需配置库（>=3.5.1）；Tier-2 服务端与 Tier-3 客户端配置加载通过。 | [configurable.pw.toml](../../mods/common/configurable.pw.toml) |
+| `cosmopolitan` | 已纳入（Wave 3） | 接入 Neo Cosmopolitan `1.5.6`（`cosmopolitan-1.5.6-neoforge-1.21.1.jar`，mods.toml 版本 `1.5.4-1.21.1`，CF `1745625` / file `9273287`；CF 标记为 server-only，描述符强制 `side = "both"`）；因当前 FD `1.3.2` / Supplementaries `3.7.7` 低于其可选范围，在 `config/fml.toml` `[dependencyOverrides]` 加入 `cosmopolitan = ["-farmersdelight", "+farmersdelight", "-supplementaries", "+supplementaries"]`，待 0.4.8.x 之后模组批量升级时复核并清理；脚本、配方 schema、语言、标签、交易与任务占位按 1.21.1 / 1.5.6 核对迁移。 | [Neo Cosmopolitan](https://www.curseforge.com/minecraft/mc-mods/neo-cosmopolitan-modern-port/files/9273287) |
 | `create_better_storages` | 已纳入 | 包内采用 Create: Bigger Storage NeoFork。已有存档、库存和旧方块 ID 需单独核对。 | [biggerstorage1.21.1-neoforge-1.0.0.jar](../../mods/common/create-bigger-storage-neofork.pw.toml) |
 | `create_utilities_j` | 已纳入 | 已接入，移出缺失队列。 | [Create-Utilities-J-1.21.1-0.3.4+1.21.1.jar](../../mods/common/create-utilities-j.pw.toml) |
 | `createbiggerstoragetocreate6` | 旧补丁待核 | 已有 NeoFork 存储本体；旧 Create 6 适配补丁是否仍有独立功能待核。 | [biggerstorage1.21.1-neoforge-1.0.0.jar](../../mods/common/create-bigger-storage-neofork.pw.toml) |
@@ -79,6 +78,7 @@
 | `dumplings_delight` | 已纳入 | 已采用 Rewrapped，多项旧种子与回收交易已迁到对应食材。 | [DumplingsDelightRewrapped-1.21.1-1.4.1.jar](../../mods/common/dumplings-delight-rewrapped.pw.toml) |
 | `euphoriapatcher` | 已纳入 | Wave 2A 接入 `EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar`（CF `915902` / file `10505930`），与 Complementary Unbound `r5.10.1` 精确配对；`config/euphoria_patcher/settings.toml` 按 1.11.8 schema 迁移并设置 `doUpdateChecking = "none"`；Tier-3 初始化与资源重载通过。 | [euphoriapatcher.pw.toml](../../mods/client/euphoriapatcher.pw.toml) · [complementary-unbound.pw.toml](../../shaderpacks/complementary-unbound.pw.toml) |
 | `extendedae_plus` | 已纳入 | Wave 2A 接入 `extendedae_plus-1.6.4.2.jar`（CF `1337639` / file `9677920`）；按 1.21.1 JAR 核对后迁入 `config/extendedae_plus-{client,server}.toml`、`kubejs/server_scripts/mods/extendedae_plus/recipes.js`（丢弃旧 `entity_speed_*` 无效 ID）与 `kubejs/startup_scripts/creative_tab.js` 创造标签页移除；因 JEI 19.57.0.444 低于其可选范围 `[19.64.0.455,)`，在 `config/fml.toml` 用 `dependencyOverrides.extendedae_plus = ["-jei"]` 软化约束以避免 Drippy 早窗类加载失败。Tier-2/3 通过。 | [extendedae-plus.pw.toml](../../mods/common/extendedae-plus.pw.toml) |
+| `farmersrespite` | 已纳入（Wave 3） | 接入非官方移植 `FarmersRespite-1.21.1-3.0.1.jar`（CF `1475195` / file `8711341`），迁移脚本、配方 schema、语言、配置、交易与任务占位；茶饮、煮茶/倾倒、交易及 Lime Pie 食物覆盖按 3.0.1 实际 ID 核对。 | [非官方移植](https://www.curseforge.com/minecraft/mc-mods/farmers-respite-unofficial-port/files/8711341) |
 | `harium` | 已替代（Lithium） | 旧清单建议改用 Lithium；Wave 2A 已采用 `lithium-neoforge-0.15.4+mc1.21.1.jar`，Tier-2/3 通过。 | [lithium.pw.toml](../../mods/common/lithium.pw.toml) |
 | `iceandfire` | 已纳入 | 已选 Community Edition；配方、采血及星球群系投放已迁入 `kubejs/data/iceandfire/`（含 `tags/worldgen/biome` 与 `neoforge/biome_modifier`：火/冰/电龙、三色百合、龙骨、独眼巨人洞、蛇发女妖神庙、九头蛇洞、翼蛇、鸡蛇、死亡蠕虫、怪鸟、禁游荡独眼巨人，及海蛇/塞壬岛/陵墓 + IDAS `dread_citadel_biomes`/`sirens_cove_biomes`/`labyrinth_biomes`；其中 `idas:labyrinth` 经结构覆写迁至月球 `#northstar:moon_biomes`）；维度与 spawn type 否决在 Core `IceAndFireDimensionSpawnGuard`。注：`IceAndFireCE-2.0-beta.16` 尚无恐蚁（Myrmex）内容，两份蚁群配置暂挂起。 | [IceAndFireCE-2.0-beta.16-1.21.1-neoforge.jar](../../mods/common/iceandfire-ce.pw.toml) |
 | `icterine` | 已纳入 | 旧方案指向 Cerulean，目标包已纳入 Cerulean。 | [cerulean-neoforge-1.0.0-1.21.1.jar](../../mods/common/cerulean.pw.toml) |

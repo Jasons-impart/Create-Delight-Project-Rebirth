@@ -1213,11 +1213,7 @@
 			rewards: [
 				{
 					id: "6B5685BF5D599E27"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:tea_seeds" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:tea_seeds" }
 					type: "item"
 				}
 				{
@@ -1232,11 +1228,7 @@
 			tasks: [
 				{
 					id: "7BC0992F6A12A8D8"
-					item: {
-						components: { "ftbquests:missing_item": "farmersrespite:kettle" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersrespite:kettle" }
 					type: "item"
 				}
 			]

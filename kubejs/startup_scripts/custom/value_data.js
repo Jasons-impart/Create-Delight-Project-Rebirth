@@ -93,6 +93,7 @@ let DefaultFoodIngredientList = [
 let MaterialWhitelistValueDict = {
   'minecraft:sugar': 2,
   'minecraft:sugar_cane': 1,
+  'minecraft:bowl': 1,
   'minecraft:cocoa_beans': 1,
   'minecraft:ink_sac': 1,
   'minecraft:hay_block': 9,

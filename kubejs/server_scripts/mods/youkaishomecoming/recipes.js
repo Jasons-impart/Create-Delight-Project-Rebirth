@@ -455,6 +455,56 @@ if (global.hasMod('youkaishomecoming')) {
         .id(id('mixing/tea_mocha'));
     }
 
+    if (global.hasAllMods(['youkaishomecoming', 'farmersrespite', 'create'])) {
+      if (global.hasMod('butchercraft')) {
+        brewingAndPouring(
+          event,
+          'butchercraft:blood_fluid',
+          ['farmersrespite:black_tea_leaves'],
+          'createdelightcore:scarlet_tea',
+          'youkaishomecoming:scarlet_tea'
+        );
+      }
+      if (global.hasMod('fruitsdelight')) {
+        // Youkai 4.2.1 registers no lemon_black_tea item; brew the CDC fluid only.
+        farmersRespiteBrewing(
+          event,
+          'farmersrespite:black_tea',
+          ['fruitsdelight:lemon_slice', 'minecraft:sugar'],
+          'createdelightcore:lemon_black_tea',
+          1000,
+          200,
+          0.35,
+          'brewing/lemon_black_tea_from_farmersrespite_black_tea'
+        );
+      }
+      if (global.hasAllMods(['ratatouille', 'farmersdelight'])) {
+        brewingAndPouring(
+          event,
+          'farmersrespite:black_tea',
+          ['ratatouille:cocoa_powder', Ingredient.of('#c:drinks/milk')],
+          'createdelightcore:tea_mocha',
+          'youkaishomecoming:tea_mocha'
+        );
+      }
+      brewingAndPouring(
+        event,
+        'farmersrespite:black_tea',
+        ['minecraft:sugar', 'minecraft:sugar'],
+        'createdelightcore:saidi_tea',
+        'youkaishomecoming:saidi_tea'
+      );
+      if (global.hasMod('farmersdelight')) {
+        brewingAndPouring(
+          event,
+          'farmersrespite:green_tea',
+          [Ingredient.of('#c:crops/rice'), Ingredient.of('#c:crops/rice')],
+          'createdelightcore:genmai_tea',
+          'youkaishomecoming:genmai_tea'
+        );
+      }
+    }
+
     // 4.2.1 tea bottles share IDs with Youkai fluids, so filling/emptying
     // must use explicit item JSON. lemon_black_tea is not registered as a
     // Youkai item or fluid in 4.2.1 (only a CDC fluid remains).

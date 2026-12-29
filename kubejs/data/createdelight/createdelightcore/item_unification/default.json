@@ -87,7 +87,8 @@
   },
   {
     "matchItems": [
-      "youkaishomecoming:coffee_berries"
+      "youkaishomecoming:coffee_berries",
+      "farmersrespite:coffee_berries"
     ],
     "resultItems": "createcafe:coffee_fruit"
   },
@@ -249,6 +250,7 @@
   },
   {
     "matchItems": [
+      "farmersrespite:coffee_beans",
       "youkaishomecoming:coffee_beans"
     ],
     "resultItems": "createcafe:roasted_coffee_beans"
@@ -276,5 +278,47 @@
       "northstar:polished_amethyst"
     ],
     "resultItems": "createutilities:polished_amethyst"
+  },
+  {
+    "matchItems": [
+      "youkaishomecoming:green_tea_leaves"
+    ],
+    "resultItems": "farmersrespite:green_tea_leaves"
+  },
+  {
+    "matchItems": [
+      "youkaishomecoming:oolong_tea_leaves"
+    ],
+    "resultItems": "farmersrespite:yellow_tea_leaves"
+  },
+  {
+    "matchItems": [
+      "youkaishomecoming:black_tea_leaves"
+    ],
+    "resultItems": "farmersrespite:black_tea_leaves"
+  },
+  {
+    "matchItems": [
+      "youkaishomecoming:bowl_of_cream"
+    ],
+    "resultItems": "cosmopolitan:cream"
+  },
+  {
+    "matchItems": [
+      "cosmopolitan:fiddlehead"
+    ],
+    "resultItems": "alexscavesup:fiddlehead"
+  },
+  {
+    "matchItems": [
+      "cosmopolitan:lush_confiture_bottle"
+    ],
+    "resultItems": "createdelightcore:lush_confiture_jelly_bottle"
+  },
+  {
+    "matchItems": [
+      "cosmopolitan:bagel"
+    ],
+    "resultItems": "bakeries:bagel"
   }
 ]

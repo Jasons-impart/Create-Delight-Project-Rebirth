@@ -711,11 +711,7 @@
 				{
 					count: 4
 					id: "31A1DAD1423A6D1E"
-					item: {
-						components: { "ftbquests:missing_item": "cosmopolitan:autumn_tea" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "cosmopolitan:autumn_tea" }
 					type: "item"
 				}
 				{

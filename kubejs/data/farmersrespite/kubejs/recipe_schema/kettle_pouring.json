@@ -1,0 +1,37 @@
+{
+  "keys": [
+    {
+      "name": "fluid",
+      "role": "input",
+      "type": "string"
+    },
+    {
+      "name": "output",
+      "role": "output",
+      "type": "item_stack"
+    },
+    {
+      "name": "container",
+      "role": "input",
+      "type": "ingredient",
+      "optional": { "item": "minecraft:glass_bottle" }
+    },
+    {
+      "name": "amount",
+      "role": "other",
+      "type": "int",
+      "optional": 250
+    }
+  ],
+  "constructors": [
+    {
+      "keys": ["fluid", "output", "container", "amount"]
+    },
+    {
+      "keys": ["fluid", "output", "container"]
+    },
+    {
+      "keys": ["fluid", "output"]
+    }
+  ]
+}

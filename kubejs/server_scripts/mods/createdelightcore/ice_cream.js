@@ -45,7 +45,7 @@ if (global.hasAllMods(['createdelightcore', 'create', 'bakeries'])) {
         event.remove({ output: iceCream, type: 'minecraft:crafting_shapeless' });
 
         create
-          .deploying(iceCream, ['minecraft:bowl', scoop])
+          .deploying(Item.of(iceCream), ['minecraft:bowl', scoop])
           .id(id(`deploying/${iceCream.split(':')[1]}`));
 
         kubejs
