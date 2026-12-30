@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T15:32:41Z",
+  "generatedAt": "2026-12-30T01:51:00Z",
   "generatedBy": "devtool generate-integrity-manifest",
   "expectedModIds": {
     "common": [
@@ -349,7 +349,6 @@
       "tipsmod",
       "titanium",
       "torchmaster",
-      "torqueapi",
       "totw_modded",
       "traderefresh",
       "trailandtales_delight",
@@ -773,7 +772,7 @@
     {
       "side": "client",
       "metadata": "mods/client/jei.pw.toml",
-      "filename": "jei-1.21.1-neoforge-19.57.0.444.jar",
+      "filename": "jei-1.21.1-neoforge-19.64.0.455.jar",
       "modIds": [
         "jei",
         "mezz_config"
@@ -1184,10 +1183,9 @@
     {
       "side": "common",
       "metadata": "mods/common/bandwidth-optimizer.pw.toml",
-      "filename": "BandwidthOptimizer-5.11.36.185-neoforge-1.21.1.jar",
+      "filename": "BandwidthOptimizer-5.11.37.190-neoforge-1.21.1.jar",
       "modIds": [
-        "bandwidthoptimizer",
-        "torqueapi"
+        "bandwidthoptimizer"
       ]
     },
     {
