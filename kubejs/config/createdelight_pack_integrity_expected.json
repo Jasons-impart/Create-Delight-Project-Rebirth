@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:01:43Z",
+  "generatedAt": "2026-12-30T10:17:06Z",
   "generatedBy": "devtool generate-integrity-manifest",
   "expectedModIds": {
     "common": [
@@ -1157,7 +1157,7 @@
     {
       "side": "common",
       "metadata": "mods/common/art-of-forging.pw.toml",
-      "filename": "art_of_forging-1.21.1-1.8.4.jar",
+      "filename": "art_of_forging-1.21.1-1.8.4-pr3.jar",
       "modIds": [
         "art_of_forging"
       ]

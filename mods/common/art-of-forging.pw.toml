@@ -1,9 +1,9 @@
 name = "Art Of Forging"
-filename = "art_of_forging-1.21.1-1.8.4.jar"
+filename = "art_of_forging-1.21.1-1.8.4-pr3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/releases/download/deps-tetra-addons-2026-12-26/art_of_forging-1.21.1-1.8.4.jar"
+url = "https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/releases/download/deps-tetra-addons-2026-12-30/art_of_forging-1.21.1-1.8.4-pr3.jar"
 hash-format = "sha256"
-hash = "171b0af70ab14d9b3aae1b8c4c848c2c820c31b3ca80241cdbf98c47e6356216"
+hash = "d1f17b5dda410a02b34aeab981ea4c5674e7248f89f9a45926161114ca75136b"
 mode = "url"
