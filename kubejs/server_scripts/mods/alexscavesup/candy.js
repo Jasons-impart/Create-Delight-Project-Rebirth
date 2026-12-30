@@ -84,6 +84,25 @@ if (global.hasAllMods(['alexscavesup', 'create'])) {
     create
       .milling('alexscavesup:gingerbread_crumbs', 'alexscavesup:gingerbread_block')
       .id(id('milling/gingerbread_crumbs'));
+
+    create
+      .sequenced_assembly(
+        'alexscavesup:hot_chocolate_bottle',
+        'minecraft:glass_bottle',
+        [
+          create.deploying('minecraft:glass_bottle', [
+            'minecraft:glass_bottle',
+            'alexscavesup:peppermint_powder',
+          ]),
+          create.filling('minecraft:glass_bottle', [
+            'minecraft:glass_bottle',
+            Fluid.of('create:chocolate', 250),
+          ]),
+        ]
+      )
+      .loops(1)
+      .transitionalItem('minecraft:glass_bottle')
+      .id(id('sequenced_assembly/peppermint_mocha'));
   });
 }
 

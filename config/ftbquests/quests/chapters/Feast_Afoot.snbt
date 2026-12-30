@@ -1727,11 +1727,7 @@
 			tasks: [
 				{
 					id: "2DFCC597A5CC1BDE"
-					item: {
-						components: { "ftbquests:missing_item": "festival_delicacies:stove" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "farmersdelight:stove" }
 					type: "item"
 				}
 			]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:21:05Z",
+  "generatedAt": "2026-12-30T09:01:43Z",
   "generatedBy": "devtool generate-integrity-manifest",
   "expectedModIds": {
     "common": [
@@ -711,7 +711,7 @@
     {
       "side": "client",
       "metadata": "mods/client/iris-shader-folder.pw.toml",
-      "filename": "iris_shader_folder-1.4.2-neoforge.jar",
+      "filename": "iris_shader_folder-1.4.5-neoforge.jar",
       "modIds": [
         "iris_shader_folder"
       ]
@@ -756,7 +756,7 @@
     {
       "side": "client",
       "metadata": "mods/client/just-enough-characters.pw.toml",
-      "filename": "jecharacters-1.21.1-neoforge-4.5.29.jar",
+      "filename": "jecharacters-1.21.1-neoforge-5.1.1.jar",
       "modIds": [
         "jecharacters"
       ]
@@ -764,7 +764,7 @@
     {
       "side": "client",
       "metadata": "mods/client/just-enough-effect-descriptions-jeed.pw.toml",
-      "filename": "jeed-1.21-2.3.4-neoforge.jar",
+      "filename": "jeed-1.21-2.3.6-neoforge.jar",
       "modIds": [
         "jeed"
       ]
@@ -772,10 +772,9 @@
     {
       "side": "client",
       "metadata": "mods/client/jei.pw.toml",
-      "filename": "jei-1.21.1-neoforge-19.64.0.455.jar",
+      "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
       "modIds": [
-        "jei",
-        "mezz_config"
+        "jei"
       ]
     },
     {
@@ -797,6 +796,14 @@
       "filename": "mcwifipnp-1.9.0-1.21-neoforge.jar",
       "modIds": [
         "mcwifipnp"
+      ]
+    },
+    {
+      "side": "client",
+      "metadata": "mods/client/mezz-config.pw.toml",
+      "filename": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "modIds": [
+        "mezz_config"
       ]
     },
     {
@@ -861,7 +868,7 @@
     {
       "side": "client",
       "metadata": "mods/client/reeses-sodium-options.pw.toml",
-      "filename": "reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar",
+      "filename": "reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
       "modIds": [
         "reeses_sodium_options"
       ]
@@ -1166,7 +1173,7 @@
     {
       "side": "common",
       "metadata": "mods/common/bakeries.pw.toml",
-      "filename": "bakeries-1.21.1-NeoForge-1.0.4.jar",
+      "filename": "bakeries-1.21.1-NeoForge-1.0.7.jar",
       "modIds": [
         "bakeries"
       ]

@@ -173,11 +173,7 @@
 			tasks: [
 				{
 					id: "04A5F99450D74437"
-					item: {
-						components: { "ftbquests:missing_item": "festival_delicacies:chinese_cabbage" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "dumplings_delight:chinese_cabbage" }
 					type: "item"
 				}
 			]
@@ -189,11 +185,7 @@
 			tasks: [
 				{
 					id: "6157CDA4E28A8EAB"
-					item: {
-						components: { "ftbquests:missing_item": "festival_delicacies:eggplant" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "dumplings_delight:eggplant" }
 					type: "item"
 				}
 			]
@@ -291,11 +283,7 @@
 			tasks: [
 				{
 					id: "6F0ECE50AD718AAD"
-					item: {
-						components: { "ftbquests:missing_item": "festival_delicacies:garlic_chive" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "dumplings_delight:garlic_chive" }
 					type: "item"
 				}
 			]
@@ -307,11 +295,7 @@
 			tasks: [
 				{
 					id: "55833F81A366694E"
-					item: {
-						components: { "ftbquests:missing_item": "festival_delicacies:greenonion" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "dumplings_delight:greenonion" }
 					type: "item"
 				}
 			]
@@ -454,11 +438,7 @@
 			tasks: [
 				{
 					id: "451FC9F0ECBE0EA9"
-					item: {
-						components: { "ftbquests:missing_item": "festival_delicacies:garlic" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "dumplings_delight:garlic" }
 					type: "item"
 				}
 			]
@@ -470,11 +450,7 @@
 			tasks: [
 				{
 					id: "2E1A263C34FD4552"
-					item: {
-						components: { "ftbquests:missing_item": "festival_delicacies:fennel" }
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "dumplings_delight:fennel" }
 					type: "item"
 				}
 			]

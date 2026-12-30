@@ -57,35 +57,19 @@
 		}
 		{
 			id: "4087105FDB5AC188"
-			item: {
-				components: { "ftbquests:missing_item": "festival_delicacies:chinese_cabbage_seeds" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "dumplings_delight:chinese_cabbage_seeds" }
 		}
 		{
 			id: "1C2A52CD25E4B260"
-			item: {
-				components: { "ftbquests:missing_item": "festival_delicacies:eggplant_seeds" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "dumplings_delight:eggplant_seeds" }
 		}
 		{
 			id: "7E842B4BBFFCE65D"
-			item: {
-				components: { "ftbquests:missing_item": "festival_delicacies:garlic_chive_seeds" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "dumplings_delight:garlic_chive_seeds" }
 		}
 		{
 			id: "4DD265CD32853667"
-			item: {
-				components: { "ftbquests:missing_item": "festival_delicacies:fennel_seeds" }
-				count: 1
-				id: "ftbquests:missing_item"
-			}
+			item: { count: 1, id: "dumplings_delight:fennel_seeds" }
 		}
 		{
 			id: "05BB722FE88DADF9"

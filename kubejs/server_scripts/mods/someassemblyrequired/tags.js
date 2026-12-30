@@ -6,7 +6,6 @@ if (global.hasMod('someassemblyrequired')) {
 
     if (global.itemExists('someassemblyrequired:sliced_onion')) {
       event.add('c:vegetables/onion', 'someassemblyrequired:sliced_onion');
-      event.add('festival_delicacies:onion', 'someassemblyrequired:sliced_onion');
       event.add('c:fermentable', 'someassemblyrequired:sliced_onion');
     }
 
