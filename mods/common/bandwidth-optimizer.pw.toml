@@ -1,13 +1,13 @@
-name = "BandwidthOptimizer-5.11.36.185-neoforge-1.21.1.jar"
-filename = "BandwidthOptimizer-5.11.36.185-neoforge-1.21.1.jar"
+name = "BandwidthOptimizer-5.11.37.190-neoforge-1.21.1.jar"
+filename = "BandwidthOptimizer-5.11.37.190-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c439fd072886a3746360ad713e38d35b0a7b1afd"
+hash = "12dbad963700794416e63734ff5eadf5d9390357"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10651750
+file-id = 10707509
 project-id = 1507336
