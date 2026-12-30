@@ -274,7 +274,7 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
         ],
         crops: [
           'create_bic_bit:sunflower_seeds',
-          'farmersdelight:cabbage_seeds',
+          'frycooks_delight:canola_seeds',
           'minecraft:wheat_seeds',
         ],
       },
@@ -423,7 +423,7 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
         ],
         crops: [
           'culturaldelights:corn_kernels',
-          'farmersdelight:cabbage_seeds',
+          'frycooks_delight:canola_seeds',
           'minecraft:melon_seeds',
         ],
       },
@@ -465,7 +465,7 @@ if (global.hasAllMods(['createdelightcore', 'lootjs'])) {
           '_treasure',
         ],
         crops: [
-          'farmersdelight:cabbage_seeds',
+          'frycooks_delight:canola_seeds',
           'vintagedelight:cucumber_seeds',
           'farmersdelight:rice_panicle',
         ],
