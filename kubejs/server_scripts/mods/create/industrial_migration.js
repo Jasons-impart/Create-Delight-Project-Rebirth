@@ -86,7 +86,7 @@ ServerEvents.recipes((event) => {
   });
   withMods(['create_new_age'], () => {
     event.recipes.create_new_age
-      .energising('create:electron_tube', 'createdelightcore:bleak_electron_tube', 10000)
+      .energising('createdelightcore:bleak_electron_tube', 'create:electron_tube', 10000)
       .id(id('energising/bleak_electron_tube'));
   });
   const milkFilling = (input, count, path) =>
