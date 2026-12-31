@@ -430,7 +430,7 @@
 				{
 					id: "26277D6CE5C3C69B"
 					item: {
-						components: { "ftbfiltersystem:filter": "item_tag(netherexp:doesnt_modify_potion_stack_size)" }
+						components: { "ftbfiltersystem:filter": "item(alexscavesup:jelly_bean)" }
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}

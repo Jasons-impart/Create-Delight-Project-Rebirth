@@ -4120,7 +4120,7 @@
 					icon: { id: "minecraft:iron_shovel" }
 					id: "0526A1671CD836FA"
 					item: {
-						components: { "ftbfiltersystem:filter": "item_tag(c:tools/shovels)" }
+						components: { "ftbfiltersystem:filter": "item_tag(minecraft:shovels)" }
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}

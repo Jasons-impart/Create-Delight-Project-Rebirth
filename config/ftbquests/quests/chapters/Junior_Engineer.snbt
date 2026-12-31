@@ -885,7 +885,7 @@
 				{
 					id: "2A5092B15035D856"
 					item: {
-						components: { "ftbfiltersystem:filter": "item_tag(c:spring/between_500_2_1000)" }
+						components: { "ftbfiltersystem:filter": "item_tag(c:springs/between_500_2_1000)" }
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
@@ -912,7 +912,7 @@
 				{
 					id: "7127D77D3E11B06A"
 					item: {
-						components: { "ftbfiltersystem:filter": "item_tag(c:spring/below_500)" }
+						components: { "ftbfiltersystem:filter": "item_tag(c:springs/below_500)" }
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
@@ -939,7 +939,7 @@
 				{
 					id: "04FEF23790AACD5F"
 					item: {
-						components: { "ftbfiltersystem:filter": "item_tag(c:spring/over_1000)" }
+						components: { "ftbfiltersystem:filter": "item_tag(c:springs/over_1000)" }
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}

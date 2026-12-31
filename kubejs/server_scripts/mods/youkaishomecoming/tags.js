@@ -85,6 +85,15 @@ if (global.hasMod('youkaishomecoming')) {
       'alexscavesup:tripodfish',
       'alexscavesup:lanternfish',
     ]);
+
+    const frozenFrogs = existingItems([
+      'youkaishomecoming:frozen_frog_cold',
+      'youkaishomecoming:frozen_frog_warm',
+      'youkaishomecoming:frozen_frog_temperate',
+    ]);
+    if (frozenFrogs.length) {
+      event.add('youkaishomecoming:frozen_frog', frozenFrogs);
+    }
   });
 
   ServerEvents.tags('block', (event) => {

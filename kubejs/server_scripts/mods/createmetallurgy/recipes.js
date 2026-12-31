@@ -132,7 +132,6 @@ if (
 
     remove_recipes_id(event, [
       'createmetallurgy:sequenced_assembly/industrial_crucible',
-      'createmetallurgy:crafting/content/mechanical_belt_grinder',
       'createmetallurgy:crafting/materials/sandpaper_belt',
       'createmetallurgy:crushing/raw_wolframite',
       'createmetallurgy:alloying/necromium',
