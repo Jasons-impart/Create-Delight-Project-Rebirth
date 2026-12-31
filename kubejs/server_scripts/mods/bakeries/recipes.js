@@ -98,6 +98,7 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       'bakeries:oven/rice_bread',
       'bakeries:oven/egg_tart',
       'bakeries:oven/coffee_bean',
+      'bakeries:oven/yuntui_mooncake',
       'bakeries:dough_crafting_table/bagel_dough',
       'bakeries:dough_crafting_table/bagel_dough__fermentation_gameplay',
       'bakeries:dough_crafting_table/baguette_dough',
@@ -512,8 +513,7 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
       ],
       ['bakeries:focaccia_dough', 'bakeries:focaccia', 200, 170, 205, 240],
       ['bakeries:paper_cup_cake_paste', 'bakeries:cup_cake', 100, 80, 110, 140],
-      // 呃呃啊啊: bakeries:yuntui_mooncake is missing for now.
-      // ['bakeries:raw_yuntui_mooncake', 'bakeries:yuntui_mooncake', 100, 80, 110, 140],
+      ['bakeries:raw_yuntui_mooncake', 'bakeries:yuntui_mooncake', 100, 80, 110, 140],
       ['bakeries:rice_bread_dough', 'bakeries:rice_bread', 100, 80, 110, 140],
       ['bakeries:raw_egg_tart', 'bakeries:egg_tart', 100, 80, 110, 140],
     ].forEach(([input, output, time, min, perfect, max]) =>
@@ -680,10 +680,9 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
         .transitionalItem('bakeries:soak_coffee_cut_cake_base')
         .id(id('sequenced_assembly/tiramisu'));
     }
-    // 呃呃啊啊: bakeries:scone_dough is missing for now.
-    // create
-    //   .cutting('8x bakeries:scone_dough', 'createdelightcore:puff_pastry')
-    //   .id(id('cutting/scone_dough'));
+    create
+      .cutting('8x bakeries:scone_dough', 'createdelightcore:puff_pastry')
+      .id(id('cutting/scone_dough'));
 
     // 呃呃啊啊: bakeries:cream_pumpkin_pie_dough is missing for now.
     // if (global.hasMod('farmersdelight')) {
@@ -696,10 +695,9 @@ if (global.hasAllMods(['bakeries', 'create', 'createdelightcore'])) {
     //     .id(id('crafting/cream_pumpkin_pie_dough'));
     // }
 
-    // 呃呃啊啊: bakeries:scone_dough is missing for now.
-    // bakeries
-    //   .dough_crafting_table('8x bakeries:scone_dough', 'createdelightcore:puff_pastry')
-    //   .id(id('dough_crafting_table/scone_dough'));
+    bakeries
+      .dough_crafting_table('8x bakeries:scone_dough', 'createdelightcore:puff_pastry')
+      .id(id('dough_crafting_table/scone_dough'));
 
     if (global.hasMod('create_bic_bit')) {
       create

@@ -9,32 +9,8 @@ if (global.hasMod('alexscavesup')) {
       'alexscavesup:cave_map',
     ]);
 
-    if (global.hasMod('create_oppenheimered')) {
-      remove_recipes_id(event, [
-        'create_oppenheimered:mixing/sulfuric_acid',
-        'create_oppenheimered:filling/acid_radrook',
-        'create_oppenheimered:filling/fissile_acid_to_waste',
-        'create_oppenheimered:compacting/chocolate_to_chocolate_block',
-        'create_oppenheimered:compacting/compacted_dough',
-        'create_oppenheimered:cutting/peppermint_powder_saw',
-        'create_oppenheimered:compacting/galena',
-        'create_oppenheimered:mixing/scarlet_neodymium',
-        'create_oppenheimered:mixing/azure_neodymium',
-        'create_oppenheimered:compacting/layer_cake',
-        'create_oppenheimered:mixing/chocolate_heating',
-      ]);
-    }
-
     if (global.hasMod('cavedelight')) {
       remove_recipes_id(event, ['cavedelight:trilocaris_roll']);
-    }
-
-    if (global.hasAllMods(['create_oppenheimered', 'neapolitan'])) {
-      event.replaceInput(
-        { id: 'create_oppenheimered:mixing/ice_cream_licoroot' },
-        'alexscavesup:licoroot',
-        'neapolitan:dried_vanilla_pod_block'
-      );
     }
 
     if (global.hasMod('create')) {
@@ -47,6 +23,21 @@ if (global.hasMod('alexscavesup')) {
           'alexscavesup:pearl'
         )
         .id(id('crushing/pearl'));
+
+      event.recipes.create
+        .mixing(Fluid.of('alexscavesup:acid', 1000), [
+          '6x alexscavesup:sulfur_dust',
+          Fluid.of('minecraft:water', 1000),
+        ])
+        .heated()
+        .id(id('mixing/sulfuric_acid'));
+
+      event.recipes.create
+        .deploying([Item.of('3x create:electron_tube')], [
+          'create:iron_sheet',
+          'alexscavesup:notor_gizmo',
+        ])
+        .id(id('deploying/electron_tube_from_notor_gizmo'));
     }
 
     if (global.hasMod('vintageimprovements')) {

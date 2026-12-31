@@ -1,13 +1,14 @@
 name = "Bakeries"
-filename = "bakeries-1.21.1-NeoForge-1.0.4.jar"
+filename = "bakeries-1.21.1-NeoForge-1.0.7.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "7977ffc9c6214d58c69d0b6f646707661f71b4b5"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/ZugnklTp/versions/BdnWrv5w/bakeries-1.21.1-NeoForge-1.0.7.jar"
+hash-format = "sha512"
+hash = "07878804e0a260f9b6ff69b3f8d2c7d5f5d07e5073a847a2774c3fd24b01445adaf833b450140e6112bc7d4a1ec1a1261d1e050b34cf25dd3511d1a42b1867aa"
+mode = "url"
 
 [update]
-[update.curseforge]
-file-id = 8805442
-project-id = 1191781
+[update.modrinth]
+mod-id = "ZugnklTp"
+version = "BdnWrv5w"
