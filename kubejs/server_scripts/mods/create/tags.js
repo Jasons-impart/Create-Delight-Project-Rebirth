@@ -7,6 +7,22 @@ if (global.hasMod('create')) {
       )
     );
     event.add('create:cogwheel', ['create:cogwheel', 'create:large_cogwheel']);
+    const vaults = [
+      'create:item_vault',
+      'create_connected:item_silo',
+      'create_bs:wooden_item_vault',
+      'create_bs:copper_item_vault',
+      'create_bs:iron_item_vault',
+      'create_bs:gold_item_vault',
+      'create_bs:emerald_item_vault',
+      'create_bs:crystal_item_vault',
+      'create_bs:diamond_item_vault',
+      'create_bs:obsidian_item_vault',
+      'create_bs:netherite_item_vault',
+    ].filter((id) => global.itemExists(id));
+    if (vaults.length) {
+      event.add('create_bs:vaults', vaults);
+    }
   });
 
   ServerEvents.tags('fluid', (event) => {

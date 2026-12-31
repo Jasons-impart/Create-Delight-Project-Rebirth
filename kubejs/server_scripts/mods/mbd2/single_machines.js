@@ -62,6 +62,17 @@ ServerEvents.recipes((event) => {
       C: '#c:chests',
     })
     .id('createdelightcore:order_deliverer_item');
+  if (global.hasAllMods(['createdieselgenerators', 'createaddition', 'northstar'])) {
+    event
+      .shaped('createdelightcore:electrolyzer', ['AEA', 'BCB', 'ADA'], {
+        A: '#c:plates/steel',
+        B: 'createdieselgenerators:oil_barrel',
+        C: '#c:graphite',
+        D: 'createaddition:modular_accumulator',
+        E: 'northstar:lunar_sapphire_crystal',
+      })
+      .id('createdelightcore:electrolyzer');
+  }
   // Vanilla's crafter replaces the removed Quark crafter in 1.21.
   event.recipes.create
     .mechanical_crafting(
