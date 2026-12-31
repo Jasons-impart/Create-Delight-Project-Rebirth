@@ -167,16 +167,16 @@ ServerEvents.recipes((event) => {
       'bronze_vessel'
     );
   });
-  withMods(['ratatouille', 'create_enchantment_industry'], () => {
-    // CEI 2.x removed ink; do not register a recipe with a nonexistent fluid.
-    if (!global.fluidExists('create_enchantment_industry:ink')) return;
+  withMods(['ratatouille', 'create_dragons_plus'], () => {
+    // CEI 2.x removed ink; Create Dragons Plus black dye substitutes for it.
+    if (!global.fluidExists('create_dragons_plus:black_dye')) return;
     assembly(
       'ink_sac',
       'ratatouille:sausage_casing',
       'ratatouille:sausage_casing',
       [{ id: 'minecraft:ink_sac' }],
       [
-        ['create:filling', fluid('create_enchantment_industry:ink', 500)],
+        ['create:filling', fluid('create_dragons_plus:black_dye', 500)],
         ['create:deploying', '#c:slime_balls'],
       ],
       1

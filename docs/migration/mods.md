@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | `createrailwaysnavigator` | 挂起 / 暂缓（HOLD） | 有 NeoForge 构建；原调查提示列车导航可能影响性能，Wave 2A 保持挂起，待实际线路与性能验收后再决定是否采用。 | [createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar](https://www.curseforge.com/minecraft/mc-mods/create-railways-navigator/files/8974254) |
 
-## 未接入或只完成部分替代（9 项）
+## 未接入或只完成部分替代（8 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
@@ -20,11 +20,10 @@
 | `display` | 身份待核 | 旧清单指向 `display-1.0.2-forge-1.20.1.jar`；当前有 Display Delight（`displaydelight`），两者身份或功能等效性待核。 | 旧清单；未确认匹配发布文件 |
 | `festival_delicacies` | 部分已替代；挂起 / 暂缓（HOLD） | 白菜、茄子、茴香、韭菜种子交易与结构战利品种子已改用 Dumplings Delight、Neapolitan 与 Cultural Delights；其余节日料理 Wave 2A 保持挂起，暂无整体替代决定。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/festival-delicacies) |
 | `just_enough_couriers` | 不再需要 / 已替代 | 纸飞机物流的远程终端已经能下单包裹，预期不再需要 `just_enough_couriers`。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/just-enough-couriers) |
-| `nethervinery` | 未接入 | Vinery 本体已在包内；下界两种葡萄种子交易仍挂起。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lets-do-nethervinery) |
 | `tetracelium` | 部分替代（Core+包侧已完成） | Tetra 本体已接入；Core+包侧等效承接已在 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) + [Core PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233) 完成（含刀模块与 `tetracelium_glyphs.png`，缺依赖 `cherry_iron_knife` 放弃），Core `v2.0.0.11+1.21.1` 已发布并同步描述符（`v2.0.0.0-test8`），待客户端验收。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/tetracelium) |
 | `vvaddon` | 等效实现已合并 | Core [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233)（纯 Java 机制、5 个物品、实体/渲染器/音效、语言、Mixins 与 4 个客户端 `stat_bars`）+ 包侧 [PR #378](https://github.com/Jasons-impart/Create-Delight-Project-Rebirth/pull/378) 及包内 `kubejs/data/tetra/` 的 35 份数据包 JSON（20 份词条/改良 + 14 份模块覆写 + 合并 `sword/heavy_blade.json`）已完成等效实现与合并 Tier-2/3 冒烟，Core `v2.0.0.11+1.21.1` 已发布并同步描述符（`v2.0.0.0-test8`），待客户端验收。 | 旧清单；未确认匹配发布文件 |
 
-## 已决定不加入、退出、重写或仅保留占位（22 项）
+## 已决定不加入、退出、重写或仅保留占位（23 项）
 
 | 旧模组或 ID | 包内状态 | 解决办法与剩余事项 | 核对依据 |
 | --- | --- | --- | --- |
@@ -40,6 +39,7 @@
 | `kinetic_pixel` | 退出范围 | 整体丢弃；Create Armorer 配方与任务占位已迁出，`graycotton` / `graycotton_seed` 与 `artemisia_argyi` / `mugwort` 已由 Core `2.0.0.12+1.21.1` 自写注册并恢复配方/交易/任务。 | [范围决定](status.md) |
 | `lucent` | 已决定不加入（由 LambDynamicLights + Radiant Gear 替代） | 动态光源已由已安装的 `LambDynamicLights 4.8.12`（CF `393442` / file `10123501`）+ `Radiant Gear: Reforged 5.0.0`（CF `1817124` / file `9703392`）解决；无需再引入独立的 `lucent` 后端，Curios 专属行为由 Radiant Gear 承接并待实机验收。 | [lambdynamiclights.pw.toml](../../mods/client/lambdynamiclights.pw.toml) · [radiantgear.pw.toml](../../mods/common/radiantgear.pw.toml) |
 | `moestweaks` | 已决定不加入 | Wave 2A 决定排除；当前无具体微调需求，保持原调查的可先排除结论。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/moestweaks) |
+| `nethervinery` | 不迁移 / 放弃 | CDR `main` 已移除该模组；Vinery 本体已在包内，原下界两种葡萄种子交易（`nethervinery:warped_grape_seeds`、`nethervinery:crimson_grape_seeds`）与相关脚本随之退出范围。 | [范围决定](status.md) · [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/lets-do-nethervinery) |
 | `oceanic_delight` | 退出范围 | 无 1.21.1 候选，2026-12-24 P9 决定退出范围并清理 0488 残留。 | [CF 原项目](https://www.curseforge.com/minecraft/mc-mods/oceanic-delight) |
 | `oneenoughitem` | 已决定不加入 | 不安装 OEI 模组；同类物品统一改由 Create Delight Core 的轻量 `ItemUnification` 数据包承载（`kubejs/data/createdelight/createdelightcore/item_unification/`，共 89 条规则 / 107 个源物品；`createdeco:andesite_sheet` 统一到 `vintageimprovements:andesite_sheet`；Wave 3 补回 FR/Cosmo 有效规则 11 条并扩展 2 条咖啡规则，旧 `farmersrespite:tea_seeds` 规则因任务/交易/作物标签冲突保留省略），见[当前迁移状态](status.md)。 | 2026-11-25 维护者决定；[上游目标版本](https://www.curseforge.com/minecraft/mc-mods/one-enough-item/files/9405255) |
 | `questsadditions` | 旧任务重写 | 旧任务体系重写；任务扩展由新设计选择。 | [范围决定](status.md) |
@@ -70,7 +70,7 @@
 | `create_better_storages` | 已纳入 | 包内采用 Create: Bigger Storage NeoFork。已有存档、库存和旧方块 ID 需单独核对。 | [biggerstorage1.21.1-neoforge-1.0.0.jar](../../mods/common/create-bigger-storage-neofork.pw.toml) |
 | `create_utilities_j` | 已纳入 | 已接入，移出缺失队列。 | [Create-Utilities-J-1.21.1-0.3.4+1.21.1.jar](../../mods/common/create-utilities-j.pw.toml) |
 | `createbiggerstoragetocreate6` | 旧补丁待核 | 已有 NeoFork 存储本体；旧 Create 6 适配补丁是否仍有独立功能待核。 | [biggerstorage1.21.1-neoforge-1.0.0.jar](../../mods/common/create-bigger-storage-neofork.pw.toml) |
-| `createdelightcore` | 已纳入 | 已纳入公开 Core，当前描述符为 `2.0.0.12+1.21.1`（供 `v2.0.0.0-test8`）；[PR #222](https://github.com/Jasons-impart/Create-Delight-Core/pull/222)（流体行为）、[PR #223](https://github.com/Jasons-impart/Create-Delight-Core/pull/223)（Northstar 月壤 `#71`）与 `Core #225`（Collectors Reap 孤立上半果丛防护）的既有修复已并入 Core 历史发布；[PR #229](https://github.com/Jasons-impart/Create-Delight-Core/pull/229)/[PR #231](https://github.com/Jasons-impart/Create-Delight-Core/pull/231) 已合入 `1.21.1`，[PR #232](https://github.com/Jasons-impart/Create-Delight-Core/pull/232)（轻量 OEI）与 [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233)（Batch D）均已合并至 `1.21.1` 并随 `v2.0.0.11+1.21.1` 发布；Batch 3 配套 [PR #230](https://github.com/Jasons-impart/Create-Delight-Core/pull/230)（81 格包裹修复）、[PR #234](https://github.com/Jasons-impart/Create-Delight-Core/pull/234)（Mbd 经济收敛至 OEV）与 [PR #235](https://github.com/Jasons-impart/Create-Delight-Core/pull/235)（`graycotton`/`artemisia_argyi` 作物注册）均已合并至 `1.21.1` 并随 `v2.0.0.12+1.21.1` 发布、同步描述符；实机客户端验收待执行。Core `2.0.0.12+1.21.1` 冻结期间 `LegacyStructureLoot.java:40-64` 仍与 CDPR `unified_loot.js` 重复向相同的 340 张结构战利品表追加 `createdelightcore_legacy_*` 池；后续 Core 版本需退役 `LegacyStructureLoot`，使 `unified_loot.js` 成为唯一归属。 | [createdelightcore-2.0.0.12-1.21.1.jar](../../mods/common/create-delight-core.pw.toml) |
+| `createdelightcore` | 已纳入 | 已纳入公开 Core，当前描述符为 `2.0.0.12+1.21.1`（供 `v2.0.0.0-test8`）；[PR #222](https://github.com/Jasons-impart/Create-Delight-Core/pull/222)（流体行为）、[PR #223](https://github.com/Jasons-impart/Create-Delight-Core/pull/223)（Northstar 月壤 `#71`）与 `Core #225`（Collectors Reap 孤立上半果丛防护）的既有修复已并入 Core 历史发布；[PR #229](https://github.com/Jasons-impart/Create-Delight-Core/pull/229)/[PR #231](https://github.com/Jasons-impart/Create-Delight-Core/pull/231) 已合入 `1.21.1`，[PR #232](https://github.com/Jasons-impart/Create-Delight-Core/pull/232)（轻量 OEI）与 [PR #233](https://github.com/Jasons-impart/Create-Delight-Core/pull/233)（Batch D）均已合并至 `1.21.1` 并随 `v2.0.0.11+1.21.1` 发布；Batch 3 配套 [PR #230](https://github.com/Jasons-impart/Create-Delight-Core/pull/230)（81 格包裹修复）、[PR #234](https://github.com/Jasons-impart/Create-Delight-Core/pull/234)（Mbd 经济收敛至 OEV）与 [PR #235](https://github.com/Jasons-impart/Create-Delight-Core/pull/235)（`graycotton`/`artemisia_argyi` 作物注册）均已合并至 `1.21.1` 并随 `v2.0.0.12+1.21.1` 发布、同步描述符；实机客户端验收待执行。Core `2.0.0.12+1.21.1` 冻结期间 `LegacyStructureLoot.java:40-64` 仍与 CDPR `unified_loot.js` 重复向相同的 340 张结构战利品表追加 `createdelightcore_legacy_*` 池；Batch 2 已将 `frycooks_delight:canola_seeds` 补入 `unified_loot.js`（36 张集成村庄战利品表），须与 Core `2.0.0.13` 退役 `LegacyStructureLoot` 同步发布，使 `unified_loot.js` 成为唯一归属；Core `2.0.0.13` 发布前描述符与完整性清单保持 `2.0.0.12`。 | [createdelightcore-2.0.0.12-1.21.1.jar](../../mods/common/create-delight-core.pw.toml) |
 | `createfluidstuffs` | 已纳入 | 采用 NeoForge 移植版。 | [createfluidstuffs-neoforge-1.2.1.jar](../../mods/common/create-fluid-stuffs-neoforge.pw.toml) |
 | `createmetallurgy` | 已纳入 | 已接入。当前配方使用 raw_tungsten、crushed_raw_tungsten、dirty_tungsten_dust、tungsten_dust；旧交易的四个 wolframite 系列 ID 需核对映射。 | [createmetallurgy-1.0.3-1.21.1.jar](../../mods/common/create-metallurgy.pw.toml) |
 | `customportalapi` | 已纳入 | 已采用 Custom Portal API Reforged。 | [cpapireforged-neo-1.21.1-1.2.2.jar](../../mods/common/custom-portal-api-reforged.pw.toml) |
@@ -97,7 +97,7 @@
 | `tetracompat` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`tetracompat-1.21-1.21.1-1.0.0.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4`。 | [tetracompat-1.21-1.21.1-1.0.0.jar](../../mods/common/tetracompat.pw.toml) |
 | `tetratic_combat_expanded` | 已纳入 | 采用固定 MIT 镜像发布 `deps-tetra-addons-2026-12-26`（`tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar`），对应 CatMiMi 上游 PR #1/#2 与 fork 分支 `compat/bettercombat-2.4`；Better Combat 2.4 依赖已随包。 | [tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar](../../mods/common/tetratic-combat-expanded.pw.toml) |
 | `vintagedelight` | 已纳入 | 社区移植：已装 `vintagedelight-1.21.1-0.1.6.jar` 来自 CatMiMi / `littletide/CDPR-External-Mods` release `v1.21.1-community-mods`（2026-12-09；PR #193 / #271）；`duckgun13476/*` 的 `1.21.1-neoforge` 源码 fork 有更新（`VintageDelightCommunity@d5606486`）但 0 release/tag、未开 PR，暂保留 PR #347 `kubejs/data/` 覆盖层。 | [vintagedelight-1.21.1-0.1.6.jar](../../mods/common/vintage-delight.pw.toml) |
-| `youkaishomecoming` | 已纳入 | 采用非官方移植；主线已补餐台寿司与茶咖配方。 | [youkaishomecoming-4.2.1.jar](../../mods/common/youkais-homecoming-unofficial-port.pw.toml) |
+| `youkaishomecoming` | 已纳入 | 采用非官方移植；主线已补餐台寿司与茶咖配方；Batch 2 新增 [additional_models.json](../../kubejs/assets/youkaishomecoming/additional_models.json) 列出 102 个包内 `cuisine` 自定义模型。 | [youkaishomecoming-4.2.1.jar](../../mods/common/youkais-homecoming-unofficial-port.pw.toml) |
 | `youkaishomecoming_curios` | 本体功能随移植版提供（待验） | 旧记录称 Curios 功能由妖怪归宅移植版承接；不单装旧附属，饰品行为待客户端验收。 | [youkaishomecoming-4.2.1.jar](../../mods/common/youkais-homecoming-unofficial-port.pw.toml) |
 
 玩法验收与跨模组事项见[当前迁移状态](status.md)。更新本表时同时核对项目身份、目标文件的加载器及游戏版本、包内描述符和已作出的取舍。

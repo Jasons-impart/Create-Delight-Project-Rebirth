@@ -41,19 +41,22 @@ if (global.hasAllMods(['create_central_kitchen', 'create'])) {
       'create_central_kitchen:emptying/banana_milkshake',
       'create_central_kitchen:emptying/mint_milkshake',
       'create_central_kitchen:emptying/adzuki_milkshake',
+      'farmersdelight:integration/create/mixing/tomato_sauce_from_mixing',
       'create_central_kitchen:mixing/tomato_sauce',
       'create_central_kitchen:haunting/white_strawberries',
       'create_central_kitchen:crafting/strawberry_scones_from_dough',
       'create_central_kitchen:crafting/adzuki_bun_from_dough',
     ].forEach(removeIfPresent);
 
-    // 呃呃啊啊: create_central_kitchen:tomato_sauce fluid is missing for now.
-    // create
-    //   .mixing(Fluid.of('create_central_kitchen:tomato_sauce', 250), [
-    //     Ingredient.of('#c:crops/tomato').withCount(2),
-    //     'minecraft:sugar',
-    //   ])
-    //   .id(id('mixing/tomato_sauce'));
+    if (global.hasMod('farmersdelight')) {
+      create
+        .mixing('farmersdelight:tomato_sauce', [
+          Ingredient.of('#c:crops/tomato').withCount(2),
+          'minecraft:sugar',
+          'minecraft:bowl',
+        ])
+        .id(id('mixing/tomato_sauce'));
+    }
 
     // 呃呃啊啊: create_central_kitchen:creamy_corn_drink fluid is missing for now.
     // if (global.hasMod('corn_delight')) {
