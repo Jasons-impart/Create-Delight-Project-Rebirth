@@ -1,0 +1,17 @@
+{
+  "fluid": {
+    "amount": 250,
+    "fluid": "create_bic_bit:mayonnaise"
+  },
+  "result": {
+    "id": "create_bic_bit:mayonnaise_bottle",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "create_bic_bit",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "someassemblyrequired:sandwich_spouting"
+}
