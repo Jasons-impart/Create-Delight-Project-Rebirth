@@ -51,12 +51,17 @@ def inspect_archive(path, prefix, release_info, side, kind):
             require("manifest.json" in names, f"{path.name}: missing CurseForge manifest")
             manifest = json.loads(archive.read("manifest.json"))
             with Path("mods/common/create-delight-core.pw.toml").open("rb") as source:
-                core = tomllib.load(source)["update"]["curseforge"]
-            core_files = [entry for entry in manifest.get("files", [])
-                          if entry.get("projectID") == core["project-id"]]
-            require(len(core_files) == 1 and core_files[0].get("fileID") == core["file-id"],
-                    f"{path.name}: Core CurseForge fileID differs from descriptor")
+                core = tomllib.load(source)
+            core_cf = core.get("update", {}).get("curseforge")
+            if core_cf:
+                core_files = [entry for entry in manifest.get("files", [])
+                              if entry.get("projectID") == core_cf["project-id"]]
+                require(len(core_files) == 1 and core_files[0].get("fileID") == core_cf["file-id"],
+                        f"{path.name}: Core CurseForge fileID differs from descriptor")
             relative = {name.removeprefix(base) for name in names if name.startswith(base)}
+            if not core_cf:
+                require(f"mods/{core['filename']}" in relative,
+                        f"{path.name}: URL-mode Core jar missing from CurseForge overrides")
         else:
             require(all(name.startswith(base) for name in names), f"{path.name}: unexpected ZIP root")
             relative = {name.removeprefix(base) for name in names}
